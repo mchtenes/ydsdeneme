@@ -12,22 +12,30 @@ const DAY = 86400000;
 const INTERVAL_DAYS = [0, 1, 2, 4, 8, 16];
 const LEARNED_BOX = 5;
 
+// inLibrary: Sözlük ekranında listelenir. Soru bankaları (edat, zaman soruları) listelenmez.
 const DECKS = {
-  words:      { name: 'Kelimeler',     short: 'Kelime' },
-  phrasal:    { name: 'Phrasal verbs', short: 'Phrasal verb' },
-  connectors: { name: 'Bağlaçlar',     short: 'Bağlaç' },
-  tenses:     { name: 'Zamanlar',      short: 'Zaman' },
+  words:      { name: 'Kelimeler',      short: 'Kelime',        inLibrary: true },
+  phrasal:    { name: 'Phrasal verbs',  short: 'Phrasal verb',  inLibrary: true },
+  connectors: { name: 'Bağlaçlar',      short: 'Bağlaç',        inLibrary: true },
+  tenses:     { name: 'Zaman yapıları', short: 'Zaman yapısı',  inLibrary: true },
+  preps:      { name: 'At / in / on',   short: 'Edat' },
+  grammar:    { name: 'Zaman soruları', short: 'Zaman sorusu' },
 };
 
 const MODES = {
   mix:       { title: 'Günün karışığı', deck: null },
   'w-en':    { title: 'Kelime anlamı',  deck: 'words',      desc: 'İngilizce → Türkçe' },
   'w-tr':    { title: 'Ters çeviri',    deck: 'words',      desc: 'Türkçe → İngilizce' },
-  phrasal:   { title: 'Phrasal verbs',  deck: 'phrasal',    desc: 'Anlam ve kullanım' },
+  grammar:   { title: 'Zaman soruları', deck: 'grammar',    desc: 'Doğru fiil kipini seç' },
+  prep:      { title: 'At / in / on',   deck: 'preps',      desc: 'Edat boşluk doldurma' },
   connector: { title: 'Bağlaçlar',      deck: 'connectors', desc: 'Cümlede boşluk doldur' },
-  tense:     { title: 'Zamanlar',       deck: 'tenses',     desc: 'Cümlenin zamanını bul' },
+  phrasal:   { title: 'Phrasal verbs',  deck: 'phrasal',    desc: 'Anlam ve kullanım' },
+  tense:     { title: 'Zaman yapıları', deck: 'tenses',     desc: 'Cümlenin zamanını bul' },
   mistakes:  { title: 'Yanlışlarım',    deck: null,         desc: 'Takıldığın sorular' },
 };
+
+const PREP_TOPICS = { time: 'Zaman', place: 'Yer', expression: 'Kalıp', dependent: 'Edat alan kelime' };
+const POS_TR = { n: 'isim', v: 'fiil', adj: 'sıfat', adv: 'zarf', phr: 'kalıp', conj: 'bağlaç', prep: 'edat' };
 
 // Anlamca aynı işi gören bağlaçlar birbirine çeldirici olmasın.
 const CONNECTOR_GROUPS = [
@@ -149,7 +157,8 @@ function streak() {
 
 /* ---------------- Veri ---------------- */
 
-const D = { words: [], phrasal: [], connectors: [], tenses: [] };
+const D = { words: [], phrasal: [], connectors: [], tenses: [], preps: [], grammar: [] };
+const POS_CLASS = { n: 'noun', v: 'verb', adj: 'adj', adv: 'adv', phr: 'phrase', conj: 'conj', prep: 'prep' };
 const BY_KEY = new Map();
 
 function wordClass(en) {
@@ -169,17 +178,31 @@ async function fetchJSON(url) {
 }
 
 async function loadData() {
-  const [words, phrasal, connectors, tenses] = await Promise.allSettled([
+  const [words, phrasal, connectors, tenses, preps, grammar] = await Promise.allSettled([
     fetchJSON('words.json'), fetchJSON('phrasal-verbs.json'), fetchJSON('connectors.json'), fetchJSON('tenses.json'),
+    fetchJSON('prepositions.json'), fetchJSON('tense-questions.json'),
   ]);
   if (words.status !== 'fulfilled') throw new Error('words');
 
   const seen = new Set();
   D.words = words.value
     .filter((w) => w && w.en && (w.tr || w.anlam))
-    .map((w) => ({ deck: 'words', key: 'w:' + w.en.trim().toLowerCase(), en: tidy(w.en), tr: tidy(w.tr || w.anlam), ex: tidy(w.cumle) }))
+    .map((w) => ({
+      deck: 'words', key: 'w:' + w.en.trim().toLowerCase(), en: tidy(w.en), tr: tidy(w.tr || w.anlam),
+      pos: w.pos || '', ex: tidy(w.ex || w.cumle), exTr: tidy(w.ex_tr),
+    }))
     .filter((w) => (seen.has(w.key) ? false : seen.add(w.key)))
-    .map((w) => ({ ...w, cls: wordClass(w.en) }));
+    .map((w) => ({ ...w, cls: POS_CLASS[w.pos] || wordClass(w.en) }));
+
+  // Kendi şıkları olan soru bankaları
+  const bank = (arr, deck, prefix) => (arr || [])
+    .filter((x) => x && x.q && Array.isArray(x.options) && x.options.includes(x.answer) && x.q.includes('___'))
+    .map((x) => ({
+      deck, key: prefix + x.id, en: x.q.replace('___', x.answer), q: x.q, answer: x.answer, choices: x.options,
+      tr: tidy(x.tr), why: tidy(x.why), topic: x.topic || x.tense || '',
+    }));
+  D.preps = bank(preps.value, 'preps', 'e:');
+  D.grammar = bank(grammar.value, 'grammar', 'g:');
 
   D.phrasal = (phrasal.value || []).map((p) => ({
     deck: 'phrasal', key: 'p:' + p.phrasal_verb.toLowerCase(), en: p.phrasal_verb, tr: tidy(p.meaning_tr), ex: cap(tidy(p.example_en)),
@@ -267,7 +290,15 @@ function blankConnector(item) {
     s = s.slice(0, at) + '\u0001' + s.slice(at + m[0].length);
     from = at + 1;
   }
-  return esc(s).replace(/\u0001/g, '<span class="blank" aria-label="boşluk"></span>');
+  return s;
+}
+
+const BLANK = '<span class="blank" aria-label="boşluk"></span>';
+// '\u0001' işaretli metni boşluklu ve (cevaptan sonra) doldurulmuş HTML'e çevirir
+function blankHTML(marked) { return esc(marked).replace(/\u0001/g, BLANK); }
+function filledHTML(marked, fills) {
+  let i = 0;
+  return esc(marked).replace(/\u0001/g, () => `<mark>${esc(fills[Math.min(i++, fills.length - 1)])}</mark>`);
 }
 
 function makeQuestion(item, variant) {
@@ -310,10 +341,14 @@ function makeQuestion(item, variant) {
   if (item.deck === 'connectors') {
     const group = connectorGroup(item.en);
     const same = (x) => group.includes(connectorLabel(x.en).toLowerCase());
-    const blanked = variant === 'blank' ? blankConnector(item) : null;
-    if (blanked) {
+    const marked = variant === 'blank' ? blankConnector(item) : null;
+    if (marked) {
       q.ask = 'Boşluğa hangi bağlaç gelir?';
-      q.prompt = `<p class="sentence">${blanked}</p>`;
+      q.prompt = `<p class="sentence">${blankHTML(marked)}</p>`;
+      const parts = connectorLabel(item.en).split('...').map((p) => p.trim()).filter(Boolean);
+      // orijinal büyük/küçük harfi korumak için cümledeki gerçek metni kullan
+      const fills = parts.map((p) => { const m = new RegExp(reEsc(p), 'i').exec(item.ex); return m ? m[0] : p; });
+      q.filled = `<p class="sentence">${filledHTML(marked, fills)}</p>`;
       q.explain = `<p><b>${esc(connectorLabel(item.en))}: ${esc(item.tr)}</b></p><p>${esc(item.exTr)}</p>`;
       q.speakAfter = item.ex;
       const ds = pickDistractors(item, pool, 3, same, (x) => connectorLabel(x.en));
@@ -326,6 +361,18 @@ function makeQuestion(item, variant) {
     q.explain = `<p>${esc(item.exTr)}</p>`;
     const ds = pickDistractors(item, pool, 3, same);
     return finish([item, ...ds].map((x) => opt(x, x.tr, connectorLabel(x.en))));
+  }
+
+  if (item.deck === 'preps' || item.deck === 'grammar') {
+    const marked = item.q.replace('___', '\u0001');
+    q.ask = item.deck === 'preps' ? 'Boşluğa hangi edat gelir?' : 'Boşluğa hangisi gelir?';
+    q.prompt = `<p class="sentence">${blankHTML(marked)}</p>`;
+    q.filled = `<p class="sentence">${filledHTML(marked, [item.answer])}</p>`;
+    q.speakAfter = item.en;
+    const label = item.deck === 'preps' ? (PREP_TOPICS[item.topic] || '') : item.topic;
+    q.explain = `${label ? `<p><b>${esc(label)}</b></p>` : ''}<p>${esc(item.why)}</p><p class="muted">${esc(item.tr)}</p>`;
+    q.options = shuffle(item.choices.map((c) => ({ key: item.key, label: c, reveal: '', correct: c === item.answer })));
+    return q;
   }
 
   // zamanlar: aynı gruptaki (present/past/future) zamanlar çeldirici olur, böylece soru gerçekten ayırt ettirir
@@ -349,6 +396,7 @@ function variantFor(item, mode) {
     case 'words': return mode === 'w-tr' ? 'tr2en' : mode === 'w-en' ? 'en2tr' : (r < 0.75 ? 'en2tr' : 'tr2en');
     case 'phrasal': return r < 0.65 ? 'meaning' : 'reverse';
     case 'connectors': return r < 0.8 ? 'blank' : 'meaning';
+    case 'preps': case 'grammar': return 'blank';
     default: return r < 0.7 ? 'example' : 'structure';
   }
 }
@@ -356,7 +404,7 @@ function variantFor(item, mode) {
 /* ---------------- Oturum kurma ---------------- */
 
 function poolFor(mode) {
-  if (mode === 'mix' || mode === 'mistakes') return [...D.words, ...D.phrasal, ...D.connectors, ...D.tenses];
+  if (mode === 'mix' || mode === 'mistakes') return Object.values(D).flat();
   return D[MODES[mode].deck];
 }
 
@@ -382,7 +430,7 @@ function buildQueue(mode) {
     let fresh;
     if (mode === 'mix') {
       // yeni öğeleri desteler arasında dengeli dağıt
-      const weights = [['words', 0.6], ['phrasal', 0.15], ['connectors', 0.15], ['tenses', 0.1]];
+      const weights = [['words', 0.45], ['grammar', 0.15], ['preps', 0.1], ['connectors', 0.12], ['phrasal', 0.1], ['tenses', 0.08]];
       const buckets = Object.fromEntries(weights.map(([d]) => [d, shuffle(newItems(D[d]))]));
       fresh = [];
       let guard = 0;
@@ -502,7 +550,8 @@ function renderToday(view) {
 
     <h2>Konuya göre</h2>
     <div class="modes">
-      ${modeCard('w-en')}${modeCard('w-tr')}${modeCard('phrasal')}${modeCard('connector')}${modeCard('tense')}${modeCard('mistakes')}
+      ${['w-en', 'w-tr', 'grammar', 'prep', 'connector', 'phrasal', 'tense'].filter((m) => D[MODES[m].deck].length).map((m, i, all) => modeCard(m, all.length % 2 && i === all.length - 1 ? ' wide' : '')).join('')}
+      ${modeCard('mistakes', ' wide')}
     </div>
 
     <h2>Kutuların</h2>
@@ -616,8 +665,10 @@ function showAnswer() {
   const item = q.item;
   let explain = q.explain || '';
   if (!explain && item.deck === 'words' && item.ex) {
-    explain = `<p><b>${esc(item.en)}: ${esc(item.tr)}</b></p>${item.ex ? `<p>${esc(item.ex)}</p>` : ''}`;
+    const pos = POS_TR[item.pos] ? ` <span class="muted">(${POS_TR[item.pos]})</span>` : '';
+    explain = `<p><b>${esc(item.en)}: ${esc(item.tr)}</b>${pos}</p><p>${esc(item.ex)}</p>${item.exTr ? `<p class="muted">${esc(item.exTr)}</p>` : ''}`;
   }
+  if (q.filled) { const pr = $('.card .prompt-row > div'); if (pr) pr.innerHTML = q.filled; }
   if (!explain && item.deck === 'phrasal') {
     explain = `<p><b>${esc(item.en)}: ${esc(item.tr)}</b></p><p>${esc(item.ex)}</p>`;
   }
@@ -681,7 +732,9 @@ function renderSummary(view) {
     ${s.misses.length ? `
       <h2>Takıldıkların</h2>
       <ul class="miss-list">
-        ${s.misses.map((m) => `<li><b>${esc(m.deck === 'connectors' ? connectorLabel(m.en) : m.en)}</b><span>${esc(m.tr)}</span></li>`).join('')}
+        ${s.misses.map((m) => (m.q
+          ? `<li><span style="text-align:left;color:inherit">${esc(m.q.replace('___', '…'))}</span><b>${esc(m.answer)}</b></li>`
+          : `<li><b>${esc(m.deck === 'connectors' ? connectorLabel(m.en) : m.en)}</b><span>${esc(m.tr)}</span></li>`)).join('')}
       </ul>` : ''}
 
     <div class="dock"><div class="dock-in">
@@ -715,7 +768,7 @@ function renderLibrary(view) {
   view.innerHTML = `
     <h1>Sözlük</h1>
     <div class="seg" role="group" aria-label="Bölüm">
-      ${Object.entries(DECKS).map(([k, d]) => `<button data-deck="${k}" aria-pressed="${lib.deck === k}">${esc(d.name)}</button>`).join('')}
+      ${Object.entries(DECKS).filter(([, d]) => d.inLibrary).map(([k, d]) => `<button data-deck="${k}" aria-pressed="${lib.deck === k}">${esc(d.name)}</button>`).join('')}
     </div>
     <input class="search" id="q" type="search" inputmode="search" autocomplete="off" placeholder="İngilizce ya da Türkçe ara" value="${esc(lib.q)}" aria-label="Ara">
     <div class="chips" role="group" aria-label="Duruma göre süz">
@@ -749,8 +802,9 @@ function entryBody(it) {
   } else if (it.deck === 'connectors') {
     html += `<p class="ex">${esc(it.ex)}</p><p class="muted">${esc(it.exTr)}</p>`;
   } else if (it.ex) {
-    html += `<p class="ex">${esc(it.ex)}</p>`;
+    html += `<p class="ex">${esc(it.ex)}</p>${it.exTr ? `<p class="muted">${esc(it.exTr)}</p>` : ''}`;
   }
+  if (POS_TR[it.pos]) html = `<p class="small muted">${POS_TR[it.pos]}</p>` + html;
   if (r && (r.ok || r.bad)) {
     const when = r.b >= LEARNED_BOX ? 'Öğrenildi'
       : r.due <= Date.now() ? 'Tekrarı geldi'
@@ -850,6 +904,7 @@ function renderProgress(view) {
         const list = D[k];
         const learned = list.filter((it) => status(it.key) === 'learned').length;
         const seen = list.filter((it) => rec(it.key)?.b).length;
+        if (!list.length) return '';
         return `<li><div class="row"><span>${esc(d.name)}</span><span class="muted">${learned} öğrenildi · ${seen} / ${list.length} görüldü</span></div>
           <div class="bar"><i style="width:${list.length ? (learned / list.length) * 100 : 0}%"></i></div></li>`;
       }).join('')}

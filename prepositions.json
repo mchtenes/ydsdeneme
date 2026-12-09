@@ -1,0 +1,2382 @@
+[
+ {
+  "id": "p001",
+  "q": "The conference starts ___ 9 o'clock tomorrow morning.",
+  "options": [
+   "during",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Konferans yarın sabah saat 9'da başlıyor.",
+  "why": "Saatlerden önce at kullanılır (at 9 o'clock, at 5.30)."
+ },
+ {
+  "id": "p002",
+  "q": "Most nocturnal animals hunt ___ night and sleep during the day.",
+  "options": [
+   "on",
+   "at",
+   "during",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Gece aktif hayvanların çoğu geceleri avlanır ve gündüz uyur.",
+  "why": "'Gece' genel anlamda at night olur; in the morning/afternoon/evening ile karıştırmayın."
+ },
+ {
+  "id": "p003",
+  "q": "In Britain, many families visit their relatives ___ the weekend.",
+  "options": [
+   "in",
+   "at",
+   "of",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "İngiltere'de birçok aile hafta sonu akrabalarını ziyaret eder.",
+  "why": "İngiliz İngilizcesinde at the weekend kullanılır (Amerikan İngilizcesinde on the weekend)."
+ },
+ {
+  "id": "p004",
+  "q": "The museum was founded ___ 1885 by a group of local historians.",
+  "options": [
+   "to",
+   "at",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Müze 1885 yılında bir grup yerel tarihçi tarafından kuruldu.",
+  "why": "Yıllardan önce in kullanılır."
+ },
+ {
+  "id": "p005",
+  "q": "Many large factories were built ___ the 19th century.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "19. yüzyılda birçok büyük fabrika inşa edildi.",
+  "why": "Yüzyıllar, on yıllar ve uzun dönemlerden önce in kullanılır."
+ },
+ {
+  "id": "p006",
+  "q": "The final exam results are usually announced ___ June.",
+  "options": [
+   "at",
+   "to",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Final sınavı sonuçları genellikle Haziran'da açıklanır.",
+  "why": "Aylardan önce in kullanılır (in June). Belirli bir tarih olsaydı on kullanılırdı."
+ },
+ {
+  "id": "p007",
+  "q": "I always drink a glass of water first thing ___ the morning.",
+  "options": [
+   "on",
+   "to",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Sabah ilk iş hep bir bardak su içerim.",
+  "why": "Günün bölümleri (the morning, the afternoon, the evening) in ile kullanılır."
+ },
+ {
+  "id": "p008",
+  "q": "The board of directors meets ___ Mondays to review progress.",
+  "options": [
+   "to",
+   "in",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Yönetim kurulu ilerlemeyi gözden geçirmek için pazartesi günleri toplanır.",
+  "why": "Gün isimlerinden önce on kullanılır (on Monday, on Mondays)."
+ },
+ {
+  "id": "p009",
+  "q": "The treaty was signed ___ 24 July 1923.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Antlaşma 24 Temmuz 1923'te imzalandı.",
+  "why": "Gün içeren tarihlerde on kullanılır; sadece ay ya da yıl olsaydı in gelirdi."
+ },
+ {
+  "id": "p010",
+  "q": "The attack began ___ the morning of 6 April.",
+  "options": [
+   "on",
+   "to",
+   "at",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Saldırı 6 Nisan sabahı başladı.",
+  "why": "the morning tek başına in alır, ama belirli bir günün sabahı (the morning of 6 April) on alır."
+ },
+ {
+  "id": "p011",
+  "q": "Many families get together and exchange gifts ___ Christmas.",
+  "options": [
+   "of",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Birçok aile Noel'de bir araya gelir ve hediyeleşir.",
+  "why": "Bayram/tatil dönemlerinin bütünü için at kullanılır: at Christmas, at Easter."
+ },
+ {
+  "id": "p012",
+  "q": "Children usually open their presents ___ Christmas Day.",
+  "options": [
+   "to",
+   "at",
+   "in",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Çocuklar hediyelerini genellikle Noel günü açar.",
+  "why": "'Day' kelimesiyle belli bir gün söz konusuysa on kullanılır: on Christmas Day; dönemin tamamı at Christmas olur."
+ },
+ {
+  "id": "p013",
+  "q": "The train arrived exactly ___ time; it was neither early nor late.",
+  "options": [
+   "by",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Tren tam vaktinde geldi; ne erken ne de geç kaldı.",
+  "why": "on time = tam zamanında, planlanan saatte; in time = geç kalmadan, yetişecek kadar erken."
+ },
+ {
+  "id": "p014",
+  "q": "We got to the station just ___ time to catch the last train.",
+  "options": [
+   "on",
+   "by",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Son trene yetişmek için istasyona tam zamanında vardık.",
+  "why": "in time (to do sth) = bir şeye yetişecek kadar erken; on time ise tarifeye göre tam saatinde demektir."
+ },
+ {
+  "id": "p015",
+  "q": "___ the end of the lecture, the professor answered students' questions.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Dersin sonunda profesör öğrencilerin sorularını yanıtladı.",
+  "why": "at the end of + isim = bir şeyin bitiş noktasında; in the end = sonunda, nihayetinde (of almaz)."
+ },
+ {
+  "id": "p016",
+  "q": "The negotiations were long and difficult, but ___ the end both sides reached an agreement.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Müzakereler uzun ve zordu, ama sonunda iki taraf da anlaşmaya vardı.",
+  "why": "in the end = nihayet, sonuç olarak (of almaz); at the end of ise bir şeyin bitiş anıdır."
+ },
+ {
+  "id": "p017",
+  "q": "The company is ___ present facing serious financial difficulties.",
+  "options": [
+   "at",
+   "for",
+   "in",
+   "on"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Şirket şu anda ciddi mali sıkıntılarla karşı karşıya.",
+  "why": "at present = şu anda, şu sıralar; sabit bir zaman ifadesidir."
+ },
+ {
+  "id": "p018",
+  "q": "The manager is busy ___ the moment; could you call back later?",
+  "options": [
+   "by",
+   "at",
+   "in",
+   "on"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Müdür şu anda meşgul; daha sonra tekrar arayabilir misiniz?",
+  "why": "at the moment = şu an; present continuous ile sık kullanılan bir zaman ifadesidir."
+ },
+ {
+  "id": "p019",
+  "q": "The new library will open next year; ___ the meantime, students can use the old one.",
+  "options": [
+   "by",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Yeni kütüphane gelecek yıl açılacak; bu arada öğrenciler eskisini kullanabilir.",
+  "why": "in the meantime = bu arada, o zamana kadar; meanwhile ile eş anlamlıdır."
+ },
+ {
+  "id": "p020",
+  "q": "The shop closes ___ noon on Saturdays.",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Dükkân cumartesileri öğlen kapanır.",
+  "why": "noon, midnight, midday gibi kesin zaman noktalarından önce at kullanılır."
+ },
+ {
+  "id": "p021",
+  "q": "In this region, cherry trees blossom ___ April.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Bu bölgede kiraz ağaçları Nisan'da çiçek açar.",
+  "why": "Aylardan önce in kullanılır."
+ },
+ {
+  "id": "p022",
+  "q": "The first human landing on the Moon took place ___ 1969.",
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Ay'a ilk insanlı iniş 1969'da gerçekleşti.",
+  "why": "Yıllardan önce in kullanılır."
+ },
+ {
+  "id": "p023",
+  "q": "She was born ___ a cold winter night in a small village.",
+  "options": [
+   "to",
+   "in",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "O, küçük bir köyde soğuk bir kış gecesi doğdu.",
+  "why": "Sıfatla nitelenmiş belirli bir gün/gece için on kullanılır: on a cold winter night."
+ },
+ {
+  "id": "p024",
+  "q": "The shops are always very crowded ___ New Year's Eve.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Dükkânlar yılbaşı gecesi her zaman çok kalabalık olur.",
+  "why": "Belirli özel günlerden önce on kullanılır: on New Year's Eve, on my birthday."
+ },
+ {
+  "id": "p025",
+  "q": "Let's meet ___ Friday afternoon to discuss the report.",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Raporu görüşmek için cuma öğleden sonra buluşalım.",
+  "why": "Gün + günün bölümü (Friday afternoon) on alır; sadece the afternoon olsaydı in gelirdi."
+ },
+ {
+  "id": "p026",
+  "q": "My father usually reads the newspaper ___ the evening.",
+  "options": [
+   "to",
+   "on",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Babam gazeteyi genellikle akşamları okur.",
+  "why": "in the morning / in the afternoon / in the evening kalıpları in alır; at night istisnadır."
+ },
+ {
+  "id": "p027",
+  "q": "The museum is closed ___ public holidays.",
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Müze resmi tatil günlerinde kapalıdır.",
+  "why": "Belirli gün(ler) için on kullanılır: on public holidays, on weekdays."
+ },
+ {
+  "id": "p028",
+  "q": "Temperatures drop sharply ___ winter in eastern Anatolia.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Doğu Anadolu'da kışın sıcaklıklar keskin biçimde düşer.",
+  "why": "Mevsimlerden önce in kullanılır (in winter, in summer)."
+ },
+ {
+  "id": "p029",
+  "q": "The use of the internet spread rapidly ___ the 1990s.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "İnternet kullanımı 1990'larda hızla yayıldı.",
+  "why": "On yıllardan (the 1990s) önce in kullanılır."
+ },
+ {
+  "id": "p030",
+  "q": "The last bus leaves ___ midnight.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Son otobüs gece yarısı kalkar.",
+  "why": "midnight kesin bir zaman noktasıdır; at alır."
+ },
+ {
+  "id": "p031",
+  "q": "Many birds are most active ___ dawn.",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Birçok kuş en çok şafak vakti aktiftir.",
+  "why": "Günün kısa, belirli anları (at dawn, at sunset, at noon) at alır."
+ },
+ {
+  "id": "p032",
+  "q": "We had a big family dinner ___ my grandmother's birthday.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Büyükannemin doğum gününde büyük bir aile yemeği yaptık.",
+  "why": "Belirli günler (doğum günü, yıl dönümü) on alır."
+ },
+ {
+  "id": "p033",
+  "q": "___ the past, people relied on candles and oil lamps for light.",
+  "options": [
+   "to",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Geçmişte insanlar aydınlanmak için mumlara ve gaz lambalarına güvenirdi.",
+  "why": "in the past / in the future kalıpları in ile kullanılır."
+ },
+ {
+  "id": "p034",
+  "q": "The new bridge will be completed ___ two years' time.",
+  "options": [
+   "on",
+   "to",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Yeni köprü iki yıl sonra tamamlanacak.",
+  "why": "in + süre (in two years' time) = şu andan itibaren o kadar süre sonra."
+ },
+ {
+  "id": "p035",
+  "q": "The results were announced ___ the same moment as the new policy.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Sonuçlar yeni politikayla aynı anda açıklandı.",
+  "why": "Belirli bir an için at kullanılır: at the same moment, at that moment."
+ },
+ {
+  "id": "p036",
+  "q": "The library is open ___ weekdays from 8 a.m. to 10 p.m.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Kütüphane hafta içi sabah 8'den akşam 10'a kadar açıktır.",
+  "why": "Günler için on kullanılır: on weekdays (hafta içi günlerde)."
+ },
+ {
+  "id": "p037",
+  "q": "The ceremony took place ___ the afternoon of 12 June.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "time",
+  "tr": "Tören 12 Haziran öğleden sonra yapıldı.",
+  "why": "Belirli bir tarihin öğleden sonrası (the afternoon of 12 June) on alır."
+ },
+ {
+  "id": "p038",
+  "q": "Unemployment rose sharply ___ the second half of the year.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "İşsizlik yılın ikinci yarısında keskin biçimde arttı.",
+  "why": "Yılın bir bölümü gibi uzun dönemler in alır."
+ },
+ {
+  "id": "p039",
+  "q": "The Roman Empire reached its greatest extent ___ the second century AD.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Roma İmparatorluğu en geniş sınırlarına MS 2. yüzyılda ulaştı.",
+  "why": "Yüzyıllardan önce in kullanılır."
+ },
+ {
+  "id": "p040",
+  "q": "___ the beginning of the experiment, all samples were weighed carefully.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Deneyin başında tüm numuneler dikkatle tartıldı.",
+  "why": "at the beginning of / at the end of + isim = bir sürecin başlangıç/bitiş noktası."
+ },
+ {
+  "id": "p041",
+  "q": "The city's population doubled ___ just ten years.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Şehrin nüfusu sadece on yıl içinde ikiye katlandı.",
+  "why": "in + süre = o süre zarfında, içinde (in just ten years)."
+ },
+ {
+  "id": "p042",
+  "q": "He always submits his assignments ___ the last minute.",
+  "options": [
+   "to",
+   "on",
+   "at",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Ödevlerini hep son dakikada teslim eder.",
+  "why": "at the last minute = son dakikada; kesin bir an bildirdiği için at alır."
+ },
+ {
+  "id": "p043",
+  "q": "Many people travel to visit their families ___ Easter.",
+  "options": [
+   "of",
+   "to",
+   "at",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Birçok kişi Paskalya'da ailesini ziyaret etmek için seyahat eder.",
+  "why": "Bayram dönemleri at ile kullanılır: at Easter, at Christmas."
+ },
+ {
+  "id": "p044",
+  "q": "The flight landed ___ 11.45 p.m., two hours behind schedule.",
+  "options": [
+   "on",
+   "to",
+   "at",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Uçak planlanandan iki saat geç, gece 11.45'te indi.",
+  "why": "Saatlerden önce at kullanılır."
+ },
+ {
+  "id": "p045",
+  "q": "Experts believe the technology will become cheaper ___ the near future.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "Uzmanlar teknolojinin yakın gelecekte ucuzlayacağına inanıyor.",
+  "why": "in the future / in the near future kalıpları in alır."
+ },
+ {
+  "id": "p046",
+  "q": "Astronomers observed the comet ___ sunset.",
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "time",
+  "tr": "Gökbilimciler kuyruklu yıldızı gün batımında gözlemledi.",
+  "why": "at sunrise / at sunset / at dawn gibi kısa zaman noktaları at alır."
+ },
+ {
+  "id": "p047",
+  "q": "The Second World War ended ___ 1945.",
+  "options": [
+   "in",
+   "on",
+   "to",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "time",
+  "tr": "İkinci Dünya Savaşı 1945'te sona erdi.",
+  "why": "Yıllardan önce in kullanılır."
+ },
+ {
+  "id": "p048",
+  "q": "I'll wait for you ___ the bus stop.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Seni otobüs durağında bekleyeceğim.",
+  "why": "Bir noktayı/buluşma yerini belirtirken at kullanılır: at the bus stop, at the door."
+ },
+ {
+  "id": "p049",
+  "q": "There are thirty students ___ the classroom.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Sınıfta otuz öğrenci var.",
+  "why": "Kapalı bir alanın içinde olmayı in anlatır."
+ },
+ {
+  "id": "p050",
+  "q": "A famous painting hangs ___ the wall of the main hall.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Ana salonun duvarında ünlü bir tablo asılı.",
+  "why": "Bir yüzeyle temas halinde olan şeyler on ile anlatılır: on the wall, on the table."
+ },
+ {
+  "id": "p051",
+  "q": "There is a small lamp ___ the corner of the room.",
+  "options": [
+   "of",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Odanın köşesinde küçük bir lamba var.",
+  "why": "Odanın iç köşesi in the corner; sokak köşesi ise at/on the corner olur."
+ },
+ {
+  "id": "p052",
+  "q": "There is a bank ___ the corner of Main Street and Park Avenue.",
+  "options": [
+   "in",
+   "to",
+   "of",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Main Caddesi ile Park Bulvarı'nın köşesinde bir banka var.",
+  "why": "Sokak/cadde köşesi için at the corner (ya da on the corner) kullanılır; in the corner odanın iç köşesidir."
+ },
+ {
+  "id": "p053",
+  "q": "My cousin has lived ___ London for ten years.",
+  "options": [
+   "at",
+   "in",
+   "to",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Kuzenim on yıldır Londra'da yaşıyor.",
+  "why": "Şehir ve ülke isimlerinden önce in kullanılır."
+ },
+ {
+  "id": "p054",
+  "q": "When we were children, we used to play football ___ the street.",
+  "options": [
+   "to",
+   "of",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Çocukken sokakta futbol oynardık.",
+  "why": "İngiliz İngilizcesinde in the street kullanılır (AmE: on the street); at the street yanlıştır."
+ },
+ {
+  "id": "p055",
+  "q": "Our office is ___ the third floor of the building.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Ofisimiz binanın üçüncü katında.",
+  "why": "Katlar için on kullanılır: on the ground floor, on the third floor."
+ },
+ {
+  "id": "p056",
+  "q": "He was sitting ___ the bus when he heard the news.",
+  "options": [
+   "to",
+   "of",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Haberi duyduğunda otobüste oturuyordu.",
+  "why": "Toplu taşıma araçları (bus, train, plane, ship) için on kullanılır."
+ },
+ {
+  "id": "p057",
+  "q": "She was sitting ___ the car, waiting for her husband.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Arabada oturmuş kocasını bekliyordu.",
+  "why": "İçinde ayakta duramadığımız küçük araçlar (car, taxi) için in kullanılır; büyük toplu taşıma araçları on alır."
+ },
+ {
+  "id": "p058",
+  "q": "All the passengers are already ___ the plane.",
+  "options": [
+   "on",
+   "of",
+   "to",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Bütün yolcular zaten uçakta.",
+  "why": "Uçak, tren, gemi, otobüs gibi toplu taşıma araçlarında on kullanılır."
+ },
+ {
+  "id": "p059",
+  "q": "My brother is studying law ___ university.",
+  "options": [
+   "at",
+   "on",
+   "by",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Kardeşim üniversitede hukuk okuyor.",
+  "why": "Eğitim kurumu anlamında at university / at school kullanılır (BrE)."
+ },
+ {
+  "id": "p060",
+  "q": "Her father has been ___ hospital for a week after the operation.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Babası ameliyattan sonra bir haftadır hastanede yatıyor.",
+  "why": "Hasta olarak yatmak anlamında artikelsiz in hospital kullanılır (BrE)."
+ },
+ {
+  "id": "p061",
+  "q": "The answer to the question can be found ___ page 45.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Sorunun cevabı 45. sayfada bulunabilir.",
+  "why": "Sayfalar için on kullanılır: on page 45."
+ },
+ {
+  "id": "p062",
+  "q": "Write your name and student number ___ the top of the page.",
+  "options": [
+   "to",
+   "at",
+   "in",
+   "by"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Adını ve öğrenci numaranı sayfanın üstüne yaz.",
+  "why": "at the top of / at the bottom of = bir şeyin en üst/en alt noktasında."
+ },
+ {
+  "id": "p063",
+  "q": "The source of the data is given ___ the bottom of the table.",
+  "options": [
+   "to",
+   "by",
+   "at",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Verilerin kaynağı tablonun altında verilmiştir.",
+  "why": "at the bottom of = bir şeyin en alt kısmında."
+ },
+ {
+  "id": "p064",
+  "q": "There were thousands of people ___ the concert last night.",
+  "options": [
+   "of",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Dün akşamki konserde binlerce kişi vardı.",
+  "why": "Etkinliklerde bulunmak at ile anlatılır: at a concert, at a party, at a meeting."
+ },
+ {
+  "id": "p065",
+  "q": "I left my keys ___ the kitchen table.",
+  "options": [
+   "to",
+   "in",
+   "of",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Anahtarlarımı mutfak masasının üstünde bıraktım.",
+  "why": "Bir yüzeyin üzerindeki nesneler on ile anlatılır."
+ },
+ {
+  "id": "p066",
+  "q": "There is some fresh milk ___ the fridge.",
+  "options": [
+   "to",
+   "in",
+   "at",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Buzdolabında biraz taze süt var.",
+  "why": "Bir kabın/kapalı alanın içinde olmayı in anlatır."
+ },
+ {
+  "id": "p067",
+  "q": "The sailors have been ___ sea for three months.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Denizciler üç aydır denizde.",
+  "why": "at sea = denizde (seyir halinde); sabit bir kalıptır."
+ },
+ {
+  "id": "p068",
+  "q": "The children are ___ school until three o'clock.",
+  "options": [
+   "at",
+   "on",
+   "of",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Çocuklar saat üçe kadar okulda.",
+  "why": "Bir kurumda bulunmayı/eğitim görmeyi at anlatır: at school, at work, at university."
+ },
+ {
+  "id": "p069",
+  "q": "The village is located ___ the coast, so fishing is the main industry.",
+  "options": [
+   "to",
+   "on",
+   "of",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Köy kıyıda yer aldığı için başlıca geçim kaynağı balıkçılıktır.",
+  "why": "Kıyı, nehir, göl gibi çizgisel sınırlar boyunca bulunan yerler için on kullanılır: on the coast."
+ },
+ {
+  "id": "p070",
+  "q": "Paris is situated ___ the River Seine.",
+  "options": [
+   "in",
+   "on",
+   "to",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Paris, Seine Nehri kıyısında yer alır.",
+  "why": "Bir nehir/göl kıyısındaki yerleşimler için on kullanılır: on the Thames, on the Seine."
+ },
+ {
+  "id": "p071",
+  "q": "They live ___ a small island in the Aegean Sea.",
+  "options": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Ege Denizi'nde küçük bir adada yaşıyorlar.",
+  "why": "Adalar için on kullanılır: on an island."
+ },
+ {
+  "id": "p072",
+  "q": "Antalya is a popular tourist city ___ the south of Turkey.",
+  "options": [
+   "at",
+   "for",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Antalya, Türkiye'nin güneyinde popüler bir turizm şehridir.",
+  "why": "Bir ülkenin/bölgenin içindeki bir yönü belirtirken in the south/north of kullanılır."
+ },
+ {
+  "id": "p073",
+  "q": "Please sign your name ___ the dotted line.",
+  "options": [
+   "in",
+   "on",
+   "to",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Lütfen adınızı noktalı çizginin üzerine imzalayın.",
+  "why": "Çizgi ve yüzey üzerinde olmayı on anlatır: on the line."
+ },
+ {
+  "id": "p074",
+  "q": "I saw the job advertisement ___ yesterday's newspaper.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "İş ilanını dünkü gazetede gördüm.",
+  "why": "Gazete, kitap, dergi gibi basılı yayınların içeriği için in kullanılır."
+ },
+ {
+  "id": "p075",
+  "q": "I first heard the news ___ the radio.",
+  "options": [
+   "to",
+   "in",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Haberi ilk olarak radyoda duydum.",
+  "why": "Yayın araçları için on kullanılır: on the radio, on TV."
+ },
+ {
+  "id": "p076",
+  "q": "There is an interesting documentary ___ TV tonight.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Bu akşam televizyonda ilginç bir belgesel var.",
+  "why": "on TV / on television: televizyonda yayınlanan programlar için on kullanılır."
+ },
+ {
+  "id": "p077",
+  "q": "Most of this information is freely available ___ the internet.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Bu bilgilerin çoğu internette ücretsiz olarak mevcut.",
+  "why": "on the internet / on the website: internet için on kullanılır."
+ },
+ {
+  "id": "p078",
+  "q": "There's someone ___ the front door; can you answer it?",
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Ön kapıda biri var; bakabilir misin?",
+  "why": "Kapı, giriş gibi noktalar için at kullanılır: at the door, at the entrance."
+ },
+ {
+  "id": "p079",
+  "q": "There is a beautiful illustration ___ the cover of the book.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Kitabın kapağında güzel bir resim var.",
+  "why": "Yüzey üzerinde olanlar on alır: on the cover."
+ },
+ {
+  "id": "p080",
+  "q": "The seminar will be held ___ Room 214.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Seminer 214 numaralı odada yapılacak.",
+  "why": "Oda, salon gibi kapalı mekânların içi in ile anlatılır."
+ },
+ {
+  "id": "p081",
+  "q": "She lives ___ 25 Elm Street.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "25 Elm Sokağı'nda oturuyor.",
+  "why": "Numaralı tam adresler için at kullanılır; sadece sokak adı olsaydı in/on gelirdi."
+ },
+ {
+  "id": "p082",
+  "q": "Several birds were sitting ___ the roof of the old house.",
+  "options": [
+   "in",
+   "to",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Eski evin çatısında birkaç kuş oturuyordu.",
+  "why": "Bir yüzeyin üstü on ile anlatılır: on the roof."
+ },
+ {
+  "id": "p083",
+  "q": "Please wait ___ the end of the queue.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Lütfen sıranın sonunda bekleyin.",
+  "why": "at the end of = bir şeyin son noktasında."
+ },
+ {
+  "id": "p084",
+  "q": "There are many different kinds of fish ___ the lake.",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Gölde birçok farklı türde balık var.",
+  "why": "Su kütlesinin içinde olanlar in ile anlatılır: in the lake, in the sea."
+ },
+ {
+  "id": "p085",
+  "q": "After retiring, they moved to a quiet farmhouse ___ the countryside.",
+  "options": [
+   "to",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Emekli olduktan sonra kırsalda sakin bir çiftlik evine taşındılar.",
+  "why": "in the countryside / in the country: kırsal bölge bir alan olarak in alır."
+ },
+ {
+  "id": "p086",
+  "q": "The patient had to stay ___ bed for a week.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Hasta bir hafta yatakta kalmak zorunda kaldı.",
+  "why": "Hasta/uyuyor olarak yatakta olmak artikelsiz in bed ile anlatılır."
+ },
+ {
+  "id": "p087",
+  "q": "There is a large spider ___ the ceiling.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Tavanda büyük bir örümcek var.",
+  "why": "Tavan da bir yüzeydir; on the ceiling."
+ },
+ {
+  "id": "p088",
+  "q": "The family was sitting ___ the table, having dinner.",
+  "options": [
+   "to",
+   "in",
+   "of",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Aile masada oturmuş akşam yemeği yiyordu.",
+  "why": "Bir masada (oturarak) bulunmak at the table ile anlatılır; on the table masanın üstüdür."
+ },
+ {
+  "id": "p089",
+  "q": "Turn left ___ the traffic lights and the museum is on your right.",
+  "options": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Trafik ışıklarından sola dönün, müze sağınızda.",
+  "why": "Yol tarifinde belirli noktalar için at kullanılır: at the traffic lights, at the roundabout."
+ },
+ {
+  "id": "p090",
+  "q": "The small village lies ___ the foot of the mountain.",
+  "options": [
+   "in",
+   "to",
+   "at",
+   "on"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Küçük köy dağın eteğinde yer alır.",
+  "why": "at the foot of / at the top of: bir şeyin belirli bir noktası at alır."
+ },
+ {
+  "id": "p091",
+  "q": "The shoe department is ___ the ground floor.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Ayakkabı reyonu zemin kattadır.",
+  "why": "Katlar on ile kullanılır."
+ },
+ {
+  "id": "p092",
+  "q": "Your name is not ___ the list of participants.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Adın katılımcı listesinde yok.",
+  "why": "Liste için on kullanılır: on the list."
+ },
+ {
+  "id": "p093",
+  "q": "We sat ___ the shade of a large oak tree.",
+  "options": [
+   "at",
+   "to",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Büyük bir meşe ağacının gölgesinde oturduk.",
+  "why": "Gölge, güneş, yağmur gibi ortamların içinde olmak in ile anlatılır: in the shade, in the sun."
+ },
+ {
+  "id": "p094",
+  "q": "The pressure ___ the bottom of the ocean is extremely high.",
+  "options": [
+   "on",
+   "at",
+   "to",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "place",
+  "tr": "Okyanusun dibindeki basınç son derece yüksektir.",
+  "why": "at the bottom of = bir şeyin en alt noktasında."
+ },
+ {
+  "id": "p095",
+  "q": "Thousands of plant species are found only ___ the Amazon rainforest.",
+  "options": [
+   "in",
+   "to",
+   "on",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "place",
+  "tr": "Binlerce bitki türü yalnızca Amazon yağmur ormanlarında bulunur.",
+  "why": "Orman, bölge, ülke gibi geniş alanlar in alır."
+ },
+ {
+  "id": "p096",
+  "q": "Scientists are still trying to understand how life ___ Earth began.",
+  "options": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Bilim insanları dünyadaki yaşamın nasıl başladığını hâlâ anlamaya çalışıyor.",
+  "why": "Gezegenin yüzeyindeki yaşam için on Earth kullanılır."
+ },
+ {
+  "id": "p097",
+  "q": "The woman ___ the left of the photograph is my aunt.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "of"
+  ],
+  "answer": "on",
+  "topic": "place",
+  "tr": "Fotoğrafın solundaki kadın teyzem.",
+  "why": "Yön bildiren on the left / on the right kalıpları on alır."
+ },
+ {
+  "id": "p098",
+  "q": "The two projects are very similar ___ terms of cost and duration.",
+  "options": [
+   "by",
+   "in",
+   "at",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "İki proje maliyet ve süre açısından birbirine çok benzer.",
+  "why": "in terms of = ... açısından; YDS'de çok sık çıkan sabit bir kalıptır."
+ },
+ {
+  "id": "p099",
+  "q": "The lawyer signed the agreement ___ behalf of her client.",
+  "options": [
+   "at",
+   "for",
+   "in",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Avukat anlaşmayı müvekkili adına imzaladı.",
+  "why": "on behalf of = ... adına, ... namına."
+ },
+ {
+  "id": "p100",
+  "q": "Children who do not get enough exercise are ___ risk of developing obesity.",
+  "options": [
+   "in",
+   "on",
+   "under",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Yeterince egzersiz yapmayan çocuklar obezite geliştirme riski altındadır.",
+  "why": "at risk (of) = ... riski altında; sabit kalıptır."
+ },
+ {
+  "id": "p101",
+  "q": "Dr. Kaya is ___ charge of the research team.",
+  "options": [
+   "at",
+   "in",
+   "under",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Araştırma ekibinden Dr. Kaya sorumludur.",
+  "why": "in charge of = ... -den sorumlu, ... -nin başında."
+ },
+ {
+  "id": "p102",
+  "q": "___ average, women live about five years longer than men.",
+  "options": [
+   "by",
+   "at",
+   "in",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Ortalama olarak kadınlar erkeklerden yaklaşık beş yıl daha uzun yaşar.",
+  "why": "on average = ortalama olarak."
+ },
+ {
+  "id": "p103",
+  "q": "Northern regions are cold and dry; ___ contrast, the south is warm and humid.",
+  "options": [
+   "on",
+   "for",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Kuzey bölgeler soğuk ve kurudur; buna karşılık güney sıcak ve nemlidir.",
+  "why": "in contrast (ya da by contrast) = buna karşılık; iki durumu zıtlık içinde karşılaştırır."
+ },
+ {
+  "id": "p104",
+  "q": "The new drug did not reduce the symptoms; ___ the contrary, it made them worse.",
+  "options": [
+   "at",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Yeni ilaç belirtileri azaltmadı; aksine onları kötüleştirdi.",
+  "why": "on the contrary = tam tersine; önceki ifadeyi reddedip tersini söyler (in contrast ile karıştırmayın)."
+ },
+ {
+  "id": "p105",
+  "q": "Rapid economic growth was achieved ___ the expense of the environment.",
+  "options": [
+   "on",
+   "in",
+   "for",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Hızlı ekonomik büyüme çevre pahasına sağlandı.",
+  "why": "at the expense of = ... pahasına, ... -e zarar vererek."
+ },
+ {
+  "id": "p106",
+  "q": "All experiments were conducted ___ accordance with international ethical guidelines.",
+  "options": [
+   "at",
+   "on",
+   "by",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Tüm deneyler uluslararası etik yönergelere uygun olarak yürütüldü.",
+  "why": "in accordance with = ... -e uygun olarak, ... -e göre."
+ },
+ {
+  "id": "p107",
+  "q": "The project will take ___ least three years to complete.",
+  "options": [
+   "in",
+   "at",
+   "for",
+   "on"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Projenin tamamlanması en az üç yıl sürecek.",
+  "why": "at least = en az; at most = en fazla."
+ },
+ {
+  "id": "p108",
+  "q": "Tickets for the festival must be booked ___ advance.",
+  "options": [
+   "in",
+   "by",
+   "on",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Festival biletleri önceden ayırtılmalıdır.",
+  "why": "in advance = önceden, peşin olarak."
+ },
+ {
+  "id": "p109",
+  "q": "I'm sure he didn't break the vase ___ purpose; it was an accident.",
+  "options": [
+   "on",
+   "by",
+   "at",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Vazoyu kasten kırmadığından eminim; bir kazaydı.",
+  "why": "on purpose = kasten, bilerek; tersi by accident."
+ },
+ {
+  "id": "p110",
+  "q": "___ first, the new software seemed complicated, but users soon got used to it.",
+  "options": [
+   "on",
+   "at",
+   "by",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Yeni yazılım başta karmaşık görünüyordu, ama kullanıcılar kısa sürede alıştı.",
+  "why": "at first = başlangıçta (sonradan değişen bir duruma işaret eder)."
+ },
+ {
+  "id": "p111",
+  "q": "The report focuses on air pollution, and ___ particular on its effects on children.",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "by"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Rapor hava kirliliğine, özellikle de onun çocuklar üzerindeki etkilerine odaklanıyor.",
+  "why": "in particular = özellikle."
+ },
+ {
+  "id": "p112",
+  "q": "The match was postponed ___ account of the heavy rain.",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "by"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Maç şiddetli yağmur nedeniyle ertelendi.",
+  "why": "on account of = ... nedeniyle, ... yüzünden (because of ile eş anlamlı)."
+ },
+ {
+  "id": "p113",
+  "q": "The government introduced new measures ___ response to public criticism.",
+  "options": [
+   "at",
+   "in",
+   "by",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Hükümet kamuoyunun eleştirilerine yanıt olarak yeni önlemler aldı.",
+  "why": "in response to = ... -e yanıt/tepki olarak."
+ },
+ {
+  "id": "p114",
+  "q": "It is difficult to read and listen to music ___ the same time.",
+  "options": [
+   "at",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Aynı anda hem okumak hem de müzik dinlemek zordur.",
+  "why": "at the same time = aynı anda; ayrıca 'yine de' anlamında bağlaç olarak da kullanılır."
+ },
+ {
+  "id": "p115",
+  "q": "Most of the committee members voted ___ favour of the proposal.",
+  "options": [
+   "at",
+   "on",
+   "for",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Komite üyelerinin çoğu teklif lehine oy kullandı.",
+  "why": "in favour of = ... lehine, ... -den yana."
+ },
+ {
+  "id": "p116",
+  "q": "There were a few problems, but ___ the whole the conference was a success.",
+  "options": [
+   "at",
+   "on",
+   "by",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Birkaç sorun vardı, ama genel olarak konferans başarılıydı.",
+  "why": "on the whole = genel olarak, bütüne bakıldığında."
+ },
+ {
+  "id": "p117",
+  "q": "The government is determined to reduce inflation ___ all costs.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "by"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Hükümet enflasyonu ne pahasına olursa olsun düşürmeye kararlı.",
+  "why": "at all costs = ne pahasına olursa olsun."
+ },
+ {
+  "id": "p118",
+  "q": "The expedition continued ___ spite of the terrible weather.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "by"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Keşif gezisi berbat havaya rağmen devam etti.",
+  "why": "in spite of + isim = ... -e rağmen (despite ile eş anlamlı; despite 'of' almaz)."
+ },
+ {
+  "id": "p119",
+  "q": "___ short, the experiment was a complete failure.",
+  "options": [
+   "at",
+   "by",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Kısacası deney tam bir başarısızlıktı.",
+  "why": "in short = kısacası, özetle."
+ },
+ {
+  "id": "p120",
+  "q": "Many species in the region are ___ the verge of extinction.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "by"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Bölgedeki birçok tür yok olmanın eşiğinde.",
+  "why": "on the verge of = ... -in eşiğinde (on the brink of ile eş anlamlı)."
+ },
+ {
+  "id": "p121",
+  "q": "The findings of the new study are ___ odds with earlier research.",
+  "options": [
+   "at",
+   "on",
+   "by",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Yeni çalışmanın bulguları önceki araştırmalarla çelişiyor.",
+  "why": "at odds with = ... ile çelişen, uyuşmayan."
+ },
+ {
+  "id": "p122",
+  "q": "___ addition to its economic benefits, tourism promotes cultural exchange.",
+  "options": [
+   "by",
+   "on",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Ekonomik faydalarının yanı sıra turizm kültürel alışverişi de teşvik eder.",
+  "why": "in addition to + isim/V-ing = ... -e ek olarak, ... -in yanı sıra."
+ },
+ {
+  "id": "p123",
+  "q": "The work is generally easy, but ___ times it can be quite stressful.",
+  "options": [
+   "by",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "İş genelde kolaydır, ama zaman zaman oldukça stresli olabilir.",
+  "why": "at times = zaman zaman, bazen."
+ },
+ {
+  "id": "p124",
+  "q": "___ general, older adults need less sleep than teenagers.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Genel olarak yaşlı yetişkinlerin gençlerden daha az uykuya ihtiyacı vardır.",
+  "why": "in general = genel olarak."
+ },
+ {
+  "id": "p125",
+  "q": "The plan sounds good in theory, but ___ practice it may not work.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "by"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Plan teoride kulağa iyi geliyor, ama uygulamada işe yaramayabilir.",
+  "why": "in theory / in practice = teoride / uygulamada."
+ },
+ {
+  "id": "p126",
+  "q": "Nuclear energy is clean; ___ the other hand, its waste is extremely dangerous.",
+  "options": [
+   "in",
+   "at",
+   "by",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Nükleer enerji temizdir; öte yandan atıkları son derece tehlikelidir.",
+  "why": "on the other hand = öte yandan; karşıt bir görüş ya da yön sunar."
+ },
+ {
+  "id": "p127",
+  "q": "Participants for the survey were selected ___ random.",
+  "options": [
+   "on",
+   "in",
+   "by",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Anket katılımcıları rastgele seçildi.",
+  "why": "at random = rastgele."
+ },
+ {
+  "id": "p128",
+  "q": "Although they grew up in different countries, the two scientists have a lot ___ common.",
+  "options": [
+   "on",
+   "by",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Farklı ülkelerde büyümüş olsalar da iki bilim insanının birçok ortak noktası var.",
+  "why": "have sth in common = ortak noktası olmak."
+ },
+ {
+  "id": "p129",
+  "q": "Investing in education will benefit the economy ___ the long run.",
+  "options": [
+   "by",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Eğitime yatırım yapmak uzun vadede ekonomiye fayda sağlayacaktır.",
+  "why": "in the long run = uzun vadede."
+ },
+ {
+  "id": "p130",
+  "q": "Two nurses are always ___ duty in the emergency ward at night.",
+  "options": [
+   "by",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Acil serviste geceleri her zaman iki hemşire görev başındadır.",
+  "why": "on duty = görevde, nöbette; tersi off duty."
+ },
+ {
+  "id": "p131",
+  "q": "The bank agreed to lend the money ___ condition that it was repaid within a year.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Banka, bir yıl içinde geri ödenmesi şartıyla parayı borç vermeyi kabul etti.",
+  "why": "on condition that = ... şartıyla."
+ },
+ {
+  "id": "p132",
+  "q": "The policy was revised ___ the light of new scientific evidence.",
+  "options": [
+   "at",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Politika yeni bilimsel kanıtlar ışığında revize edildi.",
+  "why": "in the light of = ... ışığında, ... göz önüne alınarak."
+ },
+ {
+  "id": "p133",
+  "q": "He was dismissed ___ the grounds that he had broken company rules.",
+  "options": [
+   "at",
+   "on",
+   "by",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Şirket kurallarını çiğnediği gerekçesiyle işten çıkarıldı.",
+  "why": "on the grounds that / on the grounds of = ... gerekçesiyle."
+ },
+ {
+  "id": "p134",
+  "q": "Software engineers are ___ high demand all over the world.",
+  "options": [
+   "on",
+   "by",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Yazılım mühendislerine tüm dünyada yüksek talep var.",
+  "why": "be in (high) demand = çok aranan, talep gören."
+ },
+ {
+  "id": "p135",
+  "q": "Decisions on funding are made ___ the basis of academic merit.",
+  "options": [
+   "in",
+   "by",
+   "on",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "expression",
+  "tr": "Fon kararları akademik başarı temelinde verilir.",
+  "why": "on the basis of = ... esasına göre, ... temelinde."
+ },
+ {
+  "id": "p136",
+  "q": "Many people think the city is dangerous; ___ fact, it has one of the lowest crime rates in the country.",
+  "options": [
+   "at",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Birçok kişi şehrin tehlikeli olduğunu düşünüyor; aslında ülkedeki en düşük suç oranlarından birine sahip.",
+  "why": "in fact = aslında, gerçekte."
+ },
+ {
+  "id": "p137",
+  "q": "The new manager was ___ a loss as to how to deal with the crisis.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "by"
+  ],
+  "answer": "at",
+  "topic": "expression",
+  "tr": "Yeni müdür krizle nasıl başa çıkacağını bilemedi.",
+  "why": "be at a loss = ne yapacağını bilememek, çaresiz kalmak."
+ },
+ {
+  "id": "p138",
+  "q": "Several old buildings in the city centre are ___ danger of collapsing.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "by"
+  ],
+  "answer": "in",
+  "topic": "expression",
+  "tr": "Şehir merkezindeki birkaç eski bina çökme tehlikesiyle karşı karşıya.",
+  "why": "in danger (of) = ... tehlikesi altında; at risk of ile eş anlamlıdır ama in ile kullanılır."
+ },
+ {
+  "id": "p139",
+  "q": "Many young people today are interested ___ environmental issues.",
+  "options": [
+   "on",
+   "about",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Günümüzde birçok genç çevre sorunlarıyla ilgileniyor.",
+  "why": "interested in = ... ile ilgilenen; sıfat + edat kalıbıdır."
+ },
+ {
+  "id": "p140",
+  "q": "She is extremely good ___ solving complex mathematical problems.",
+  "options": [
+   "on",
+   "in",
+   "for",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "dependent",
+  "tr": "Karmaşık matematik problemlerini çözmekte son derece iyidir.",
+  "why": "good at / bad at / excellent at = ... -de iyi/kötü/mükemmel."
+ },
+ {
+  "id": "p141",
+  "q": "The success of the project will depend ___ adequate funding.",
+  "options": [
+   "in",
+   "at",
+   "from",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Projenin başarısı yeterli finansmana bağlı olacak.",
+  "why": "depend on = ... -e bağlı olmak."
+ },
+ {
+  "id": "p142",
+  "q": "Many developing countries still rely heavily ___ foreign aid.",
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Birçok gelişmekte olan ülke hâlâ büyük ölçüde dış yardıma dayanıyor.",
+  "why": "rely on = ... -e güvenmek, dayanmak."
+ },
+ {
+  "id": "p143",
+  "q": "After years of research, the team finally succeeded ___ isolating the gene.",
+  "options": [
+   "in",
+   "at",
+   "to",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Yıllar süren araştırmanın ardından ekip sonunda geni izole etmeyi başardı.",
+  "why": "succeed in + V-ing = ... -mayı başarmak."
+ },
+ {
+  "id": "p144",
+  "q": "The professor insisted ___ checking every result twice.",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Profesör her sonucun iki kez kontrol edilmesinde ısrar etti.",
+  "why": "insist on + V-ing = ... -de ısrar etmek."
+ },
+ {
+  "id": "p145",
+  "q": "Everyone was surprised ___ the unexpected election results.",
+  "options": [
+   "on",
+   "for",
+   "in",
+   "at"
+  ],
+  "answer": "at",
+  "topic": "dependent",
+  "tr": "Herkes beklenmedik seçim sonuçlarına şaşırdı.",
+  "why": "surprised at (ya da by) = ... -e şaşırmış."
+ },
+ {
+  "id": "p146",
+  "q": "There has been a sharp increase ___ the number of cyber attacks.",
+  "options": [
+   "on",
+   "at",
+   "of",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Siber saldırıların sayısında keskin bir artış oldu.",
+  "why": "an increase in / a rise in / a decrease in = ... -de artış/azalış (isim + in)."
+ },
+ {
+  "id": "p147",
+  "q": "Social media has a significant impact ___ young people's self-esteem.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "for"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Sosyal medyanın gençlerin özgüveni üzerinde önemli bir etkisi var.",
+  "why": "impact on / effect on / influence on = ... üzerinde etki."
+ },
+ {
+  "id": "p148",
+  "q": "The new curriculum places greater emphasis ___ critical thinking.",
+  "options": [
+   "to",
+   "in",
+   "at",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Yeni müfredat eleştirel düşünmeye daha fazla önem veriyor.",
+  "why": "emphasis on = ... üzerine vurgu; place/put emphasis on."
+ },
+ {
+  "id": "p149",
+  "q": "More than 500 volunteers participated ___ the study.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "with"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Çalışmaya 500'den fazla gönüllü katıldı.",
+  "why": "participate in = ... -e katılmak (take part in ile eş anlamlı)."
+ },
+ {
+  "id": "p150",
+  "q": "The firm specialises ___ renewable energy systems.",
+  "options": [
+   "on",
+   "in",
+   "with",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Firma yenilenebilir enerji sistemlerinde uzmanlaşmıştır.",
+  "why": "specialise in = ... alanında uzmanlaşmak."
+ },
+ {
+  "id": "p151",
+  "q": "The new campaign is aimed ___ reducing smoking among teenagers.",
+  "options": [
+   "on",
+   "at",
+   "for",
+   "in"
+  ],
+  "answer": "at",
+  "topic": "dependent",
+  "tr": "Yeni kampanya gençler arasında sigara içmeyi azaltmayı amaçlıyor.",
+  "why": "be aimed at + V-ing/isim = ... -i hedeflemek, amaçlamak."
+ },
+ {
+  "id": "p152",
+  "q": "This chapter focuses ___ the causes of the French Revolution.",
+  "options": [
+   "on",
+   "at",
+   "to",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Bu bölüm Fransız Devrimi'nin nedenlerine odaklanıyor.",
+  "why": "focus on / concentrate on = ... -e odaklanmak."
+ },
+ {
+  "id": "p153",
+  "q": "Long-term stress can result ___ serious health problems.",
+  "options": [
+   "on",
+   "at",
+   "from",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Uzun süreli stres ciddi sağlık sorunlarına yol açabilir.",
+  "why": "result in = ... ile sonuçlanmak (sonucu verir); result from = ... -den kaynaklanmak (nedeni verir)."
+ },
+ {
+  "id": "p154",
+  "q": "Many health problems result ___ an unhealthy diet.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "from"
+  ],
+  "answer": "from",
+  "topic": "dependent",
+  "tr": "Birçok sağlık sorunu sağlıksız beslenmeden kaynaklanır.",
+  "why": "result from = ... -den kaynaklanmak; neden from'dan sonra gelir."
+ },
+ {
+  "id": "p155",
+  "q": "Students should concentrate ___ their studies before the exam.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Öğrenciler sınavdan önce derslerine yoğunlaşmalı.",
+  "why": "concentrate on = ... -e konsantre olmak."
+ },
+ {
+  "id": "p156",
+  "q": "Many people still believe ___ ghosts.",
+  "options": [
+   "to",
+   "on",
+   "at",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Pek çok insan hâlâ hayaletlerin varlığına inanıyor.",
+  "why": "believe in = bir şeyin varlığına/değerine inanmak."
+ },
+ {
+  "id": "p157",
+  "q": "Several officials were involved ___ the corruption scandal.",
+  "options": [
+   "on",
+   "in",
+   "to",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Yolsuzluk skandalına birkaç yetkili karışmıştı.",
+  "why": "be involved in = ... -e karışmış, dahil olmuş."
+ },
+ {
+  "id": "p158",
+  "q": "The government plans to invest heavily ___ public transport.",
+  "options": [
+   "to",
+   "on",
+   "in",
+   "at"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Hükümet toplu taşımaya büyük yatırım yapmayı planlıyor.",
+  "why": "invest in = ... -e yatırım yapmak."
+ },
+ {
+  "id": "p159",
+  "q": "Researchers examined the effect of caffeine ___ memory.",
+  "options": [
+   "at",
+   "to",
+   "on",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Araştırmacılar kafeinin hafıza üzerindeki etkisini inceledi.",
+  "why": "effect on = ... üzerindeki etki."
+ },
+ {
+  "id": "p160",
+  "q": "There has been a significant decrease ___ birth rates in Europe.",
+  "options": [
+   "at",
+   "on",
+   "in",
+   "to"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Avrupa'da doğum oranlarında önemli bir düşüş oldu.",
+  "why": "a decrease/fall/decline in = ... -de azalma."
+ },
+ {
+  "id": "p161",
+  "q": "My sister has never been keen ___ team sports.",
+  "options": [
+   "on",
+   "to",
+   "in",
+   "at"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Kız kardeşim takım sporlarına hiç meraklı olmadı.",
+  "why": "keen on = ... -e hevesli, meraklı."
+ },
+ {
+  "id": "p162",
+  "q": "The company is engaged ___ the production of medical equipment.",
+  "options": [
+   "at",
+   "to",
+   "in",
+   "on"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Şirket tıbbi ekipman üretimiyle uğraşıyor.",
+  "why": "be engaged in = ... ile meşgul olmak, ... işini yapmak."
+ },
+ {
+  "id": "p163",
+  "q": "The minister refused to comment ___ the allegations.",
+  "options": [
+   "at",
+   "on",
+   "to",
+   "in"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Bakan iddialar hakkında yorum yapmayı reddetti.",
+  "why": "comment on = ... hakkında yorum yapmak."
+ },
+ {
+  "id": "p164",
+  "q": "The study was based ___ data collected over twenty years.",
+  "options": [
+   "to",
+   "at",
+   "in",
+   "on"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Çalışma yirmi yıl boyunca toplanan verilere dayanıyordu.",
+  "why": "be based on = ... -e dayanmak."
+ },
+ {
+  "id": "p165",
+  "q": "Despite repeated warnings, he persisted ___ ignoring the safety rules.",
+  "options": [
+   "to",
+   "at",
+   "on",
+   "in"
+  ],
+  "answer": "in",
+  "topic": "dependent",
+  "tr": "Tekrarlanan uyarılara rağmen güvenlik kurallarını görmezden gelmekte direndi.",
+  "why": "persist in + V-ing = ... -de ısrar etmek/direnmek."
+ },
+ {
+  "id": "p166",
+  "q": "Water consists ___ hydrogen and oxygen.",
+  "options": [
+   "at",
+   "on",
+   "of",
+   "in"
+  ],
+  "answer": "of",
+  "topic": "dependent",
+  "tr": "Su, hidrojen ve oksijenden oluşur.",
+  "why": "consist of = ... -den oluşmak; consist in (= ... -de yatmak) farklı anlamdadır."
+ },
+ {
+  "id": "p167",
+  "q": "Parents are responsible ___ their children's safety.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "for"
+  ],
+  "answer": "for",
+  "topic": "dependent",
+  "tr": "Ebeveynler çocuklarının güvenliğinden sorumludur.",
+  "why": "responsible for = ... -den sorumlu."
+ },
+ {
+  "id": "p168",
+  "q": "Many young children are not yet capable ___ understanding abstract ideas.",
+  "options": [
+   "on",
+   "of",
+   "at",
+   "in"
+  ],
+  "answer": "of",
+  "topic": "dependent",
+  "tr": "Birçok küçük çocuk henüz soyut fikirleri anlayabilecek yetenekte değildir.",
+  "why": "capable of + V-ing = ... -e muktedir, ... yapabilecek durumda."
+ },
+ {
+  "id": "p169",
+  "q": "Some patients become too dependent ___ painkillers.",
+  "options": [
+   "at",
+   "in",
+   "on",
+   "of"
+  ],
+  "answer": "on",
+  "topic": "dependent",
+  "tr": "Bazı hastalar ağrı kesicilere aşırı bağımlı hale gelir.",
+  "why": "dependent on = ... -e bağımlı (independent of ise of alır)."
+ },
+ {
+  "id": "p170",
+  "q": "The rapid growth in demand ___ electric vehicles has surprised the industry.",
+  "options": [
+   "in",
+   "for",
+   "at",
+   "on"
+  ],
+  "answer": "for",
+  "topic": "dependent",
+  "tr": "Elektrikli araçlara olan talepteki hızlı artış sektörü şaşırttı.",
+  "why": "demand for = ... -e talep; ancak 'growth in demand' kısmında in kullanıldığına dikkat."
+ }
+]

@@ -1,0 +1,2242 @@
+[
+ {
+  "id": "t001",
+  "q": "Water ___ at 100 degrees Celsius at sea level.",
+  "options": [
+   "boils",
+   "is boiling",
+   "has boiled",
+   "boiled"
+  ],
+  "answer": "boils",
+  "tense": "Present Simple",
+  "tr": "Su deniz seviyesinde 100 santigrat derecede kaynar.",
+  "why": "Bilimsel gerçekler ve genel doğrular present simple ile anlatılır."
+ },
+ {
+  "id": "t002",
+  "q": "The Earth ___ around the Sun once every 365.25 days.",
+  "options": [
+   "is revolving",
+   "revolves",
+   "revolved",
+   "has revolved"
+  ],
+  "answer": "revolves",
+  "tense": "Present Simple",
+  "tr": "Dünya her 365,25 günde bir Güneş'in etrafında döner.",
+  "why": "Değişmeyen bilimsel gerçekler present simple ister."
+ },
+ {
+  "id": "t003",
+  "q": "Light ___ much faster than sound.",
+  "options": [
+   "travels",
+   "has travelled",
+   "travelled",
+   "is travelling"
+  ],
+  "answer": "travels",
+  "tense": "Present Simple",
+  "tr": "Işık sesten çok daha hızlı yol alır.",
+  "why": "Genel bilimsel doğrular present simple ile ifade edilir."
+ },
+ {
+  "id": "t004",
+  "q": "When the researchers ___ the final data next month, they will publish their findings.",
+  "options": [
+   "collected",
+   "had collected",
+   "collect",
+   "will collect"
+  ],
+  "answer": "collect",
+  "tense": "Present Simple",
+  "tr": "Araştırmacılar gelecek ay son verileri topladıklarında bulgularını yayımlayacaklar.",
+  "why": "When, as soon as, until, before gibi zaman bağlaçlarından sonra gelecek anlamı için will değil present simple kullanılır."
+ },
+ {
+  "id": "t005",
+  "q": "As soon as the vaccine ___ official approval, mass production will begin.",
+  "options": [
+   "will receive",
+   "had received",
+   "receives",
+   "received"
+  ],
+  "answer": "receives",
+  "tense": "Present Simple",
+  "tr": "Aşı resmi onay alır almaz seri üretime başlanacak.",
+  "why": "As soon as ile kurulan zaman cümleciğinde gelecek, present simple ile anlatılır; ana cümle will alır."
+ },
+ {
+  "id": "t006",
+  "q": "The experiment will not start until all the participants ___.",
+  "options": [
+   "had arrived",
+   "will arrive",
+   "arrived",
+   "arrive"
+  ],
+  "answer": "arrive",
+  "tense": "Present Simple",
+  "tr": "Tüm katılımcılar gelene kadar deney başlamayacak.",
+  "why": "Until'den sonra gelecek zaman için will kullanılmaz; present simple gelir."
+ },
+ {
+  "id": "t007",
+  "q": "Most metals ___ when they are heated.",
+  "options": [
+   "are expanding",
+   "expand",
+   "expanded",
+   "have expanded"
+  ],
+  "answer": "expand",
+  "tense": "Present Simple",
+  "tr": "Metallerin çoğu ısıtıldığında genleşir.",
+  "why": "Her zaman geçerli fiziksel kurallar present simple ile anlatılır."
+ },
+ {
+  "id": "t008",
+  "q": "The express train to Ankara ___ at 7.15 every morning.",
+  "options": [
+   "is leaving",
+   "left",
+   "has left",
+   "leaves"
+  ],
+  "answer": "leaves",
+  "tense": "Present Simple",
+  "tr": "Ankara'ya giden ekspres tren her sabah 7.15'te kalkar.",
+  "why": "Every morning gibi düzenli tekrar ve tarifeler present simple ister."
+ },
+ {
+  "id": "t009",
+  "q": "During photosynthesis, plants ___ carbon dioxide and release oxygen.",
+  "options": [
+   "are absorbing",
+   "absorbed",
+   "have absorbed",
+   "absorb"
+  ],
+  "answer": "absorb",
+  "tense": "Present Simple",
+  "tr": "Fotosentez sırasında bitkiler karbondioksit emer ve oksijen salar.",
+  "why": "Doğa olayları ve bilimsel süreçler present simple ile anlatılır."
+ },
+ {
+  "id": "t010",
+  "q": "If global temperatures ___ to rise, sea levels will increase dramatically.",
+  "options": [
+   "had continued",
+   "continue",
+   "continued",
+   "will continue"
+  ],
+  "answer": "continue",
+  "tense": "Present Simple",
+  "tr": "Küresel sıcaklıklar artmaya devam ederse deniz seviyeleri çarpıcı biçimde yükselecek.",
+  "why": "Birinci tip koşul cümlesinde if kısmı present simple, ana cümle will alır."
+ },
+ {
+  "id": "t011",
+  "q": "Before the committee ___ a decision next week, it will consult several experts.",
+  "options": [
+   "makes",
+   "made",
+   "will make",
+   "had made"
+  ],
+  "answer": "makes",
+  "tense": "Present Simple",
+  "tr": "Komite gelecek hafta karar vermeden önce birkaç uzmana danışacak.",
+  "why": "Before ile kurulan zaman cümleciğinde gelecek anlamı present simple ile verilir."
+ },
+ {
+  "id": "t012",
+  "q": "The human heart ___ about 100,000 times a day.",
+  "options": [
+   "has beaten",
+   "beats",
+   "beat",
+   "is beating"
+  ],
+  "answer": "beats",
+  "tense": "Present Simple",
+  "tr": "İnsan kalbi günde yaklaşık 100.000 kez atar.",
+  "why": "A day gibi düzenli tekrar bildiren genel gerçekler present simple ister."
+ },
+ {
+  "id": "t013",
+  "q": "Look! The temperature in the laboratory ___ rapidly right now.",
+  "options": [
+   "rose",
+   "is rising",
+   "rises",
+   "has risen"
+  ],
+  "answer": "is rising",
+  "tense": "Present Continuous",
+  "tr": "Bak! Laboratuvardaki sıcaklık şu anda hızla yükseliyor.",
+  "why": "Look! ve right now, konuşma anında devam eden bir eylemi gösterir: present continuous."
+ },
+ {
+  "id": "t014",
+  "q": "Currently, scientists ___ a new treatment for Alzheimer's disease.",
+  "options": [
+   "had developed",
+   "developed",
+   "develop",
+   "are developing"
+  ],
+  "answer": "are developing",
+  "tense": "Present Continuous",
+  "tr": "Şu anda bilim insanları Alzheimer hastalığı için yeni bir tedavi geliştiriyor.",
+  "why": "Currently şu sıralar devam eden bir süreci anlatır; present continuous ister."
+ },
+ {
+  "id": "t015",
+  "q": "The number of electric cars on the roads ___ steadily these days.",
+  "options": [
+   "increases",
+   "is increasing",
+   "increased",
+   "had increased"
+  ],
+  "answer": "is increasing",
+  "tense": "Present Continuous",
+  "tr": "Bu günlerde yollardaki elektrikli araç sayısı istikrarlı bir şekilde artıyor.",
+  "why": "These days, nowadays gibi ifadeler değişmekte olan güncel eğilimleri anlatır: present continuous."
+ },
+ {
+  "id": "t016",
+  "q": "Please be quiet; the students ___ an exam at the moment.",
+  "options": [
+   "have taken",
+   "are taking",
+   "take",
+   "took"
+  ],
+  "answer": "are taking",
+  "tense": "Present Continuous",
+  "tr": "Lütfen sessiz olun; öğrenciler şu anda sınava giriyor.",
+  "why": "At the moment şu an devam eden eylemi gösterir."
+ },
+ {
+  "id": "t017",
+  "q": "I can't meet you tomorrow because I ___ my supervisor at 10 a.m.; we arranged it last week.",
+  "options": [
+   "meet",
+   "have met",
+   "am meeting",
+   "met"
+  ],
+  "answer": "am meeting",
+  "tense": "Present Continuous",
+  "tr": "Yarın seninle buluşamam çünkü sabah 10'da danışmanımla görüşüyorum; geçen hafta ayarladık.",
+  "why": "Önceden ayarlanmış kişisel gelecek planları present continuous ile anlatılır."
+ },
+ {
+  "id": "t018",
+  "q": "At present, the government ___ a new tax policy to reduce inflation.",
+  "options": [
+   "considered",
+   "had considered",
+   "considers",
+   "is considering"
+  ],
+  "answer": "is considering",
+  "tense": "Present Continuous",
+  "tr": "Hükümet şu anda enflasyonu düşürmek için yeni bir vergi politikasını değerlendiriyor.",
+  "why": "At present şu sıralar süren bir eylemi gösterir: present continuous."
+ },
+ {
+  "id": "t019",
+  "q": "Nowadays, global sea levels ___ at an accelerating rate.",
+  "options": [
+   "had risen",
+   "are rising",
+   "rise",
+   "rose"
+  ],
+  "answer": "are rising",
+  "tense": "Present Continuous",
+  "tr": "Günümüzde küresel deniz seviyeleri giderek hızlanan bir oranda yükseliyor.",
+  "why": "Nowadays ve 'accelerating' değişen, devam eden bir eğilimi anlatır: present continuous."
+ },
+ {
+  "id": "t020",
+  "q": "Be careful! The water in the pot ___, so don't touch it.",
+  "options": [
+   "boils",
+   "had boiled",
+   "boiled",
+   "is boiling"
+  ],
+  "answer": "is boiling",
+  "tense": "Present Continuous",
+  "tr": "Dikkat et! Tencerede su kaynıyor, sakın dokunma.",
+  "why": "Be careful! uyarısı konuşma anında devam eden bir olayı gösterir."
+ },
+ {
+  "id": "t021",
+  "q": "The company ___ a temporary office this month while the headquarters is being renovated.",
+  "options": [
+   "had used",
+   "used",
+   "is using",
+   "uses"
+  ],
+  "answer": "is using",
+  "tense": "Present Continuous",
+  "tr": "Merkez binası yenilenirken şirket bu ay geçici bir ofis kullanıyor.",
+  "why": "This month ve 'while ... is being renovated' geçici bir durumu anlatır: present continuous."
+ },
+ {
+  "id": "t022",
+  "q": "My brother usually works freelance, but this year he ___ for a multinational company.",
+  "options": [
+   "is working",
+   "worked",
+   "works",
+   "had worked"
+  ],
+  "answer": "is working",
+  "tense": "Present Continuous",
+  "tr": "Kardeşim genellikle serbest çalışır, ama bu yıl çok uluslu bir şirkette çalışıyor.",
+  "why": "Usually kalıcı alışkanlığı, this year ise geçici durumu gösterir; geçici durumlar present continuous alır."
+ },
+ {
+  "id": "t023",
+  "q": "Listen! Someone ___ the piano in the next room.",
+  "options": [
+   "plays",
+   "played",
+   "is playing",
+   "has played"
+  ],
+  "answer": "is playing",
+  "tense": "Present Continuous",
+  "tr": "Dinle! Yan odada biri piyano çalıyor.",
+  "why": "Listen! konuşma anında devam eden bir eylemi gösterir: present continuous."
+ },
+ {
+  "id": "t024",
+  "q": "Some of the students ___ in the library right now, so they can't attend the meeting.",
+  "options": [
+   "have studied",
+   "are studying",
+   "study",
+   "studied"
+  ],
+  "answer": "are studying",
+  "tense": "Present Continuous",
+  "tr": "Öğrencilerin bazıları şu anda kütüphanede ders çalışıyor, bu yüzden toplantıya katılamıyorlar.",
+  "why": "Right now şu an süren eylemi gösterir: present continuous."
+ },
+ {
+  "id": "t025",
+  "q": "Since the beginning of the 21st century, the world population ___ by more than two billion.",
+  "options": [
+   "grows",
+   "has grown",
+   "grew",
+   "had grown"
+  ],
+  "answer": "has grown",
+  "tense": "Present Perfect",
+  "tr": "21. yüzyılın başından bu yana dünya nüfusu iki milyardan fazla arttı.",
+  "why": "Since + geçmişteki başlangıç noktası, ana cümlede present perfect ister."
+ },
+ {
+  "id": "t026",
+  "q": "So far, researchers ___ more than 200 new species in the region.",
+  "options": [
+   "identified",
+   "had identified",
+   "have identified",
+   "identify"
+  ],
+  "answer": "have identified",
+  "tense": "Present Perfect",
+  "tr": "Şimdiye kadar araştırmacılar bölgede 200'den fazla yeni tür tespit etti.",
+  "why": "So far (şimdiye kadar) present perfect'in tipik ipucudur."
+ },
+ {
+  "id": "t027",
+  "q": "Up to now, scientists ___ no effective cure for the common cold.",
+  "options": [
+   "find",
+   "have found",
+   "had found",
+   "found"
+  ],
+  "answer": "have found",
+  "tense": "Present Perfect",
+  "tr": "Şu ana kadar bilim insanları soğuk algınlığı için etkili bir tedavi bulamadı.",
+  "why": "Up to now / until now geçmişten şimdiye uzanan süreci gösterir: present perfect."
+ },
+ {
+  "id": "t028",
+  "q": "It is the first time the country ___ the Olympic Games.",
+  "options": [
+   "had hosted",
+   "hosted",
+   "will host",
+   "has hosted"
+  ],
+  "answer": "has hosted",
+  "tense": "Present Perfect",
+  "tr": "Ülke ilk kez Olimpiyat Oyunlarına ev sahipliği yapıyor.",
+  "why": "It is the first/second time ... kalıbı present perfect ister (It was the first time ise past perfect)."
+ },
+ {
+  "id": "t029",
+  "q": "The committee ___ its final report, so we can now discuss it.",
+  "options": [
+   "had just submitted",
+   "is just submitting",
+   "has just submitted",
+   "will just submit"
+  ],
+  "answer": "has just submitted",
+  "tense": "Present Perfect",
+  "tr": "Komite nihai raporunu az önce sundu, dolayısıyla artık onu tartışabiliriz.",
+  "why": "Just + şimdiki sonucu olan yeni bitmiş eylem present perfect ile anlatılır."
+ },
+ {
+  "id": "t030",
+  "q": "The government ___ the new regulations yet, so companies are still waiting.",
+  "options": [
+   "hadn't announced",
+   "hasn't announced",
+   "doesn't announce",
+   "won't announce"
+  ],
+  "answer": "hasn't announced",
+  "tense": "Present Perfect",
+  "tr": "Hükümet yeni düzenlemeleri henüz açıklamadı, bu yüzden şirketler hâlâ bekliyor.",
+  "why": "Olumsuz cümlede yet, present perfect'in tipik ipucudur."
+ },
+ {
+  "id": "t031",
+  "q": "Thank you, but I ___ that article already; it was very useful.",
+  "options": [
+   "have read",
+   "am reading",
+   "will read",
+   "had read"
+  ],
+  "answer": "have read",
+  "tense": "Present Perfect",
+  "tr": "Teşekkürler, ama o makaleyi zaten okudum; çok faydalıydı.",
+  "why": "Already şimdiye kadar tamamlanmış eylemi gösterir: present perfect."
+ },
+ {
+  "id": "t032",
+  "q": "The cost of solar energy ___ dramatically since 2010.",
+  "options": [
+   "falls",
+   "had fallen",
+   "fell",
+   "has fallen"
+  ],
+  "answer": "has fallen",
+  "tense": "Present Perfect",
+  "tr": "Güneş enerjisinin maliyeti 2010'dan bu yana çarpıcı biçimde düştü.",
+  "why": "Since + geçmişteki başlangıç noktası present perfect ister; past simple since ile kullanılmaz."
+ },
+ {
+  "id": "t033",
+  "q": "Lately, several studies ___ a link between sleep and memory.",
+  "options": [
+   "had shown",
+   "show",
+   "have shown",
+   "showed"
+  ],
+  "answer": "have shown",
+  "tense": "Present Perfect",
+  "tr": "Son zamanlarda birçok çalışma uyku ile hafıza arasında bir bağlantı olduğunu gösterdi.",
+  "why": "Lately / recently present perfect ile kullanılır."
+ },
+ {
+  "id": "t034",
+  "q": "My grandfather ___ in this town all his life, and he still loves it.",
+  "options": [
+   "lived",
+   "lives",
+   "has lived",
+   "had lived"
+  ],
+  "answer": "has lived",
+  "tense": "Present Perfect",
+  "tr": "Büyükbabam tüm hayatı boyunca bu kasabada yaşadı ve hâlâ burayı seviyor.",
+  "why": "'All his life' + 'still' hayatın hâlâ sürdüğünü gösterir; geçmişten şimdiye uzanan durum present perfect alır."
+ },
+ {
+  "id": "t035",
+  "q": "This is the best book on climate change that I ___.",
+  "options": [
+   "was ever reading",
+   "have ever read",
+   "will ever read",
+   "had ever read"
+  ],
+  "answer": "have ever read",
+  "tense": "Present Perfect",
+  "tr": "Bu, iklim değişikliği üzerine şimdiye kadar okuduğum en iyi kitap.",
+  "why": "Superlative (the best) + ever yapısı present perfect ister."
+ },
+ {
+  "id": "t036",
+  "q": "Since she moved to Canada, she ___ three different jobs.",
+  "options": [
+   "had",
+   "had had",
+   "has",
+   "has had"
+  ],
+  "answer": "has had",
+  "tense": "Present Perfect",
+  "tr": "Kanada'ya taşındığından beri üç farklı işte çalıştı.",
+  "why": "Since + past simple cümleciği, ana cümlede present perfect gerektirir."
+ },
+ {
+  "id": "t037",
+  "q": "Since its foundation, the company ___ into more than 40 countries.",
+  "options": [
+   "had expanded",
+   "has expanded",
+   "expanded",
+   "expands"
+  ],
+  "answer": "has expanded",
+  "tense": "Present Perfect",
+  "tr": "Kuruluşundan bu yana şirket 40'tan fazla ülkeye yayıldı.",
+  "why": "Since + başlangıç noktası present perfect ister."
+ },
+ {
+  "id": "t038",
+  "q": "So far this year, the central bank ___ interest rates three times.",
+  "options": [
+   "has raised",
+   "raises",
+   "raised",
+   "had raised"
+  ],
+  "answer": "has raised",
+  "tense": "Present Perfect",
+  "tr": "Bu yıl şimdiye kadar merkez bankası faiz oranlarını üç kez yükseltti.",
+  "why": "So far this year: henüz bitmemiş bir dönem + tekrar sayısı, present perfect ister."
+ },
+ {
+  "id": "t039",
+  "q": "Scientists ___ the effects of microplastics on marine life for decades, and the research is still going on.",
+  "options": [
+   "had been studying",
+   "are studying",
+   "will be studying",
+   "have been studying"
+  ],
+  "answer": "have been studying",
+  "tense": "Present Perfect Continuous",
+  "tr": "Bilim insanları onlarca yıldır mikroplastiklerin deniz yaşamı üzerindeki etkilerini araştırıyor ve araştırma hâlâ sürüyor.",
+  "why": "For decades + hâlâ devam eden eylem, present perfect continuous ister."
+ },
+ {
+  "id": "t040",
+  "q": "It ___ since early morning, so the roads are flooded.",
+  "options": [
+   "rains",
+   "has been raining",
+   "is raining",
+   "had been raining"
+  ],
+  "answer": "has been raining",
+  "tense": "Present Perfect Continuous",
+  "tr": "Sabahın erken saatlerinden beri yağmur yağıyor, bu yüzden yollar su bastı.",
+  "why": "Since ile başlayıp şimdiye kadar süren ve etkisi görülen eylem present perfect continuous alır."
+ },
+ {
+  "id": "t041",
+  "q": "The children are covered in mud because they ___ in the garden.",
+  "options": [
+   "will be playing",
+   "had been playing",
+   "play",
+   "have been playing"
+  ],
+  "answer": "have been playing",
+  "tense": "Present Perfect Continuous",
+  "tr": "Çocuklar bahçede oynadıkları için çamura bulanmış durumda.",
+  "why": "Şu anki görünür sonucu (çamurlu olmak) açıklayan yakın geçmişteki süreç present perfect continuous ile anlatılır."
+ },
+ {
+  "id": "t042",
+  "q": "The economy ___ steadily since the reforms were introduced in 2015.",
+  "options": [
+   "has been growing",
+   "grew",
+   "grows",
+   "had been growing"
+  ],
+  "answer": "has been growing",
+  "tense": "Present Perfect Continuous",
+  "tr": "2015'te reformlar uygulanmaya başladığından beri ekonomi istikrarlı bir şekilde büyüyor.",
+  "why": "Since + geçmiş zaman cümleciği ve süreklilik (steadily) present perfect continuous ister."
+ },
+ {
+  "id": "t043",
+  "q": "She ___ English for six years and now speaks it fluently.",
+  "options": [
+   "has been learning",
+   "will have been learning",
+   "learns",
+   "had been learning"
+  ],
+  "answer": "has been learning",
+  "tense": "Present Perfect Continuous",
+  "tr": "Altı yıldır İngilizce öğreniyor ve artık akıcı konuşuyor.",
+  "why": "For + süre ve şimdiye bağlanan sonuç (now) present perfect continuous ister."
+ },
+ {
+  "id": "t044",
+  "q": "The team ___ on the project since January, and they expect to finish it next month.",
+  "options": [
+   "work",
+   "have been working",
+   "worked",
+   "had been working"
+  ],
+  "answer": "have been working",
+  "tense": "Present Perfect Continuous",
+  "tr": "Ekip ocak ayından beri proje üzerinde çalışıyor ve gelecek ay bitirmeyi bekliyor.",
+  "why": "Since January + hâlâ devam eden iş: present perfect continuous."
+ },
+ {
+  "id": "t045",
+  "q": "Global average temperatures ___ for the past 150 years.",
+  "options": [
+   "had been rising",
+   "have been rising",
+   "rise",
+   "rose"
+  ],
+  "answer": "have been rising",
+  "tense": "Present Perfect Continuous",
+  "tr": "Küresel ortalama sıcaklıklar son 150 yıldır yükseliyor.",
+  "why": "For the past + süre, şimdiye kadar süren bir süreci gösterir: present perfect continuous."
+ },
+ {
+  "id": "t046",
+  "q": "Lately, the patient ___ from severe headaches.",
+  "options": [
+   "suffers",
+   "has been suffering",
+   "had been suffering",
+   "suffered"
+  ],
+  "answer": "has been suffering",
+  "tense": "Present Perfect Continuous",
+  "tr": "Son zamanlarda hasta şiddetli baş ağrılarından muzdarip.",
+  "why": "Lately ile yakın geçmişten şimdiye süren durum present perfect (continuous) ister."
+ },
+ {
+  "id": "t047",
+  "q": "I ___ for you for over an hour! Where have you been?",
+  "options": [
+   "am waiting",
+   "have been waiting",
+   "waited",
+   "had been waiting"
+  ],
+  "answer": "have been waiting",
+  "tense": "Present Perfect Continuous",
+  "tr": "Bir saatten fazladır seni bekliyorum! Neredeydin?",
+  "why": "For over an hour + şu ana kadar süren eylem: present perfect continuous."
+ },
+ {
+  "id": "t048",
+  "q": "Researchers ___ data from the telescope ever since it was launched.",
+  "options": [
+   "collect",
+   "have been collecting",
+   "had been collecting",
+   "were collecting"
+  ],
+  "answer": "have been collecting",
+  "tense": "Present Perfect Continuous",
+  "tr": "Araştırmacılar teleskop fırlatıldığından beri ondan veri topluyor.",
+  "why": "Ever since + geçmiş zaman cümleciği, ana cümlede present perfect (continuous) ister."
+ },
+ {
+  "id": "t049",
+  "q": "The company ___ losses for three consecutive years, so investors are now worried.",
+  "options": [
+   "had been making",
+   "makes",
+   "has been making",
+   "will be making"
+  ],
+  "answer": "has been making",
+  "tense": "Present Perfect Continuous",
+  "tr": "Şirket üst üste üç yıldır zarar ediyor, bu yüzden yatırımcılar şimdi endişeli.",
+  "why": "For + süre ve şu anki sonuç (now worried) present perfect continuous ister."
+ },
+ {
+  "id": "t050",
+  "q": "Alexander Fleming ___ penicillin in 1928.",
+  "options": [
+   "had discovered",
+   "has discovered",
+   "discovers",
+   "discovered"
+  ],
+  "answer": "discovered",
+  "tense": "Past Simple",
+  "tr": "Alexander Fleming penisilini 1928'de keşfetti.",
+  "why": "Geçmişte belirli bir tarih (in 1928) past simple ister."
+ },
+ {
+  "id": "t051",
+  "q": "The Berlin Wall ___ in 1989.",
+  "options": [
+   "fell",
+   "falls",
+   "had fallen",
+   "has fallen"
+  ],
+  "answer": "fell",
+  "tense": "Past Simple",
+  "tr": "Berlin Duvarı 1989'da yıkıldı.",
+  "why": "Geçmişte bitmiş, tarihi belli olay: past simple."
+ },
+ {
+  "id": "t052",
+  "q": "Two years ago, the company ___ its headquarters to Istanbul.",
+  "options": [
+   "moved",
+   "moves",
+   "has moved",
+   "had moved"
+  ],
+  "answer": "moved",
+  "tense": "Past Simple",
+  "tr": "İki yıl önce şirket genel merkezini İstanbul'a taşıdı.",
+  "why": "Ago, past simple'ın en net ipucudur; present perfect ile kullanılmaz."
+ },
+ {
+  "id": "t053",
+  "q": "The ancient Egyptians ___ the pyramids as tombs for their pharaohs.",
+  "options": [
+   "have built",
+   "built",
+   "build",
+   "had built"
+  ],
+  "answer": "built",
+  "tense": "Past Simple",
+  "tr": "Antik Mısırlılar piramitleri firavunları için mezar olarak inşa ettiler.",
+  "why": "Tarihte bitmiş olaylar, yaşamayan kişilerin eylemleri past simple ile anlatılır."
+ },
+ {
+  "id": "t054",
+  "q": "Last year, inflation ___ its highest level in two decades.",
+  "options": [
+   "has reached",
+   "had reached",
+   "reaches",
+   "reached"
+  ],
+  "answer": "reached",
+  "tense": "Past Simple",
+  "tr": "Geçen yıl enflasyon son yirmi yılın en yüksek seviyesine ulaştı.",
+  "why": "Last year bitmiş bir zaman dilimidir: past simple."
+ },
+ {
+  "id": "t055",
+  "q": "Charles Darwin ___ On the Origin of Species in 1859.",
+  "options": [
+   "has published",
+   "published",
+   "had published",
+   "publishes"
+  ],
+  "answer": "published",
+  "tense": "Past Simple",
+  "tr": "Charles Darwin Türlerin Kökeni'ni 1859'da yayımladı.",
+  "why": "Belirli bir geçmiş tarih (in 1859) past simple ister."
+ },
+ {
+  "id": "t056",
+  "q": "The economy ___ sharply immediately after the financial crisis of 2008.",
+  "options": [
+   "has contracted",
+   "contracts",
+   "contracted",
+   "had contracted"
+  ],
+  "answer": "contracted",
+  "tense": "Past Simple",
+  "tr": "Ekonomi 2008 mali krizinin hemen ardından keskin biçimde daraldı.",
+  "why": "Geçmişte belli bir olaydan sonraki tek bir olay past simple ile anlatılır; 'after' zaten sırayı gösterdiği için past perfect gerekmez."
+ },
+ {
+  "id": "t057",
+  "q": "Yesterday, the professor ___ an interesting lecture on genetics.",
+  "options": [
+   "had given",
+   "has given",
+   "gives",
+   "gave"
+  ],
+  "answer": "gave",
+  "tense": "Past Simple",
+  "tr": "Dün profesör genetik üzerine ilginç bir ders verdi.",
+  "why": "Yesterday bitmiş bir zamandır: past simple."
+ },
+ {
+  "id": "t058",
+  "q": "Shakespeare ___ about 37 plays during his lifetime.",
+  "options": [
+   "had written",
+   "wrote",
+   "has written",
+   "writes"
+  ],
+  "answer": "wrote",
+  "tense": "Past Simple",
+  "tr": "Shakespeare hayatı boyunca yaklaşık 37 oyun yazdı.",
+  "why": "Yaşamı sona ermiş birinin hayatı boyunca yaptıkları past simple ile anlatılır."
+ },
+ {
+  "id": "t059",
+  "q": "In 1969, Neil Armstrong ___ the first person to walk on the Moon.",
+  "options": [
+   "has become",
+   "had become",
+   "becomes",
+   "became"
+  ],
+  "answer": "became",
+  "tense": "Past Simple",
+  "tr": "1969'da Neil Armstrong Ay'da yürüyen ilk insan oldu.",
+  "why": "In + geçmiş yıl: past simple."
+ },
+ {
+  "id": "t060",
+  "q": "Edward Jenner ___ the first smallpox vaccine in 1796.",
+  "options": [
+   "develops",
+   "developed",
+   "has developed",
+   "had developed"
+  ],
+  "answer": "developed",
+  "tense": "Past Simple",
+  "tr": "Edward Jenner ilk çiçek aşısını 1796'da geliştirdi.",
+  "why": "Belirli tarihte tamamlanmış tek eylem past simple ile anlatılır."
+ },
+ {
+  "id": "t061",
+  "q": "The first humans ___ Australia about 50,000 years ago.",
+  "options": [
+   "had reached",
+   "reach",
+   "have reached",
+   "reached"
+  ],
+  "answer": "reached",
+  "tense": "Past Simple",
+  "tr": "İlk insanlar Avustralya'ya yaklaşık 50.000 yıl önce ulaştı.",
+  "why": "Ago her zaman past simple ile kullanılır."
+ },
+ {
+  "id": "t062",
+  "q": "While the scientists ___ the samples, a power cut occurred.",
+  "options": [
+   "are analysing",
+   "were analysing",
+   "have analysed",
+   "will analyse"
+  ],
+  "answer": "were analysing",
+  "tense": "Past Continuous",
+  "tr": "Bilim insanları numuneleri analiz ederken bir elektrik kesintisi oldu.",
+  "why": "While + devam eden geçmiş eylem past continuous; araya giren kısa olay past simple."
+ },
+ {
+  "id": "t063",
+  "q": "When the earthquake struck, most people in the city ___.",
+  "options": [
+   "are sleeping",
+   "have slept",
+   "will sleep",
+   "were sleeping"
+  ],
+  "answer": "were sleeping",
+  "tense": "Past Continuous",
+  "tr": "Deprem olduğunda şehirdeki insanların çoğu uyuyordu.",
+  "why": "When + past simple ile kesilen, o anda süren eylem past continuous ile anlatılır."
+ },
+ {
+  "id": "t064",
+  "q": "At 8 o'clock last night, I ___ a report for my manager.",
+  "options": [
+   "was writing",
+   "have written",
+   "will write",
+   "am writing"
+  ],
+  "answer": "was writing",
+  "tense": "Past Continuous",
+  "tr": "Dün akşam saat 8'de müdürüm için bir rapor yazıyordum.",
+  "why": "Geçmişte belirli bir anda süren eylem past continuous ister."
+ },
+ {
+  "id": "t065",
+  "q": "The phone rang while she ___ a shower.",
+  "options": [
+   "has had",
+   "is having",
+   "has",
+   "was having"
+  ],
+  "answer": "was having",
+  "tense": "Past Continuous",
+  "tr": "O duş alırken telefon çaldı.",
+  "why": "While + süren eylem past continuous; kısa olay (rang) past simple."
+ },
+ {
+  "id": "t066",
+  "q": "The economy ___ rapidly when the pandemic hit in 2020.",
+  "options": [
+   "is growing",
+   "has grown",
+   "was growing",
+   "will grow"
+  ],
+  "answer": "was growing",
+  "tense": "Past Continuous",
+  "tr": "Pandemi 2020'de patlak verdiğinde ekonomi hızla büyüyordu.",
+  "why": "Past simple bir olay (hit) sırasında arka planda süren süreç past continuous ile anlatılır."
+ },
+ {
+  "id": "t067",
+  "q": "This time yesterday, we ___ over the Atlantic Ocean.",
+  "options": [
+   "have flown",
+   "fly",
+   "were flying",
+   "are flying"
+  ],
+  "answer": "were flying",
+  "tense": "Past Continuous",
+  "tr": "Dün bu saatlerde Atlas Okyanusu üzerinde uçuyorduk.",
+  "why": "This time yesterday geçmişte belirli bir anda süren eylemi gösterir."
+ },
+ {
+  "id": "t068",
+  "q": "When Columbus reached America, he ___ for a new route to India.",
+  "options": [
+   "looks",
+   "is looking",
+   "has looked",
+   "was looking"
+  ],
+  "answer": "was looking",
+  "tense": "Past Continuous",
+  "tr": "Kolomb Amerika'ya ulaştığında Hindistan'a yeni bir yol arıyordu.",
+  "why": "Kısa olay (reached) sırasında süren daha uzun eylem past continuous olur."
+ },
+ {
+  "id": "t069",
+  "q": "As I ___ along the street, I saw an old friend.",
+  "options": [
+   "have walked",
+   "walk",
+   "am walking",
+   "was walking"
+  ],
+  "answer": "was walking",
+  "tense": "Past Continuous",
+  "tr": "Caddede yürürken eski bir arkadaşımı gördüm.",
+  "why": "As (= while) ile anlatılan, geçmişte süren arka plan eylemi past continuous ister."
+ },
+ {
+  "id": "t070",
+  "q": "The students ___ quietly when the fire alarm went off.",
+  "options": [
+   "work",
+   "were working",
+   "have worked",
+   "are working"
+  ],
+  "answer": "were working",
+  "tense": "Past Continuous",
+  "tr": "Yangın alarmı çaldığında öğrenciler sessizce çalışıyordu.",
+  "why": "When + past simple ile kesilen süreç past continuous ile anlatılır."
+ },
+ {
+  "id": "t071",
+  "q": "While parliament ___ the new law, protests broke out across the country.",
+  "options": [
+   "is debating",
+   "has debated",
+   "was debating",
+   "debates"
+  ],
+  "answer": "was debating",
+  "tense": "Past Continuous",
+  "tr": "Meclis yeni yasayı tartışırken ülke genelinde protestolar başladı.",
+  "why": "While + süren eylem past continuous; araya giren olay past simple."
+ },
+ {
+  "id": "t072",
+  "q": "The patient's condition ___ steadily when the doctors decided to change the treatment.",
+  "options": [
+   "is improving",
+   "improves",
+   "has improved",
+   "was improving"
+  ],
+  "answer": "was improving",
+  "tense": "Past Continuous",
+  "tr": "Doktorlar tedaviyi değiştirmeye karar verdiğinde hastanın durumu istikrarlı bir şekilde iyileşiyordu.",
+  "why": "Geçmişteki bir karar anında süren süreç past continuous ile anlatılır."
+ },
+ {
+  "id": "t073",
+  "q": "By the time the ambulance arrived, the patient ___.",
+  "options": [
+   "already dies",
+   "had already died",
+   "has already died",
+   "will already die"
+  ],
+  "answer": "had already died",
+  "tense": "Past Perfect",
+  "tr": "Ambulans geldiğinde hasta çoktan ölmüştü.",
+  "why": "By the time + past simple, ana cümlede past perfect ister: olay o andan önce olmuştu."
+ },
+ {
+  "id": "t074",
+  "q": "When we got to the cinema, the film ___.",
+  "options": [
+   "has already started",
+   "already starts",
+   "will already start",
+   "had already started"
+  ],
+  "answer": "had already started",
+  "tense": "Past Perfect",
+  "tr": "Sinemaya vardığımızda film çoktan başlamıştı.",
+  "why": "Geçmişteki bir andan (got to) daha önce tamamlanan eylem past perfect ile anlatılır."
+ },
+ {
+  "id": "t075",
+  "q": "The researchers later realised that they ___ a serious error in their calculations.",
+  "options": [
+   "will make",
+   "make",
+   "have made",
+   "had made"
+  ],
+  "answer": "had made",
+  "tense": "Past Perfect",
+  "tr": "Araştırmacılar daha sonra hesaplamalarında ciddi bir hata yapmış olduklarını fark ettiler.",
+  "why": "Fark etme (realised) anından önce yapılmış hata past perfect ile anlatılır."
+ },
+ {
+  "id": "t076",
+  "q": "Before the Industrial Revolution began, most people ___ in rural areas for generations.",
+  "options": [
+   "had lived",
+   "will live",
+   "have lived",
+   "live"
+  ],
+  "answer": "had lived",
+  "tense": "Past Perfect",
+  "tr": "Sanayi Devrimi başlamadan önce insanların çoğu nesiller boyu kırsal bölgelerde yaşamıştı.",
+  "why": "Before + geçmiş olay; ondan önce süregelmiş durum past perfect ile anlatılır."
+ },
+ {
+  "id": "t077",
+  "q": "After the committee ___ all the evidence, it reached a decision.",
+  "options": [
+   "examines",
+   "had examined",
+   "has examined",
+   "will examine"
+  ],
+  "answer": "had examined",
+  "tense": "Past Perfect",
+  "tr": "Komite tüm kanıtları inceledikten sonra bir karara vardı.",
+  "why": "After'dan sonra önce olan eylem past perfect, sonra olan past simple olur."
+ },
+ {
+  "id": "t078",
+  "q": "She was nervous because she ___ on a plane before.",
+  "options": [
+   "never flies",
+   "will never fly",
+   "has never flown",
+   "had never flown"
+  ],
+  "answer": "had never flown",
+  "tense": "Past Perfect",
+  "tr": "Daha önce hiç uçağa binmediği için gergindi.",
+  "why": "Geçmişteki bir ana (was nervous) kadar olan deneyim past perfect ile anlatılır."
+ },
+ {
+  "id": "t079",
+  "q": "By 1900, most European countries ___ compulsory primary education.",
+  "options": [
+   "have introduced",
+   "introduce",
+   "had introduced",
+   "will have introduced"
+  ],
+  "answer": "had introduced",
+  "tense": "Past Perfect",
+  "tr": "1900'e gelindiğinde Avrupa ülkelerinin çoğu zorunlu ilköğretimi başlatmıştı.",
+  "why": "By + geçmiş tarih, past perfect ister."
+ },
+ {
+  "id": "t080",
+  "q": "Archaeologists discovered that the inhabitants ___ the city centuries earlier.",
+  "options": [
+   "will abandon",
+   "abandon",
+   "have abandoned",
+   "had abandoned"
+  ],
+  "answer": "had abandoned",
+  "tense": "Past Perfect",
+  "tr": "Arkeologlar şehrin sakinlerinin şehri yüzyıllar önce terk etmiş olduğunu keşfetti.",
+  "why": "Keşif anından (discovered) önce olan olay past perfect ile anlatılır."
+ },
+ {
+  "id": "t081",
+  "q": "I didn't recognise my old classmate because he ___ so much.",
+  "options": [
+   "will change",
+   "has changed",
+   "had changed",
+   "changes"
+  ],
+  "answer": "had changed",
+  "tense": "Past Perfect",
+  "tr": "Eski sınıf arkadaşımı tanıyamadım çünkü çok değişmişti.",
+  "why": "Geçmişteki bir andan önce gerçekleşmiş değişim past perfect ile anlatılır."
+ },
+ {
+  "id": "t082",
+  "q": "The company ___ heavy losses for years before it was finally sold in 2010.",
+  "options": [
+   "has suffered",
+   "will suffer",
+   "had suffered",
+   "suffers"
+  ],
+  "answer": "had suffered",
+  "tense": "Past Perfect",
+  "tr": "Şirket 2010'da nihayet satılmadan önce yıllarca ağır zararlar etmişti.",
+  "why": "Before + geçmiş olay; ondan önceki süreç past perfect ile anlatılır."
+ },
+ {
+  "id": "t083",
+  "q": "Until she moved to Japan, she ___ sushi.",
+  "options": [
+   "had never eaten",
+   "never eats",
+   "will never eat",
+   "has never eaten"
+  ],
+  "answer": "had never eaten",
+  "tense": "Past Perfect",
+  "tr": "Japonya'ya taşınana kadar hiç suşi yememişti.",
+  "why": "Until + geçmiş olay: o ana kadarki deneyim past perfect ile anlatılır."
+ },
+ {
+  "id": "t084",
+  "q": "By the end of the war, millions of people ___ their homes.",
+  "options": [
+   "lose",
+   "have lost",
+   "had lost",
+   "will lose"
+  ],
+  "answer": "had lost",
+  "tense": "Past Perfect",
+  "tr": "Savaşın sonunda milyonlarca insan evini kaybetmişti.",
+  "why": "By the end of + geçmiş olay, past perfect ister."
+ },
+ {
+  "id": "t085",
+  "q": "It was the first time she ___ abroad, so she was very excited.",
+  "options": [
+   "had travelled",
+   "has travelled",
+   "travels",
+   "will travel"
+  ],
+  "answer": "had travelled",
+  "tense": "Past Perfect",
+  "tr": "Yurt dışına ilk kez çıkıyordu, bu yüzden çok heyecanlıydı.",
+  "why": "It was the first time ... kalıbı past perfect ister (It is the first time ise present perfect)."
+ },
+ {
+  "id": "t086",
+  "q": "By the time the rescue team arrived, the climbers ___ in the snow for two days.",
+  "options": [
+   "had been waiting",
+   "will have been waiting",
+   "were waiting",
+   "have been waiting"
+  ],
+  "answer": "had been waiting",
+  "tense": "Past Perfect Continuous",
+  "tr": "Kurtarma ekibi geldiğinde dağcılar iki gündür karda bekliyordu.",
+  "why": "By the time + past simple ve for + süre, geçmişteki bir ana kadar süren eylemi gösterir: past perfect continuous."
+ },
+ {
+  "id": "t087",
+  "q": "The ground was wet because it ___ all night.",
+  "options": [
+   "is raining",
+   "will have been raining",
+   "had been raining",
+   "has been raining"
+  ],
+  "answer": "had been raining",
+  "tense": "Past Perfect Continuous",
+  "tr": "Yer ıslaktı çünkü bütün gece yağmur yağmıştı.",
+  "why": "Geçmişteki bir sonucun (was wet) nedeni olan süreç past perfect continuous ile anlatılır."
+ },
+ {
+  "id": "t088",
+  "q": "She was exhausted because she ___ for twelve hours without a break.",
+  "options": [
+   "had been working",
+   "will have been working",
+   "works",
+   "has been working"
+  ],
+  "answer": "had been working",
+  "tense": "Past Perfect Continuous",
+  "tr": "Ara vermeden on iki saattir çalıştığı için bitkindi.",
+  "why": "Geçmişteki bir duruma (was exhausted) yol açan süreç past perfect continuous ister."
+ },
+ {
+  "id": "t089",
+  "q": "Scientists ___ the virus for years before they finally developed a vaccine.",
+  "options": [
+   "will have been studying",
+   "are studying",
+   "had been studying",
+   "have been studying"
+  ],
+  "answer": "had been studying",
+  "tense": "Past Perfect Continuous",
+  "tr": "Bilim insanları sonunda bir aşı geliştirmeden önce yıllarca virüsü inceliyorlardı.",
+  "why": "For years before + geçmiş olay: o olaya kadar süren süreç past perfect continuous olur."
+ },
+ {
+  "id": "t090",
+  "q": "When I met him, he ___ in London for five years.",
+  "options": [
+   "lives",
+   "had been living",
+   "has been living",
+   "will have been living"
+  ],
+  "answer": "had been living",
+  "tense": "Past Perfect Continuous",
+  "tr": "Onunla tanıştığımda beş yıldır Londra'da yaşıyordu.",
+  "why": "When + past simple ve for + süre: geçmişteki bir ana kadar süren durum past perfect continuous."
+ },
+ {
+  "id": "t091",
+  "q": "The economy ___ for several months before the central bank raised interest rates.",
+  "options": [
+   "slows",
+   "will have been slowing",
+   "has been slowing",
+   "had been slowing"
+  ],
+  "answer": "had been slowing",
+  "tense": "Past Perfect Continuous",
+  "tr": "Merkez bankası faizleri artırmadan önce ekonomi birkaç aydır yavaşlıyordu.",
+  "why": "Before + geçmiş olay ve for + süre past perfect continuous ister."
+ },
+ {
+  "id": "t092",
+  "q": "His eyes were red; it was clear that he ___.",
+  "options": [
+   "will have been crying",
+   "cries",
+   "has been crying",
+   "had been crying"
+  ],
+  "answer": "had been crying",
+  "tense": "Past Perfect Continuous",
+  "tr": "Gözleri kırmızıydı; ağlamış olduğu belliydi.",
+  "why": "Geçmişte görülen bir sonucu açıklayan önceki süreç past perfect continuous ile anlatılır."
+ },
+ {
+  "id": "t093",
+  "q": "The two countries ___ for decades before they finally signed a peace treaty in 1979.",
+  "options": [
+   "will have been fighting",
+   "have been fighting",
+   "had been fighting",
+   "fight"
+  ],
+  "answer": "had been fighting",
+  "tense": "Past Perfect Continuous",
+  "tr": "İki ülke 1979'da nihayet bir barış antlaşması imzalamadan önce onlarca yıldır savaşıyordu.",
+  "why": "For decades before + geçmiş olay: past perfect continuous."
+ },
+ {
+  "id": "t094",
+  "q": "The workers ___ the bridge for months when cracks were discovered in its foundations.",
+  "options": [
+   "had been building",
+   "have been building",
+   "build",
+   "will have been building"
+  ],
+  "answer": "had been building",
+  "tense": "Past Perfect Continuous",
+  "tr": "Temellerinde çatlaklar keşfedildiğinde işçiler aylardır köprüyü inşa ediyordu.",
+  "why": "For months + when + past simple: geçmişteki bir ana kadar süren eylem past perfect continuous."
+ },
+ {
+  "id": "t095",
+  "q": "Before she became a professor, she ___ as a researcher for fifteen years.",
+  "options": [
+   "had been working",
+   "has been working",
+   "will have been working",
+   "works"
+  ],
+  "answer": "had been working",
+  "tense": "Past Perfect Continuous",
+  "tr": "Profesör olmadan önce on beş yıl araştırmacı olarak çalışmıştı.",
+  "why": "Before + geçmiş olay ve for + süre: past perfect continuous."
+ },
+ {
+  "id": "t096",
+  "q": "Many experts think robots ___ a large number of routine jobs in the future.",
+  "options": [
+   "replaced",
+   "have replaced",
+   "will replace",
+   "had replaced"
+  ],
+  "answer": "will replace",
+  "tense": "Future Simple",
+  "tr": "Birçok uzman gelecekte robotların çok sayıda rutin işin yerini alacağını düşünüyor.",
+  "why": "Think + in the future ile yapılan tahminler will ile anlatılır."
+ },
+ {
+  "id": "t097",
+  "q": "\"The phone is ringing.\" \"Don't worry, I ___ it.\"",
+  "options": [
+   "answered",
+   "will answer",
+   "had answered",
+   "have answered"
+  ],
+  "answer": "will answer",
+  "tense": "Future Simple",
+  "tr": "\"Telefon çalıyor.\" \"Merak etme, ben açarım.\"",
+  "why": "Konuşma anında verilen anlık kararlar will ile anlatılır."
+ },
+ {
+  "id": "t098",
+  "q": "According to UN forecasts, the global population ___ about 10 billion in 2060.",
+  "options": [
+   "will reach",
+   "reached",
+   "had reached",
+   "has reached"
+  ],
+  "answer": "will reach",
+  "tense": "Future Simple",
+  "tr": "BM tahminlerine göre dünya nüfusu 2060'ta yaklaşık 10 milyara ulaşacak.",
+  "why": "Gelecekle ilgili tahminler (forecasts) will ile yapılır."
+ },
+ {
+  "id": "t099",
+  "q": "If the government raises taxes, consumer spending ___.",
+  "options": [
+   "fell",
+   "will fall",
+   "had fallen",
+   "has fallen"
+  ],
+  "answer": "will fall",
+  "tense": "Future Simple",
+  "tr": "Hükümet vergileri artırırsa tüketici harcamaları düşecek.",
+  "why": "Birinci tip koşul: if + present simple, ana cümle will + V1."
+ },
+ {
+  "id": "t100",
+  "q": "Don't worry; I promise I ___ anyone your secret.",
+  "options": [
+   "won't tell",
+   "haven't told",
+   "hadn't told",
+   "didn't tell"
+  ],
+  "answer": "won't tell",
+  "tense": "Future Simple",
+  "tr": "Merak etme; sırrını kimseye söylemeyeceğime söz veriyorum.",
+  "why": "Söz verme (promise) will ile ifade edilir."
+ },
+ {
+  "id": "t101",
+  "q": "Experts predict that sea levels ___ by at least one metre by the end of the century.",
+  "options": [
+   "have risen",
+   "had risen",
+   "will rise",
+   "rose"
+  ],
+  "answer": "will rise",
+  "tense": "Future Simple",
+  "tr": "Uzmanlar deniz seviyelerinin yüzyılın sonuna kadar en az bir metre yükseleceğini öngörüyor.",
+  "why": "Predict ile yapılan gelecek tahmini will ile anlatılır."
+ },
+ {
+  "id": "t102",
+  "q": "When the new law comes into force, companies ___ to report their emissions annually.",
+  "options": [
+   "had needed",
+   "have needed",
+   "will need",
+   "needed"
+  ],
+  "answer": "will need",
+  "tense": "Future Simple",
+  "tr": "Yeni yasa yürürlüğe girdiğinde şirketlerin emisyonlarını her yıl raporlaması gerekecek.",
+  "why": "Zaman cümleciği present simple (comes) olduğunda ana cümle will alır."
+ },
+ {
+  "id": "t103",
+  "q": "Perhaps scientists ___ a cure for cancer one day.",
+  "options": [
+   "have found",
+   "had found",
+   "found",
+   "will find"
+  ],
+  "answer": "will find",
+  "tense": "Future Simple",
+  "tr": "Belki bilim insanları bir gün kanserin tedavisini bulacak.",
+  "why": "Perhaps / one day ile belirsiz gelecek tahmini will ile yapılır."
+ },
+ {
+  "id": "t104",
+  "q": "The meeting ___ as soon as the director arrives.",
+  "options": [
+   "started",
+   "had started",
+   "will start",
+   "has started"
+  ],
+  "answer": "will start",
+  "tense": "Future Simple",
+  "tr": "Müdür gelir gelmez toplantı başlayacak.",
+  "why": "As soon as + present simple; ana cümle will ile gelecek anlamı taşır."
+ },
+ {
+  "id": "t105",
+  "q": "\"It's very hot in here.\" \"OK, I ___ the window.\"",
+  "options": [
+   "will open",
+   "have opened",
+   "had opened",
+   "opened"
+  ],
+  "answer": "will open",
+  "tense": "Future Simple",
+  "tr": "\"Burası çok sıcak.\" \"Tamam, pencereyi açayım.\"",
+  "why": "Anlık karar ve teklifler will ile anlatılır."
+ },
+ {
+  "id": "t106",
+  "q": "Unless we act now, many species ___ extinct.",
+  "options": [
+   "had become",
+   "will become",
+   "have become",
+   "became"
+  ],
+  "answer": "will become",
+  "tense": "Future Simple",
+  "tr": "Şimdi harekete geçmezsek birçok tür yok olacak.",
+  "why": "Unless (= if not) + present simple, ana cümlede will ister."
+ },
+ {
+  "id": "t107",
+  "q": "This time next week, we ___ on a beach in Antalya.",
+  "options": [
+   "lay",
+   "will be lying",
+   "have lain",
+   "had lain"
+  ],
+  "answer": "will be lying",
+  "tense": "Future Continuous",
+  "tr": "Gelecek hafta bu saatlerde Antalya'da bir plajda uzanıyor olacağız.",
+  "why": "This time next week gelecekte belirli bir anda sürmekte olacak eylemi gösterir: future continuous."
+ },
+ {
+  "id": "t108",
+  "q": "At 10 a.m. tomorrow, the researchers ___ their results to the committee.",
+  "options": [
+   "have presented",
+   "had presented",
+   "will be presenting",
+   "presented"
+  ],
+  "answer": "will be presenting",
+  "tense": "Future Continuous",
+  "tr": "Yarın sabah 10'da araştırmacılar sonuçlarını komiteye sunuyor olacaklar.",
+  "why": "Gelecekte belirli bir saatte devam edecek eylem future continuous ile anlatılır."
+ },
+ {
+  "id": "t109",
+  "q": "Don't call me between 8 and 9 tonight; I ___ dinner with my family.",
+  "options": [
+   "had",
+   "will be having",
+   "had had",
+   "have had"
+  ],
+  "answer": "will be having",
+  "tense": "Future Continuous",
+  "tr": "Bu akşam 8 ile 9 arası beni arama; ailemle yemek yiyor olacağım.",
+  "why": "Gelecekte belli bir zaman aralığında sürecek eylem future continuous ister."
+ },
+ {
+  "id": "t110",
+  "q": "In twenty years' time, most people ___ electric cars.",
+  "options": [
+   "drove",
+   "will be driving",
+   "have driven",
+   "had driven"
+  ],
+  "answer": "will be driving",
+  "tense": "Future Continuous",
+  "tr": "Yirmi yıl sonra çoğu insan elektrikli araba kullanıyor olacak.",
+  "why": "Gelecekte bir dönemde süregelen durum future continuous ile anlatılır."
+ },
+ {
+  "id": "t111",
+  "q": "When you arrive at the airport, I ___ for you at the arrivals gate.",
+  "options": [
+   "had waited",
+   "have waited",
+   "waited",
+   "will be waiting"
+  ],
+  "answer": "will be waiting",
+  "tense": "Future Continuous",
+  "tr": "Havalimanına vardığında seni geliş kapısında bekliyor olacağım.",
+  "why": "Gelecekteki bir olay (arrive) sırasında sürmekte olacak eylem future continuous ister."
+ },
+ {
+  "id": "t112",
+  "q": "At this time tomorrow, the astronauts ___ around the Earth.",
+  "options": [
+   "will be orbiting",
+   "have orbited",
+   "had orbited",
+   "orbited"
+  ],
+  "answer": "will be orbiting",
+  "tense": "Future Continuous",
+  "tr": "Yarın bu saatte astronotlar Dünya'nın yörüngesinde dönüyor olacak.",
+  "why": "At this time tomorrow future continuous'un tipik ipucudur."
+ },
+ {
+  "id": "t113",
+  "q": "The professor ___ lectures all day tomorrow, so she won't be able to see students.",
+  "options": [
+   "had given",
+   "will be giving",
+   "has given",
+   "gave"
+  ],
+  "answer": "will be giving",
+  "tense": "Future Continuous",
+  "tr": "Profesör yarın bütün gün ders veriyor olacak, bu yüzden öğrencilerle görüşemeyecek.",
+  "why": "All day tomorrow gelecekte bütün gün sürecek eylemi gösterir: future continuous."
+ },
+ {
+  "id": "t114",
+  "q": "While you are on holiday next month, we ___ hard to finish the project.",
+  "options": [
+   "will be working",
+   "worked",
+   "have worked",
+   "had worked"
+  ],
+  "answer": "will be working",
+  "tense": "Future Continuous",
+  "tr": "Gelecek ay sen tatildeyken biz projeyi bitirmek için sıkı çalışıyor olacağız.",
+  "why": "While + present simple (gelecek anlamı) ile eş zamanlı sürecek eylem future continuous olur."
+ },
+ {
+  "id": "t115",
+  "q": "Tomorrow at noon, thousands of fans ___ outside the stadium.",
+  "options": [
+   "have queued",
+   "will be queuing",
+   "queued",
+   "had queued"
+  ],
+  "answer": "will be queuing",
+  "tense": "Future Continuous",
+  "tr": "Yarın öğlen binlerce taraftar stadyumun önünde kuyrukta bekliyor olacak.",
+  "why": "Gelecekte belirli bir anda (tomorrow at noon) süren eylem future continuous ister."
+ },
+ {
+  "id": "t116",
+  "q": "From June to August next year, the team ___ fieldwork in the Arctic.",
+  "options": [
+   "did",
+   "had done",
+   "have done",
+   "will be doing"
+  ],
+  "answer": "will be doing",
+  "tense": "Future Continuous",
+  "tr": "Gelecek yıl hazirandan ağustosa kadar ekip Kuzey Kutbu'nda saha çalışması yapıyor olacak.",
+  "why": "Gelecekte belirli bir süre boyunca devam edecek eylem future continuous ile anlatılır."
+ },
+ {
+  "id": "t117",
+  "q": "By the end of this year, the company ___ 500 new employees.",
+  "options": [
+   "has hired",
+   "had hired",
+   "will have hired",
+   "hired"
+  ],
+  "answer": "will have hired",
+  "tense": "Future Perfect",
+  "tr": "Bu yılın sonuna kadar şirket 500 yeni çalışan almış olacak.",
+  "why": "By + gelecek zaman ifadesi future perfect ister: o zamana kadar tamamlanmış olacak."
+ },
+ {
+  "id": "t118",
+  "q": "According to optimistic estimates, scientists ___ a cure for the disease by 2035.",
+  "options": [
+   "had found",
+   "have found",
+   "found",
+   "will have found"
+  ],
+  "answer": "will have found",
+  "tense": "Future Perfect",
+  "tr": "İyimser tahminlere göre bilim insanları 2035'e kadar hastalığın tedavisini bulmuş olacak.",
+  "why": "By + gelecek tarih: future perfect."
+ },
+ {
+  "id": "t119",
+  "q": "By the time you arrive, I ___ dinner.",
+  "options": [
+   "cooked",
+   "will have cooked",
+   "had cooked",
+   "have cooked"
+  ],
+  "answer": "will have cooked",
+  "tense": "Future Perfect",
+  "tr": "Sen gelene kadar ben akşam yemeğini pişirmiş olacağım.",
+  "why": "By the time + present simple (gelecek anlamı), ana cümlede future perfect ister."
+ },
+ {
+  "id": "t120",
+  "q": "The workers ___ the new bridge by next June.",
+  "options": [
+   "completed",
+   "will have completed",
+   "had completed",
+   "have completed"
+  ],
+  "answer": "will have completed",
+  "tense": "Future Perfect",
+  "tr": "İşçiler yeni köprüyü gelecek hazirana kadar tamamlamış olacak.",
+  "why": "By next June gelecekteki bir son tarihtir: future perfect."
+ },
+ {
+  "id": "t121",
+  "q": "By the time the conference starts, we ___ all the preparations.",
+  "options": [
+   "had made",
+   "have made",
+   "made",
+   "will have made"
+  ],
+  "answer": "will have made",
+  "tense": "Future Perfect",
+  "tr": "Konferans başladığında tüm hazırlıkları yapmış olacağız.",
+  "why": "By the time + present simple: ana cümlede future perfect."
+ },
+ {
+  "id": "t122",
+  "q": "By next year, she ___ her PhD in molecular biology.",
+  "options": [
+   "will have finished",
+   "has finished",
+   "finished",
+   "had finished"
+  ],
+  "answer": "will have finished",
+  "tense": "Future Perfect",
+  "tr": "Gelecek yıla kadar moleküler biyoloji doktorasını bitirmiş olacak.",
+  "why": "By next year: gelecekteki bir noktaya kadar tamamlanacak eylem future perfect ile anlatılır."
+ },
+ {
+  "id": "t123",
+  "q": "Within five years, the government ___ all coal power plants, according to its plan.",
+  "options": [
+   "closed",
+   "has closed",
+   "had closed",
+   "will have closed"
+  ],
+  "answer": "will have closed",
+  "tense": "Future Perfect",
+  "tr": "Plana göre beş yıl içinde hükümet tüm kömür santrallerini kapatmış olacak.",
+  "why": "Within + gelecek süre, o süre bitene kadar tamamlanacak eylemi gösterir: future perfect."
+ },
+ {
+  "id": "t124",
+  "q": "By the end of the decade, global demand for energy ___ significantly.",
+  "options": [
+   "increased",
+   "has increased",
+   "will have increased",
+   "had increased"
+  ],
+  "answer": "will have increased",
+  "tense": "Future Perfect",
+  "tr": "On yılın sonuna kadar küresel enerji talebi önemli ölçüde artmış olacak.",
+  "why": "By the end of + gelecek dönem: future perfect."
+ },
+ {
+  "id": "t125",
+  "q": "By the time he retires next year, he ___ for the company for over thirty years.",
+  "options": [
+   "worked",
+   "will have worked",
+   "had worked",
+   "has worked"
+  ],
+  "answer": "will have worked",
+  "tense": "Future Perfect",
+  "tr": "Gelecek yıl emekli olduğunda şirkette otuz yıldan fazla çalışmış olacak.",
+  "why": "By the time + present simple (gelecek) ve for + süre: future perfect."
+ },
+ {
+  "id": "t126",
+  "q": "Before the end of the month, the committee ___ its final report.",
+  "options": [
+   "has submitted",
+   "submitted",
+   "will have submitted",
+   "had submitted"
+  ],
+  "answer": "will have submitted",
+  "tense": "Future Perfect",
+  "tr": "Ay sonundan önce komite nihai raporunu sunmuş olacak.",
+  "why": "Gelecekteki bir son noktadan önce tamamlanacak eylem future perfect ile anlatılır."
+ },
+ {
+  "id": "t127",
+  "q": "Some climate models suggest that by 2050 the Arctic sea ice ___ completely in summer.",
+  "options": [
+   "melted",
+   "will have melted",
+   "has melted",
+   "had melted"
+  ],
+  "answer": "will have melted",
+  "tense": "Future Perfect",
+  "tr": "Bazı iklim modelleri 2050'ye kadar Kuzey Kutbu deniz buzunun yazın tamamen erimiş olacağını öne sürüyor.",
+  "why": "By 2050 gelecekteki bir tarihtir: future perfect."
+ },
+ {
+  "id": "t128",
+  "q": "By next June, I ___ at this university for ten years.",
+  "options": [
+   "will have been teaching",
+   "had been teaching",
+   "am teaching",
+   "have been teaching"
+  ],
+  "answer": "will have been teaching",
+  "tense": "Future Perfect Continuous",
+  "tr": "Gelecek hazirana kadar bu üniversitede on yıldır ders veriyor olacağım.",
+  "why": "By + gelecek zaman ve for + süre: o ana kadar sürmüş olacak eylem future perfect continuous."
+ },
+ {
+  "id": "t129",
+  "q": "By the time the project ends, the researchers ___ data for five years.",
+  "options": [
+   "will have been collecting",
+   "are collecting",
+   "had been collecting",
+   "have been collecting"
+  ],
+  "answer": "will have been collecting",
+  "tense": "Future Perfect Continuous",
+  "tr": "Proje sona erdiğinde araştırmacılar beş yıldır veri topluyor olacak.",
+  "why": "By the time + present simple ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t130",
+  "q": "By 2030, humans ___ on the International Space Station continuously for three decades.",
+  "options": [
+   "will have been living",
+   "have been living",
+   "are living",
+   "had been living"
+  ],
+  "answer": "will have been living",
+  "tense": "Future Perfect Continuous",
+  "tr": "2030'a kadar insanlar Uluslararası Uzay İstasyonu'nda otuz yıldır kesintisiz yaşıyor olacak.",
+  "why": "By + gelecek tarih ve for + süre, devam eden süreç: future perfect continuous."
+ },
+ {
+  "id": "t131",
+  "q": "Next month, the company ___ business for exactly a century.",
+  "options": [
+   "had been doing",
+   "will have been doing",
+   "is doing",
+   "has been doing"
+  ],
+  "answer": "will have been doing",
+  "tense": "Future Perfect Continuous",
+  "tr": "Gelecek ay şirket tam bir asırdır faaliyet gösteriyor olacak.",
+  "why": "Gelecekteki bir noktada tamamlanacak süre (for a century): future perfect continuous."
+ },
+ {
+  "id": "t132",
+  "q": "When she graduates next year, she ___ medicine for six years.",
+  "options": [
+   "will have been studying",
+   "has been studying",
+   "is studying",
+   "had been studying"
+  ],
+  "answer": "will have been studying",
+  "tense": "Future Perfect Continuous",
+  "tr": "Gelecek yıl mezun olduğunda altı yıldır tıp okuyor olacak.",
+  "why": "When + present simple (gelecek) ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t133",
+  "q": "By 5 p.m., the surgeons ___ for eight hours without a break.",
+  "options": [
+   "had been operating",
+   "will have been operating",
+   "are operating",
+   "have been operating"
+  ],
+  "answer": "will have been operating",
+  "tense": "Future Perfect Continuous",
+  "tr": "Saat 17.00'ye kadar cerrahlar ara vermeden sekiz saattir ameliyat yapıyor olacak.",
+  "why": "By + gelecek saat ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t134",
+  "q": "By the end of this year, the scientists ___ the glacier for two decades.",
+  "options": [
+   "are monitoring",
+   "have been monitoring",
+   "had been monitoring",
+   "will have been monitoring"
+  ],
+  "answer": "will have been monitoring",
+  "tense": "Future Perfect Continuous",
+  "tr": "Bu yılın sonunda bilim insanları buzulu yirmi yıldır izliyor olacak.",
+  "why": "By the end of + gelecek dönem ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t135",
+  "q": "By the time we reach Ankara, we ___ for nearly seven hours.",
+  "options": [
+   "have been driving",
+   "are driving",
+   "had been driving",
+   "will have been driving"
+  ],
+  "answer": "will have been driving",
+  "tense": "Future Perfect Continuous",
+  "tr": "Ankara'ya vardığımızda yaklaşık yedi saattir araba kullanıyor olacağız.",
+  "why": "By the time + present simple ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t136",
+  "q": "In March, the two sides ___ negotiations for three years without reaching an agreement.",
+  "options": [
+   "have been holding",
+   "will have been holding",
+   "had been holding",
+   "are holding"
+  ],
+  "answer": "will have been holding",
+  "tense": "Future Perfect Continuous",
+  "tr": "Mart ayında iki taraf anlaşmaya varamadan üç yıldır müzakere yürütüyor olacak.",
+  "why": "Gelecekteki bir anda (In March) ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t137",
+  "q": "By the time the bridge opens, the workers ___ on it for four years.",
+  "options": [
+   "have been working",
+   "had been working",
+   "will have been working",
+   "are working"
+  ],
+  "answer": "will have been working",
+  "tense": "Future Perfect Continuous",
+  "tr": "Köprü açıldığında işçiler dört yıldır onun üzerinde çalışıyor olacak.",
+  "why": "By the time + present simple (gelecek) ve for + süre: future perfect continuous."
+ },
+ {
+  "id": "t138",
+  "q": "For centuries, people ___ that the Earth was flat.",
+  "options": [
+   "have believed",
+   "would believe",
+   "are used to believing",
+   "used to believe"
+  ],
+  "answer": "used to believe",
+  "tense": "Used to / Would",
+  "tr": "Yüzyıllar boyunca insanlar Dünya'nın düz olduğuna inanırdı.",
+  "why": "Believe gibi durum (state) fiilleriyle geçmiş alışkanlık/durum için would değil used to kullanılır."
+ },
+ {
+  "id": "t139",
+  "q": "There ___ a cinema in this street, but it was demolished in 1995.",
+  "options": [
+   "used to be",
+   "is used to being",
+   "would be",
+   "has been"
+  ],
+  "answer": "used to be",
+  "tense": "Used to / Would",
+  "tr": "Bu sokakta eskiden bir sinema vardı, ama 1995'te yıkıldı.",
+  "why": "Artık var olmayan geçmiş durumlar used to ile anlatılır; would durum bildirmez."
+ },
+ {
+  "id": "t140",
+  "q": "When I was a child, my grandmother ___ me stories every night before bed.",
+  "options": [
+   "would tell",
+   "has told",
+   "will tell",
+   "is used to telling"
+  ],
+  "answer": "would tell",
+  "tense": "Used to / Would",
+  "tr": "Ben çocukken büyükannem her gece yatmadan önce bana hikâyeler anlatırdı.",
+  "why": "Geçmişte tekrarlanan eylemler (every night) için would kullanılabilir (used to tell de doğrudur)."
+ },
+ {
+  "id": "t141",
+  "q": "I ___ coffee, but now I can't start the day without it.",
+  "options": [
+   "didn't use to drink",
+   "haven't drunk",
+   "don't drink",
+   "am not used to drinking"
+  ],
+  "answer": "didn't use to drink",
+  "tense": "Used to / Would",
+  "tr": "Eskiden kahve içmezdim, ama şimdi onsuz güne başlayamıyorum.",
+  "why": "Geçmişte olmayan ama şimdi değişen alışkanlık didn't use to ile anlatılır."
+ },
+ {
+  "id": "t142",
+  "q": "In the 19th century, many children ___ in factories for long hours.",
+  "options": [
+   "used to work",
+   "are used to working",
+   "have worked",
+   "will work"
+  ],
+  "answer": "used to work",
+  "tense": "Used to / Would",
+  "tr": "19. yüzyılda birçok çocuk fabrikalarda uzun saatler çalışırdı.",
+  "why": "Geçmişte süregelen ama artık olmayan durumlar used to + V1 ile anlatılır."
+ },
+ {
+  "id": "t143",
+  "q": "She ___ in Paris before she moved to Istanbul.",
+  "options": [
+   "is used to living",
+   "would live",
+   "has lived",
+   "used to live"
+  ],
+  "answer": "used to live",
+  "tense": "Used to / Would",
+  "tr": "İstanbul'a taşınmadan önce Paris'te yaşardı.",
+  "why": "Live burada bir durum anlatır; geçmiş durumlar için would değil used to kullanılır."
+ },
+ {
+  "id": "t144",
+  "q": "When we were young, every summer we ___ to my uncle's farm and help with the harvest.",
+  "options": [
+   "have gone",
+   "will go",
+   "are used to going",
+   "would go"
+  ],
+  "answer": "would go",
+  "tense": "Used to / Would",
+  "tr": "Biz gençken her yaz amcamın çiftliğine gider, hasada yardım ederdik.",
+  "why": "Geçmişte tekrarlanan eylemler (every summer) would + V1 ile anlatılabilir."
+ },
+ {
+  "id": "t145",
+  "q": "Before the invention of the printing press, books ___ copied by hand.",
+  "options": [
+   "would have been",
+   "are used to being",
+   "have been",
+   "used to be"
+  ],
+  "answer": "used to be",
+  "tense": "Used to / Would",
+  "tr": "Matbaanın icadından önce kitaplar elle kopyalanırdı.",
+  "why": "Geçmişte genel olarak yapılan ama artık olmayan şeyler used to be + V3 (edilgen) ile anlatılır."
+ },
+ {
+  "id": "t146",
+  "q": "My father ___ a lot, but he gave up ten years ago.",
+  "options": [
+   "would have smoked",
+   "has smoked",
+   "used to smoke",
+   "is used to smoking"
+  ],
+  "answer": "used to smoke",
+  "tense": "Used to / Would",
+  "tr": "Babam eskiden çok sigara içerdi, ama on yıl önce bıraktı.",
+  "why": "Geçmişte olup artık olmayan alışkanlık used to + V1 ile anlatılır."
+ },
+ {
+  "id": "t147",
+  "q": "I ___ long hair when I was at university.",
+  "options": [
+   "used to have",
+   "have had",
+   "would have",
+   "am used to having"
+  ],
+  "answer": "used to have",
+  "tense": "Used to / Would",
+  "tr": "Üniversitedeyken uzun saçlarım vardı.",
+  "why": "Have (sahip olmak) bir durum fiilidir; geçmiş durum için would değil used to kullanılır."
+ },
+ {
+  "id": "t148",
+  "q": "After living in London for years, she ___ driving on the left.",
+  "options": [
+   "is used to",
+   "was using to",
+   "would",
+   "used to"
+  ],
+  "answer": "is used to",
+  "tense": "Used to / Would",
+  "tr": "Yıllarca Londra'da yaşadıktan sonra soldan araba kullanmaya alışkın.",
+  "why": "be used to + V-ing = bir şeye alışkın olmak; used to + V1 (eskiden yapardı) ile karıştırmayın."
+ },
+ {
+  "id": "t149",
+  "q": "Since 1995, more than 5,000 exoplanets ___.",
+  "options": [
+   "had been discovered",
+   "are discovered",
+   "were discovered",
+   "have been discovered"
+  ],
+  "answer": "have been discovered",
+  "tense": "Passive",
+  "tr": "1995'ten bu yana 5.000'den fazla ötegezegen keşfedildi.",
+  "why": "Since + başlangıç noktası present perfect ister; nesne öznede olduğu için edilgen: have been + V3."
+ },
+ {
+  "id": "t150",
+  "q": "When I visited the city in 2019, a new bridge ___.",
+  "options": [
+   "has been built",
+   "was being built",
+   "had built",
+   "is being built"
+  ],
+  "answer": "was being built",
+  "tense": "Passive",
+  "tr": "2019'da şehri ziyaret ettiğimde yeni bir köprü inşa ediliyordu.",
+  "why": "Geçmişte bir anda süren edilgen eylem: was/were being + V3 (past continuous passive)."
+ },
+ {
+  "id": "t151",
+  "q": "By the end of next year, the new metro line ___.",
+  "options": [
+   "was completed",
+   "has been completed",
+   "will have been completed",
+   "will complete"
+  ],
+  "answer": "will have been completed",
+  "tense": "Passive",
+  "tr": "Gelecek yılın sonuna kadar yeni metro hattı tamamlanmış olacak.",
+  "why": "By + gelecek zaman future perfect ister; hat tamamlanan şey olduğu için edilgen: will have been + V3."
+ },
+ {
+  "id": "t152",
+  "q": "Penicillin ___ by Alexander Fleming in 1928.",
+  "options": [
+   "has been discovered",
+   "was discovered",
+   "had discovered",
+   "discovered"
+  ],
+  "answer": "was discovered",
+  "tense": "Passive",
+  "tr": "Penisilin 1928'de Alexander Fleming tarafından keşfedildi.",
+  "why": "Belirli geçmiş tarih + by ile yapan kişi: past simple passive (was + V3)."
+ },
+ {
+  "id": "t153",
+  "q": "Thousands of new cases of the disease ___ every year.",
+  "options": [
+   "report",
+   "are reported",
+   "have reported",
+   "were reporting"
+  ],
+  "answer": "are reported",
+  "tense": "Passive",
+  "tr": "Her yıl hastalığın binlerce yeni vakası bildiriliyor.",
+  "why": "Every year genel tekrar bildirir; vakalar bildirildiği için present simple passive (are + V3)."
+ },
+ {
+  "id": "t154",
+  "q": "The results of the study ___ in a scientific journal next month.",
+  "options": [
+   "have published",
+   "will be published",
+   "were published",
+   "are publishing"
+  ],
+  "answer": "will be published",
+  "tense": "Passive",
+  "tr": "Çalışmanın sonuçları gelecek ay bilimsel bir dergide yayımlanacak.",
+  "why": "Next month gelecek zamanı, sonuçların yayımlanması edilgenliği gösterir: will be + V3."
+ },
+ {
+  "id": "t155",
+  "q": "The ancient manuscripts ___ by the time the museum opened.",
+  "options": [
+   "had been restored",
+   "restore",
+   "were restoring",
+   "have been restored"
+  ],
+  "answer": "had been restored",
+  "tense": "Passive",
+  "tr": "Müze açıldığında eski el yazmaları restore edilmişti.",
+  "why": "By the time + past simple: past perfect; el yazmaları restore edildiği için edilgen (had been + V3)."
+ },
+ {
+  "id": "t156",
+  "q": "Currently, the old hospital building ___.",
+  "options": [
+   "is being renovated",
+   "was renovated",
+   "has renovated",
+   "renovates"
+  ],
+  "answer": "is being renovated",
+  "tense": "Passive",
+  "tr": "Şu anda eski hastane binası yenileniyor.",
+  "why": "Currently süren eylemi, binanın yenilenmesi edilgenliği gösterir: is being + V3."
+ },
+ {
+  "id": "t157",
+  "q": "English ___ as an official language in more than 50 countries.",
+  "options": [
+   "has used",
+   "is using",
+   "is used",
+   "uses"
+  ],
+  "answer": "is used",
+  "tense": "Passive",
+  "tr": "İngilizce 50'den fazla ülkede resmi dil olarak kullanılıyor.",
+  "why": "Genel gerçek + dil kullanılan şey olduğu için present simple passive: is + V3."
+ },
+ {
+  "id": "t158",
+  "q": "The patient ___ to another hospital before his family arrived.",
+  "options": [
+   "has been transferred",
+   "was transferring",
+   "transfers",
+   "had been transferred"
+  ],
+  "answer": "had been transferred",
+  "tense": "Passive",
+  "tr": "Ailesi gelmeden önce hasta başka bir hastaneye nakledilmişti.",
+  "why": "Before + geçmiş olay; ondan önce olan edilgen eylem past perfect passive (had been + V3)."
+ },
+ {
+  "id": "t159",
+  "q": "The data ___ at the moment, so the results are not available yet.",
+  "options": [
+   "analysed",
+   "are being analysed",
+   "have analysed",
+   "are analysing"
+  ],
+  "answer": "are being analysed",
+  "tense": "Passive",
+  "tr": "Veriler şu anda analiz ediliyor, bu yüzden sonuçlar henüz hazır değil.",
+  "why": "At the moment + veriler analiz edilen şey: present continuous passive (are being + V3)."
+ },
+ {
+  "id": "t160",
+  "q": "The building ___ since the earthquake because it is unsafe.",
+  "options": [
+   "wasn't used",
+   "hasn't been used",
+   "didn't use",
+   "hasn't used"
+  ],
+  "answer": "hasn't been used",
+  "tense": "Passive",
+  "tr": "Bina güvenli olmadığı için depremden beri kullanılmıyor.",
+  "why": "Since present perfect ister; bina kullanılan şey olduğu için edilgen: hasn't been + V3."
+ }
+]

@@ -1,6 +1,6 @@
 // YDS Master çevrimdışı önbellek
 // Uygulama dosyalarını değiştirdiğinde VERSION'ı artır.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 const FONTS = 'fonts';
@@ -9,7 +9,7 @@ const SHELL_FILES = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-180.png',
 ];
-const DATA_FILES = ['words.json', 'phrasal-verbs.json', 'connectors.json', 'tenses.json'];
+const DATA_FILES = ['words.json', 'phrasal-verbs.json', 'connectors.json', 'tenses.json', 'prepositions.json', 'tense-questions.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
@@ -30,7 +30,8 @@ self.addEventListener('activate', (e) => {
 async function networkFirst(req, cacheName) {
   const cache = await caches.open(cacheName);
   try {
-    const res = await fetch(req);
+    // no-cache: tarayıcı önbelleğini atlayıp sunucuya sor; dosya değişmediyse hızlıca 304 döner
+    const res = await fetch(req, { cache: 'no-cache' });
     if (res.ok) cache.put(req, res.clone());
     return res;
   } catch {
