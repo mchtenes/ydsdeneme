@@ -1,248 +1,1073 @@
 [
-            {
-        "connector": "and",
-        "englishSentence": "She washed the dishes and cleaned the floor.",
-        "turkishMeaning": "ve",
-        "turkishSentence": "Bulaşıkları yıkadı ve yerleri sildi."
-    },
-    {
-        "connector": "but",
-        "englishSentence": "I wanted to go out, but it started to rain.",
-        "turkishMeaning": "ama, fakat",
-        "turkishSentence": "Dışarı çıkmak istedim ama yağmur yağmaya başladı."
-    },
-    {
-        "connector": "however",
-        "englishSentence": "The plan was good; however, it failed in practice.",
-        "turkishMeaning": "ancak, fakat",
-        "turkishSentence": "Plan iyiydi; ancak uygulamada başarısız oldu."
-    },
-    {
-        "connector": "although",
-        "englishSentence": "Although he is rich, he lives a simple life.",
-        "turkishMeaning": "-e rağmen",
-        "turkishSentence": "Zengin olmasına rağmen sade bir hayat yaşıyor."
-    },
-    {
-        "connector": "even though",
-        "englishSentence": "Even though it was raining, they went out.",
-        "turkishMeaning": "-mesine rağmen",
-        "turkishSentence": "Yağmur yağıyor olmasına rağmen dışarı çıktılar."
-    },
-    {
-        "connector": "though",
-        "englishSentence": "It was hard, though we managed to finish it.",
-        "turkishMeaning": "-e rağmen",
-        "turkishSentence": "Zordu, yine de bitirmeyi başardık."
-    },
-    {
-        "connector": "despite",
-        "englishSentence": "Despite the bad weather, we had fun.",
-        "turkishMeaning": "-e rağmen",
-        "turkishSentence": "Kötü havaya rağmen eğlendik."
-    },
-    {
-        "connector": "in spite of",
-        "englishSentence": "In spite of his age, he runs fast.",
-        "turkishMeaning": "-e rağmen",
-        "turkishSentence": "Yaşına rağmen hızlı koşar."
-    },
-    {
-        "connector": "because",
-        "englishSentence": "He stayed home because he was sick.",
-        "turkishMeaning": "çünkü",
-        "turkishSentence": "Hasta olduğu için evde kaldı."
-    },
-    {
-        "connector": "since",
-        "englishSentence": "Since it’s late, we should go home.",
-        "turkishMeaning": "madem ki, çünkü",
-        "turkishSentence": "Geç olduğuna göre eve gitmeliyiz."
-    },
-    {
-        "connector": "as",
-        "englishSentence": "As it was raining, we stayed inside.",
-        "turkishMeaning": "çünkü, -dıkça",
-        "turkishSentence": "Yağmur yağdığı için içeride kaldık."
-    },
-    {
-        "connector": "therefore",
-        "englishSentence": "She studied hard; therefore, she passed the exam.",
-        "turkishMeaning": "bu yüzden, bu nedenle",
-        "turkishSentence": "Sıkı çalıştı; bu yüzden sınavı geçti."
-    },
-    {
-        "connector": "thus",
-        "englishSentence": "He didn’t study; thus, he failed.",
-        "turkishMeaning": "böylece, bu nedenle",
-        "turkishSentence": "Çalışmadı; böylece kaldı."
-    },
-    {
-        "connector": "hence",
-        "englishSentence": "It was raining; hence, the streets were wet.",
-        "turkishMeaning": "bu yüzden",
-        "turkishSentence": "Yağmur yağıyordu; bu yüzden sokaklar ıslaktı."
-    },
-    {
-        "connector": "so",
-        "englishSentence": "It was cold, so we stayed home.",
-        "turkishMeaning": "bu yüzden",
-        "turkishSentence": "Hava soğuktu, bu yüzden evde kaldık."
-    },
-    {
-        "connector": "so that",
-        "englishSentence": "He spoke loudly so that everyone could hear.",
-        "turkishMeaning": "-sın diye",
-        "turkishSentence": "Herkes duysun diye yüksek sesle konuştu."
-    },
-    {
-        "connector": "in order that",
-        "englishSentence": "She left early in order that she could catch the train.",
-        "turkishMeaning": "-sın diye",
-        "turkishSentence": "Treni yakalayabilsin diye erken çıktı."
-    },
-    {
-        "connector": "so that (result)",
-        "englishSentence": "It was such a cold day that we stayed inside.",
-        "turkishMeaning": "öyle ... ki",
-        "turkishSentence": "Öyle soğuk bir gündü ki içeride kaldık."
-    },
-    {
-        "connector": "such...that",
-        "englishSentence": "It was such an interesting book that I read it twice.",
-        "turkishMeaning": "öyle ... ki",
-        "turkishSentence": "Öyle ilginç bir kitaptı ki iki kez okudum."
-    },
-    {
-        "connector": "as soon as",
-        "englishSentence": "Call me as soon as you arrive.",
-        "turkishMeaning": "yapar yapmaz",
-        "turkishSentence": "Varır varmaz beni ara."
-    },
-    {
-        "connector": "when",
-        "englishSentence": "I was reading when he called.",
-        "turkishMeaning": "-dığında",
-        "turkishSentence": "O aradığında kitap okuyordum."
-    },
-    {
-        "connector": "while",
-        "englishSentence": "While she was cooking, I was cleaning.",
-        "turkishMeaning": "-iken",
-        "turkishSentence": "O yemek yaparken ben temizlik yapıyordum."
-    },
-    {
-        "connector": "before",
-        "englishSentence": "Wash your hands before you eat.",
-        "turkishMeaning": "-meden önce",
-        "turkishSentence": "Yemekten önce ellerini yıka."
-    },
-    {
-        "connector": "after",
-        "englishSentence": "After I finished my homework, I went out.",
-        "turkishMeaning": "-den sonra",
-        "turkishSentence": "Ödevimi bitirdikten sonra dışarı çıktım."
-    },
-    {
-        "connector": "until",
-        "englishSentence": "Wait here until I come back.",
-        "turkishMeaning": "-e kadar",
-        "turkishSentence": "Ben dönene kadar burada bekle."
-    },
-    {
-        "connector": "unless",
-        "englishSentence": "You won’t pass unless you study.",
-        "turkishMeaning": "-mezsen",
-        "turkishSentence": "Çalışmazsan geçemezsin."
-    },
-    {
-        "connector": "even if",
-        "englishSentence": "Even if it rains, I will go.",
-        "turkishMeaning": "-se bile",
-        "turkishSentence": "Yağmur yağsa bile gideceğim."
-    },
-    {
-        "connector": "whether...or",
-        "englishSentence": "I don’t know whether he’ll come or not.",
-        "turkishMeaning": "-ip -mediğini",
-        "turkishSentence": "Gelip gelmeyeceğini bilmiyorum."
-    },
-    {
-        "connector": "so long as",
-        "englishSentence": "You can stay here so long as you are quiet.",
-        "turkishMeaning": "-dığı sürece",
-        "turkishSentence": "Sessiz olduğun sürece burada kalabilirsin."
-    },
-    {
-        "connector": "as long as",
-        "englishSentence": "I’ll support you as long as you try your best.",
-        "turkishMeaning": "-dığı sürece",
-        "turkishSentence": "Elinden geleni yaptığın sürece seni destekleyeceğim."
-    },
-    {
-        "connector": "whereas",
-        "englishSentence": "He likes tea, whereas I prefer coffee.",
-        "turkishMeaning": "halbuki, oysa",
-        "turkishSentence": "O çayı sever, oysa ben kahveyi tercih ederim."
-    },
-    {
-        "connector": "on the other hand",
-        "englishSentence": "He’s rich; on the other hand, he’s not happy.",
-        "turkishMeaning": "öte yandan",
-        "turkishSentence": "Zengin; öte yandan mutlu değil."
-    },
-    {
-        "connector": "moreover",
-        "englishSentence": "She’s talented; moreover, she’s hardworking.",
-        "turkishMeaning": "üstelik, ayrıca",
-        "turkishSentence": "Yetenekli; üstelik çalışkan."
-    },
-    {
-        "connector": "furthermore",
-        "englishSentence": "He’s an excellent teacher; furthermore, he’s very kind.",
-        "turkishMeaning": "ayrıca, dahası",
-        "turkishSentence": "Harika bir öğretmen; ayrıca çok nazik."
-    },
-    {
-        "connector": "besides",
-        "englishSentence": "Besides English, she also speaks French.",
-        "turkishMeaning": "ayrıca, -den başka",
-        "turkishSentence": "İngilizcenin yanı sıra Fransızca da konuşur."
-    },
-    {
-        "connector": "in addition",
-        "englishSentence": "In addition to his job, he studies at university.",
-        "turkishMeaning": "ek olarak",
-        "turkishSentence": "İşine ek olarak üniversitede okuyor."
-    },
-    {
-        "connector": "otherwise",
-        "englishSentence": "Work harder; otherwise, you’ll fail.",
-        "turkishMeaning": "aksi takdirde",
-        "turkishSentence": "Daha çok çalış; aksi takdirde başarısız olursun."
-    },
-    {
-        "connector": "instead of",
-        "englishSentence": "We stayed home instead of going out.",
-        "turkishMeaning": "-mek yerine",
-        "turkishSentence": "Dışarı çıkmak yerine evde kaldık."
-    },
-    {
-        "connector": "in case",
-        "englishSentence": "Take an umbrella in case it rains.",
-        "turkishMeaning": "olur diye",
-        "turkishSentence": "Yağmur yağar diye şemsiye al."
-    },
-    {
-        "connector": "as if",
-        "englishSentence": "He talks as if he knew everything.",
-        "turkishMeaning": "sanki",
-        "turkishSentence": "Her şeyi biliyormuş gibi konuşuyor."
-    },
-    {
-        "connector": "as though",
-        "englishSentence": "She smiled as though she were happy.",
-        "turkishMeaning": "sanki",
-        "turkishSentence": "Mutluymuş gibi gülümsedi."
-    }
+ {
+  "connector": "along with",
+  "type": "addition",
+  "form": "phrase",
+  "turkishMeaning": "ile birlikte",
+  "englishSentence": "Along with rising temperatures, the region has experienced more frequent droughts.",
+  "turkishSentence": "Artan sıcaklıklarla birlikte bölge daha sık kuraklık yaşadı.",
+  "note": "Ardından isim öbeği gelir; 'together with' ile eş anlamlıdır."
+ },
+ {
+  "connector": "and",
+  "type": "addition",
+  "form": "clause",
+  "turkishMeaning": "ve",
+  "englishSentence": "The new policy significantly reduced unemployment and increased average household income in the region.",
+  "turkishSentence": "Yeni politika bölgede işsizliği önemli ölçüde azalttı ve ortalama hane gelirini artırdı.",
+  "note": "Aynı türden sözcükleri veya cümleleri bağlar; iki tam cümle bağlanırken önüne virgül konabilir."
+ },
+ {
+  "connector": "as well as",
+  "type": "addition",
+  "form": "phrase",
+  "turkishMeaning": "-in yanı sıra",
+  "englishSentence": "The disease can damage the kidneys as well as the heart and lungs.",
+  "turkishSentence": "Hastalık kalp ve akciğerlerin yanı sıra böbreklere de zarar verebilir.",
+  "note": "Ardından isim veya -ing gelir; özne olarak kullanıldığında fiil ilk isme göre çekimlenir."
+ },
+ {
+  "connector": "besides",
+  "type": "addition",
+  "form": "phrase",
+  "turkishMeaning": "-in yanı sıra",
+  "englishSentence": "Besides its economic benefits, tourism can help preserve local traditions and crafts.",
+  "turkishSentence": "Turizm, ekonomik faydalarının yanı sıra yerel gelenek ve zanaatların korunmasına yardımcı olabilir.",
+  "note": "Edat olarak isim/-ing alır; cümle başında virgülle 'üstelik' anlamında zarf olur, 'beside' (yanında) ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "both...and",
+  "type": "addition",
+  "form": "correlative",
+  "turkishMeaning": "hem ... hem de",
+  "englishSentence": "Both genetic and environmental factors contribute to the development of obesity.",
+  "turkishSentence": "Obezitenin gelişiminde hem genetik hem de çevresel etkenler rol oynar.",
+  "note": "İki öğeyi birlikte vurgular ve fiil çoğul olur; 'both ... or' yanlış bir eşleşmedir."
+ },
+ {
+  "connector": "furthermore",
+  "type": "addition",
+  "form": "adverb",
+  "turkishMeaning": "ayrıca, dahası",
+  "englishSentence": "The drug is effective against several strains of the virus; furthermore, it has very few side effects.",
+  "turkishSentence": "İlaç virüsün birkaç türüne karşı etkilidir; ayrıca çok az yan etkisi vardır.",
+  "note": "Moreover ile aynıdır; aynı yönde yeni bir bilgi ekler ve virgül alır."
+ },
+ {
+  "connector": "in addition",
+  "type": "addition",
+  "form": "adverb",
+  "turkishMeaning": "ek olarak, ayrıca",
+  "englishSentence": "Regular exercise strengthens the heart. In addition, it reduces stress and improves sleep quality.",
+  "turkishSentence": "Düzenli egzersiz kalbi güçlendirir. Ek olarak stresi azaltır ve uyku kalitesini artırır.",
+  "note": "Cümle başında virgülle zarf olarak kullanılır; isim/-ing gelecekse 'in addition to' olur."
+ },
+ {
+  "connector": "in addition to",
+  "type": "addition",
+  "form": "phrase",
+  "turkishMeaning": "-e ek olarak",
+  "englishSentence": "In addition to reducing pollution, electric buses are cheaper to maintain than diesel ones.",
+  "turkishSentence": "Elektrikli otobüsler kirliliği azaltmalarına ek olarak dizel olanlardan daha ucuza bakım gerektirir.",
+  "note": "Buradaki 'to' edattır; ardından isim veya -ing gelir, yalın fiil gelmez."
+ },
+ {
+  "connector": "let alone",
+  "type": "addition",
+  "form": "phrase",
+  "turkishMeaning": "şöyle dursun, bırakın",
+  "englishSentence": "Many villagers cannot afford basic food, let alone expensive medical treatment.",
+  "turkishSentence": "Birçok köylü pahalı tıbbi tedaviyi bırakın, temel gıdayı bile karşılayamıyor.",
+  "note": "Olumsuz bir ifadeden sonra gelir ve daha uç bir durumu ekler; ardından genellikle isim öbeği gelir."
+ },
+ {
+  "connector": "moreover",
+  "type": "addition",
+  "form": "adverb",
+  "turkishMeaning": "üstelik, ayrıca",
+  "englishSentence": "Solar energy is renewable; moreover, it produces no air pollution during operation.",
+  "turkishSentence": "Güneş enerjisi yenilenebilirdir; üstelik çalışırken hiç hava kirliliği üretmez.",
+  "note": "Furthermore / in addition ile eş anlamlıdır; nokta veya noktalı virgülden sonra virgülle gelir."
+ },
+ {
+  "connector": "neither...nor",
+  "type": "addition",
+  "form": "correlative",
+  "turkishMeaning": "ne ... ne de",
+  "englishSentence": "Neither the government nor the opposition parties supported the proposed tax reform.",
+  "turkishSentence": "Ne hükümet ne de muhalefet partileri önerilen vergi reformunu destekledi.",
+  "note": "Zaten olumsuz anlam taşıdığı için fiil olumlu kalır; fiil 'nor'dan sonraki isme göre çekimlenir."
+ },
+ {
+  "connector": "not only...but also",
+  "type": "addition",
+  "form": "correlative",
+  "turkishMeaning": "sadece ... değil, aynı zamanda",
+  "englishSentence": "The new treatment not only reduces pain but also shortens recovery time significantly.",
+  "turkishSentence": "Yeni tedavi sadece ağrıyı azaltmakla kalmıyor, aynı zamanda iyileşme süresini önemli ölçüde kısaltıyor.",
+  "note": "İki parça aynı yapıda olmalıdır (paralellik); 'not only' cümle başına gelirse devrik yapı kullanılır."
+ },
+ {
+  "connector": "either...or",
+  "type": "alternative",
+  "form": "correlative",
+  "turkishMeaning": "ya ... ya da",
+  "englishSentence": "Patients can either take the medicine orally or receive it by injection.",
+  "turkishSentence": "Hastalar ilacı ya ağızdan alabilir ya da enjeksiyonla alabilir.",
+  "note": "İki seçenekten birini bildirir; fiil 'or'dan sonraki isme göre çekimlenir ve iki parça paralel olmalıdır."
+ },
+ {
+  "connector": "instead",
+  "type": "alternative",
+  "form": "adverb",
+  "turkishMeaning": "bunun yerine",
+  "englishSentence": "The government did not raise taxes. Instead, it reduced public spending on infrastructure.",
+  "turkishSentence": "Hükümet vergileri artırmadı. Bunun yerine altyapıya yapılan kamu harcamalarını azalttı.",
+  "note": "Önceki (genelde olumsuz) cümlede reddedilen seçeneğin yerine geçeni sunar; isim almaz, isim için 'instead of'."
+ },
+ {
+  "connector": "instead of",
+  "type": "alternative",
+  "form": "phrase",
+  "turkishMeaning": "-mek yerine",
+  "englishSentence": "Many cities now use LED street lamps instead of traditional bulbs to save energy.",
+  "turkishSentence": "Birçok şehir artık enerji tasarrufu için geleneksel ampuller yerine LED sokak lambaları kullanıyor.",
+  "note": "Ardından isim veya -ing gelir; yalnız 'instead' ise cümle başında virgülle zarf olarak kullanılır."
+ },
+ {
+  "connector": "rather than",
+  "type": "alternative",
+  "form": "phrase",
+  "turkishMeaning": "-den ziyade, yerine",
+  "englishSentence": "Doctors increasingly focus on preventing diseases rather than treating them.",
+  "turkishSentence": "Doktorlar giderek hastalıkları tedavi etmekten ziyade önlemeye odaklanıyor.",
+  "note": "İki paralel öğeyi karşılaştırır (isim, -ing veya yalın fiil); 'instead of' ile yakın anlamlıdır."
+ },
+ {
+  "connector": "whether...or",
+  "type": "alternative",
+  "form": "correlative",
+  "turkishMeaning": "-ip -mediği",
+  "englishSentence": "Scientists have not yet determined whether the virus spread from animals or from a laboratory.",
+  "turkishSentence": "Bilim insanları virüsün hayvanlardan mı yoksa bir laboratuvardan mı yayıldığını henüz belirlemedi.",
+  "note": "İki seçeneği sunar ve resmi yazıda 'if' yerine tercih edilir; 'whether or not' biçiminde de kullanılır."
+ },
+ {
+  "connector": "as",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "-dığı için, çünkü",
+  "englishSentence": "As the bridge was considered unsafe, the authorities closed it to heavy vehicles.",
+  "turkishSentence": "Köprü güvensiz kabul edildiği için yetkililer onu ağır araçlara kapattı.",
+  "note": "Sebep bildiren as tam cümle alır ve çoğu zaman cümle başındadır; '-iken' ve '-dıkça' anlamları da vardır."
+ },
+ {
+  "connector": "as a result of",
+  "type": "cause",
+  "form": "phrase",
+  "turkishMeaning": "-in sonucu olarak",
+  "englishSentence": "As a result of deforestation, many species in the Amazon have lost their natural habitats.",
+  "turkishSentence": "Ormansızlaşmanın sonucu olarak Amazon'daki birçok tür doğal yaşam alanını kaybetti.",
+  "note": "Ardından sebebi bildiren isim öbeği gelir; 'of' olmadan 'as a result' sonuç bildiren bir zarftır."
+ },
+ {
+  "connector": "because",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "çünkü, -dığı için",
+  "englishSentence": "Many coral reefs are dying because ocean temperatures have risen significantly over recent decades.",
+  "turkishSentence": "Okyanus sıcaklıkları son on yıllarda önemli ölçüde arttığı için birçok mercan resifi ölüyor.",
+  "note": "Ardından tam cümle gelir; isim öbeği gelecekse 'because of' kullanılır."
+ },
+ {
+  "connector": "because of",
+  "type": "cause",
+  "form": "phrase",
+  "turkishMeaning": "-den dolayı, yüzünden",
+  "englishSentence": "Thousands of flights were cancelled because of the volcanic ash cloud over Europe.",
+  "turkishSentence": "Avrupa üzerindeki volkanik kül bulutu yüzünden binlerce uçuş iptal edildi.",
+  "note": "Ardından isim öbeği gelir (due to, owing to ile eş anlamlı); tam cümle için 'because' kullanılır."
+ },
+ {
+  "connector": "due to",
+  "type": "cause",
+  "form": "phrase",
+  "turkishMeaning": "-den dolayı, nedeniyle",
+  "englishSentence": "The delay in the construction project was largely due to a shortage of skilled workers.",
+  "turkishSentence": "İnşaat projesindeki gecikme büyük ölçüde nitelikli işçi eksikliğinden kaynaklanıyordu.",
+  "note": "Ardından isim öbeği gelir ve 'be' fiilinden sonra da kullanılabilir (was due to); 'due to the fact that' tam cümle alır."
+ },
+ {
+  "connector": "given that",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "-dığı düşünülürse",
+  "englishSentence": "Given that the population is ageing rapidly, the demand for healthcare services will certainly increase.",
+  "turkishSentence": "Nüfusun hızla yaşlandığı düşünülürse sağlık hizmetlerine talep kesinlikle artacaktır.",
+  "note": "Bilinen bir gerçeği gerekçe olarak sunar ve tam cümle alır; 'given + isim' biçiminde de kullanılır."
+ },
+ {
+  "connector": "in that",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "-mesi bakımından, çünkü",
+  "englishSentence": "The new material is superior to steel in that it does not corrode in salt water.",
+  "turkishSentence": "Yeni malzeme tuzlu suda paslanmaması bakımından çeliğe üstündür.",
+  "note": "Bir yargının hangi açıdan doğru olduğunu açıklar; ardından tam cümle gelir."
+ },
+ {
+  "connector": "inasmuch as",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "-dığı ölçüde, çünkü",
+  "englishSentence": "The reform was only partly successful, inasmuch as it reduced costs without improving the quality of care.",
+  "turkishSentence": "Reform, bakım kalitesini artırmadan maliyetleri düşürdüğü için ancak kısmen başarılı oldu.",
+  "note": "Resmi bir sebep bağlacıdır (= because, since); ardından tam cümle gelir."
+ },
+ {
+  "connector": "now that",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "artık ...-dığına göre",
+  "englishSentence": "Now that genetic testing has become cheaper, more people are learning about their inherited health risks.",
+  "turkishSentence": "Genetik testler artık ucuzladığına göre daha çok insan kalıtsal sağlık risklerini öğreniyor.",
+  "note": "Yeni ortaya çıkmış bir durumu sebep olarak sunar; tam cümle alır ve genellikle present perfect veya şimdiki zamanla kullanılır."
+ },
+ {
+  "connector": "on account of",
+  "type": "cause",
+  "form": "phrase",
+  "turkishMeaning": "yüzünden, sebebiyle",
+  "englishSentence": "The museum was temporarily closed on account of extensive renovation work.",
+  "turkishSentence": "Müze kapsamlı yenileme çalışmaları sebebiyle geçici olarak kapatıldı.",
+  "note": "Because of'un resmi karşılığıdır; ardından isim öbeği gelir."
+ },
+ {
+  "connector": "owing to",
+  "type": "cause",
+  "form": "phrase",
+  "turkishMeaning": "-den dolayı, nedeniyle",
+  "englishSentence": "Owing to a severe drought, wheat production in the region fell by nearly forty percent.",
+  "turkishSentence": "Şiddetli kuraklık nedeniyle bölgedeki buğday üretimi yaklaşık yüzde kırk düştü.",
+  "note": "Because of ile eş anlamlıdır ve isim öbeği alır; cümle için 'owing to the fact that' kullanılır."
+ },
+ {
+  "connector": "seeing that",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "-dığına göre",
+  "englishSentence": "Seeing that the old factory was no longer profitable, the owners decided to close it.",
+  "turkishSentence": "Eski fabrika artık kâr getirmediğine göre sahipleri onu kapatmaya karar verdi.",
+  "note": "Since/as (madem ki) anlamındadır; ardından tam cümle gelir."
+ },
+ {
+  "connector": "since",
+  "type": "cause",
+  "form": "clause",
+  "turkishMeaning": "madem ki, -dığı için",
+  "englishSentence": "Since the samples had been contaminated, the laboratory had to repeat the entire analysis.",
+  "turkishSentence": "Örnekler kirlendiği için laboratuvar tüm analizi tekrarlamak zorunda kaldı.",
+  "note": "Sebep bildirirken tam cümle alır; '-den beri' anlamındaki zaman kullanımıyla karıştırılmamalıdır."
+ },
+ {
+  "connector": "albeit",
+  "type": "concession",
+  "form": "phrase",
+  "turkishMeaning": "-se de, gerçi",
+  "englishSentence": "The economy has started to recover, albeit at a much slower pace than experts predicted.",
+  "turkishSentence": "Ekonomi, uzmanların öngördüğünden çok daha yavaş bir hızla da olsa toparlanmaya başladı.",
+  "note": "'although it is' anlamındadır; ardından tam cümle değil sıfat, zarf ya da edat öbeği gelir."
+ },
+ {
+  "connector": "although",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "-e rağmen, -dığı halde",
+  "englishSentence": "Although the treatment was expensive, most patients considered it worthwhile.",
+  "turkishSentence": "Tedavi pahalı olmasına rağmen hastaların çoğu buna değer buldu.",
+  "note": "Although + tam cümle (özne + yüklem) alır; isim alan karşılığı despite / in spite of'tur."
+ },
+ {
+  "connector": "despite",
+  "type": "concession",
+  "form": "phrase",
+  "turkishMeaning": "-e rağmen",
+  "englishSentence": "Despite rising production costs, the company managed to keep its prices stable for two years.",
+  "turkishSentence": "Artan üretim maliyetlerine rağmen şirket fiyatlarını iki yıl boyunca sabit tutmayı başardı.",
+  "note": "Despite + isim öbeği / -ing alır; 'despite of' yanlıştır, cümle gelecekse 'despite the fact that' kullanılır."
+ },
+ {
+  "connector": "despite the fact that",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "-mesine rağmen",
+  "englishSentence": "Despite the fact that unemployment fell, many households continued to struggle with rising living costs.",
+  "turkishSentence": "İşsizlik düşmesine rağmen birçok hane artan yaşam maliyetleriyle mücadele etmeye devam etti.",
+  "note": "Despite tek başına isim alır; tam cümle bağlamak için 'despite the fact that' kalıbı kullanılır (= although)."
+ },
+ {
+  "connector": "even if",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "-se bile",
+  "englishSentence": "Even if global emissions stopped today, average temperatures would continue to rise for decades.",
+  "turkishSentence": "Küresel emisyonlar bugün dursa bile ortalama sıcaklıklar onlarca yıl artmaya devam ederdi.",
+  "note": "Varsayımsal bir durumu 'olsa bile' diye kabul eder; gerçek bir durumu kabul eden 'even though' ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "even so",
+  "type": "concession",
+  "form": "adverb",
+  "turkishMeaning": "öyle olsa bile, yine de",
+  "englishSentence": "The ancient manuscript was badly damaged by fire. Even so, historians were able to read most of it.",
+  "turkishSentence": "Antik el yazması yangında ağır hasar gördü. Öyle olsa bile tarihçiler büyük kısmını okuyabildi.",
+  "note": "Nevertheless anlamında cümle başında virgülle kullanılır; 'even if' gibi iki cümleyi bağlamaz."
+ },
+ {
+  "connector": "even though",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "-mesine rağmen",
+  "englishSentence": "Even though the region receives heavy rainfall, farmers often suffer from water shortages in summer.",
+  "turkishSentence": "Bölge bol yağış almasına rağmen çiftçiler yazın sıklıkla su sıkıntısı çekiyor.",
+  "note": "Although'un daha vurgulu hâlidir ve tam cümle alır; gerçek bir durumu kabul eder, 'even if' ise varsayım bildirir."
+ },
+ {
+  "connector": "in spite of",
+  "type": "concession",
+  "form": "phrase",
+  "turkishMeaning": "-e rağmen",
+  "englishSentence": "In spite of strict regulations, illegal fishing continues to threaten marine ecosystems in the region.",
+  "turkishSentence": "Sıkı düzenlemelere rağmen yasa dışı balıkçılık bölgedeki deniz ekosistemlerini tehdit etmeye devam ediyor.",
+  "note": "Despite ile eş anlamlıdır; ardından isim öbeği veya -ing gelir ve 'of' edatı atlanmaz."
+ },
+ {
+  "connector": "in spite of the fact that",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "-mesine rağmen",
+  "englishSentence": "In spite of the fact that the vaccine was widely available, many people refused to be vaccinated.",
+  "turkishSentence": "Aşı yaygın olarak bulunabilmesine rağmen birçok kişi aşı olmayı reddetti.",
+  "note": "'the fact that' eklendiği için ardından tam cümle gelir; although ile aynı işlevi görür."
+ },
+ {
+  "connector": "irrespective of",
+  "type": "concession",
+  "form": "phrase",
+  "turkishMeaning": "-e bakılmaksızın",
+  "englishSentence": "All applicants are evaluated using the same criteria, irrespective of their age or gender.",
+  "turkishSentence": "Tüm başvuru sahipleri yaşlarına veya cinsiyetlerine bakılmaksızın aynı ölçütlerle değerlendirilir.",
+  "note": "Regardless of ile aynıdır; ardından isim öbeği gelir, tam cümle almaz."
+ },
+ {
+  "connector": "nevertheless",
+  "type": "concession",
+  "form": "adverb",
+  "turkishMeaning": "yine de, buna rağmen",
+  "englishSentence": "The new drug caused mild side effects in some patients; nevertheless, it was approved for general use.",
+  "turkishSentence": "Yeni ilaç bazı hastalarda hafif yan etkilere yol açtı; yine de genel kullanım için onaylandı.",
+  "note": "Nokta veya noktalı virgülden sonra gelip virgül alır; nonetheless ve even so ile eş anlamlıdır, ardından isim gelmez."
+ },
+ {
+  "connector": "nonetheless",
+  "type": "concession",
+  "form": "adverb",
+  "turkishMeaning": "yine de, buna rağmen",
+  "englishSentence": "The survey sample was relatively small; nonetheless, its findings attracted considerable attention from policymakers.",
+  "turkishSentence": "Anket örneklemi görece küçüktü; buna rağmen bulguları politika yapıcıların büyük ilgisini çekti.",
+  "note": "Nevertheless ile tamamen aynıdır; iki bağımsız cümle arasında noktalı virgül/nokta ve virgülle kullanılır."
+ },
+ {
+  "connector": "notwithstanding",
+  "type": "concession",
+  "form": "phrase",
+  "turkishMeaning": "-e rağmen (resmi)",
+  "englishSentence": "Notwithstanding the economic crisis, investment in renewable energy grew steadily throughout the decade.",
+  "turkishSentence": "Ekonomik krize rağmen yenilenebilir enerjiye yatırım on yıl boyunca istikrarlı biçimde arttı.",
+  "note": "Despite'ın resmi karşılığıdır ve isim alır; ismin ardından da gelebilir (the crisis notwithstanding)."
+ },
+ {
+  "connector": "regardless of",
+  "type": "concession",
+  "form": "phrase",
+  "turkishMeaning": "-e bakılmaksızın",
+  "englishSentence": "The new law guarantees access to basic healthcare regardless of a person's income or nationality.",
+  "turkishSentence": "Yeni yasa, kişinin gelirine veya uyruğuna bakılmaksızın temel sağlık hizmetlerine erişimi güvence altına alıyor.",
+  "note": "Ardından isim öbeği veya wh- yapısı gelir; irrespective of ile eş anlamlıdır."
+ },
+ {
+  "connector": "still",
+  "type": "concession",
+  "form": "adverb",
+  "turkishMeaning": "yine de",
+  "englishSentence": "The city invested heavily in public transport over the last decade; still, traffic congestion remains a serious problem.",
+  "turkishSentence": "Şehir son on yılda toplu taşımaya büyük yatırım yaptı; yine de trafik sıkışıklığı ciddi bir sorun olmaya devam ediyor.",
+  "note": "Cümle başında virgülle 'yine de' anlamındadır; fiilden önce gelen 'hâlâ' anlamıyla karıştırılmamalıdır."
+ },
+ {
+  "connector": "though",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "-e rağmen",
+  "englishSentence": "Though the experiment was repeated several times, the researchers could not reproduce the original results.",
+  "turkishSentence": "Deney birkaç kez tekrarlanmasına rağmen araştırmacılar ilk sonuçları yeniden elde edemedi.",
+  "note": "Although ile aynı anlamda tam cümle alır; cümle sonunda virgülle kullanıldığında 'yine de' anlamında zarftır."
+ },
+ {
+  "connector": "yet",
+  "type": "concession",
+  "form": "clause",
+  "turkishMeaning": "ama yine de",
+  "englishSentence": "The theory was elegant and widely admired, yet it failed to explain several key observations.",
+  "turkishSentence": "Kuram zarifti ve büyük beğeni topluyordu, ama yine de birkaç temel gözlemi açıklayamadı.",
+  "note": "But gibi iki cümleyi virgülle bağlar ancak beklenmedik bir sonucu vurgular; 'henüz' anlamındaki yet ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "as long as",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-dığı sürece",
+  "englishSentence": "Economic growth can continue as long as natural resources are managed responsibly.",
+  "turkishSentence": "Doğal kaynaklar sorumlu biçimde yönetildiği sürece ekonomik büyüme devam edebilir.",
+  "note": "'-dığı sürece' anlamında şart bildirir (= so long as, provided that); ardından gelecek zaman gelmez."
+ },
+ {
+  "connector": "assuming that",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-dığı varsayılırsa",
+  "englishSentence": "Assuming that current trends continue, the world population will reach ten billion by 2060.",
+  "turkishSentence": "Mevcut eğilimlerin sürdüğü varsayılırsa dünya nüfusu 2060'a kadar on milyara ulaşacak.",
+  "note": "Bir varsayımı koşul olarak sunar ve tam cümle alır; 'that' düşebilir (assuming current trends continue)."
+ },
+ {
+  "connector": "if",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "eğer, -se",
+  "englishSentence": "If antibiotics are taken incorrectly, bacteria may develop resistance to them.",
+  "turkishSentence": "Antibiyotikler yanlış kullanılırsa bakteriler bunlara karşı direnç geliştirebilir.",
+  "note": "Koşul cümlesi kurar; koşul tipine göre zaman uyumuna dikkat edilir, 'if' cümlesinde will kullanılmaz."
+ },
+ {
+  "connector": "in case",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-ir diye, ihtimaline karşı",
+  "englishSentence": "Hospitals keep extra supplies of blood in case a major accident occurs.",
+  "turkishSentence": "Hastaneler büyük bir kaza olur diye fazladan kan stoku bulundurur.",
+  "note": "Önlem bildirir ('olur diye'); 'if' ile karıştırılmamalıdır, isim alan karşılığı 'in case of'tur."
+ },
+ {
+  "connector": "in the event that",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-mesi durumunda",
+  "englishSentence": "In the event that the main power supply fails, the backup generators start automatically.",
+  "turkishSentence": "Ana güç kaynağının arızalanması durumunda yedek jeneratörler otomatik olarak devreye girer.",
+  "note": "'if' anlamında resmi bir bağlaçtır ve tam cümle alır; isim alan karşılığı 'in the event of'tur."
+ },
+ {
+  "connector": "on condition that",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-mesi şartıyla",
+  "englishSentence": "The land was donated to the city on condition that it would remain a public park.",
+  "turkishSentence": "Arazi, halka açık park olarak kalması şartıyla şehre bağışlandı.",
+  "note": "Provided that ile eş anlamlıdır ancak daha kesin bir şart bildirir; ardından tam cümle gelir."
+ },
+ {
+  "connector": "only if",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "ancak ...-se",
+  "englishSentence": "The species will survive only if its natural habitat is protected from development.",
+  "turkishSentence": "Tür, ancak doğal yaşam alanı yapılaşmaya karşı korunursa hayatta kalacaktır.",
+  "note": "Koşulun tek yol olduğunu vurgular; cümle başına gelirse ana cümlede devrik yapı kullanılır (Only if ..., will it ...)."
+ },
+ {
+  "connector": "or else",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "yoksa, aksi halde",
+  "englishSentence": "Governments must act quickly to cut emissions, or else the damage to ecosystems will be irreversible.",
+  "turkishSentence": "Hükümetler emisyonları azaltmak için hızla harekete geçmeli, yoksa ekosistemlere verilen zarar geri döndürülemez olacak.",
+  "note": "İki cümleyi bağlayıp 'yoksa' anlamında uyarı bildirir; otherwise ile eş anlamlıdır."
+ },
+ {
+  "connector": "otherwise",
+  "type": "condition",
+  "form": "adverb",
+  "turkishMeaning": "aksi takdirde, yoksa",
+  "englishSentence": "Patients must complete the full course of antibiotics; otherwise, the infection may return.",
+  "turkishSentence": "Hastalar antibiyotik tedavisini tamamlamalıdır; aksi takdirde enfeksiyon geri dönebilir.",
+  "note": "Noktalı virgül/noktadan sonra gelir ve 'if not' anlamı taşır; or else ile eş anlamlıdır."
+ },
+ {
+  "connector": "provided that",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-mesi şartıyla",
+  "englishSentence": "Patients may leave the hospital tomorrow provided that their test results are normal.",
+  "turkishSentence": "Test sonuçlarının normal olması şartıyla hastalar yarın hastaneden ayrılabilir.",
+  "note": "Providing that, on condition that ve as long as ile eş anlamlıdır; ardından tam cümle gelir."
+ },
+ {
+  "connector": "providing that",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-mesi koşuluyla",
+  "englishSentence": "The loan will be approved providing that the company submits a detailed business plan.",
+  "turkishSentence": "Şirketin ayrıntılı bir iş planı sunması koşuluyla kredi onaylanacak.",
+  "note": "Provided that ile aynıdır; koşul bağlacı olduğu için ardından gelecek zaman (will) gelmez."
+ },
+ {
+  "connector": "so long as",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-dığı sürece",
+  "englishSentence": "Groundwater remains safe to drink so long as industrial waste is properly treated.",
+  "turkishSentence": "Endüstriyel atıklar uygun şekilde arıtıldığı sürece yeraltı suyu içmeye elverişli kalır.",
+  "note": "As long as ile tamamen aynıdır; ardından tam cümle gelir."
+ },
+ {
+  "connector": "supposing",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "farz edelim ki, diyelim ki",
+  "englishSentence": "Supposing the experiment fails again, how will the team justify further funding?",
+  "turkishSentence": "Diyelim ki deney yine başarısız oldu, ekip ek finansmanı nasıl gerekçelendirecek?",
+  "note": "Varsayım bildirir ve 'if' gibi tam cümle alır; suppose ile aynı anlamdadır, sıklıkla soru cümlelerinde kullanılır."
+ },
+ {
+  "connector": "unless",
+  "type": "condition",
+  "form": "clause",
+  "turkishMeaning": "-medikçe, -mezse",
+  "englishSentence": "The disease cannot be cured unless it is diagnosed at an early stage.",
+  "turkishSentence": "Hastalık erken evrede teşhis edilmezse tedavi edilemez.",
+  "note": "'if ... not' anlamındadır; zaten olumsuz anlam taşıdığı için ardından gelen cümle genellikle olumludur."
+ },
+ {
+  "connector": "but",
+  "type": "contrast",
+  "form": "clause",
+  "turkishMeaning": "ama, fakat",
+  "englishSentence": "Solar panels have become much cheaper in recent years, but their efficiency remains relatively low.",
+  "turkishSentence": "Güneş panelleri son yıllarda çok ucuzladı, fakat verimlilikleri görece düşük kalıyor.",
+  "note": "İki bağımsız cümleyi bağlar ve önüne genellikle virgül konur; resmi yazıda cümle başında however tercih edilir."
+ },
+ {
+  "connector": "by contrast",
+  "type": "contrast",
+  "form": "adverb",
+  "turkishMeaning": "buna karşılık",
+  "englishSentence": "Urban households spend most of their income on housing. By contrast, rural families spend more on food.",
+  "turkishSentence": "Kentli haneler gelirlerinin çoğunu konuta harcar. Buna karşılık kırsaldaki aileler gıdaya daha çok harcar.",
+  "note": "In contrast ile eş anlamlıdır; iki farklı şeyi karşılaştırır ve virgül alır."
+ },
+ {
+  "connector": "conversely",
+  "type": "contrast",
+  "form": "adverb",
+  "turkishMeaning": "tersine, öte taraftan",
+  "englishSentence": "Higher interest rates tend to reduce inflation; conversely, lower rates usually stimulate borrowing.",
+  "turkishSentence": "Yüksek faiz oranları enflasyonu düşürme eğilimindedir; tersine, düşük oranlar genellikle borçlanmayı teşvik eder.",
+  "note": "Önceki ifadenin tersi olan durumu anlatır; noktalı virgül/noktadan sonra virgülle kullanılır."
+ },
+ {
+  "connector": "however",
+  "type": "contrast",
+  "form": "adverb",
+  "turkishMeaning": "ancak, fakat",
+  "englishSentence": "The plan looked promising on paper; however, it failed to reduce unemployment in practice.",
+  "turkishSentence": "Plan kâğıt üzerinde umut verici görünüyordu; ancak uygulamada işsizliği azaltamadı.",
+  "note": "Nokta veya noktalı virgülden sonra gelir ve virgül alır; but gibi iki cümleyi yalnızca virgülle bağlayamaz."
+ },
+ {
+  "connector": "in contrast",
+  "type": "contrast",
+  "form": "adverb",
+  "turkishMeaning": "buna karşın, aksine",
+  "englishSentence": "Northern European countries have ageing populations. In contrast, many African nations have very young populations.",
+  "turkishSentence": "Kuzey Avrupa ülkelerinin nüfusu yaşlanıyor. Buna karşın birçok Afrika ülkesinin nüfusu çok genç.",
+  "note": "Cümle başında virgülle kullanılır; ardından isim gelecekse 'in contrast to' olur."
+ },
+ {
+  "connector": "on the contrary",
+  "type": "contrast",
+  "form": "adverb",
+  "turkishMeaning": "aksine, bilakis",
+  "englishSentence": "The new policy did not reduce poverty. On the contrary, it widened the gap between rich and poor.",
+  "turkishSentence": "Yeni politika yoksulluğu azaltmadı. Aksine, zenginle yoksul arasındaki uçurumu genişletti.",
+  "note": "Genellikle olumsuz bir cümleden sonra gelip onu düzeltir; iki şeyi karşılaştırmak için değil 'bilakis' demek için kullanılır."
+ },
+ {
+  "connector": "on the other hand",
+  "type": "contrast",
+  "form": "adverb",
+  "turkishMeaning": "öte yandan",
+  "englishSentence": "Nuclear power produces very little carbon dioxide; on the other hand, it generates dangerous radioactive waste.",
+  "turkishSentence": "Nükleer enerji çok az karbondioksit üretir; öte yandan tehlikeli radyoaktif atık oluşturur.",
+  "note": "Bir durumun diğer yönünü sunar; cümle başında virgülle kullanılır, 'on the contrary' ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "whereas",
+  "type": "contrast",
+  "form": "clause",
+  "turkishMeaning": "oysa, -dığı halde",
+  "englishSentence": "Bacterial infections can be treated with antibiotics, whereas viral infections usually require different approaches.",
+  "turkishSentence": "Bakteriyel enfeksiyonlar antibiyotiklerle tedavi edilebilir, oysa viral enfeksiyonlar genellikle farklı yaklaşımlar gerektirir.",
+  "note": "İki durumu karşılaştırır ve tam cümle alır; while ile eş anlamlıdır, despite gibi isim almaz."
+ },
+ {
+  "connector": "while",
+  "type": "contrast",
+  "form": "clause",
+  "turkishMeaning": "oysa, -iken",
+  "englishSentence": "Some species adapt quickly to environmental change, while others become extinct within a few generations.",
+  "turkishSentence": "Bazı türler çevresel değişime hızla uyum sağlarken diğerleri birkaç nesil içinde yok olur.",
+  "note": "Karşıtlık bildiren while, whereas ile aynıdır; '-iken' anlamında zaman bağlacı olarak da kullanılır."
+ },
+ {
+  "connector": "for example",
+  "type": "example",
+  "form": "adverb",
+  "turkishMeaning": "örneğin",
+  "englishSentence": "Some animals change colour with the seasons. For example, the Arctic fox turns white in winter.",
+  "turkishSentence": "Bazı hayvanlar mevsime göre renk değiştirir. Örneğin kutup tilkisi kışın beyazlaşır.",
+  "note": "Cümle başında virgülle veya cümle içinde virgüller arasında kullanılır; for instance ile aynıdır."
+ },
+ {
+  "connector": "for instance",
+  "type": "example",
+  "form": "adverb",
+  "turkishMeaning": "örneğin",
+  "englishSentence": "Many diseases are linked to diet; for instance, high salt intake can raise blood pressure.",
+  "turkishSentence": "Birçok hastalık beslenmeyle ilişkilidir; örneğin yüksek tuz tüketimi tansiyonu yükseltebilir.",
+  "note": "For example ile tamamen aynıdır; ardından tam cümle veya virgülle ayrılmış örnek gelir."
+ },
+ {
+  "connector": "in particular",
+  "type": "example",
+  "form": "adverb",
+  "turkishMeaning": "özellikle",
+  "englishSentence": "Air pollution harms everyone; in particular, children and the elderly are at greatest risk.",
+  "turkishSentence": "Hava kirliliği herkese zarar verir; özellikle çocuklar ve yaşlılar en büyük risk altındadır.",
+  "note": "Genel bir ifadeden sonra özel bir örneği öne çıkarır; 'particularly / especially' ile eş anlamlıdır."
+ },
+ {
+  "connector": "such as",
+  "type": "example",
+  "form": "phrase",
+  "turkishMeaning": "gibi",
+  "englishSentence": "Renewable sources such as wind and solar power now supply a third of the country's electricity.",
+  "turkishSentence": "Rüzgâr ve güneş gibi yenilenebilir kaynaklar artık ülkenin elektriğinin üçte birini karşılıyor.",
+  "note": "Ardından isim öbeği gelir ve doğrudan önceki ismi örnekler; tam cümle alamaz, 'as such' ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "apart from",
+  "type": "exception",
+  "form": "phrase",
+  "turkishMeaning": "-den başka, hariç",
+  "englishSentence": "Apart from a few minor errors, the report was accurate and well written.",
+  "turkishSentence": "Birkaç küçük hata dışında rapor doğru ve iyi yazılmıştı.",
+  "note": "Except for anlamında hariç tutar, 'in addition to' anlamında ekleme de yapabilir; ardından isim/-ing gelir."
+ },
+ {
+  "connector": "except for",
+  "type": "exception",
+  "form": "phrase",
+  "turkishMeaning": "-den başka, hariç",
+  "englishSentence": "Except for a small group of islands, the entire coastline was affected by the oil spill.",
+  "turkishSentence": "Küçük bir ada grubu hariç tüm kıyı şeridi petrol sızıntısından etkilendi.",
+  "note": "Ardından isim öbeği gelir ve genel bir ifadeden istisna yapar; tam cümle için 'except that' kullanılır."
+ },
+ {
+  "connector": "in other words",
+  "type": "explanation",
+  "form": "adverb",
+  "turkishMeaning": "başka bir deyişle",
+  "englishSentence": "The company's expenses exceeded its income for three years; in other words, it was losing money.",
+  "turkishSentence": "Şirketin giderleri üç yıl boyunca gelirini aştı; başka bir deyişle para kaybediyordu.",
+  "note": "Önceki fikri daha basit biçimde yeniden ifade eder; that is ile eş anlamlıdır ve virgül alır."
+ },
+ {
+  "connector": "namely",
+  "type": "explanation",
+  "form": "adverb",
+  "turkishMeaning": "yani, şöyle ki",
+  "englishSentence": "The study identified two main risk factors, namely smoking and high blood pressure.",
+  "turkishSentence": "Çalışma iki temel risk etkeni belirledi, yani sigara ve yüksek tansiyon.",
+  "note": "Daha önce anılan şeyi tek tek adlandırır; ardından genellikle isim öbeği gelir."
+ },
+ {
+  "connector": "that is",
+  "type": "explanation",
+  "form": "adverb",
+  "turkishMeaning": "yani, başka bir deyişle",
+  "englishSentence": "The drug is administered intravenously, that is, directly into the bloodstream.",
+  "turkishSentence": "İlaç damar yoluyla, yani doğrudan kan dolaşımına verilir.",
+  "note": "Önceki ifadeyi açıklar veya netleştirir; virgüllerle ayrılır, kısaltması 'i.e.'dir."
+ },
+ {
+  "connector": "whereby",
+  "type": "explanation",
+  "form": "clause",
+  "turkishMeaning": "ki bu sayede, vasıtasıyla",
+  "englishSentence": "The government introduced a system whereby citizens can file their tax returns online.",
+  "turkishSentence": "Hükümet, vatandaşların vergi beyannamelerini çevrimiçi verebildiği bir sistem getirdi.",
+  "note": "'by which' anlamında bir ismi niteleyen yan cümle başlatır; ardından tam cümle gelir."
+ },
+ {
+  "connector": "for fear that",
+  "type": "purpose",
+  "form": "clause",
+  "turkishMeaning": "-mesinden korkarak",
+  "englishSentence": "Many patients hide their symptoms for fear that they might lose their jobs.",
+  "turkishSentence": "Birçok hasta işini kaybetmekten korkarak belirtilerini gizliyor.",
+  "note": "Ardından genellikle might/would/should içeren tam cümle gelir; isim veya -ing alan karşılığı 'for fear of'tur."
+ },
+ {
+  "connector": "in order that",
+  "type": "purpose",
+  "form": "clause",
+  "turkishMeaning": "-sın diye",
+  "englishSentence": "Detailed records were kept in order that future researchers could verify the results.",
+  "turkishSentence": "Gelecekteki araştırmacılar sonuçları doğrulayabilsin diye ayrıntılı kayıtlar tutuldu.",
+  "note": "So that'in daha resmi karşılığıdır; ardından can/could/may/might içeren tam cümle gelir."
+ },
+ {
+  "connector": "in order to",
+  "type": "purpose",
+  "form": "infinitive",
+  "turkishMeaning": "-mek için",
+  "englishSentence": "Many countries have raised taxes on tobacco in order to reduce smoking rates.",
+  "turkishSentence": "Birçok ülke sigara içme oranlarını azaltmak için tütün vergilerini artırdı.",
+  "note": "Ardından yalın fiil gelir; olumsuzu 'in order not to' biçimindedir, tam cümle alan karşılığı 'in order that'tir."
+ },
+ {
+  "connector": "lest",
+  "type": "purpose",
+  "form": "clause",
+  "turkishMeaning": "-mesin diye",
+  "englishSentence": "The historical documents were stored in a sealed vault lest they be damaged by moisture.",
+  "turkishSentence": "Tarihi belgeler nemden zarar görmesin diye mühürlü bir kasada saklandı.",
+  "note": "Resmi bir bağlaçtır, olumsuz anlam taşır; ardından yalın fiil veya should gelir ve ayrıca 'not' kullanılmaz."
+ },
+ {
+  "connector": "so as not to",
+  "type": "purpose",
+  "form": "infinitive",
+  "turkishMeaning": "-memek için",
+  "englishSentence": "The researchers worked quietly so as not to disturb the nesting birds.",
+  "turkishSentence": "Araştırmacılar kuluçkadaki kuşları rahatsız etmemek için sessizce çalıştı.",
+  "note": "Olumsuz amaç bildirir ve yalın fiil alır; 'not' her zaman 'to'dan önce gelir."
+ },
+ {
+  "connector": "so as to",
+  "type": "purpose",
+  "form": "infinitive",
+  "turkishMeaning": "-mek için",
+  "englishSentence": "The data were anonymized so as to protect the privacy of the participants.",
+  "turkishSentence": "Veriler katılımcıların gizliliğini korumak için anonim hâle getirildi.",
+  "note": "In order to ile eş anlamlıdır ve yalın fiil alır; 'so that' ise tam cümle alır."
+ },
+ {
+  "connector": "so that",
+  "type": "purpose",
+  "form": "clause",
+  "turkishMeaning": "-sın diye, -mek için",
+  "englishSentence": "The government lowered interest rates so that small businesses could borrow money more easily.",
+  "turkishSentence": "Hükümet küçük işletmeler daha kolay borç alabilsin diye faiz oranlarını düşürdü.",
+  "note": "Ardından genellikle can/could/will/would içeren tam cümle gelir; virgülsüz kullanılır."
+ },
+ {
+  "connector": "with a view to",
+  "type": "purpose",
+  "form": "phrase",
+  "turkishMeaning": "-mek amacıyla",
+  "englishSentence": "The city council bought the land with a view to building affordable housing.",
+  "turkishSentence": "Belediye meclisi uygun fiyatlı konut inşa etmek amacıyla araziyi satın aldı.",
+  "note": "Buradaki 'to' edattır, bu yüzden ardından -ing gelir; 'with a view to build' yanlıştır."
+ },
+ {
+  "connector": "accordingly",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "buna göre, bu nedenle",
+  "englishSentence": "The climate in the region is becoming drier; accordingly, farmers are switching to drought-resistant crops.",
+  "turkishSentence": "Bölgedeki iklim kuraklaşıyor; buna göre çiftçiler kuraklığa dayanıklı ürünlere geçiyor.",
+  "note": "Cümle başında 'bu nedenle/buna göre' anlamındadır; fiilden sonra 'ona uygun biçimde' anlamına gelir."
+ },
+ {
+  "connector": "as a result",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "sonuç olarak",
+  "englishSentence": "The government cut funding for scientific research. As a result, many young scientists moved abroad.",
+  "turkishSentence": "Hükümet bilimsel araştırmaların fonunu kesti. Sonuç olarak birçok genç bilim insanı yurt dışına gitti.",
+  "note": "Cümle başında virgülle sonuç bildirir; isim alan 'as a result of' sebep bildirir, karıştırılmamalıdır."
+ },
+ {
+  "connector": "as such",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "bu niteliğiyle, bu yüzden",
+  "englishSentence": "The document is a legally binding contract; as such, it must be signed by both parties.",
+  "turkishSentence": "Belge yasal olarak bağlayıcı bir sözleşmedir; bu niteliğiyle her iki tarafça imzalanmalıdır.",
+  "note": "Önceki cümlede tanımlanan şeyin niteliğinden çıkan sonucu bildirir; 'such as' (örneğin) ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "consequently",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "sonuç olarak, bu nedenle",
+  "englishSentence": "The river was heavily polluted by industrial waste; consequently, fish populations declined sharply.",
+  "turkishSentence": "Nehir endüstriyel atıklarla ağır biçimde kirlendi; sonuç olarak balık popülasyonları keskin biçimde azaldı.",
+  "note": "Therefore / as a result ile eş anlamlıdır; nokta veya noktalı virgülden sonra virgülle kullanılır."
+ },
+ {
+  "connector": "hence",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "bu yüzden, dolayısıyla",
+  "englishSentence": "The alloy does not rust easily in seawater; hence, it is widely used in shipbuilding.",
+  "turkishSentence": "Alaşım deniz suyunda kolay paslanmaz; bu yüzden gemi yapımında yaygın olarak kullanılır.",
+  "note": "Therefore anlamındadır; resmi yazıda fiilsiz olarak 'hence + isim' biçiminde de kullanılabilir."
+ },
+ {
+  "connector": "so",
+  "type": "result",
+  "form": "clause",
+  "turkishMeaning": "bu yüzden, o yüzden",
+  "englishSentence": "The factory reduced its emissions significantly, so local air quality improved within a year.",
+  "turkishSentence": "Fabrika emisyonlarını önemli ölçüde azalttı, bu yüzden yerel hava kalitesi bir yıl içinde iyileşti.",
+  "note": "İki cümleyi virgülle bağlayıp sonuç bildirir; amaç bildiren 'so that' ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "so that (result)",
+  "type": "result",
+  "form": "clause",
+  "turkishMeaning": "böylece, öyle ki",
+  "englishSentence": "Heavy rain had flooded the main road, so that the ambulance had to take a longer route.",
+  "turkishSentence": "Şiddetli yağmur ana yolu su altında bırakmıştı, öyle ki ambulans daha uzun bir yol kullanmak zorunda kaldı.",
+  "note": "Virgülden sonra gelen 'so that' amaç değil sonuç bildirir; amaç anlamındakinden sonra genellikle can/could/will gelir."
+ },
+ {
+  "connector": "so...that",
+  "type": "result",
+  "form": "correlative",
+  "turkishMeaning": "o kadar ... ki",
+  "englishSentence": "The new engine is so efficient that it uses half the fuel of older models.",
+  "turkishSentence": "Yeni motor o kadar verimli ki eski modellerin yarısı kadar yakıt kullanıyor.",
+  "note": "so + sıfat/zarf + that + tam cümle yapısıdır; araya isim girerse 'such ... that' kullanılır."
+ },
+ {
+  "connector": "such...that",
+  "type": "result",
+  "form": "correlative",
+  "turkishMeaning": "öyle ... ki",
+  "englishSentence": "It was such a severe epidemic that schools across the country were closed for months.",
+  "turkishSentence": "Öyle şiddetli bir salgındı ki ülke genelinde okullar aylarca kapalı kaldı.",
+  "note": "such + (a/an) + sıfat + isim + that yapısıdır; isimsiz sıfat veya zarf için 'so ... that' kullanılır."
+ },
+ {
+  "connector": "the more...the more",
+  "type": "result",
+  "form": "correlative",
+  "turkishMeaning": "ne kadar çok ... o kadar çok",
+  "englishSentence": "The more time children spend outdoors, the more physically active they tend to become.",
+  "turkishSentence": "Çocuklar dışarıda ne kadar çok vakit geçirirse fiziksel olarak o kadar aktif olma eğilimindedir.",
+  "note": "'the + karşılaştırma ..., the + karşılaştırma ...' yapısıdır; iki parçada da 'the' kullanılmalıdır."
+ },
+ {
+  "connector": "thereby",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "böylece, bu sayede",
+  "englishSentence": "The city expanded its metro network, thereby reducing traffic congestion in the centre.",
+  "turkishSentence": "Şehir metro ağını genişletti ve böylece merkezdeki trafik sıkışıklığını azalttı.",
+  "note": "Genellikle virgülden sonra -ing fiil ile gelir ve önceki eylemin doğrudan sonucunu bildirir."
+ },
+ {
+  "connector": "therefore",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "bu nedenle, bu yüzden",
+  "englishSentence": "The sample size was very small; therefore, the results cannot be generalized to the whole population.",
+  "turkishSentence": "Örneklem çok küçüktü; bu nedenle sonuçlar tüm nüfusa genellenemez.",
+  "note": "Nokta/noktalı virgülden sonra virgülle gelir; özne ile fiil arasında da kullanılabilir (it was therefore ...)."
+ },
+ {
+  "connector": "thus",
+  "type": "result",
+  "form": "adverb",
+  "turkishMeaning": "böylece, bu nedenle",
+  "englishSentence": "Insects pollinate many food crops; thus, their decline poses a serious threat to agriculture.",
+  "turkishSentence": "Böcekler birçok gıda bitkisini tozlaştırır; bu nedenle azalmaları tarım için ciddi bir tehdit oluşturur.",
+  "note": "Therefore ile eş anlamlıdır; 'thus + -ing' biçiminde 'böylece' anlamıyla da kullanılır."
+ },
+ {
+  "connector": "as if",
+  "type": "similarity",
+  "form": "clause",
+  "turkishMeaning": "sanki, -mış gibi",
+  "englishSentence": "For decades the economy was managed as if natural resources would never run out.",
+  "turkishSentence": "Onlarca yıl boyunca ekonomi, sanki doğal kaynaklar hiç tükenmeyecekmiş gibi yönetildi.",
+  "note": "Ardından tam cümle gelir; gerçek dışı durumlarda geçmiş zaman (were/had V3) kullanılır."
+ },
+ {
+  "connector": "as though",
+  "type": "similarity",
+  "form": "clause",
+  "turkishMeaning": "sanki, -mış gibi",
+  "englishSentence": "Before the crisis, many investors behaved as though housing prices could only go up.",
+  "turkishSentence": "Krizden önce birçok yatırımcı sanki konut fiyatları yalnızca yükselebilirmiş gibi davrandı.",
+  "note": "As if ile tamamen aynıdır; gerçek dışı durumlarda 'were' ve past perfect ile kullanılır."
+ },
+ {
+  "connector": "in the same way",
+  "type": "similarity",
+  "form": "adverb",
+  "turkishMeaning": "aynı şekilde",
+  "englishSentence": "Muscles grow stronger with regular use. In the same way, the brain improves with mental exercise.",
+  "turkishSentence": "Kaslar düzenli kullanımla güçlenir. Aynı şekilde beyin de zihinsel egzersizle gelişir.",
+  "note": "Likewise / similarly ile eş anlamlıdır; cümle başında virgülle kullanılır."
+ },
+ {
+  "connector": "likewise",
+  "type": "similarity",
+  "form": "adverb",
+  "turkishMeaning": "aynı şekilde",
+  "englishSentence": "Smoking damages the lungs; likewise, long exposure to polluted air harms respiratory health.",
+  "turkishSentence": "Sigara akciğerlere zarar verir; aynı şekilde kirli havaya uzun süre maruz kalmak solunum sağlığını bozar.",
+  "note": "Similarly ile eş anlamlıdır; benzer bir durumu ekler ve nokta/noktalı virgülden sonra virgülle gelir."
+ },
+ {
+  "connector": "similarly",
+  "type": "similarity",
+  "form": "adverb",
+  "turkishMeaning": "benzer şekilde",
+  "englishSentence": "Bees play a vital role in pollination. Similarly, bats help spread the seeds of many plants.",
+  "turkishSentence": "Arılar tozlaşmada hayati rol oynar. Benzer şekilde yarasalar birçok bitkinin tohumlarının yayılmasına yardım eder.",
+  "note": "İki durum arasında benzerlik kurar; zıtlık bildiren 'in contrast' ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "after",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-dikten sonra",
+  "englishSentence": "After the dam was built, the fish population of the river declined dramatically.",
+  "turkishSentence": "Baraj inşa edildikten sonra nehrin balık popülasyonu çarpıcı biçimde azaldı.",
+  "note": "Bağlaç olarak tam cümle, edat olarak isim veya -ing alır; önceki eylem için past perfect de kullanılabilir."
+ },
+ {
+  "connector": "as soon as",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-ir -mez",
+  "englishSentence": "The rescue teams entered the collapsed building as soon as the aftershocks stopped.",
+  "turkishSentence": "Kurtarma ekipleri artçı sarsıntılar durur durmaz çöken binaya girdi.",
+  "note": "'yapar yapmaz' anlamında tam cümle alır; once ve the moment ile yakın anlamlıdır."
+ },
+ {
+  "connector": "before",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-meden önce",
+  "englishSentence": "Researchers must obtain ethical approval before they begin any study involving human subjects.",
+  "turkishSentence": "Araştırmacılar insan katılımcılı herhangi bir çalışmaya başlamadan önce etik onay almalıdır.",
+  "note": "Bağlaç olarak tam cümle, edat olarak isim veya -ing alır (before beginning)."
+ },
+ {
+  "connector": "by the time",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-diği zamana kadar",
+  "englishSentence": "By the time the firefighters arrived, the fire had already destroyed most of the forest.",
+  "turkishSentence": "İtfaiyeciler gelene kadar yangın ormanın çoğunu çoktan yok etmişti.",
+  "note": "Ana cümlede genellikle geçmişte past perfect, gelecekte future perfect kullanılır."
+ },
+ {
+  "connector": "eventually",
+  "type": "time",
+  "form": "adverb",
+  "turkishMeaning": "sonunda, en sonunda",
+  "englishSentence": "The researchers faced many setbacks over the years. Eventually, they developed a reliable test for the disease.",
+  "turkishSentence": "Araştırmacılar yıllar boyunca birçok aksilikle karşılaştı. Sonunda hastalık için güvenilir bir test geliştirdiler.",
+  "note": "Uzun bir süreç veya güçlükten sonra gelen sonucu bildirir; 'eventual' (nihai) sıfatı ile karıştırılmamalıdır."
+ },
+ {
+  "connector": "hardly...when",
+  "type": "time",
+  "form": "correlative",
+  "turkishMeaning": "-ir -mez",
+  "englishSentence": "Hardly had the dam been completed when cracks appeared in its concrete walls.",
+  "turkishSentence": "Baraj tamamlanır tamamlanmaz beton duvarlarında çatlaklar belirdi.",
+  "note": "Cümle başında devrik yapı ister (Hardly had + özne + V3); 'than' değil 'when/before' ile tamamlanır."
+ },
+ {
+  "connector": "meanwhile",
+  "type": "time",
+  "form": "adverb",
+  "turkishMeaning": "bu arada, bu sırada",
+  "englishSentence": "Prices of basic goods rose sharply throughout the year; meanwhile, wages remained almost unchanged.",
+  "turkishSentence": "Temel malların fiyatları yıl boyunca keskin biçimde arttı; bu arada ücretler neredeyse hiç değişmedi.",
+  "note": "Aynı anda olan iki durumu bağlar ve virgül alır; çoğu zaman bir karşıtlığı da ima eder."
+ },
+ {
+  "connector": "no sooner...than",
+  "type": "time",
+  "form": "correlative",
+  "turkishMeaning": "-ir -mez",
+  "englishSentence": "No sooner had the new law been introduced than protests broke out across the country.",
+  "turkishSentence": "Yeni yasa çıkar çıkmaz ülke genelinde protestolar başladı.",
+  "note": "Cümle başında devrik yapı (No sooner had + özne + V3) gerektirir ve 'when' değil 'than' ile tamamlanır."
+ },
+ {
+  "connector": "once",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-ince, -dığı anda",
+  "englishSentence": "Once the vaccine was approved, millions of doses were distributed within weeks.",
+  "turkishSentence": "Aşı onaylanınca milyonlarca doz birkaç hafta içinde dağıtıldı.",
+  "note": "Bağlaç olarak tam cümle alır ve '-ince' anlamındadır; 'bir zamanlar/bir kez' anlamındaki zarfla karıştırılmamalıdır."
+ },
+ {
+  "connector": "subsequently",
+  "type": "time",
+  "form": "adverb",
+  "turkishMeaning": "daha sonra, ardından",
+  "englishSentence": "The company was accused of fraud in 2015. Subsequently, its shares lost most of their value.",
+  "turkishSentence": "Şirket 2015'te dolandırıcılıkla suçlandı. Ardından hisseleri değerinin çoğunu kaybetti.",
+  "note": "'later, afterwards' anlamında resmi bir zarftır; edat olarak 'subsequent to + isim' kullanılır."
+ },
+ {
+  "connector": "until",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-e kadar",
+  "englishSentence": "The patients were monitored closely until their blood pressure returned to normal.",
+  "turkishSentence": "Hastalar tansiyonları normale dönene kadar yakından izlendi.",
+  "note": "Ardından gelecek zaman gelmez; olumsuz ana cümleyle 'ancak ... -ince' anlamı verir (not until)."
+ },
+ {
+  "connector": "when",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "-dığında",
+  "englishSentence": "The patient's condition improved rapidly when the dosage of the drug was reduced.",
+  "turkishSentence": "İlacın dozu azaltıldığında hastanın durumu hızla düzeldi.",
+  "note": "Zaman bağlacıdır ve tam cümle alır; gelecek anlamında bile 'when' cümlesinde will kullanılmaz."
+ },
+ {
+  "connector": "whenever",
+  "type": "time",
+  "form": "clause",
+  "turkishMeaning": "ne zaman ...-se",
+  "englishSentence": "Whenever air pollution reaches dangerous levels, schools in the city are closed.",
+  "turkishSentence": "Hava kirliliği ne zaman tehlikeli seviyelere ulaşsa şehirdeki okullar kapatılır.",
+  "note": "'her ne zaman' anlamında tekrarlanan durumları bildirir ve tam cümle alır."
+ }
 ]

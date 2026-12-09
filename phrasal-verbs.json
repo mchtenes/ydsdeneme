@@ -1,52 +1,1592 @@
 [
-  {"phrasal_verb":"carry out","meaning_tr":"gerçekleştirmek","example_en":"the team carried out the survey."},
-  {"phrasal_verb":"bring about","meaning_tr":"neden olmak","example_en":"the change brought about new opportunities."},
-  {"phrasal_verb":"look into","meaning_tr":"incelemek","example_en":"they will look into the claim."},
-  {"phrasal_verb":"give up","meaning_tr":"vazgeçmek","example_en":"he gave up early."},
-  {"phrasal_verb":"set up","meaning_tr":"kurmak","example_en":"they set up a new lab."},
-  {"phrasal_verb":"deal with","meaning_tr":"ele almak","example_en":"we must deal with this issue."},
-  {"phrasal_verb":"take over","meaning_tr":"devralmak","example_en":"a new director took over."},
-  {"phrasal_verb":"turn out","meaning_tr":"ortaya çıkmak","example_en":"it turned out to be true."},
-  {"phrasal_verb":"point out","meaning_tr":"dikkat çekmek","example_en":"he pointed out a mistake."},
-  {"phrasal_verb":"bring up","meaning_tr":"gündeme getirmek","example_en":"she brought up a question."},
-  {"phrasal_verb":"figure out","meaning_tr":"çözmek","example_en":"they figured out the pattern."},
-  {"phrasal_verb":"run into","meaning_tr":"karşılaşmak","example_en":"i ran into him downtown."},
-  {"phrasal_verb":"put off","meaning_tr":"ertelemek","example_en":"they put off the exam."},
-  {"phrasal_verb":"make up","meaning_tr":"uydurmak; oluşturmak","example_en":"he made up a story."},
-  {"phrasal_verb":"carry on","meaning_tr":"devam etmek","example_en":"she carried on despite difficulties."},
-  {"phrasal_verb":"take up","meaning_tr":"başlamak","example_en":"he took up coding."},
-  {"phrasal_verb":"back up","meaning_tr":"desteklemek","example_en":"data backed up the claim."},
-  {"phrasal_verb":"break down","meaning_tr":"bozulmak","example_en":"the car broke down again."},
-  {"phrasal_verb":"work out","meaning_tr":"çözmek","example_en":"the formula worked out well."},
-  {"phrasal_verb":"get over","meaning_tr":"atlatmak","example_en":"she got over the shock."},
-  {"phrasal_verb":"turn down","meaning_tr":"reddetmek","example_en":"he turned down the offer."},
-  {"phrasal_verb":"look after","meaning_tr":"bakmak","example_en":"she looks after the kids."},
-  {"phrasal_verb":"call off","meaning_tr":"iptal etmek","example_en":"they called off the event."},
-  {"phrasal_verb":"cut down on","meaning_tr":"azaltmak","example_en":"he cut down on expenses."},
-  {"phrasal_verb":"get rid of","meaning_tr":"kurtulmak","example_en":"they got rid of useless files."},
-  {"phrasal_verb":"carry off","meaning_tr":"başarmak","example_en":"he carried off the task smoothly."},
-  {"phrasal_verb":"look forward to","meaning_tr":"dört gözle beklemek","example_en":"i look forward to the results."},
-  {"phrasal_verb":"put up with","meaning_tr":"katlanmak","example_en":"she can’t put up with delays."},
-  {"phrasal_verb":"come across","meaning_tr":"karşılaşmak","example_en":"i came across a rare document."},
-  {"phrasal_verb":"sum up","meaning_tr":"özetlemek","example_en":"he summed up the findings."},
-  {"phrasal_verb":"break out","meaning_tr":"patlak vermek","example_en":"the fire broke out at midnight."},
-  {"phrasal_verb":"drop out","meaning_tr":"ayrılmak","example_en":"he dropped out of school."},
-  {"phrasal_verb":"bring in","meaning_tr":"getirmek","example_en":"the law brought in strict rules."},
-  {"phrasal_verb":"hand in","meaning_tr":"teslim etmek","example_en":"she handed in her report."},
-  {"phrasal_verb":"look down on","meaning_tr":"küçümsemek","example_en":"they looked down on outsiders."},
-  {"phrasal_verb":"run out of","meaning_tr":"tükenmek","example_en":"we ran out of time."},
-  {"phrasal_verb":"turn up","meaning_tr":"ortaya çıkmak","example_en":"he turned up unexpectedly."},
-  {"phrasal_verb":"break into","meaning_tr":"zorla girmek","example_en":"thieves broke into the house."},
-  {"phrasal_verb":"call on","meaning_tr":"ziyaret etmek; çağırmak","example_en":"the teacher called on me."},
-  {"phrasal_verb":"fill in","meaning_tr":"form doldurmak","example_en":"please fill in the form."},
-  {"phrasal_verb":"look up to","meaning_tr":"saygı duymak","example_en":"they look up to her."},
-  {"phrasal_verb":"take off","meaning_tr":"uçmak; çıkarmak","example_en":"the plane took off on time."},
-  {"phrasal_verb":"put out","meaning_tr":"söndürmek","example_en":"firefighters put out the fire."},
-  {"phrasal_verb":"show up","meaning_tr":"ortaya çıkmak","example_en":"he showed up late."},
-  {"phrasal_verb":"work on","meaning_tr":"üzerinde çalışmak","example_en":"they are working on a new model."},
-  {"phrasal_verb":"bring back","meaning_tr":"geri getirmek","example_en":"the smell brought back memories."},
-  {"phrasal_verb":"go through","meaning_tr":"gözden geçirmek; yaşamak","example_en":"she went through difficult times."},
-  {"phrasal_verb":"set off","meaning_tr":"yola çıkmak; tetiklemek","example_en":"they set off early."},
-  {"phrasal_verb":"stand out","meaning_tr":"dikkat çekmek","example_en":"her work stands out."},
-  {"phrasal_verb":"turn in","meaning_tr":"teslim etmek","example_en":"he turned in the assignment."}
+ {
+  "phrasal_verb": "abide by",
+  "meaning_tr": "uymak, bağlı kalmak",
+  "example_en": "All member states are expected to abide by the terms of the agreement.",
+  "example_tr": "Tüm üye devletlerin anlaşmanın şartlarına uyması bekleniyor."
+ },
+ {
+  "phrasal_verb": "account for",
+  "meaning_tr": "açıklamak; oluşturmak, teşkil etmek",
+  "example_en": "Genetic factors may account for differences in how patients respond to treatment.",
+  "example_tr": "Genetik faktörler, hastaların tedaviye verdiği yanıtlardaki farklılıkları açıklayabilir."
+ },
+ {
+  "phrasal_verb": "act on",
+  "meaning_tr": "harekete geçmek, uygun davranmak",
+  "example_en": "The government failed to act on the warnings of climate scientists.",
+  "example_tr": "Hükümet iklim bilimcilerin uyarıları doğrultusunda harekete geçmedi."
+ },
+ {
+  "phrasal_verb": "add up",
+  "meaning_tr": "birikmek, toplamı etmek; mantıklı gelmek",
+  "example_en": "Small daily savings can add up to a considerable amount over time.",
+  "example_tr": "Küçük günlük tasarruflar zamanla önemli bir miktara ulaşabilir."
+ },
+ {
+  "phrasal_verb": "allow for",
+  "meaning_tr": "hesaba katmak, göz önünde bulundurmak",
+  "example_en": "The budget allows for a small increase in energy prices next year.",
+  "example_tr": "Bütçe, gelecek yıl enerji fiyatlarında küçük bir artışı hesaba katıyor."
+ },
+ {
+  "phrasal_verb": "back down",
+  "meaning_tr": "geri adım atmak, vazgeçmek",
+  "example_en": "After mass protests, the government backed down and withdrew the new tax.",
+  "example_tr": "Kitlesel protestoların ardından hükümet geri adım attı ve yeni vergiyi geri çekti."
+ },
+ {
+  "phrasal_verb": "back out",
+  "meaning_tr": "caymak, sözünden dönmek",
+  "example_en": "One of the investors backed out of the deal at the last minute.",
+  "example_tr": "Yatırımcılardan biri son dakikada anlaşmadan caydı."
+ },
+ {
+  "phrasal_verb": "back up",
+  "meaning_tr": "desteklemek, doğrulamak; yedeklemek",
+  "example_en": "The theory is backed up by a large body of experimental evidence.",
+  "example_tr": "Kuram, çok sayıda deneysel kanıtla destekleniyor."
+ },
+ {
+  "phrasal_verb": "bear out",
+  "meaning_tr": "doğrulamak, desteklemek",
+  "example_en": "Recent findings bear out the theory that the universe is expanding.",
+  "example_tr": "Son bulgular evrenin genişlemekte olduğu kuramını doğruluyor."
+ },
+ {
+  "phrasal_verb": "blow up",
+  "meaning_tr": "havaya uçurmak, patlamak; büyütmek",
+  "example_en": "The rebels blew up a bridge to stop the army from advancing.",
+  "example_tr": "İsyancılar ordunun ilerlemesini durdurmak için bir köprüyü havaya uçurdu."
+ },
+ {
+  "phrasal_verb": "boil down to",
+  "meaning_tr": "özünde ...e indirgenmek",
+  "example_en": "The debate ultimately boils down to a question of who should pay for healthcare.",
+  "example_tr": "Tartışma özünde sağlık hizmetlerinin bedelini kimin ödemesi gerektiği sorusuna indirgeniyor."
+ },
+ {
+  "phrasal_verb": "bounce back",
+  "meaning_tr": "toparlanmak, eski haline dönmek",
+  "example_en": "The economy bounced back quickly after the end of the lockdown.",
+  "example_tr": "Ekonomi karantinanın sona ermesinin ardından hızla toparlandı."
+ },
+ {
+  "phrasal_verb": "branch out",
+  "meaning_tr": "faaliyet alanını genişletmek",
+  "example_en": "The company began as a bookseller but later branched out into electronics.",
+  "example_tr": "Şirket kitapçı olarak başladı ama daha sonra elektronik alanına da açıldı."
+ },
+ {
+  "phrasal_verb": "break away",
+  "meaning_tr": "ayrılmak, kopmak",
+  "example_en": "Several provinces tried to break away from the empire in the eighteenth century.",
+  "example_tr": "On sekizinci yüzyılda birkaç eyalet imparatorluktan ayrılmaya çalıştı."
+ },
+ {
+  "phrasal_verb": "break down",
+  "meaning_tr": "bozulmak, çökmek; ayrıştırmak",
+  "example_en": "Peace talks between the two countries broke down after only three days.",
+  "example_tr": "İki ülke arasındaki barış görüşmeleri yalnızca üç gün sonra çöktü."
+ },
+ {
+  "phrasal_verb": "break into",
+  "meaning_tr": "zorla girmek; aniden başlamak",
+  "example_en": "Hackers broke into the bank's computer system and stole customer data.",
+  "example_tr": "Bilgisayar korsanları bankanın bilgisayar sistemine sızarak müşteri verilerini çaldı."
+ },
+ {
+  "phrasal_verb": "break off",
+  "meaning_tr": "kesmek, sona erdirmek; koparmak",
+  "example_en": "The two countries broke off diplomatic relations after the border incident.",
+  "example_tr": "İki ülke sınır olayının ardından diplomatik ilişkilerini kesti."
+ },
+ {
+  "phrasal_verb": "break out",
+  "meaning_tr": "patlak vermek, baş göstermek; kaçmak",
+  "example_en": "A cholera epidemic broke out in the city shortly after the floods.",
+  "example_tr": "Sellerden kısa süre sonra şehirde bir kolera salgını patlak verdi."
+ },
+ {
+  "phrasal_verb": "break through",
+  "meaning_tr": "yarıp geçmek, aşmak; çığır açmak",
+  "example_en": "Sunlight finally broke through the thick clouds of volcanic ash.",
+  "example_tr": "Güneş ışığı sonunda kalın volkanik kül bulutlarını yarıp geçti."
+ },
+ {
+  "phrasal_verb": "break up",
+  "meaning_tr": "dağılmak, parçalanmak; ayrılmak",
+  "example_en": "The Soviet Union broke up into fifteen independent states in 1991.",
+  "example_tr": "Sovyetler Birliği 1991'de on beş bağımsız devlete bölündü."
+ },
+ {
+  "phrasal_verb": "bring about",
+  "meaning_tr": "neden olmak, yol açmak",
+  "example_en": "The industrial revolution brought about dramatic changes in the way people lived and worked.",
+  "example_tr": "Sanayi devrimi, insanların yaşama ve çalışma biçiminde büyük değişikliklere yol açtı."
+ },
+ {
+  "phrasal_verb": "bring back",
+  "meaning_tr": "geri getirmek; hatırlatmak",
+  "example_en": "Conservationists hope to bring back wolves to the national park.",
+  "example_tr": "Doğa koruma uzmanları kurtları milli parka geri getirmeyi umuyor."
+ },
+ {
+  "phrasal_verb": "bring down",
+  "meaning_tr": "düşürmek, azaltmak; devirmek",
+  "example_en": "New irrigation methods have helped to bring down water consumption in agriculture.",
+  "example_tr": "Yeni sulama yöntemleri tarımda su tüketimini düşürmeye yardımcı oldu."
+ },
+ {
+  "phrasal_verb": "bring forward",
+  "meaning_tr": "öne almak; ileri sürmek",
+  "example_en": "The election was brought forward by six months because of the political crisis.",
+  "example_tr": "Seçim siyasi kriz nedeniyle altı ay öne alındı."
+ },
+ {
+  "phrasal_verb": "bring in",
+  "meaning_tr": "getirmek, yürürlüğe koymak; kazandırmak",
+  "example_en": "The government brought in strict new laws to reduce air pollution.",
+  "example_tr": "Hükümet hava kirliliğini azaltmak için katı yeni yasalar getirdi."
+ },
+ {
+  "phrasal_verb": "bring on",
+  "meaning_tr": "neden olmak, tetiklemek",
+  "example_en": "Chronic stress can bring on headaches and a range of other physical symptoms.",
+  "example_tr": "Kronik stres baş ağrılarını ve bir dizi başka fiziksel belirtiyi tetikleyebilir."
+ },
+ {
+  "phrasal_verb": "bring out",
+  "meaning_tr": "piyasaya sürmek; ortaya çıkarmak",
+  "example_en": "The firm plans to bring out a cheaper version of its electric car next year.",
+  "example_tr": "Firma gelecek yıl elektrikli otomobilinin daha ucuz bir versiyonunu piyasaya sürmeyi planlıyor."
+ },
+ {
+  "phrasal_verb": "bring up",
+  "meaning_tr": "gündeme getirmek; yetiştirmek",
+  "example_en": "Several delegates brought up the issue of climate refugees during the conference.",
+  "example_tr": "Birkaç delege, konferans sırasında iklim mültecileri konusunu gündeme getirdi."
+ },
+ {
+  "phrasal_verb": "build on",
+  "meaning_tr": "üzerine inşa etmek, temel almak",
+  "example_en": "The new study builds on earlier research into the causes of memory loss.",
+  "example_tr": "Yeni çalışma, hafıza kaybının nedenlerine ilişkin önceki araştırmaları temel alıyor."
+ },
+ {
+  "phrasal_verb": "build up",
+  "meaning_tr": "birikmek, artmak; güçlendirmek",
+  "example_en": "Toxic chemicals can build up in the bodies of fish over many years.",
+  "example_tr": "Zehirli kimyasallar yıllar içinde balıkların vücudunda birikebilir."
+ },
+ {
+  "phrasal_verb": "burn out",
+  "meaning_tr": "tükenmek, bitkin düşmek; yanıp bitmek",
+  "example_en": "Nurses who work long night shifts are at high risk of burning out.",
+  "example_tr": "Uzun gece vardiyalarında çalışan hemşireler tükenmişlik açısından yüksek risk altındadır."
+ },
+ {
+  "phrasal_verb": "call for",
+  "meaning_tr": "gerektirmek; talep etmek",
+  "example_en": "The rapid spread of the virus calls for urgent international action.",
+  "example_tr": "Virüsün hızla yayılması acil uluslararası eylemi gerektiriyor."
+ },
+ {
+  "phrasal_verb": "call in",
+  "meaning_tr": "çağırmak, yardıma çağırmak",
+  "example_en": "The hospital called in experts to investigate the outbreak of infection.",
+  "example_tr": "Hastane enfeksiyon salgınını incelemek için uzmanları çağırdı."
+ },
+ {
+  "phrasal_verb": "call off",
+  "meaning_tr": "iptal etmek",
+  "example_en": "The expedition was called off after two climbers were injured in an avalanche.",
+  "example_tr": "Keşif gezisi, iki dağcının çığda yaralanmasının ardından iptal edildi."
+ },
+ {
+  "phrasal_verb": "call on",
+  "meaning_tr": "çağrıda bulunmak; ziyaret etmek",
+  "example_en": "The United Nations called on all nations to reduce their carbon emissions.",
+  "example_tr": "Birleşmiş Milletler tüm ulusları karbon emisyonlarını azaltmaya çağırdı."
+ },
+ {
+  "phrasal_verb": "carry off",
+  "meaning_tr": "başarmak, üstesinden gelmek; kazanmak",
+  "example_en": "The young surgeon carried off the difficult operation with remarkable skill.",
+  "example_tr": "Genç cerrah zor ameliyatı dikkat çekici bir beceriyle başardı."
+ },
+ {
+  "phrasal_verb": "carry on",
+  "meaning_tr": "devam etmek, sürdürmek",
+  "example_en": "Despite the lack of funding, the team carried on with their research.",
+  "example_tr": "Fon eksikliğine rağmen ekip araştırmasını sürdürdü."
+ },
+ {
+  "phrasal_verb": "carry out",
+  "meaning_tr": "gerçekleştirmek, yürütmek",
+  "example_en": "Researchers carried out a series of experiments on the new vaccine.",
+  "example_tr": "Araştırmacılar yeni aşı üzerinde bir dizi deney gerçekleştirdi."
+ },
+ {
+  "phrasal_verb": "cash in on",
+  "meaning_tr": "fırsattan yararlanmak, kâr sağlamak",
+  "example_en": "Many companies tried to cash in on the growing demand for organic food.",
+  "example_tr": "Pek çok şirket organik gıdaya yönelik artan talepten kâr sağlamaya çalıştı."
+ },
+ {
+  "phrasal_verb": "catch on",
+  "meaning_tr": "yaygınlaşmak, tutulmak; anlamak",
+  "example_en": "The idea of working from home caught on quickly among technology firms.",
+  "example_tr": "Evden çalışma fikri teknoloji firmaları arasında hızla yaygınlaştı."
+ },
+ {
+  "phrasal_verb": "catch up with",
+  "meaning_tr": "yetişmek, arayı kapatmak",
+  "example_en": "Developing countries are struggling to catch up with richer nations in technology.",
+  "example_tr": "Gelişmekte olan ülkeler teknolojide zengin ulusların seviyesine yetişmek için çabalıyor."
+ },
+ {
+  "phrasal_verb": "clamp down on",
+  "meaning_tr": "sıkı önlem almak, baskı uygulamak",
+  "example_en": "Authorities are clamping down on illegal logging in the rainforest.",
+  "example_tr": "Yetkililer yağmur ormanlarındaki kaçak ağaç kesimine karşı sıkı önlemler alıyor."
+ },
+ {
+  "phrasal_verb": "clear up",
+  "meaning_tr": "geçmek, düzelmek; açıklığa kavuşturmak",
+  "example_en": "In most cases, the infection clears up within a week without treatment.",
+  "example_tr": "Çoğu durumda enfeksiyon tedaviye gerek kalmadan bir hafta içinde geçer."
+ },
+ {
+  "phrasal_verb": "close down",
+  "meaning_tr": "kapatmak, kapanmak",
+  "example_en": "Hundreds of small shops have closed down since the shopping mall opened.",
+  "example_tr": "Alışveriş merkezi açıldığından beri yüzlerce küçük dükkân kapandı."
+ },
+ {
+  "phrasal_verb": "come about",
+  "meaning_tr": "meydana gelmek, olmak",
+  "example_en": "Scientists are still debating how life on Earth first came about.",
+  "example_tr": "Bilim insanları Dünya'da yaşamın ilk olarak nasıl meydana geldiğini hâlâ tartışıyor."
+ },
+ {
+  "phrasal_verb": "come across",
+  "meaning_tr": "rastlamak, karşılaşmak; izlenim vermek",
+  "example_en": "While studying old documents, the historian came across a letter written by the king.",
+  "example_tr": "Tarihçi eski belgeleri incelerken kral tarafından yazılmış bir mektuba rastladı."
+ },
+ {
+  "phrasal_verb": "come along",
+  "meaning_tr": "ortaya çıkmak; ilerlemek, gelişmek",
+  "example_en": "Treatment options improved greatly when antibiotics came along in the 1940s.",
+  "example_tr": "1940'larda antibiyotikler ortaya çıktığında tedavi seçenekleri büyük ölçüde gelişti."
+ },
+ {
+  "phrasal_verb": "come down to",
+  "meaning_tr": "özünde ...e bağlı olmak, ...e dayanmak",
+  "example_en": "In the end, the success of any diet comes down to self-discipline.",
+  "example_tr": "Sonuçta herhangi bir diyetin başarısı öz disipline bağlıdır."
+ },
+ {
+  "phrasal_verb": "come down with",
+  "meaning_tr": "hastalığa yakalanmak",
+  "example_en": "Nearly half of the students came down with flu during the winter term.",
+  "example_tr": "Kış döneminde öğrencilerin neredeyse yarısı gribe yakalandı."
+ },
+ {
+  "phrasal_verb": "come forward",
+  "meaning_tr": "ortaya çıkmak, gönüllü olmak",
+  "example_en": "Police urged anyone with information about the crime to come forward.",
+  "example_tr": "Polis, suçla ilgili bilgisi olan herkesin ortaya çıkmasını istedi."
+ },
+ {
+  "phrasal_verb": "come out",
+  "meaning_tr": "ortaya çıkmak; yayımlanmak, çıkmak",
+  "example_en": "The truth about the bribery scandal finally came out during the trial.",
+  "example_tr": "Rüşvet skandalıyla ilgili gerçek nihayet duruşma sırasında ortaya çıktı."
+ },
+ {
+  "phrasal_verb": "come through",
+  "meaning_tr": "atlatmak, sağ çıkmak; gelmek",
+  "example_en": "Most patients come through the operation without serious complications.",
+  "example_tr": "Hastaların çoğu ameliyatı ciddi bir komplikasyon olmadan atlatır."
+ },
+ {
+  "phrasal_verb": "come up",
+  "meaning_tr": "gündeme gelmek; ortaya çıkmak",
+  "example_en": "The issue of nuclear safety came up repeatedly during the debate.",
+  "example_tr": "Nükleer güvenlik konusu tartışma boyunca defalarca gündeme geldi."
+ },
+ {
+  "phrasal_verb": "come up against",
+  "meaning_tr": "karşılaşmak, karşı karşıya kalmak",
+  "example_en": "Reformers often come up against strong resistance from powerful interest groups.",
+  "example_tr": "Reformcular sıklıkla güçlü çıkar gruplarının sert direnişiyle karşı karşıya kalır."
+ },
+ {
+  "phrasal_verb": "come up with",
+  "meaning_tr": "bulmak, ortaya atmak, üretmek",
+  "example_en": "Engineers came up with an ingenious solution to the city's traffic problem.",
+  "example_tr": "Mühendisler şehrin trafik sorununa dahiyane bir çözüm buldu."
+ },
+ {
+  "phrasal_verb": "count on",
+  "meaning_tr": "güvenmek, bel bağlamak",
+  "example_en": "Small farmers cannot always count on regular rainfall in this region.",
+  "example_tr": "Bu bölgedeki küçük çiftçiler her zaman düzenli yağışa güvenemez."
+ },
+ {
+  "phrasal_verb": "cover up",
+  "meaning_tr": "örtbas etmek, gizlemek",
+  "example_en": "The company tried to cover up the fact that its product was unsafe.",
+  "example_tr": "Şirket ürününün güvenli olmadığı gerçeğini örtbas etmeye çalıştı."
+ },
+ {
+  "phrasal_verb": "crack down on",
+  "meaning_tr": "sert önlem almak, üzerine gitmek",
+  "example_en": "The police are cracking down on drivers who use their phones while driving.",
+  "example_tr": "Polis araç kullanırken telefon kullanan sürücülerin üzerine gidiyor."
+ },
+ {
+  "phrasal_verb": "cut back on",
+  "meaning_tr": "kısmak, azaltmak",
+  "example_en": "Many families have cut back on spending because of rising inflation.",
+  "example_tr": "Pek çok aile artan enflasyon nedeniyle harcamalarını kıstı."
+ },
+ {
+  "phrasal_verb": "cut down on",
+  "meaning_tr": "azaltmak, kısmak",
+  "example_en": "Patients with high blood pressure are advised to cut down on salt.",
+  "example_tr": "Yüksek tansiyonu olan hastalara tuzu azaltmaları tavsiye edilir."
+ },
+ {
+  "phrasal_verb": "cut off",
+  "meaning_tr": "tecrit etmek, bağlantısını kesmek; kesmek",
+  "example_en": "Heavy snow cut off several mountain villages for nearly two weeks.",
+  "example_tr": "Yoğun kar birkaç dağ köyünün bağlantısını neredeyse iki hafta boyunca kesti."
+ },
+ {
+  "phrasal_verb": "cut out",
+  "meaning_tr": "çıkarmak, bırakmak; kesip çıkarmak",
+  "example_en": "Doctors recommend cutting out sugary drinks to reduce the risk of diabetes.",
+  "example_tr": "Doktorlar diyabet riskini azaltmak için şekerli içecekleri bırakmayı öneriyor."
+ },
+ {
+  "phrasal_verb": "deal with",
+  "meaning_tr": "ele almak, ilgilenmek; başa çıkmak",
+  "example_en": "The report deals with the economic consequences of rapid population growth.",
+  "example_tr": "Rapor, hızlı nüfus artışının ekonomik sonuçlarını ele alıyor."
+ },
+ {
+  "phrasal_verb": "die down",
+  "meaning_tr": "azalmak, dinmek, yatışmak",
+  "example_en": "The storm finally died down, allowing rescue teams to reach the island.",
+  "example_tr": "Fırtına nihayet dindi ve kurtarma ekiplerinin adaya ulaşmasına olanak tanıdı."
+ },
+ {
+  "phrasal_verb": "die out",
+  "meaning_tr": "yok olmak, nesli tükenmek",
+  "example_en": "Many local languages are dying out as young people move to the cities.",
+  "example_tr": "Gençler şehirlere taşındıkça pek çok yerel dil yok oluyor."
+ },
+ {
+  "phrasal_verb": "do away with",
+  "meaning_tr": "ortadan kaldırmak, son vermek",
+  "example_en": "Many countries have done away with the death penalty in recent decades.",
+  "example_tr": "Pek çok ülke son on yıllarda idam cezasını kaldırdı."
+ },
+ {
+  "phrasal_verb": "do without",
+  "meaning_tr": "...sız idare etmek",
+  "example_en": "Modern societies could hardly do without electricity for more than a few days.",
+  "example_tr": "Modern toplumlar birkaç günden fazla elektriksiz pek idare edemezdi."
+ },
+ {
+  "phrasal_verb": "draw on",
+  "meaning_tr": "yararlanmak, başvurmak",
+  "example_en": "The novelist draws on her childhood experiences in rural Anatolia.",
+  "example_tr": "Romancı, kırsal Anadolu'daki çocukluk deneyimlerinden yararlanıyor."
+ },
+ {
+  "phrasal_verb": "draw up",
+  "meaning_tr": "hazırlamak, düzenlemek",
+  "example_en": "Experts were asked to draw up a plan to protect the coastline from erosion.",
+  "example_tr": "Uzmanlardan kıyı şeridini erozyondan korumak için bir plan hazırlamaları istendi."
+ },
+ {
+  "phrasal_verb": "drop off",
+  "meaning_tr": "azalmak, düşmek; bırakmak; uyuyakalmak",
+  "example_en": "Sales of printed newspapers have dropped off sharply in the last decade.",
+  "example_tr": "Basılı gazete satışları son on yılda keskin biçimde düştü."
+ },
+ {
+  "phrasal_verb": "drop out",
+  "meaning_tr": "okulu bırakmak, ayrılmak",
+  "example_en": "Students from poor families are more likely to drop out of secondary school.",
+  "example_tr": "Yoksul ailelerden gelen öğrencilerin ortaokulu bırakma olasılığı daha yüksektir."
+ },
+ {
+  "phrasal_verb": "dwell on",
+  "meaning_tr": "üzerinde durmak, kafaya takmak",
+  "example_en": "Therapists advise patients not to dwell on negative past experiences.",
+  "example_tr": "Terapistler hastalara geçmişteki olumsuz deneyimleri kafaya takmamalarını tavsiye ediyor."
+ },
+ {
+  "phrasal_verb": "end up",
+  "meaning_tr": "sonunda ...olmak, kendini ...de bulmak",
+  "example_en": "Much of the plastic we throw away ends up in the oceans.",
+  "example_tr": "Attığımız plastiğin büyük kısmı sonunda okyanuslara ulaşıyor."
+ },
+ {
+  "phrasal_verb": "face up to",
+  "meaning_tr": "yüzleşmek, kabullenmek",
+  "example_en": "Society must face up to the fact that the population is ageing rapidly.",
+  "example_tr": "Toplum, nüfusun hızla yaşlandığı gerçeğiyle yüzleşmek zorunda."
+ },
+ {
+  "phrasal_verb": "factor in",
+  "meaning_tr": "hesaba katmak",
+  "example_en": "Economists must factor in the cost of environmental damage when measuring growth.",
+  "example_tr": "Ekonomistler büyümeyi ölçerken çevresel zararın maliyetini hesaba katmalıdır."
+ },
+ {
+  "phrasal_verb": "fall apart",
+  "meaning_tr": "dağılmak, çökmek, parçalanmak",
+  "example_en": "The empire began to fall apart after the death of its powerful ruler.",
+  "example_tr": "İmparatorluk güçlü hükümdarının ölümünden sonra dağılmaya başladı."
+ },
+ {
+  "phrasal_verb": "fall back on",
+  "meaning_tr": "başvurmak, yedek olarak kullanmak",
+  "example_en": "In times of crisis, many families fall back on their savings.",
+  "example_tr": "Kriz dönemlerinde pek çok aile birikimlerine başvurur."
+ },
+ {
+  "phrasal_verb": "fall behind",
+  "meaning_tr": "geride kalmak, gerisinde kalmak",
+  "example_en": "Children who miss school frequently tend to fall behind their classmates.",
+  "example_tr": "Okulu sık sık kaçıran çocuklar sınıf arkadaşlarının gerisinde kalma eğilimindedir."
+ },
+ {
+  "phrasal_verb": "fall out",
+  "meaning_tr": "bozuşmak, arası açılmak; dökülmek",
+  "example_en": "The two scientists fell out over who deserved credit for the discovery.",
+  "example_tr": "İki bilim insanı keşfin kime ait olduğu konusunda bozuştu."
+ },
+ {
+  "phrasal_verb": "fall through",
+  "meaning_tr": "suya düşmek, gerçekleşmemek",
+  "example_en": "The plan to build a new hospital fell through due to lack of funding.",
+  "example_tr": "Yeni bir hastane inşa etme planı fon yetersizliği nedeniyle suya düştü."
+ },
+ {
+  "phrasal_verb": "fend off",
+  "meaning_tr": "savuşturmak, püskürtmek",
+  "example_en": "Some plants produce bitter chemicals to fend off hungry insects.",
+  "example_tr": "Bazı bitkiler aç böcekleri savuşturmak için acı kimyasallar üretir."
+ },
+ {
+  "phrasal_verb": "fight off",
+  "meaning_tr": "savaşıp yenmek, püskürtmek",
+  "example_en": "A healthy immune system can fight off most common infections.",
+  "example_tr": "Sağlıklı bir bağışıklık sistemi yaygın enfeksiyonların çoğunu yenebilir."
+ },
+ {
+  "phrasal_verb": "figure out",
+  "meaning_tr": "anlamak, çözmek, kavramak",
+  "example_en": "Scientists are still trying to figure out how birds navigate over long distances.",
+  "example_tr": "Bilim insanları kuşların uzun mesafelerde nasıl yön bulduğunu hâlâ anlamaya çalışıyor."
+ },
+ {
+  "phrasal_verb": "fill in",
+  "meaning_tr": "doldurmak; yerine geçmek",
+  "example_en": "Participants were asked to fill in a questionnaire about their sleeping habits.",
+  "example_tr": "Katılımcılardan uyku alışkanlıkları hakkında bir anket doldurmaları istendi."
+ },
+ {
+  "phrasal_verb": "find out",
+  "meaning_tr": "öğrenmek, keşfetmek, ortaya çıkarmak",
+  "example_en": "Researchers wanted to find out whether diet affects children's concentration.",
+  "example_tr": "Araştırmacılar beslenmenin çocukların konsantrasyonunu etkileyip etkilemediğini öğrenmek istedi."
+ },
+ {
+  "phrasal_verb": "fit in",
+  "meaning_tr": "uyum sağlamak; sığdırmak",
+  "example_en": "Immigrant children often find it hard to fit in at a new school.",
+  "example_tr": "Göçmen çocuklar yeni bir okula uyum sağlamakta sıklıkla zorlanır."
+ },
+ {
+  "phrasal_verb": "follow through",
+  "meaning_tr": "sonuna kadar götürmek, yerine getirmek",
+  "example_en": "Few governments follow through on their promises to cut emissions.",
+  "example_tr": "Çok az hükümet emisyonları azaltma sözlerini sonuna kadar yerine getirir."
+ },
+ {
+  "phrasal_verb": "follow up",
+  "meaning_tr": "takip etmek, izlemek; sürdürmek",
+  "example_en": "Doctors followed up the patients for five years after the treatment.",
+  "example_tr": "Doktorlar hastaları tedaviden sonra beş yıl boyunca takip etti."
+ },
+ {
+  "phrasal_verb": "gear up",
+  "meaning_tr": "hazırlanmak",
+  "example_en": "Hospitals are gearing up for a sharp rise in flu cases this winter.",
+  "example_tr": "Hastaneler bu kış grip vakalarındaki keskin artışa hazırlanıyor."
+ },
+ {
+  "phrasal_verb": "get across",
+  "meaning_tr": "anlatmak, iletmek",
+  "example_en": "Good teachers know how to get complex ideas across in simple language.",
+  "example_tr": "İyi öğretmenler karmaşık fikirleri basit bir dille nasıl anlatacaklarını bilir."
+ },
+ {
+  "phrasal_verb": "get along with",
+  "meaning_tr": "iyi geçinmek, anlaşmak",
+  "example_en": "Employees who get along with their colleagues report higher job satisfaction.",
+  "example_tr": "Meslektaşlarıyla iyi geçinen çalışanlar daha yüksek iş doyumu bildiriyor."
+ },
+ {
+  "phrasal_verb": "get around",
+  "meaning_tr": "atlatmak, etrafından dolaşmak; yayılmak",
+  "example_en": "Companies often find clever ways to get around environmental regulations.",
+  "example_tr": "Şirketler çevre düzenlemelerinin etrafından dolaşmanın sıklıkla akıllıca yollarını bulur."
+ },
+ {
+  "phrasal_verb": "get away with",
+  "meaning_tr": "yanına kâr kalmak, cezasız kalmak",
+  "example_en": "Corrupt officials often get away with their crimes in weak democracies.",
+  "example_tr": "Zayıf demokrasilerde yozlaşmış yetkililerin suçları çoğu zaman yanlarına kâr kalır."
+ },
+ {
+  "phrasal_verb": "get by",
+  "meaning_tr": "geçinmek, idare etmek",
+  "example_en": "Many pensioners struggle to get by on their small monthly income.",
+  "example_tr": "Pek çok emekli küçük aylık geliriyle geçinmekte zorlanıyor."
+ },
+ {
+  "phrasal_verb": "get down to",
+  "meaning_tr": "ciddi olarak başlamak, işe koyulmak",
+  "example_en": "After weeks of planning, the team finally got down to the actual research.",
+  "example_tr": "Haftalarca süren planlamanın ardından ekip nihayet asıl araştırmaya koyuldu."
+ },
+ {
+  "phrasal_verb": "get on with",
+  "meaning_tr": "devam etmek; iyi geçinmek",
+  "example_en": "After the brief interruption, the committee got on with its discussion of the budget.",
+  "example_tr": "Kısa kesintinin ardından komite bütçe görüşmesine devam etti."
+ },
+ {
+  "phrasal_verb": "get over",
+  "meaning_tr": "atlatmak, üstesinden gelmek",
+  "example_en": "It took the region nearly a decade to get over the effects of the earthquake.",
+  "example_tr": "Bölgenin depremin etkilerini atlatması neredeyse on yıl sürdü."
+ },
+ {
+  "phrasal_verb": "get rid of",
+  "meaning_tr": "kurtulmak, başından atmak",
+  "example_en": "Cities are searching for safer ways to get rid of electronic waste.",
+  "example_tr": "Şehirler elektronik atıklardan kurtulmanın daha güvenli yollarını arıyor."
+ },
+ {
+  "phrasal_verb": "get through",
+  "meaning_tr": "atlatmak, üstesinden gelmek; bitirmek",
+  "example_en": "Support from family and friends helped him get through the long illness.",
+  "example_tr": "Ailesinin ve arkadaşlarının desteği uzun hastalığı atlatmasına yardımcı oldu."
+ },
+ {
+  "phrasal_verb": "give away",
+  "meaning_tr": "bağışlamak, dağıtmak; ele vermek",
+  "example_en": "The billionaire has given away most of his fortune to medical charities.",
+  "example_tr": "Milyarder servetinin büyük bölümünü tıbbi yardım kuruluşlarına bağışladı."
+ },
+ {
+  "phrasal_verb": "give in",
+  "meaning_tr": "teslim olmak, boyun eğmek",
+  "example_en": "The government finally gave in to public pressure and lowered fuel prices.",
+  "example_tr": "Hükümet sonunda kamuoyu baskısına boyun eğdi ve akaryakıt fiyatlarını düşürdü."
+ },
+ {
+  "phrasal_verb": "give off",
+  "meaning_tr": "yaymak, salmak",
+  "example_en": "Burning coal gives off large amounts of carbon dioxide and other gases.",
+  "example_tr": "Kömür yakılması büyük miktarda karbondioksit ve başka gazlar yayar."
+ },
+ {
+  "phrasal_verb": "give up",
+  "meaning_tr": "vazgeçmek, bırakmak; teslim olmak",
+  "example_en": "Many smokers find it extremely difficult to give up the habit without medical support.",
+  "example_tr": "Pek çok sigara içicisi, tıbbi destek olmadan bu alışkanlığı bırakmayı son derece zor bulur."
+ },
+ {
+  "phrasal_verb": "go ahead",
+  "meaning_tr": "devam etmek, gerçekleşmek, başlamak",
+  "example_en": "The construction of the dam went ahead despite strong local opposition.",
+  "example_tr": "Barajın inşaatı güçlü yerel muhalefete rağmen devam etti."
+ },
+ {
+  "phrasal_verb": "go along with",
+  "meaning_tr": "katılmak, kabul etmek, uymak",
+  "example_en": "Most members went along with the chairman's proposal without much discussion.",
+  "example_tr": "Üyelerin çoğu başkanın önerisini fazla tartışmadan kabul etti."
+ },
+ {
+  "phrasal_verb": "go back on",
+  "meaning_tr": "sözünden dönmek",
+  "example_en": "The president was criticised for going back on his promise to cut taxes.",
+  "example_tr": "Cumhurbaşkanı vergileri düşürme sözünden döndüğü için eleştirildi."
+ },
+ {
+  "phrasal_verb": "go down",
+  "meaning_tr": "azalmak, düşmek; batmak",
+  "example_en": "The number of new infections has gone down steadily since the vaccination campaign.",
+  "example_tr": "Aşı kampanyasından bu yana yeni enfeksiyon sayısı istikrarlı biçimde azaldı."
+ },
+ {
+  "phrasal_verb": "go into",
+  "meaning_tr": "ayrıntılı ele almak, incelemek; girmek",
+  "example_en": "The author does not go into the political causes of the famine.",
+  "example_tr": "Yazar kıtlığın siyasi nedenlerine ayrıntılı olarak girmiyor."
+ },
+ {
+  "phrasal_verb": "go on",
+  "meaning_tr": "devam etmek; olmak, yaşanmak",
+  "example_en": "The civil war went on for more than a decade.",
+  "example_tr": "İç savaş on yıldan uzun sürdü."
+ },
+ {
+  "phrasal_verb": "go over",
+  "meaning_tr": "gözden geçirmek, incelemek",
+  "example_en": "The auditors went over the company's accounts carefully before publishing their report.",
+  "example_tr": "Denetçiler raporlarını yayımlamadan önce şirketin hesaplarını dikkatle inceledi."
+ },
+ {
+  "phrasal_verb": "go through",
+  "meaning_tr": "yaşamak, geçirmek; gözden geçirmek",
+  "example_en": "Many countries went through a period of severe economic hardship in the 1930s.",
+  "example_tr": "Pek çok ülke 1930'larda ağır bir ekonomik sıkıntı dönemi yaşadı."
+ },
+ {
+  "phrasal_verb": "go without",
+  "meaning_tr": "...sız idare etmek, yoksun kalmak",
+  "example_en": "Millions of children around the world go without proper food every day.",
+  "example_tr": "Dünyada milyonlarca çocuk her gün yeterli yiyecekten yoksun kalıyor."
+ },
+ {
+  "phrasal_verb": "hand down",
+  "meaning_tr": "kuşaktan kuşağa aktarmak; karar bildirmek",
+  "example_en": "These folk tales have been handed down from generation to generation.",
+  "example_tr": "Bu halk masalları kuşaktan kuşağa aktarılmıştır."
+ },
+ {
+  "phrasal_verb": "hand in",
+  "meaning_tr": "teslim etmek, sunmak",
+  "example_en": "All participants must hand in their research proposals before the end of March.",
+  "example_tr": "Tüm katılımcılar araştırma önerilerini mart ayı sonundan önce teslim etmelidir."
+ },
+ {
+  "phrasal_verb": "hand over",
+  "meaning_tr": "teslim etmek, devretmek",
+  "example_en": "The colonial administration handed over power to an elected government in 1960.",
+  "example_tr": "Sömürge yönetimi 1960'ta iktidarı seçilmiş bir hükümete devretti."
+ },
+ {
+  "phrasal_verb": "head for",
+  "meaning_tr": "...e doğru gitmek, yönelmek",
+  "example_en": "Economists warn that the country is heading for a serious recession.",
+  "example_tr": "Ekonomistler ülkenin ciddi bir durgunluğa doğru gittiği konusunda uyarıyor."
+ },
+ {
+  "phrasal_verb": "head off",
+  "meaning_tr": "önlemek, engellemek",
+  "example_en": "Quick action by health authorities headed off a major epidemic.",
+  "example_tr": "Sağlık yetkililerinin hızlı müdahalesi büyük bir salgını önledi."
+ },
+ {
+  "phrasal_verb": "hold back",
+  "meaning_tr": "engellemek, geciktirmek; saklamak",
+  "example_en": "Lack of investment in education is holding back economic development.",
+  "example_tr": "Eğitime yatırım eksikliği ekonomik kalkınmayı engelliyor."
+ },
+ {
+  "phrasal_verb": "hold off",
+  "meaning_tr": "ertelemek; uzak tutmak",
+  "example_en": "Many buyers are holding off on purchasing homes until interest rates fall.",
+  "example_tr": "Pek çok alıcı faiz oranları düşene kadar ev almayı erteliyor."
+ },
+ {
+  "phrasal_verb": "hold out",
+  "meaning_tr": "dayanmak, direnmek; uzatmak",
+  "example_en": "The besieged city held out for nearly a year before surrendering.",
+  "example_tr": "Kuşatılan şehir teslim olmadan önce neredeyse bir yıl direndi."
+ },
+ {
+  "phrasal_verb": "hold up",
+  "meaning_tr": "geciktirmek, bekletmek; dayanmak; soymak",
+  "example_en": "The shipment was held up at the border for several weeks.",
+  "example_tr": "Sevkiyat sınırda birkaç hafta boyunca bekletildi."
+ },
+ {
+  "phrasal_verb": "iron out",
+  "meaning_tr": "halletmek, gidermek",
+  "example_en": "The two sides met again to iron out their remaining differences.",
+  "example_tr": "İki taraf kalan anlaşmazlıklarını gidermek için yeniden bir araya geldi."
+ },
+ {
+  "phrasal_verb": "keep on",
+  "meaning_tr": "devam etmek, sürdürmek",
+  "example_en": "Despite repeated failures, the inventor kept on trying to improve his design.",
+  "example_tr": "Tekrarlanan başarısızlıklara rağmen mucit tasarımını geliştirmeye çalışmayı sürdürdü."
+ },
+ {
+  "phrasal_verb": "keep up with",
+  "meaning_tr": "ayak uydurmak, yetişmek",
+  "example_en": "Schools are struggling to keep up with rapid changes in technology.",
+  "example_tr": "Okullar teknolojideki hızlı değişimlere ayak uydurmakta zorlanıyor."
+ },
+ {
+  "phrasal_verb": "kick in",
+  "meaning_tr": "etkisini göstermek, devreye girmek",
+  "example_en": "The painkiller usually kicks in about thirty minutes after it is taken.",
+  "example_tr": "Ağrı kesici genellikle alındıktan yaklaşık otuz dakika sonra etkisini gösterir."
+ },
+ {
+  "phrasal_verb": "lag behind",
+  "meaning_tr": "geride kalmak",
+  "example_en": "Rural areas still lag behind cities in access to high-speed internet.",
+  "example_tr": "Kırsal bölgeler yüksek hızlı internete erişimde hâlâ şehirlerin gerisinde kalıyor."
+ },
+ {
+  "phrasal_verb": "lay down",
+  "meaning_tr": "belirlemek, koymak; bırakmak",
+  "example_en": "The constitution lays down the basic rights of every citizen.",
+  "example_tr": "Anayasa her yurttaşın temel haklarını belirler."
+ },
+ {
+  "phrasal_verb": "lay off",
+  "meaning_tr": "işten çıkarmak",
+  "example_en": "The car manufacturer laid off thousands of workers during the recession.",
+  "example_tr": "Otomobil üreticisi durgunluk döneminde binlerce işçiyi işten çıkardı."
+ },
+ {
+  "phrasal_verb": "lay out",
+  "meaning_tr": "düzenlemek, planlamak; açıklamak",
+  "example_en": "The ancient city was laid out in a careful grid of straight streets.",
+  "example_tr": "Antik kent düz caddelerden oluşan özenli bir ızgara düzeninde planlanmıştı."
+ },
+ {
+  "phrasal_verb": "lead up to",
+  "meaning_tr": "öncesinde yaşanmak, ...e yol açmak",
+  "example_en": "Historians have studied the events that led up to the First World War.",
+  "example_tr": "Tarihçiler Birinci Dünya Savaşı'na yol açan olayları incelemiştir."
+ },
+ {
+  "phrasal_verb": "leave behind",
+  "meaning_tr": "geride bırakmak",
+  "example_en": "The retreating glaciers have left behind deep valleys and lakes.",
+  "example_tr": "Geri çekilen buzullar geride derin vadiler ve göller bıraktı."
+ },
+ {
+  "phrasal_verb": "leave out",
+  "meaning_tr": "dışarıda bırakmak, atlamak",
+  "example_en": "Important details were left out of the official version of events.",
+  "example_tr": "Olayların resmi anlatımında önemli ayrıntılar dışarıda bırakıldı."
+ },
+ {
+  "phrasal_verb": "let down",
+  "meaning_tr": "hayal kırıklığına uğratmak",
+  "example_en": "Many voters felt let down by politicians who failed to keep their promises.",
+  "example_tr": "Pek çok seçmen sözlerini tutmayan politikacılar tarafından hayal kırıklığına uğratıldığını hissetti."
+ },
+ {
+  "phrasal_verb": "let up",
+  "meaning_tr": "azalmak, hafiflemek, dinmek",
+  "example_en": "The heavy rain did not let up for three days, causing widespread flooding.",
+  "example_tr": "Şiddetli yağmur üç gün boyunca dinmedi ve yaygın sellere neden oldu."
+ },
+ {
+  "phrasal_verb": "level off",
+  "meaning_tr": "sabitlenmek, dengelenmek",
+  "example_en": "After rising for decades, the birth rate has begun to level off.",
+  "example_tr": "On yıllarca yükseldikten sonra doğum oranı sabitlenmeye başladı."
+ },
+ {
+  "phrasal_verb": "live on",
+  "meaning_tr": "...ile geçinmek; yaşamaya devam etmek",
+  "example_en": "Nearly a billion people live on less than two dollars a day.",
+  "example_tr": "Yaklaşık bir milyar insan günde iki dolardan daha azıyla geçiniyor."
+ },
+ {
+  "phrasal_verb": "live up to",
+  "meaning_tr": "karşılamak, layık olmak",
+  "example_en": "The new treatment did not live up to the high expectations of doctors.",
+  "example_tr": "Yeni tedavi doktorların yüksek beklentilerini karşılamadı."
+ },
+ {
+  "phrasal_verb": "look after",
+  "meaning_tr": "bakmak, ilgilenmek",
+  "example_en": "In many traditional societies, grandparents look after children while parents work.",
+  "example_tr": "Pek çok geleneksel toplumda ebeveynler çalışırken çocuklara büyükanne ve büyükbabalar bakar."
+ },
+ {
+  "phrasal_verb": "look back on",
+  "meaning_tr": "geriye dönüp bakmak, hatırlamak",
+  "example_en": "Looking back on his career, the scientist regretted only a few decisions.",
+  "example_tr": "Kariyerine geriye dönüp baktığında bilim insanı yalnızca birkaç kararından pişmanlık duydu."
+ },
+ {
+  "phrasal_verb": "look down on",
+  "meaning_tr": "küçümsemek, hor görmek",
+  "example_en": "In some societies, manual labour has long been looked down on.",
+  "example_tr": "Bazı toplumlarda bedensel emek uzun zamandır küçümsenmiştir."
+ },
+ {
+  "phrasal_verb": "look forward to",
+  "meaning_tr": "dört gözle beklemek",
+  "example_en": "Farmers are looking forward to the rainy season after months of drought.",
+  "example_tr": "Çiftçiler aylarca süren kuraklığın ardından yağmur mevsimini dört gözle bekliyor."
+ },
+ {
+  "phrasal_verb": "look into",
+  "meaning_tr": "incelemek, araştırmak",
+  "example_en": "The government has appointed a committee to look into the causes of the flood.",
+  "example_tr": "Hükümet, selin nedenlerini araştırmak için bir komisyon atadı."
+ },
+ {
+  "phrasal_verb": "look out for",
+  "meaning_tr": "dikkat etmek, gözünü dört açmak; kollamak",
+  "example_en": "Parents should look out for early signs of hearing problems in infants.",
+  "example_tr": "Ebeveynler bebeklerde işitme sorunlarının erken belirtilerine dikkat etmelidir."
+ },
+ {
+  "phrasal_verb": "look over",
+  "meaning_tr": "gözden geçirmek, incelemek",
+  "example_en": "An independent expert looked over the data before the results were published.",
+  "example_tr": "Sonuçlar yayımlanmadan önce bağımsız bir uzman verileri gözden geçirdi."
+ },
+ {
+  "phrasal_verb": "look up to",
+  "meaning_tr": "saygı duymak, örnek almak",
+  "example_en": "Young children tend to look up to their older siblings and imitate them.",
+  "example_tr": "Küçük çocuklar ağabey ve ablalarını örnek alma ve onları taklit etme eğilimindedir."
+ },
+ {
+  "phrasal_verb": "make for",
+  "meaning_tr": "...e yol açmak, sağlamak; ...e yönelmek",
+  "example_en": "Clear instructions make for a smoother and safer working environment.",
+  "example_tr": "Açık talimatlar daha sorunsuz ve güvenli bir çalışma ortamı sağlar."
+ },
+ {
+  "phrasal_verb": "make out",
+  "meaning_tr": "seçmek, ayırt etmek; anlamak",
+  "example_en": "Astronomers could barely make out the faint light of the distant galaxy.",
+  "example_tr": "Gökbilimciler uzak galaksinin soluk ışığını güçlükle seçebildi."
+ },
+ {
+  "phrasal_verb": "make up",
+  "meaning_tr": "oluşturmak; uydurmak; telafi etmek",
+  "example_en": "Women make up nearly half of the country's workforce today.",
+  "example_tr": "Bugün kadınlar ülkenin iş gücünün neredeyse yarısını oluşturuyor."
+ },
+ {
+  "phrasal_verb": "make up for",
+  "meaning_tr": "telafi etmek, açığı kapatmak",
+  "example_en": "Farmers hope a good harvest this year will make up for last year's losses.",
+  "example_tr": "Çiftçiler bu yılki iyi bir hasadın geçen yılın kayıplarını telafi edeceğini umuyor."
+ },
+ {
+  "phrasal_verb": "map out",
+  "meaning_tr": "planlamak, ayrıntılı tasarlamak",
+  "example_en": "The ministry has mapped out a ten-year strategy for renewable energy.",
+  "example_tr": "Bakanlık yenilenebilir enerji için on yıllık bir strateji planladı."
+ },
+ {
+  "phrasal_verb": "miss out on",
+  "meaning_tr": "kaçırmak, mahrum kalmak",
+  "example_en": "Children without internet access miss out on many educational opportunities.",
+  "example_tr": "İnternet erişimi olmayan çocuklar birçok eğitim fırsatından mahrum kalıyor."
+ },
+ {
+  "phrasal_verb": "move on",
+  "meaning_tr": "geçmek, ilerlemek; yoluna devam etmek",
+  "example_en": "After discussing the causes, the author moves on to possible solutions.",
+  "example_tr": "Yazar nedenleri tartıştıktan sonra olası çözümlere geçiyor."
+ },
+ {
+  "phrasal_verb": "narrow down",
+  "meaning_tr": "daraltmak, azaltmak",
+  "example_en": "Genetic testing helped doctors narrow down the possible causes of the disease.",
+  "example_tr": "Genetik testler doktorların hastalığın olası nedenlerini daraltmasına yardımcı oldu."
+ },
+ {
+  "phrasal_verb": "open up",
+  "meaning_tr": "açmak, açılmak; içini dökmek",
+  "example_en": "The new trade agreement opened up European markets to local farmers.",
+  "example_tr": "Yeni ticaret anlaşması Avrupa pazarlarını yerel çiftçilere açtı."
+ },
+ {
+  "phrasal_verb": "opt out of",
+  "meaning_tr": "katılmamayı seçmek, çekilmek",
+  "example_en": "Employees can opt out of the company pension scheme if they wish.",
+  "example_tr": "Çalışanlar isterlerse şirket emeklilik planına katılmamayı seçebilir."
+ },
+ {
+  "phrasal_verb": "pan out",
+  "meaning_tr": "gelişmek, sonuçlanmak",
+  "example_en": "Investors are waiting to see how the new economic policy pans out.",
+  "example_tr": "Yatırımcılar yeni ekonomi politikasının nasıl sonuçlanacağını görmek için bekliyor."
+ },
+ {
+  "phrasal_verb": "pass away",
+  "meaning_tr": "vefat etmek, ölmek",
+  "example_en": "The famous physicist passed away at the age of eighty-seven.",
+  "example_tr": "Ünlü fizikçi seksen yedi yaşında vefat etti."
+ },
+ {
+  "phrasal_verb": "pass on",
+  "meaning_tr": "aktarmak, bulaştırmak; iletmek",
+  "example_en": "Infected mosquitoes can pass on the virus to humans through a single bite.",
+  "example_tr": "Enfekte sivrisinekler virüsü tek bir ısırıkla insanlara bulaştırabilir."
+ },
+ {
+  "phrasal_verb": "pay back",
+  "meaning_tr": "geri ödemek; intikam almak",
+  "example_en": "The country will need decades to pay back its foreign debt.",
+  "example_tr": "Ülkenin dış borcunu geri ödemesi on yıllar alacak."
+ },
+ {
+  "phrasal_verb": "pay off",
+  "meaning_tr": "meyvesini vermek; borcu ödemek",
+  "example_en": "Years of investment in education finally paid off in the form of economic growth.",
+  "example_tr": "Eğitime yapılan yıllarca süren yatırım sonunda ekonomik büyüme biçiminde meyvesini verdi."
+ },
+ {
+  "phrasal_verb": "phase in",
+  "meaning_tr": "aşamalı olarak uygulamak",
+  "example_en": "The new tax system will be phased in over the next three years.",
+  "example_tr": "Yeni vergi sistemi önümüzdeki üç yıl içinde aşamalı olarak uygulanacak."
+ },
+ {
+  "phrasal_verb": "phase out",
+  "meaning_tr": "aşamalı olarak kaldırmak",
+  "example_en": "Many countries plan to phase out coal-fired power stations by 2040.",
+  "example_tr": "Pek çok ülke kömürle çalışan santralleri 2040'a kadar aşamalı olarak kaldırmayı planlıyor."
+ },
+ {
+  "phrasal_verb": "pick out",
+  "meaning_tr": "seçmek, ayırt etmek",
+  "example_en": "Trained dogs can pick out the smell of certain cancers in human breath.",
+  "example_tr": "Eğitimli köpekler insan nefesindeki bazı kanserlerin kokusunu ayırt edebilir."
+ },
+ {
+  "phrasal_verb": "pick up",
+  "meaning_tr": "öğrenmek, edinmek; almak; toparlanmak",
+  "example_en": "Young children pick up new languages much faster than adults.",
+  "example_tr": "Küçük çocuklar yeni dilleri yetişkinlerden çok daha hızlı öğrenir."
+ },
+ {
+  "phrasal_verb": "piece together",
+  "meaning_tr": "birleştirmek, bir araya getirmek",
+  "example_en": "Historians pieced together the story of the ancient city from broken tablets.",
+  "example_tr": "Tarihçiler antik kentin öyküsünü kırık tabletlerden bir araya getirdi."
+ },
+ {
+  "phrasal_verb": "pile up",
+  "meaning_tr": "birikmek, yığılmak",
+  "example_en": "Unpaid bills piled up as the company's financial problems grew worse.",
+  "example_tr": "Şirketin mali sorunları kötüleştikçe ödenmemiş faturalar birikti."
+ },
+ {
+  "phrasal_verb": "pin down",
+  "meaning_tr": "kesin olarak belirlemek; sıkıştırmak",
+  "example_en": "Scientists have not yet pinned down the exact cause of the disease.",
+  "example_tr": "Bilim insanları hastalığın kesin nedenini henüz belirleyemedi."
+ },
+ {
+  "phrasal_verb": "play down",
+  "meaning_tr": "önemsizmiş gibi göstermek, küçümsemek",
+  "example_en": "Officials tried to play down the seriousness of the nuclear accident.",
+  "example_tr": "Yetkililer nükleer kazanın ciddiyetini önemsizmiş gibi göstermeye çalıştı."
+ },
+ {
+  "phrasal_verb": "point out",
+  "meaning_tr": "belirtmek, dikkat çekmek",
+  "example_en": "The author points out that poverty and poor health are closely linked.",
+  "example_tr": "Yazar, yoksulluk ile kötü sağlığın yakından bağlantılı olduğuna dikkat çekiyor."
+ },
+ {
+  "phrasal_verb": "point to",
+  "meaning_tr": "işaret etmek, göstermek",
+  "example_en": "All the available evidence points to a genetic cause for the disorder.",
+  "example_tr": "Mevcut tüm kanıtlar bozukluğun genetik bir nedeni olduğuna işaret ediyor."
+ },
+ {
+  "phrasal_verb": "pull off",
+  "meaning_tr": "başarmak, becermek",
+  "example_en": "The small team pulled off one of the most important discoveries of the century.",
+  "example_tr": "Küçük ekip yüzyılın en önemli keşiflerinden birini başardı."
+ },
+ {
+  "phrasal_verb": "pull out",
+  "meaning_tr": "çekilmek, geri çekmek",
+  "example_en": "The country pulled out of the international climate agreement in 2017.",
+  "example_tr": "Ülke 2017'de uluslararası iklim anlaşmasından çekildi."
+ },
+ {
+  "phrasal_verb": "pull through",
+  "meaning_tr": "iyileşmek, atlatmak",
+  "example_en": "Doctors were not sure whether the patient would pull through after the surgery.",
+  "example_tr": "Doktorlar hastanın ameliyattan sonra iyileşip iyileşmeyeceğinden emin değildi."
+ },
+ {
+  "phrasal_verb": "push for",
+  "meaning_tr": "için baskı yapmak, ısrarla talep etmek",
+  "example_en": "Environmental groups are pushing for stricter controls on plastic packaging.",
+  "example_tr": "Çevre grupları plastik ambalaja daha sıkı denetim getirilmesi için baskı yapıyor."
+ },
+ {
+  "phrasal_verb": "put aside",
+  "meaning_tr": "biriktirmek, ayırmak; göz ardı etmek",
+  "example_en": "Experts advise families to put aside a small amount of money every month.",
+  "example_tr": "Uzmanlar ailelere her ay küçük bir miktar para biriktirmelerini tavsiye ediyor."
+ },
+ {
+  "phrasal_verb": "put down to",
+  "meaning_tr": "...e bağlamak, ...e yormak",
+  "example_en": "Doctors put the patient's constant fatigue down to a lack of iron.",
+  "example_tr": "Doktorlar hastanın sürekli yorgunluğunu demir eksikliğine bağladı."
+ },
+ {
+  "phrasal_verb": "put forward",
+  "meaning_tr": "ileri sürmek, önermek",
+  "example_en": "Darwin put forward the theory of evolution by natural selection in 1859.",
+  "example_tr": "Darwin doğal seçilim yoluyla evrim kuramını 1859'da ileri sürdü."
+ },
+ {
+  "phrasal_verb": "put in",
+  "meaning_tr": "harcamak, ayırmak; yerleştirmek",
+  "example_en": "Volunteers put in thousands of hours to restore the damaged wetlands.",
+  "example_tr": "Gönüllüler hasar gören sulak alanları onarmak için binlerce saat harcadı."
+ },
+ {
+  "phrasal_verb": "put off",
+  "meaning_tr": "ertelemek; caydırmak, soğutmak",
+  "example_en": "The launch of the satellite was put off because of bad weather conditions.",
+  "example_tr": "Uydunun fırlatılması kötü hava koşulları nedeniyle ertelendi."
+ },
+ {
+  "phrasal_verb": "put out",
+  "meaning_tr": "söndürmek; yayımlamak",
+  "example_en": "Firefighters needed three days to put out the forest fire.",
+  "example_tr": "İtfaiyecilerin orman yangınını söndürmesi üç gün sürdü."
+ },
+ {
+  "phrasal_verb": "put together",
+  "meaning_tr": "bir araya getirmek, derlemek, hazırlamak",
+  "example_en": "The researchers put together a database of all known species in the region.",
+  "example_tr": "Araştırmacılar bölgedeki bilinen tüm türlerin bir veri tabanını derledi."
+ },
+ {
+  "phrasal_verb": "put up",
+  "meaning_tr": "dikmek, inşa etmek; artırmak; barındırmak",
+  "example_en": "The authorities put up warning signs along the dangerous stretch of coast.",
+  "example_tr": "Yetkililer kıyının tehlikeli kesimi boyunca uyarı levhaları dikti."
+ },
+ {
+  "phrasal_verb": "put up with",
+  "meaning_tr": "katlanmak, tahammül etmek",
+  "example_en": "Residents near the factory have put up with noise and pollution for years.",
+  "example_tr": "Fabrikanın yakınında yaşayanlar yıllardır gürültü ve kirliliğe katlanıyor."
+ },
+ {
+  "phrasal_verb": "reach out to",
+  "meaning_tr": "ulaşmaya çalışmak, iletişim kurmak",
+  "example_en": "Social workers reach out to homeless people living on the streets.",
+  "example_tr": "Sosyal hizmet uzmanları sokakta yaşayan evsizlere ulaşmaya çalışıyor."
+ },
+ {
+  "phrasal_verb": "rein in",
+  "meaning_tr": "dizginlemek, kontrol altına almak",
+  "example_en": "The central bank raised interest rates to rein in inflation.",
+  "example_tr": "Merkez bankası enflasyonu dizginlemek için faiz oranlarını yükseltti."
+ },
+ {
+  "phrasal_verb": "ride out",
+  "meaning_tr": "atlatmak, sağ salim çıkmak",
+  "example_en": "Small businesses with cash reserves were better able to ride out the recession.",
+  "example_tr": "Nakit rezervi olan küçük işletmeler durgunluğu daha iyi atlatabildi."
+ },
+ {
+  "phrasal_verb": "roll out",
+  "meaning_tr": "uygulamaya koymak, piyasaya sürmek",
+  "example_en": "The government will roll out the new vaccine across the country next month.",
+  "example_tr": "Hükümet yeni aşıyı gelecek ay ülke genelinde uygulamaya koyacak."
+ },
+ {
+  "phrasal_verb": "rule out",
+  "meaning_tr": "dışlamak, olasılık dışı bırakmak",
+  "example_en": "Doctors could not rule out the possibility of a second infection.",
+  "example_tr": "Doktorlar ikinci bir enfeksiyon olasılığını dışlayamadı."
+ },
+ {
+  "phrasal_verb": "run down",
+  "meaning_tr": "tüketmek, azaltmak; eleştirmek; çarpmak",
+  "example_en": "Overfishing has run down fish stocks in many parts of the ocean.",
+  "example_tr": "Aşırı avlanma okyanusun birçok bölgesinde balık stoklarını tüketti."
+ },
+ {
+  "phrasal_verb": "run into",
+  "meaning_tr": "karşılaşmak, rastlamak; çarpmak",
+  "example_en": "The project ran into serious financial difficulties during its second year.",
+  "example_tr": "Proje ikinci yılında ciddi mali güçlüklerle karşılaştı."
+ },
+ {
+  "phrasal_verb": "run out of",
+  "meaning_tr": "tükenmek, bitirmek",
+  "example_en": "Experts warn that some countries may soon run out of fresh water.",
+  "example_tr": "Uzmanlar bazı ülkelerin yakında tatlı suyunun tükenebileceği konusunda uyarıyor."
+ },
+ {
+  "phrasal_verb": "run through",
+  "meaning_tr": "gözden geçirmek, prova etmek; yayılmak",
+  "example_en": "The pilot ran through the safety checks before take-off.",
+  "example_tr": "Pilot kalkıştan önce güvenlik kontrollerini gözden geçirdi."
+ },
+ {
+  "phrasal_verb": "scale back",
+  "meaning_tr": "küçültmek, azaltmak",
+  "example_en": "The agency scaled back its space programme because of budget cuts.",
+  "example_tr": "Ajans bütçe kesintileri nedeniyle uzay programını küçülttü."
+ },
+ {
+  "phrasal_verb": "set about",
+  "meaning_tr": "başlamak, girişmek",
+  "example_en": "After the war, the government set about rebuilding the country's infrastructure.",
+  "example_tr": "Savaştan sonra hükümet ülkenin altyapısını yeniden inşa etmeye girişti."
+ },
+ {
+  "phrasal_verb": "set apart",
+  "meaning_tr": "ayırmak, farklı kılmak",
+  "example_en": "The ability to use complex language sets humans apart from other animals.",
+  "example_tr": "Karmaşık dil kullanma yeteneği insanları diğer hayvanlardan ayırır."
+ },
+ {
+  "phrasal_verb": "set aside",
+  "meaning_tr": "ayırmak; bir kenara bırakmak; iptal etmek",
+  "example_en": "The city has set aside land for a new botanical garden.",
+  "example_tr": "Şehir yeni bir botanik bahçe için arazi ayırdı."
+ },
+ {
+  "phrasal_verb": "set back",
+  "meaning_tr": "geciktirmek, sekteye uğratmak; mal olmak",
+  "example_en": "The fire set back the construction of the bridge by several months.",
+  "example_tr": "Yangın köprünün inşaatını birkaç ay geciktirdi."
+ },
+ {
+  "phrasal_verb": "set in",
+  "meaning_tr": "başlamak, baş göstermek",
+  "example_en": "Once winter sets in, the mountain roads become impassable.",
+  "example_tr": "Kış bastırınca dağ yolları geçilmez hale gelir."
+ },
+ {
+  "phrasal_verb": "set off",
+  "meaning_tr": "tetiklemek, başlatmak; yola çıkmak",
+  "example_en": "The assassination set off a chain of events that led to war.",
+  "example_tr": "Suikast, savaşa yol açan bir olaylar zincirini başlattı."
+ },
+ {
+  "phrasal_verb": "set out",
+  "meaning_tr": "ortaya koymak, açıklamak; yola çıkmak",
+  "example_en": "The report sets out a number of recommendations for improving public health.",
+  "example_tr": "Rapor halk sağlığını iyileştirmeye yönelik bir dizi öneri ortaya koyuyor."
+ },
+ {
+  "phrasal_verb": "set up",
+  "meaning_tr": "kurmak, oluşturmak; düzenlemek",
+  "example_en": "The organisation was set up in 1945 to promote international cooperation.",
+  "example_tr": "Kuruluş, uluslararası işbirliğini teşvik etmek amacıyla 1945'te kuruldu."
+ },
+ {
+  "phrasal_verb": "settle down",
+  "meaning_tr": "yerleşmek, düzene girmek; sakinleşmek",
+  "example_en": "Many migrants eventually settled down in the industrial cities of the north.",
+  "example_tr": "Pek çok göçmen sonunda kuzeyin sanayi kentlerine yerleşti."
+ },
+ {
+  "phrasal_verb": "settle for",
+  "meaning_tr": "yetinmek, razı olmak",
+  "example_en": "Many workers had to settle for lower wages during the economic crisis.",
+  "example_tr": "Ekonomik kriz sırasında pek çok işçi daha düşük ücretlere razı olmak zorunda kaldı."
+ },
+ {
+  "phrasal_verb": "shake up",
+  "meaning_tr": "köklü değişiklik yapmak; sarsmak",
+  "example_en": "The new minister promised to shake up the country's education system.",
+  "example_tr": "Yeni bakan ülkenin eğitim sisteminde köklü değişiklikler yapma sözü verdi."
+ },
+ {
+  "phrasal_verb": "show up",
+  "meaning_tr": "ortaya çıkmak, görünmek; gelmek",
+  "example_en": "Symptoms of the disease may not show up until several years after infection.",
+  "example_tr": "Hastalığın belirtileri enfeksiyondan birkaç yıl sonrasına kadar ortaya çıkmayabilir."
+ },
+ {
+  "phrasal_verb": "shut down",
+  "meaning_tr": "kapatmak, durdurmak",
+  "example_en": "The nuclear plant was shut down after a leak was detected.",
+  "example_tr": "Bir sızıntı tespit edilince nükleer santral kapatıldı."
+ },
+ {
+  "phrasal_verb": "sign up for",
+  "meaning_tr": "kaydolmak, katılmak",
+  "example_en": "More than ten thousand volunteers signed up for the clinical trial.",
+  "example_tr": "On binden fazla gönüllü klinik araştırmaya kaydoldu."
+ },
+ {
+  "phrasal_verb": "single out",
+  "meaning_tr": "ayırmak, özellikle belirtmek, seçmek",
+  "example_en": "The report singled out air pollution as the main threat to public health.",
+  "example_tr": "Rapor hava kirliliğini halk sağlığına yönelik başlıca tehdit olarak özellikle belirtti."
+ },
+ {
+  "phrasal_verb": "slow down",
+  "meaning_tr": "yavaşlatmak, yavaşlamak",
+  "example_en": "Regular exercise may slow down the ageing process of the brain.",
+  "example_tr": "Düzenli egzersiz beynin yaşlanma sürecini yavaşlatabilir."
+ },
+ {
+  "phrasal_verb": "sort out",
+  "meaning_tr": "halletmek, çözmek; ayıklamak",
+  "example_en": "The two governments met to sort out a dispute over fishing rights.",
+  "example_tr": "İki hükümet balıkçılık haklarıyla ilgili bir anlaşmazlığı çözmek için bir araya geldi."
+ },
+ {
+  "phrasal_verb": "speak out",
+  "meaning_tr": "açıkça konuşmak, sesini yükseltmek",
+  "example_en": "A growing number of scientists are speaking out against deforestation.",
+  "example_tr": "Giderek artan sayıda bilim insanı ormansızlaşmaya karşı sesini yükseltiyor."
+ },
+ {
+  "phrasal_verb": "speak up",
+  "meaning_tr": "fikrini söylemek; yüksek sesle konuşmak",
+  "example_en": "Teachers should encourage shy students to speak up in class discussions.",
+  "example_tr": "Öğretmenler utangaç öğrencileri sınıf tartışmalarında görüşlerini dile getirmeye teşvik etmelidir."
+ },
+ {
+  "phrasal_verb": "speed up",
+  "meaning_tr": "hızlandırmak, hızlanmak",
+  "example_en": "Warmer temperatures speed up the melting of polar ice.",
+  "example_tr": "Daha yüksek sıcaklıklar kutup buzullarının erimesini hızlandırır."
+ },
+ {
+  "phrasal_verb": "spell out",
+  "meaning_tr": "açıkça belirtmek, ayrıntılı açıklamak",
+  "example_en": "The new law spells out the responsibilities of employers in clear terms.",
+  "example_tr": "Yeni yasa işverenlerin sorumluluklarını açık bir dille belirtiyor."
+ },
+ {
+  "phrasal_verb": "spill over",
+  "meaning_tr": "yayılmak, sıçramak",
+  "example_en": "Experts fear that the conflict could spill over into neighbouring countries.",
+  "example_tr": "Uzmanlar çatışmanın komşu ülkelere sıçrayabileceğinden korkuyor."
+ },
+ {
+  "phrasal_verb": "stamp out",
+  "meaning_tr": "kökünü kazımak, ortadan kaldırmak",
+  "example_en": "International efforts have nearly stamped out polio around the world.",
+  "example_tr": "Uluslararası çabalar çocuk felcini dünya çapında neredeyse ortadan kaldırdı."
+ },
+ {
+  "phrasal_verb": "stand by",
+  "meaning_tr": "arkasında durmak; hazır beklemek",
+  "example_en": "The scientist stood by her findings despite fierce criticism from colleagues.",
+  "example_tr": "Bilim insanı meslektaşlarının sert eleştirilerine rağmen bulgularının arkasında durdu."
+ },
+ {
+  "phrasal_verb": "stand for",
+  "meaning_tr": "temsil etmek, kısaltması olmak; savunmak",
+  "example_en": "In biology, the letters DNA stand for deoxyribonucleic acid, the molecule of heredity.",
+  "example_tr": "Biyolojide DNA harfleri, kalıtım molekülü olan deoksiribonükleik asidi temsil eder."
+ },
+ {
+  "phrasal_verb": "stand out",
+  "meaning_tr": "göze çarpmak, öne çıkmak",
+  "example_en": "Among the findings, one result stands out as particularly surprising.",
+  "example_tr": "Bulgular arasında bir sonuç özellikle şaşırtıcı olmasıyla öne çıkıyor."
+ },
+ {
+  "phrasal_verb": "stand up for",
+  "meaning_tr": "savunmak, arka çıkmak",
+  "example_en": "Civil rights activists stood up for the rights of minorities.",
+  "example_tr": "Sivil haklar aktivistleri azınlıkların haklarını savundu."
+ },
+ {
+  "phrasal_verb": "stave off",
+  "meaning_tr": "önlemek, uzak tutmak",
+  "example_en": "The government borrowed heavily to stave off a financial collapse.",
+  "example_tr": "Hükümet mali bir çöküşü önlemek için yüklü miktarda borçlandı."
+ },
+ {
+  "phrasal_verb": "stem from",
+  "meaning_tr": "kaynaklanmak, ileri gelmek",
+  "example_en": "Many health problems stem from poor diet and lack of exercise.",
+  "example_tr": "Pek çok sağlık sorunu kötü beslenme ve egzersiz eksikliğinden kaynaklanır."
+ },
+ {
+  "phrasal_verb": "step down",
+  "meaning_tr": "istifa etmek, görevi bırakmak",
+  "example_en": "The prime minister stepped down after losing a vote of confidence.",
+  "example_tr": "Başbakan güvenoyunu kaybettikten sonra görevinden istifa etti."
+ },
+ {
+  "phrasal_verb": "step in",
+  "meaning_tr": "müdahale etmek, devreye girmek",
+  "example_en": "The central bank stepped in to prevent the currency from collapsing.",
+  "example_tr": "Merkez bankası para biriminin çökmesini önlemek için müdahale etti."
+ },
+ {
+  "phrasal_verb": "step up",
+  "meaning_tr": "artırmak, yoğunlaştırmak",
+  "example_en": "Police have stepped up efforts to combat online fraud.",
+  "example_tr": "Polis çevrim içi dolandırıcılıkla mücadele çabalarını artırdı."
+ },
+ {
+  "phrasal_verb": "stick to",
+  "meaning_tr": "bağlı kalmak, sadık kalmak",
+  "example_en": "Patients who stick to their treatment plans recover more quickly.",
+  "example_tr": "Tedavi planlarına bağlı kalan hastalar daha hızlı iyileşir."
+ },
+ {
+  "phrasal_verb": "stir up",
+  "meaning_tr": "kışkırtmak, körüklemek, alevlendirmek",
+  "example_en": "The speech stirred up anger among workers already worried about their jobs.",
+  "example_tr": "Konuşma, işleri konusunda zaten endişeli olan işçiler arasında öfkeyi körükledi."
+ },
+ {
+  "phrasal_verb": "sum up",
+  "meaning_tr": "özetlemek",
+  "example_en": "In the final chapter, the author sums up the main arguments of the book.",
+  "example_tr": "Yazar son bölümde kitabın ana argümanlarını özetliyor."
+ },
+ {
+  "phrasal_verb": "take after",
+  "meaning_tr": "benzemek, çekmek",
+  "example_en": "Studies show that children often take after their parents in personality traits.",
+  "example_tr": "Çalışmalar çocukların kişilik özellikleri bakımından sıklıkla anne babalarına çektiğini gösteriyor."
+ },
+ {
+  "phrasal_verb": "take in",
+  "meaning_tr": "anlamak, kavramak; içine almak; kandırmak",
+  "example_en": "Students cannot take in so much information in a single lecture.",
+  "example_tr": "Öğrenciler tek bir derste bu kadar çok bilgiyi kavrayamaz."
+ },
+ {
+  "phrasal_verb": "take off",
+  "meaning_tr": "hızla gelişmek; havalanmak; çıkarmak",
+  "example_en": "Online education really took off during the pandemic as schools closed their doors.",
+  "example_tr": "Okullar kapılarını kapatınca çevrim içi eğitim pandemi sırasında gerçekten hızla gelişti."
+ },
+ {
+  "phrasal_verb": "take on",
+  "meaning_tr": "üstlenmek; işe almak; kazanmak",
+  "example_en": "Women increasingly took on leadership roles in the twentieth century.",
+  "example_tr": "Kadınlar yirminci yüzyılda giderek daha fazla liderlik rolü üstlendi."
+ },
+ {
+  "phrasal_verb": "take over",
+  "meaning_tr": "devralmak, kontrolü ele geçirmek",
+  "example_en": "After the founder retired, his daughter took over the management of the company.",
+  "example_tr": "Kurucu emekli olduktan sonra şirketin yönetimini kızı devraldı."
+ },
+ {
+  "phrasal_verb": "take up",
+  "meaning_tr": "başlamak, edinmek; yer kaplamak",
+  "example_en": "Doctors advise older adults to take up a gentle form of exercise such as swimming.",
+  "example_tr": "Doktorlar yaşlı yetişkinlere yüzme gibi hafif bir egzersize başlamalarını öneriyor."
+ },
+ {
+  "phrasal_verb": "tap into",
+  "meaning_tr": "yararlanmak, kullanmak",
+  "example_en": "Developing countries are trying to tap into their vast solar energy potential.",
+  "example_tr": "Gelişmekte olan ülkeler geniş güneş enerjisi potansiyellerinden yararlanmaya çalışıyor."
+ },
+ {
+  "phrasal_verb": "tear down",
+  "meaning_tr": "yıkmak",
+  "example_en": "Much of the old city was torn down to make room for modern buildings.",
+  "example_tr": "Eski şehrin büyük bölümü modern binalara yer açmak için yıkıldı."
+ },
+ {
+  "phrasal_verb": "think over",
+  "meaning_tr": "iyice düşünmek, enine boyuna düşünmek",
+  "example_en": "The board asked for more time to think over the merger proposal.",
+  "example_tr": "Yönetim kurulu birleşme önerisini enine boyuna düşünmek için daha fazla zaman istedi."
+ },
+ {
+  "phrasal_verb": "touch on",
+  "meaning_tr": "değinmek",
+  "example_en": "The lecture only briefly touched on the economic causes of the revolution.",
+  "example_tr": "Konferans devrimin ekonomik nedenlerine yalnızca kısaca değindi."
+ },
+ {
+  "phrasal_verb": "track down",
+  "meaning_tr": "izini sürüp bulmak",
+  "example_en": "Health officials tracked down everyone who had been in contact with the patient.",
+  "example_tr": "Sağlık yetkilileri hastayla temas etmiş herkesin izini sürüp buldu."
+ },
+ {
+  "phrasal_verb": "trickle down",
+  "meaning_tr": "alt kesimlere yayılmak",
+  "example_en": "Critics argue that wealth rarely trickles down from the rich to the poor.",
+  "example_tr": "Eleştirmenler zenginliğin zenginlerden yoksullara nadiren yayıldığını savunuyor."
+ },
+ {
+  "phrasal_verb": "turn around",
+  "meaning_tr": "düzeltmek, iyileştirmek; dönmek",
+  "example_en": "The new manager turned around the failing company within two years.",
+  "example_tr": "Yeni yönetici batmakta olan şirketi iki yıl içinde düzlüğe çıkardı."
+ },
+ {
+  "phrasal_verb": "turn away",
+  "meaning_tr": "geri çevirmek, kabul etmemek",
+  "example_en": "Overcrowded hospitals had to turn away patients during the epidemic.",
+  "example_tr": "Aşırı kalabalık hastaneler salgın sırasında hastaları geri çevirmek zorunda kaldı."
+ },
+ {
+  "phrasal_verb": "turn down",
+  "meaning_tr": "reddetmek; kısmak",
+  "example_en": "The council turned down the proposal to build a new airport near the forest.",
+  "example_tr": "Meclis, ormanın yakınına yeni bir havalimanı yapılması önerisini reddetti."
+ },
+ {
+  "phrasal_verb": "turn in",
+  "meaning_tr": "teslim etmek; ihbar etmek",
+  "example_en": "The committee turned in its final report to the minister last week.",
+  "example_tr": "Komite nihai raporunu geçen hafta bakana teslim etti."
+ },
+ {
+  "phrasal_verb": "turn into",
+  "meaning_tr": "...e dönüşmek, dönüştürmek",
+  "example_en": "In just fifty years, the small fishing village turned into a busy port city.",
+  "example_tr": "Küçük balıkçı köyü yalnızca elli yılda hareketli bir liman kentine dönüştü."
+ },
+ {
+  "phrasal_verb": "turn out",
+  "meaning_tr": "ortaya çıkmak, anlaşılmak; üretmek",
+  "example_en": "The ancient coins turned out to be much older than archaeologists had expected.",
+  "example_tr": "Antik sikkelerin, arkeologların beklediğinden çok daha eski olduğu ortaya çıktı."
+ },
+ {
+  "phrasal_verb": "turn over",
+  "meaning_tr": "teslim etmek, devretmek; çevirmek",
+  "example_en": "The suspect was turned over to the international court in The Hague.",
+  "example_tr": "Şüpheli Lahey'deki uluslararası mahkemeye teslim edildi."
+ },
+ {
+  "phrasal_verb": "turn to",
+  "meaning_tr": "başvurmak, yönelmek",
+  "example_en": "In times of crisis, people often turn to religion for comfort.",
+  "example_tr": "Kriz dönemlerinde insanlar teselli için sıklıkla dine yönelir."
+ },
+ {
+  "phrasal_verb": "turn up",
+  "meaning_tr": "gelmek, ortaya çıkmak; bulunmak",
+  "example_en": "Fewer voters than expected turned up at the polling stations.",
+  "example_tr": "Sandık başına beklenenden daha az seçmen geldi."
+ },
+ {
+  "phrasal_verb": "use up",
+  "meaning_tr": "tüketmek, bitirmek",
+  "example_en": "Humanity uses up the Earth's yearly resources in less than eight months.",
+  "example_tr": "İnsanlık Dünya'nın yıllık kaynaklarını sekiz aydan kısa sürede tüketiyor."
+ },
+ {
+  "phrasal_verb": "usher in",
+  "meaning_tr": "başlatmak, müjdelemek",
+  "example_en": "The invention of the printing press ushered in a new era of learning.",
+  "example_tr": "Matbaanın icadı yeni bir öğrenme çağını başlattı."
+ },
+ {
+  "phrasal_verb": "ward off",
+  "meaning_tr": "savuşturmak, önlemek",
+  "example_en": "Vitamin C is often said to help ward off colds.",
+  "example_tr": "C vitamininin soğuk algınlığını önlemeye yardımcı olduğu sıklıkla söylenir."
+ },
+ {
+  "phrasal_verb": "water down",
+  "meaning_tr": "sulandırmak, etkisini azaltmak",
+  "example_en": "Under pressure from industry, the government watered down the new environmental law.",
+  "example_tr": "Sanayinin baskısıyla hükümet yeni çevre yasasının içini boşalttı."
+ },
+ {
+  "phrasal_verb": "wear off",
+  "meaning_tr": "etkisi geçmek, azalmak",
+  "example_en": "The effects of the anaesthetic usually wear off within a few hours.",
+  "example_tr": "Anestezinin etkisi genellikle birkaç saat içinde geçer."
+ },
+ {
+  "phrasal_verb": "wear out",
+  "meaning_tr": "yıpranmak, eskimek; çok yormak",
+  "example_en": "Joints can gradually wear out as a result of excessive physical activity.",
+  "example_tr": "Eklemler aşırı fiziksel aktivite sonucunda yavaş yavaş yıpranabilir."
+ },
+ {
+  "phrasal_verb": "weed out",
+  "meaning_tr": "ayıklamak, elemek",
+  "example_en": "The first interview is designed to weed out unsuitable candidates.",
+  "example_tr": "İlk mülakat uygun olmayan adayları elemek için tasarlanmıştır."
+ },
+ {
+  "phrasal_verb": "weigh up",
+  "meaning_tr": "tartmak, değerlendirmek",
+  "example_en": "Patients should weigh up the risks and benefits before choosing surgery.",
+  "example_tr": "Hastalar ameliyatı seçmeden önce riskleri ve faydaları tartmalıdır."
+ },
+ {
+  "phrasal_verb": "win over",
+  "meaning_tr": "ikna etmek, kazanmak",
+  "example_en": "The candidate managed to win over many undecided voters in the final week.",
+  "example_tr": "Aday son hafta birçok kararsız seçmeni kazanmayı başardı."
+ },
+ {
+  "phrasal_verb": "wind up",
+  "meaning_tr": "sonunda ...olmak; kapatmak, sona erdirmek",
+  "example_en": "Many unemployed graduates wind up taking jobs unrelated to their degrees.",
+  "example_tr": "İşsiz pek çok mezun sonunda diplomalarıyla ilgisi olmayan işlerde çalışıyor."
+ },
+ {
+  "phrasal_verb": "wipe out",
+  "meaning_tr": "yok etmek, silip süpürmek",
+  "example_en": "A meteorite impact may have wiped out the dinosaurs 66 million years ago.",
+  "example_tr": "Bir göktaşı çarpması dinozorları 66 milyon yıl önce yok etmiş olabilir."
+ },
+ {
+  "phrasal_verb": "work on",
+  "meaning_tr": "üzerinde çalışmak",
+  "example_en": "A team of engineers is working on a battery that charges in minutes.",
+  "example_tr": "Bir mühendis ekibi dakikalar içinde şarj olan bir pil üzerinde çalışıyor."
+ },
+ {
+  "phrasal_verb": "work out",
+  "meaning_tr": "çözmek, bulmak, hesaplamak; spor yapmak",
+  "example_en": "Engineers worked out a cheaper way to remove salt from seawater.",
+  "example_tr": "Mühendisler deniz suyundaki tuzu gidermenin daha ucuz bir yolunu buldu."
+ },
+ {
+  "phrasal_verb": "wrap up",
+  "meaning_tr": "bitirmek, sonuçlandırmak; sarmak",
+  "example_en": "The conference wrapped up with a discussion of future research priorities.",
+  "example_tr": "Konferans gelecekteki araştırma öncelikleri üzerine bir tartışmayla sona erdi."
+ },
+ {
+  "phrasal_verb": "write off",
+  "meaning_tr": "zarar yazmak, silmek; gözden çıkarmak",
+  "example_en": "The bank was forced to write off millions of dollars in bad loans.",
+  "example_tr": "Banka milyonlarca dolarlık batık krediyi zarar yazmak zorunda kaldı."
+ },
+ {
+  "phrasal_verb": "zero in on",
+  "meaning_tr": "odaklanmak, hedef almak",
+  "example_en": "The new study zeroes in on the role of gut bacteria in obesity.",
+  "example_tr": "Yeni çalışma bağırsak bakterilerinin obezitedeki rolüne odaklanıyor."
+ }
 ]

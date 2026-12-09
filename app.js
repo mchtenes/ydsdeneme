@@ -35,6 +35,15 @@ const MODES = {
 };
 
 const PREP_TOPICS = { time: 'Zaman', place: 'Yer', expression: 'Kalıp', dependent: 'Edat alan kelime' };
+const TYPE_TR = {
+  contrast: 'zıtlık', concession: 'karşıtlık (-e rağmen)', cause: 'sebep', result: 'sonuç', purpose: 'amaç',
+  condition: 'koşul', time: 'zaman', addition: 'ekleme', example: 'örnek', similarity: 'benzerlik',
+  alternative: 'seçenek', explanation: 'açıklama', exception: 'istisna',
+};
+const FORM_TR = {
+  clause: 'ardından tam cümle gelir', phrase: 'ardından isim / -ing gelir', adverb: 'cümle başında, virgülle',
+  infinitive: 'ardından yalın fiil gelir', correlative: 'iki parçalı',
+};
 const POS_TR = { n: 'isim', v: 'fiil', adj: 'sıfat', adv: 'zarf', phr: 'kalıp', conj: 'bağlaç', prep: 'edat' };
 
 // Anlamca aynı işi gören bağlaçlar birbirine çeldirici olmasın.
@@ -205,12 +214,14 @@ async function loadData() {
   D.grammar = bank(grammar.value, 'grammar', 'g:');
 
   D.phrasal = (phrasal.value || []).map((p) => ({
-    deck: 'phrasal', key: 'p:' + p.phrasal_verb.toLowerCase(), en: p.phrasal_verb, tr: tidy(p.meaning_tr), ex: cap(tidy(p.example_en)),
+    deck: 'phrasal', key: 'p:' + p.phrasal_verb.toLowerCase(), en: p.phrasal_verb, tr: tidy(p.meaning_tr),
+    ex: cap(tidy(p.example_en)), exTr: tidy(p.example_tr),
   }));
 
   D.connectors = (connectors.value || []).map((c) => ({
     deck: 'connectors', key: 'c:' + c.connector.toLowerCase(), en: c.connector, tr: tidy(c.turkishMeaning),
     ex: tidy(c.englishSentence), exTr: tidy(c.turkishSentence),
+    type: c.type || '', form: c.form || '', note: tidy(c.note),
   }));
 
   D.tenses = (tenses.value || []).map((t) => ({
@@ -301,6 +312,14 @@ function filledHTML(marked, fills) {
   return esc(marked).replace(/\u0001/g, () => `<mark>${esc(fills[Math.min(i++, fills.length - 1)])}</mark>`);
 }
 
+function connectorExplain(item) {
+  const meta = [TYPE_TR[item.type], FORM_TR[item.form]].filter(Boolean).join(' · ');
+  return `<p><b>${esc(connectorLabel(item.en))}: ${esc(item.tr)}</b></p>`
+    + (meta ? `<p class="small muted">${esc(meta)}</p>` : '')
+    + (item.note ? `<p>${esc(item.note)}</p>` : '')
+    + `<p class="muted">${esc(item.exTr)}</p>`;
+}
+
 function makeQuestion(item, variant) {
   const pool = D[item.deck];
   const q = { item, variant, options: [], speak: null };
@@ -328,7 +347,7 @@ function makeQuestion(item, variant) {
       q.ask = 'Hangi phrasal verb bu anlama gelir?';
       q.prompt = `<div class="word tr long"><mark>${esc(item.tr)}</mark></div>`;
       const ds = pickDistractors(item, pool, 3, () => false, (x) => x.en);
-      q.explain = `<p class="ex">${esc(item.ex)}</p>`;
+      q.explain = `<p class="ex">${esc(item.ex)}</p>${item.exTr ? `<p class="muted">${esc(item.exTr)}</p>` : ''}`;
       return finish([item, ...ds].map((x) => opt(x, x.en, x.tr)));
     }
     q.ask = 'Bu phrasal verb ne anlama gelir?';
@@ -340,7 +359,11 @@ function makeQuestion(item, variant) {
 
   if (item.deck === 'connectors') {
     const group = connectorGroup(item.en);
-    const same = (x) => group.includes(connectorLabel(x.en).toLowerCase());
+    const typed = item.type && item.form;
+    const twoPart = (x) => connectorLabel(x.en).includes('...');
+    const same = (x) => (typed && x.type
+      ? x.type === item.type && (x.form === item.form || !marked)
+      : group.includes(connectorLabel(x.en).toLowerCase()));
     const marked = variant === 'blank' ? blankConnector(item) : null;
     if (marked) {
       q.ask = 'Boşluğa hangi bağlaç gelir?';
@@ -349,16 +372,27 @@ function makeQuestion(item, variant) {
       // orijinal büyük/küçük harfi korumak için cümledeki gerçek metni kullan
       const fills = parts.map((p) => { const m = new RegExp(reEsc(p), 'i').exec(item.ex); return m ? m[0] : p; });
       q.filled = `<p class="sentence">${filledHTML(marked, fills)}</p>`;
-      q.explain = `<p><b>${esc(connectorLabel(item.en))}: ${esc(item.tr)}</b></p><p>${esc(item.exTr)}</p>`;
+      q.explain = connectorExplain(item);
       q.speakAfter = item.ex;
-      const ds = pickDistractors(item, pool, 3, same, (x) => connectorLabel(x.en));
+      // tek boşluğa iki parçalı bağlaç (ya da tersi) konmaz
+      const fits = pool.filter((x) => twoPart(x) === twoPart(item));
+      let ds;
+      if (typed) {
+        // YDS tuzağı: aynı anlamda ama farklı yapıda bir şık (although ↔ despite) + aynı yapıda farklı anlamlar
+        const trap = shuffle(fits.filter((x) => x.key !== item.key && x.type === item.type && x.form !== item.form)).slice(0, Math.random() < 0.6 ? 1 : 0);
+        const sameForm = fits.filter((x) => x.form === item.form && !trap.includes(x));
+        ds = [...trap, ...pickDistractors(item, sameForm, 3 - trap.length, (x) => same(x) || trap.includes(x), (x) => connectorLabel(x.en))];
+        if (ds.length < 3) ds.push(...pickDistractors(item, fits, 3 - ds.length, (x) => same(x) || ds.includes(x), (x) => connectorLabel(x.en)));
+      } else {
+        ds = pickDistractors(item, fits, 3, same, (x) => connectorLabel(x.en));
+      }
       return finish([item, ...ds].map((x) => opt(x, connectorLabel(x.en), x.tr)));
     }
     q.variant = 'meaning';
     q.ask = 'Bu bağlaç ne anlama gelir?';
     q.prompt = `<div class="word"><mark>${esc(connectorLabel(item.en))}</mark></div><p class="sub">${esc(item.ex)}</p>`;
     q.speak = connectorLabel(item.en);
-    q.explain = `<p>${esc(item.exTr)}</p>`;
+    q.explain = connectorExplain(item);
     const ds = pickDistractors(item, pool, 3, same);
     return finish([item, ...ds].map((x) => opt(x, x.tr, connectorLabel(x.en))));
   }
@@ -670,7 +704,7 @@ function showAnswer() {
   }
   if (q.filled) { const pr = $('.card .prompt-row > div'); if (pr) pr.innerHTML = q.filled; }
   if (!explain && item.deck === 'phrasal') {
-    explain = `<p><b>${esc(item.en)}: ${esc(item.tr)}</b></p><p>${esc(item.ex)}</p>`;
+    explain = `<p><b>${esc(item.en)}: ${esc(item.tr)}</b></p><p>${esc(item.ex)}</p>${item.exTr ? `<p class="muted">${esc(item.exTr)}</p>` : ''}`;
   }
   $('#after').innerHTML = explain ? `<div class="explain">${explain}</div>` : '';
 
@@ -800,7 +834,8 @@ function entryBody(it) {
   if (it.deck === 'tenses') {
     html += `<p><b>Yapı:</b> ${esc(it.structure)}</p><p class="ex">${esc(it.ex)}</p><p class="muted">${esc(it.exTr)}</p><p class="muted">${esc(it.hint)}</p>`;
   } else if (it.deck === 'connectors') {
-    html += `<p class="ex">${esc(it.ex)}</p><p class="muted">${esc(it.exTr)}</p>`;
+    const meta = [TYPE_TR[it.type], FORM_TR[it.form]].filter(Boolean).join(' · ');
+    html += `${meta ? `<p class="small muted">${esc(meta)}</p>` : ''}<p class="ex">${esc(it.ex)}</p><p class="muted">${esc(it.exTr)}</p>${it.note ? `<p>${esc(it.note)}</p>` : ''}`;
   } else if (it.ex) {
     html += `<p class="ex">${esc(it.ex)}</p>${it.exTr ? `<p class="muted">${esc(it.exTr)}</p>` : ''}`;
   }
