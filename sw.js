@@ -1,6 +1,6 @@
 // YDS Master çevrimdışı önbellek
 // Uygulama dosyalarını değiştirdiğinde VERSION'ı artır.
-const VERSION = 'v4';
+const VERSION = 'v5';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 const FONTS = 'fonts';
@@ -9,7 +9,8 @@ const SHELL_FILES = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-180.png',
 ];
-const DATA_FILES = ['words.json', 'phrasal-verbs.json', 'connectors.json', 'tenses.json', 'prepositions.json', 'tense-questions.json'];
+const DATA_FILES = ['words.json', 'phrasal-verbs.json', 'connectors.json', 'tenses.json', 'prepositions.json', 'tense-questions.json',
+  'completion.json', 'translation.json', 'irrelevant.json', 'synonyms.json', 'families.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {

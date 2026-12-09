@@ -20,7 +20,21 @@ const DECKS = {
   tenses:     { name: 'Zaman yapıları', short: 'Zaman yapısı',  inLibrary: true },
   preps:      { name: 'At / in / on',   short: 'Edat' },
   grammar:    { name: 'Zaman soruları', short: 'Zaman sorusu' },
+  completion: { name: 'Cümle tamamlama', short: 'Cümle tamamlama' },
+  translation:{ name: 'Çeviri',          short: 'Çeviri' },
+  irrelevant: { name: 'Anlamı bozan cümle', short: 'Anlamı bozan cümle' },
+  synonyms:   { name: 'Eş anlamlılar',   short: 'Eş anlamlı' },
+  families:   { name: 'Kelime aileleri', short: 'Kelime ailesi' },
 };
+
+// Kendi şıkları olan soru bankaları: [deste, dosya, anahtar öneki]
+const BANKS = [
+  ['preps', 'prepositions.json', 'e:'], ['grammar', 'tense-questions.json', 'g:'],
+  ['completion', 'completion.json', 'k:'], ['translation', 'translation.json', 'x:'],
+  ['irrelevant', 'irrelevant.json', 'i:'], ['synonyms', 'synonyms.json', 's:'], ['families', 'families.json', 'f:'],
+];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V'];
+const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
 const MODES = {
   mix:       { title: 'Günün karışığı', deck: null },
@@ -31,8 +45,24 @@ const MODES = {
   connector: { title: 'Bağlaçlar',      deck: 'connectors', desc: 'Cümlede boşluk doldur' },
   phrasal:   { title: 'Phrasal verbs',  deck: 'phrasal',    desc: 'Anlam ve kullanım' },
   tense:     { title: 'Zaman yapıları', deck: 'tenses',     desc: 'Cümlenin zamanını bul' },
+  completion:  { title: 'Cümle tamamlama', deck: 'completion',  desc: 'Yarım cümleyi tamamla' },
+  translation: { title: 'Çeviri',          deck: 'translation', desc: 'En doğru çeviriyi seç' },
+  irrelevant:  { title: 'Anlamı bozan cümle', deck: 'irrelevant', desc: 'Akışı bozanı bul' },
+  synonyms:    { title: 'Eş anlamlılar',   deck: 'synonyms',    desc: 'En yakın anlamı seç' },
+  families:    { title: 'Kelime aileleri', deck: 'families',    desc: 'İsim, fiil, sıfat, zarf' },
   mistakes:  { title: 'Yanlışlarım',    deck: null,         desc: 'Takıldığın sorular' },
 };
+
+const MODE_GROUPS = [
+  ['Sınav soruları', ['completion', 'translation', 'irrelevant']],
+  ['Kelime', ['w-en', 'w-tr', 'synonyms', 'families', 'phrasal']],
+  ['Dilbilgisi', ['grammar', 'prep', 'connector', 'tense']],
+];
+
+// Mini deneme: YDS'deki soru tiplerinin oranına yakın 20 soru
+const EXAM_PLAN = [['words', 1], ['synonyms', 2], ['families', 1], ['phrasal', 1], ['grammar', 3], ['preps', 2],
+  ['connectors', 2], ['completion', 3], ['translation', 3], ['irrelevant', 2]];
+const EXAM_MINUTES = 25;
 
 const PREP_TOPICS = { time: 'Zaman', place: 'Yer', expression: 'Kalıp', dependent: 'Edat alan kelime' };
 const TYPE_TR = {
@@ -45,6 +75,15 @@ const FORM_TR = {
   infinitive: 'ardından yalın fiil gelir', correlative: 'iki parçalı',
 };
 const POS_TR = { n: 'isim', v: 'fiil', adj: 'sıfat', adv: 'zarf', phr: 'kalıp', conj: 'bağlaç', prep: 'edat' };
+const TOPIC_TR = {
+  completion: { ...TYPE_TR, relative: 'sıfat cümleciği', comparison: 'karşılaştırma', reference: 'gönderim (this, they…)', tense: 'zaman uyumu' },
+  families: { noun: 'isim', verb: 'fiil', adjective: 'sıfat', adverb: 'zarf', participle: '-ing / -ed hâli', negative: 'olumsuz ön ek' },
+  translation: { 'en-tr': 'İngilizce → Türkçe', 'tr-en': 'Türkçe → İngilizce' },
+  synonyms: POS_TR,
+  words: POS_TR,
+  connectors: TYPE_TR,
+  tenses: { present: 'present zamanlar', past: 'past zamanlar', future: 'future zamanlar' },
+};
 
 // Anlamca aynı işi gören bağlaçlar birbirine çeldirici olmasın.
 const CONNECTOR_GROUPS = [
@@ -105,10 +144,10 @@ function loadState() {
   try {
     const raw = JSON.parse(localStorage.getItem(STORE_KEY));
     if (raw && typeof raw === 'object') {
-      return { items: raw.items || {}, days: raw.days || {}, settings: { ...DEFAULT_SETTINGS, ...(raw.settings || {}) } };
+      return { items: raw.items || {}, days: raw.days || {}, exams: raw.exams || [], settings: { ...DEFAULT_SETTINGS, ...(raw.settings || {}) } };
     }
   } catch (e) { /* bozuk kayıt: sıfırdan başla */ }
-  return { items: {}, days: {}, settings: { ...DEFAULT_SETTINGS } };
+  return { items: {}, days: {}, exams: [], settings: { ...DEFAULT_SETTINGS } };
 }
 const S = loadState();
 function save() {
@@ -166,7 +205,7 @@ function streak() {
 
 /* ---------------- Veri ---------------- */
 
-const D = { words: [], phrasal: [], connectors: [], tenses: [], preps: [], grammar: [] };
+const D = { words: [], phrasal: [], connectors: [], tenses: [], preps: [], grammar: [], completion: [], translation: [], irrelevant: [], synonyms: [], families: [] };
 const POS_CLASS = { n: 'noun', v: 'verb', adj: 'adj', adv: 'adv', phr: 'phrase', conj: 'conj', prep: 'prep' };
 const BY_KEY = new Map();
 
@@ -187,9 +226,9 @@ async function fetchJSON(url) {
 }
 
 async function loadData() {
-  const [words, phrasal, connectors, tenses, preps, grammar] = await Promise.allSettled([
+  const [words, phrasal, connectors, tenses, ...banks] = await Promise.allSettled([
     fetchJSON('words.json'), fetchJSON('phrasal-verbs.json'), fetchJSON('connectors.json'), fetchJSON('tenses.json'),
-    fetchJSON('prepositions.json'), fetchJSON('tense-questions.json'),
+    ...BANKS.map(([, file]) => fetchJSON(file)),
   ]);
   if (words.status !== 'fulfilled') throw new Error('words');
 
@@ -204,14 +243,24 @@ async function loadData() {
     .map((w) => ({ ...w, cls: POS_CLASS[w.pos] || wordClass(w.en) }));
 
   // Kendi şıkları olan soru bankaları
-  const bank = (arr, deck, prefix) => (arr || [])
-    .filter((x) => x && x.q && Array.isArray(x.options) && x.options.includes(x.answer) && x.q.includes('___'))
-    .map((x) => ({
-      deck, key: prefix + x.id, en: x.q.replace('___', x.answer), q: x.q, answer: x.answer, choices: x.options,
-      tr: tidy(x.tr), why: tidy(x.why), topic: x.topic || x.tense || '',
-    }));
-  D.preps = bank(preps.value, 'preps', 'e:');
-  D.grammar = bank(grammar.value, 'grammar', 'g:');
+  const bank = (arr, deck, prefix) => (Array.isArray(arr) ? arr : []).map((x) => {
+    if (!x || !x.id) return null;
+    if (Array.isArray(x.sentences)) {
+      // anlamı bozan cümle: cevap 1 tabanlı sıra
+      if (x.sentences.length !== 5 || !(x.answer >= 1 && x.answer <= 5)) return null;
+      return {
+        deck, key: prefix + x.id, sentences: x.sentences.map(tidy), choices: ROMAN.slice(), answer: ROMAN[x.answer - 1],
+        en: tidy(x.tr) || x.sentences[0], tr: tidy(x.tr), why: tidy(x.why), topic: 'all', subject: x.topic || '',
+      };
+    }
+    if (!x.q || !Array.isArray(x.options) || !x.options.includes(x.answer)) return null;
+    const blank = x.q.includes('___');
+    return {
+      deck, key: prefix + x.id, q: x.q, blank, answer: x.answer, choices: x.options, focus: x.focus || '', word: x.word || '',
+      en: blank ? x.q.replace('___', x.answer) : x.q, tr: tidy(x.tr), why: tidy(x.why), topic: x.topic || x.tense || '',
+    };
+  }).filter(Boolean);
+  BANKS.forEach(([deck, , prefix], i) => { D[deck] = bank(banks[i].value, deck, prefix); });
 
   D.phrasal = (phrasal.value || []).map((p) => ({
     deck: 'phrasal', key: 'p:' + p.phrasal_verb.toLowerCase(), en: p.phrasal_verb, tr: tidy(p.meaning_tr),
@@ -320,6 +369,69 @@ function connectorExplain(item) {
     + `<p class="muted">${esc(item.exTr)}</p>`;
 }
 
+const BANK_ASK = {
+  preps: 'Boşluğa hangi edat gelir?',
+  grammar: 'Boşluğa hangisi gelir?',
+  completion: 'Cümleyi en uygun şekilde tamamlayan hangisi?',
+  families: 'Boşluğa kelimenin hangi hâli gelir?',
+  synonyms: 'İşaretli kelimeye anlamca en yakın hangisi?',
+  irrelevant: 'Parçanın anlam bütünlüğünü bozan cümle hangisi?',
+};
+
+function bankQuestion(item, q) {
+  const d = item.deck;
+  q.ask = BANK_ASK[d] || '';
+  if (d === 'irrelevant') {
+    const list = (odd) => `<ol class="para">${item.sentences.map((t, i) => `<li${odd && ROMAN[i] === item.answer ? ' class="odd"' : ''}><span class="rn">(${ROMAN[i]})</span> ${esc(t)}</li>`).join('')}</ol>`;
+    q.prompt = list(false);
+    q.filled = list(true);
+    q.compact = true;
+  } else if (d === 'translation') {
+    const toTr = item.topic === 'en-tr';
+    q.ask = toTr ? 'Bu cümlenin en doğru Türkçesi hangisi?' : 'Bu cümlenin en doğru İngilizcesi hangisi?';
+    q.prompt = `<p class="sentence">${esc(item.q)}</p>`;
+    q.speakAfter = toTr ? item.q : item.answer;
+  } else if (item.blank) {
+    const marked = item.q.replace('___', '\u0001');
+    q.prompt = `<p class="sentence">${blankHTML(marked)}</p>`;
+    q.filled = `<p class="sentence">${filledHTML(marked, [item.answer])}</p>`;
+    q.speakAfter = item.en;
+  } else {
+    // eş anlamlı: hedef kelime cümlede işaretlenir
+    let html = esc(item.q);
+    if (item.focus) {
+      const re = new RegExp(`(?<![A-Za-z])${reEsc(esc(item.focus))}(?![A-Za-z])`, 'i');
+      html = html.replace(re, (m) => `<mark>${m}</mark>`);
+    }
+    q.prompt = `<p class="sentence">${html}</p>`;
+    q.speakAfter = item.q;
+  }
+  if (['translation', 'completion'].includes(d)) q.compact = true;
+  const label = topicLabel(item);
+  q.explain = `${label ? `<p><b>${esc(label)}</b></p>` : ''}<p>${esc(item.why)}</p>${item.tr && d !== 'irrelevant' ? `<p class="muted">${esc(item.tr)}</p>` : ''}`;
+  q.long = item.choices.some((c) => c.length > 28);
+  q.options = shuffle(item.choices.map((c) => ({ key: item.key, label: c, reveal: '', correct: c === item.answer })));
+  if (d === 'irrelevant') q.options = item.choices.map((c) => ({ key: item.key, label: c, reveal: '', correct: c === item.answer }));
+  return q;
+}
+
+// Zayıf konu analizi için her öğenin konusu
+function topicOf(item) {
+  switch (item.deck) {
+    case 'words': case 'synonyms': return item.deck === 'words' ? (item.pos || 'all') : (item.topic || 'all');
+    case 'connectors': return item.type || 'all';
+    case 'tenses': return item.cat || 'all';
+    case 'phrasal': case 'irrelevant': return 'all';
+    default: return item.topic || 'all';
+  }
+}
+function topicLabel(item, topic = topicOf(item)) {
+  if (topic === 'all') return '';
+  if (item.deck === 'preps') return PREP_TOPICS[topic] || topic;
+  if (item.deck === 'grammar') return topic;
+  return TOPIC_TR[item.deck]?.[topic] || topic;
+}
+
 function makeQuestion(item, variant) {
   const pool = D[item.deck];
   const q = { item, variant, options: [], speak: null };
@@ -397,17 +509,7 @@ function makeQuestion(item, variant) {
     return finish([item, ...ds].map((x) => opt(x, x.tr, connectorLabel(x.en))));
   }
 
-  if (item.deck === 'preps' || item.deck === 'grammar') {
-    const marked = item.q.replace('___', '\u0001');
-    q.ask = item.deck === 'preps' ? 'Boşluğa hangi edat gelir?' : 'Boşluğa hangisi gelir?';
-    q.prompt = `<p class="sentence">${blankHTML(marked)}</p>`;
-    q.filled = `<p class="sentence">${filledHTML(marked, [item.answer])}</p>`;
-    q.speakAfter = item.en;
-    const label = item.deck === 'preps' ? (PREP_TOPICS[item.topic] || '') : item.topic;
-    q.explain = `${label ? `<p><b>${esc(label)}</b></p>` : ''}<p>${esc(item.why)}</p><p class="muted">${esc(item.tr)}</p>`;
-    q.options = shuffle(item.choices.map((c) => ({ key: item.key, label: c, reveal: '', correct: c === item.answer })));
-    return q;
-  }
+  if (item.choices) return bankQuestion(item, q);
 
   // zamanlar: aynı gruptaki (present/past/future) zamanlar çeldirici olur, böylece soru gerçekten ayırt ettirir
   const sameCat = pool.filter((x) => x.cat === item.cat && x.key !== item.key);
@@ -430,8 +532,8 @@ function variantFor(item, mode) {
     case 'words': return mode === 'w-tr' ? 'tr2en' : mode === 'w-en' ? 'en2tr' : (r < 0.75 ? 'en2tr' : 'tr2en');
     case 'phrasal': return r < 0.65 ? 'meaning' : 'reverse';
     case 'connectors': return r < 0.8 ? 'blank' : 'meaning';
-    case 'preps': case 'grammar': return 'blank';
-    default: return r < 0.7 ? 'example' : 'structure';
+    case 'tenses': return r < 0.7 ? 'example' : 'structure';
+    default: return 'bank';
   }
 }
 
@@ -439,6 +541,10 @@ function variantFor(item, mode) {
 
 function poolFor(mode) {
   if (mode === 'mix' || mode === 'mistakes') return Object.values(D).flat();
+  if (mode.startsWith('topic:')) {
+    const [, deck, topic] = mode.split(':');
+    return (D[deck] || []).filter((it) => topicOf(it) === topic);
+  }
   return D[MODES[mode].deck];
 }
 
@@ -464,7 +570,8 @@ function buildQueue(mode) {
     let fresh;
     if (mode === 'mix') {
       // yeni öğeleri desteler arasında dengeli dağıt
-      const weights = [['words', 0.45], ['grammar', 0.15], ['preps', 0.1], ['connectors', 0.12], ['phrasal', 0.1], ['tenses', 0.08]];
+      const weights = [['words', 0.3], ['grammar', 0.1], ['preps', 0.07], ['connectors', 0.08], ['phrasal', 0.07], ['tenses', 0.03],
+        ['completion', 0.1], ['translation', 0.07], ['irrelevant', 0.05], ['synonyms', 0.08], ['families', 0.05]];
       const buckets = Object.fromEntries(weights.map(([d]) => [d, shuffle(newItems(D[d]))]));
       fresh = [];
       let guard = 0;
@@ -475,6 +582,10 @@ function buildQueue(mode) {
         if (!next) break;
         fresh.push(next);
       }
+    } else if (mode.startsWith('topic:')) {
+      // zayıf konu: önce yanlış yapılanlar, sonra yeniler
+      const missed = pool.filter((it) => !due.includes(it) && rec(it.key)?.bad).sort((a, b) => rec(b.key).bad - rec(a.key).bad);
+      fresh = [...missed, ...shuffle(newItems(pool))].slice(0, size - due.length);
     } else {
       fresh = shuffle(newItems(pool)).slice(0, size - due.length);
     }
@@ -582,11 +693,17 @@ function renderToday(view) {
       <p class="small muted" style="margin-top:8px;text-align:center">${S.settings.sessionSize} soru · ${mainSub}</p>
     </section>
 
-    <h2>Konuya göre</h2>
-    <div class="modes">
-      ${['w-en', 'w-tr', 'grammar', 'prep', 'connector', 'phrasal', 'tense'].filter((m) => D[MODES[m].deck].length).map((m, i, all) => modeCard(m, all.length % 2 && i === all.length - 1 ? ' wide' : '')).join('')}
-      ${modeCard('mistakes', ' wide')}
-    </div>
+    <button class="exam-card" id="exam">
+      <span><b>Mini deneme</b><span>20 soru · ${EXAM_MINUTES} dakika · tüm soru tipleri</span></span>
+      <span class="exam-last">${S.exams.length ? `Son: ${S.exams[S.exams.length - 1].ok}/${S.exams[S.exams.length - 1].n}` : 'Başla'}</span>
+    </button>
+
+    ${MODE_GROUPS.map(([title, modes]) => {
+      const list = modes.filter((m) => D[MODES[m].deck]?.length);
+      if (!list.length) return '';
+      return `<h2>${esc(title)}</h2><div class="modes">${list.map((m, i) => modeCard(m, list.length % 2 && i === list.length - 1 ? ' wide' : '')).join('')}</div>`;
+    }).join('')}
+    <div class="modes" style="margin-top:10px">${modeCard('mistakes', ' wide')}</div>
 
     <h2>Kutuların</h2>
     <div class="shelf" role="img" aria-label="${boxes.map((n, i) => `${boxLabels[i]}: ${n}`).join(', ')}">
@@ -601,18 +718,51 @@ function renderToday(view) {
   `;
 
   view.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => startSession(b.dataset.mode)));
+  $('#exam').addEventListener('click', startExam);
 }
 
 /* ---------------- Oturum ---------------- */
 
-function startSession(mode) {
-  const queue = buildQueue(mode);
+function startSession(mode, queue = buildQueue(mode), exam = null) {
   if (!queue.length) { toast('Bu bölümde sorulacak bir şey kalmadı.'); return; }
-  session = { mode, queue, i: 0, answered: null, correct: 0, firstTry: 0, misses: [], q: null };
+  clearInterval(examTimer);
+  session = { mode, queue, i: 0, answered: null, correct: 0, firstTry: 0, misses: [], q: null, exam, log: [] };
+  if (exam) examTimer = setInterval(tickExam, 1000);
   session.q = makeQuestion(queue[0].item, queue[0].variant);
   if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
   go('session');
   window.scrollTo(0, 0);
+}
+
+let examTimer = null;
+
+function startExam() {
+  const queue = [];
+  for (const [deck, n] of EXAM_PLAN) {
+    // önce hiç görülmemiş sorular, yetmezse herhangileri
+    const pool = D[deck];
+    const pick = [...shuffle(newItems(pool)), ...shuffle(pool)].filter((it, i, a) => a.indexOf(it) === i).slice(0, n);
+    for (const item of pick) queue.push({ item, variant: deck === 'connectors' ? 'blank' : variantFor(item, 'w-en'), retry: false });
+  }
+  if (queue.length < 5) { toast('Deneme için yeterli soru yüklenemedi.'); return; }
+  // YDS sırasına yakın: kelime ve dilbilgisi önce, sınav tipleri sonra
+  startSession('exam', queue, { start: Date.now(), limit: EXAM_MINUTES * 60000 });
+}
+
+function examLeft() { return session?.exam ? session.exam.limit - (Date.now() - session.exam.start) : 0; }
+function fmtTime(ms) { const t = Math.max(0, Math.round(ms / 1000)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, '0')}`; }
+function tickExam() {
+  if (!session?.exam || route() !== 'session') { clearInterval(examTimer); return; }
+  const left = examLeft();
+  const el = $('#timer');
+  if (el) { el.textContent = fmtTime(left); el.classList.toggle('low', left < 120000); }
+  if (left <= 0 && session.i < session.queue.length) {
+    clearInterval(examTimer);
+    session.exam.timeUp = true;
+    session.i = session.queue.length;
+    toast('Süre doldu.');
+    renderSession($('#view'));
+  }
 }
 
 function renderSession(view) {
@@ -621,7 +771,7 @@ function renderSession(view) {
   const q = s.q;
   const total = s.queue.length;
   const pct = Math.round((s.i / total) * 100);
-  const deckTag = s.mode === 'mix' || s.mode === 'mistakes' ? `<span class="tag">${esc(DECKS[q.item.deck].short)}</span>` : '';
+  const deckTag = ['mix', 'mistakes', 'exam'].includes(s.mode) || s.mode.startsWith('topic:') ? `<span class="tag">${esc(DECKS[q.item.deck].short)}</span>` : '';
   const retryTag = s.queue[s.i].retry ? '<span class="tag">Tekrar</span> ' : '';
 
   view.innerHTML = `
@@ -629,9 +779,10 @@ function renderSession(view) {
       <button class="icon-btn" id="quit" aria-label="Oturumu bitir">${CLOSE}</button>
       <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${s.i}"><i style="width:${pct}%"></i></div>
       <span class="count">${s.i + 1} / ${total}</span>
+      ${s.exam ? `<span class="timer" id="timer">${fmtTime(examLeft())}</span>` : ''}
     </div>
 
-    <section class="card">
+    <section class="card${q.compact ? ' compact' : ''}">
       <p class="ask">${esc(q.ask)}</p>
       <div class="prompt-row">
         <div>${q.prompt}</div>
@@ -640,10 +791,10 @@ function renderSession(view) {
       ${retryTag || deckTag ? `<div>${retryTag}${deckTag}</div>` : ''}
     </section>
 
-    <div class="options" id="opts">
+    <div class="options${q.long ? ' long' : ''}" id="opts">
       ${q.options.map((o, i) => `
         <button class="opt" data-i="${i}">
-          <span class="k">${i + 1}</span>
+          <span class="k">${LETTERS[i]}</span>
           <span class="t">${esc(o.label)}<span class="reveal">${esc(o.reveal)}</span></span>
         </button>`).join('')}
     </div>
@@ -666,6 +817,16 @@ function answer(i) {
   const entry = s.queue[s.i];
   const ok = q.options[i].correct;
 
+  if (s.exam) {
+    grade(q.item.key, ok);
+    if (ok) { s.firstTry++; s.correct++; } else s.misses.push(q.item);
+    s.log.push({ item: q.item, ok, chosen: q.options[i].label, right: q.options.find((o) => o.correct)?.label, why: q.explain || '' });
+    const b = $(`#opts .opt[data-i="${i}"]`);
+    if (b) b.classList.add('is-picked');
+    $('#opts').classList.add('answered', 'exam');
+    setTimeout(() => { if (session === s) next(); }, 280);
+    return;
+  }
   if (!entry.retry) {
     grade(q.item.key, ok);
     if (ok) s.firstTry++;
@@ -734,6 +895,7 @@ function next() {
 }
 
 function endSession() {
+  clearInterval(examTimer);
   $('.dock')?.remove();
   window.speechSynthesis?.cancel();
   session = null;
@@ -741,9 +903,75 @@ function endSession() {
   else go('today');
 }
 
+function renderExamSummary(view) {
+  const s = session;
+  clearInterval(examTimer);
+  const n = s.queue.length;
+  const ok = s.log.filter((l) => l.ok).length;
+  const used = Math.min(s.exam.limit, Date.now() - s.exam.start);
+  if (!s.exam.saved) {
+    const by = {};
+    for (const l of s.log) { const b = by[l.item.deck] || (by[l.item.deck] = [0, 0]); b[1]++; if (l.ok) b[0]++; }
+    for (const e of s.queue.slice(s.log.length)) { const b = by[e.item.deck] || (by[e.item.deck] = [0, 0]); b[1]++; }
+    S.exams.push({ t: Date.now(), n, ok, dur: used, by });
+    S.exams = S.exams.slice(-30);
+    save();
+    s.exam.saved = true;
+  }
+  const res = S.exams[S.exams.length - 1];
+  const score = Math.round((ok / n) * 100);
+  const unanswered = n - s.log.length;
+
+  view.innerHTML = `
+    <div class="session-top">
+      <button class="icon-btn" id="quit" aria-label="Kapat">${CLOSE}</button>
+      <div class="bar"><i style="width:100%"></i></div>
+      <span class="count">Bitti</span>
+    </div>
+    <p class="muted">Mini deneme sonucu${s.exam.timeUp ? ' (süre doldu)' : ''}</p>
+    <div class="result-score">${ok}<span class="muted" style="font-size:28px"> / ${n}</span></div>
+    <p>YDS ölçeğinde yaklaşık <b>${score} puan</b>. ${fmtTime(used)} sürede bitirdin${unanswered ? `, ${unanswered} soru boş kaldı` : ''}.</p>
+    <p class="small muted" style="margin-top:4px">${n} soruluk bir tahmin; gerçek sınavda 80 soru ve 180 dakika var.</p>
+
+    <h2>Soru tipine göre</h2>
+    <ul class="breakdown">
+      ${Object.entries(res.by).map(([deck, [a, t]]) => `<li><div class="row"><span>${esc(DECKS[deck]?.name || deck)}</span><span class="muted">${a} / ${t}</span></div>
+        <div class="bar"><i style="width:${(a / t) * 100}%"></i></div></li>`).join('')}
+    </ul>
+
+    ${s.log.some((l) => !l.ok) ? `
+      <h2>Yanlışların</h2>
+      <ul class="review">
+        ${s.log.filter((l) => !l.ok).map((l) => `<li>
+          <p class="small muted">${esc(DECKS[l.item.deck].short)}</p>
+          <p class="rq">${esc(reviewText(l.item))}</p>
+          <p class="small"><span class="bad-t">Senin cevabın: ${esc(l.chosen)}</span><br><span class="ok-t">Doğru: ${esc(l.right)}</span></p>
+          ${l.why ? `<details><summary>Açıklama</summary><div class="explain">${l.why}</div></details>` : ''}
+        </li>`).join('')}
+      </ul>` : ''}
+
+    <div class="dock"><div class="dock-in">
+      <button class="btn btn-ghost" id="home">Ana sayfa</button>
+      <button class="btn btn-primary" id="again">Yeni deneme</button>
+    </div></div>
+  `;
+  document.body.appendChild(view.querySelector('.dock'));
+  $('#quit').addEventListener('click', endSession);
+  $('#home').addEventListener('click', endSession);
+  $('#again').addEventListener('click', () => { $('.dock')?.remove(); startExam(); });
+}
+
+function reviewText(item) {
+  if (item.sentences) return item.sentences.map((t, i) => `(${ROMAN[i]}) ${t}`).join(' ');
+  if (item.q) return item.q.replace('___', '……');
+  if (item.deck === 'connectors') return item.ex;
+  return item.en;
+}
+
 function renderSummary(view) {
   const s = session;
   $('.dock')?.remove();
+  if (s.exam) return renderExamSummary(view);
   const firstTotal = s.queue.filter((e) => !e.retry).length;
   const pct = firstTotal ? Math.round((s.firstTry / firstTotal) * 100) : 0;
   const msg = pct === 100 ? 'Hepsini ilk denemede bildin.'
@@ -766,8 +994,8 @@ function renderSummary(view) {
     ${s.misses.length ? `
       <h2>Takıldıkların</h2>
       <ul class="miss-list">
-        ${s.misses.map((m) => (m.q
-          ? `<li><span style="text-align:left;color:inherit">${esc(m.q.replace('___', '…'))}</span><b>${esc(m.answer)}</b></li>`
+        ${s.misses.map((m) => (m.choices
+          ? `<li><span style="text-align:left;color:inherit">${esc(reviewText(m))}</span><b>${esc(m.answer)}</b></li>`
           : `<li><b>${esc(m.deck === 'connectors' ? connectorLabel(m.en) : m.en)}</b><span>${esc(m.tr)}</span></li>`)).join('')}
       </ul>` : ''}
 
@@ -787,7 +1015,9 @@ function renderSummary(view) {
 document.addEventListener('keydown', (e) => {
   if (route() !== 'session' || !session || e.target.matches('input, select, textarea')) return;
   if (session.i >= session.queue.length) return;
-  if (session.answered === null && /^[1-4]$/.test(e.key)) { answer(+e.key - 1); e.preventDefault(); }
+  const n = session.q?.options.length || 4;
+  const idx = /^[1-5]$/.test(e.key) ? +e.key - 1 : 'abcde'.indexOf(e.key.toLowerCase());
+  if (session.answered === null && e.key.length === 1 && idx >= 0 && idx < n) { answer(idx); e.preventDefault(); }
   else if (session.answered !== null && (e.key === 'Enter' || e.key === ' ')) {
     if (document.activeElement?.id === 'next' && e.key === 'Enter') return; // buton zaten tetikler
     next(); e.preventDefault();
@@ -901,6 +1131,31 @@ function renderResults() {
 
 /* ---------------- İlerleme ---------------- */
 
+// Deste + konu bazında doğruluk; en az 4 deneme olan en zayıf 6 konu
+function weakTopics() {
+  const groups = new Map();
+  for (const [deck, list] of Object.entries(D)) {
+    for (const it of list) {
+      const r = rec(it.key);
+      if (!r || !(r.ok + r.bad)) continue;
+      const topic = topicOf(it);
+      const id = `${deck}:${topic}`;
+      const g = groups.get(id) || { deck, topic, ok: 0, n: 0, item: it };
+      g.ok += r.ok; g.n += r.ok + r.bad;
+      groups.set(id, g);
+    }
+  }
+  return [...groups.values()]
+    .filter((g) => g.n >= 4)
+    .map((g) => {
+      const t = topicLabel(g.item, g.topic);
+      return { ...g, acc: Math.round((g.ok / g.n) * 100), label: t ? `${DECKS[g.deck].name}: ${t}` : DECKS[g.deck].name, mode: `topic:${g.deck}:${g.topic}` };
+    })
+    .filter((g) => g.acc < 90)
+    .sort((a, b) => a.acc - b.acc || b.n - a.n)
+    .slice(0, 6);
+}
+
 function renderProgress(view) {
   const days = Object.values(S.days);
   const totalN = days.reduce((a, d) => a + d.n, 0);
@@ -915,6 +1170,7 @@ function renderProgress(view) {
   const max = Math.max(...last14.map((d) => d.n), S.settings.dailyGoal);
   const dayNames = ['Pz', 'Pt', 'Sa', 'Ça', 'Pe', 'Cu', 'Ct'];
 
+  const weak = weakTopics();
   const sel = (id, value, opts) => `<select id="${id}">${opts.map(([v, l]) => `<option value="${v}" ${String(v) === String(value) ? 'selected' : ''}>${l}</option>`).join('')}</select>`;
 
   view.innerHTML = `
@@ -933,17 +1189,34 @@ function renderProgress(view) {
       <div class="chart-axis">${last14.map((d) => `<span>${dayNames[d.d.getDay()]}</span>`).join('')}</div>
     </div>
 
+    <h2>Zayıf konuların</h2>
+    ${weak.length ? `<ul class="weak">
+      ${weak.map((w) => `<li>
+        <div class="row"><span><b>${esc(w.label)}</b></span><span class="muted">%${w.acc} · ${w.ok}/${w.n}</span></div>
+        <div class="bar"><i style="width:${w.acc}%"></i></div>
+        <button class="btn btn-ghost" data-topic="${esc(w.mode)}">Bu konuyu çalış</button>
+      </li>`).join('')}
+    </ul>` : '<p class="small muted">Birkaç tur çözdükten sonra en çok zorlandığın konular burada sıralanacak.</p>'}
+
+    ${S.exams.length ? `<h2>Mini denemeler</h2>
+    <ul class="exams">
+      ${S.exams.slice(-6).reverse().map((e) => `<li><span>${new Date(e.t).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' })}</span><b>${e.ok} / ${e.n}</b><span class="muted">~${Math.round((e.ok / e.n) * 100)} puan · ${fmtTime(e.dur)}</span></li>`).join('')}
+    </ul>` : ''}
+
     <h2>Bölümler</h2>
     <ul class="breakdown">
       ${Object.entries(DECKS).map(([k, d]) => {
         const list = D[k];
+        if (!list.length) return '';
         const learned = list.filter((it) => status(it.key) === 'learned').length;
         const seen = list.filter((it) => rec(it.key)?.b).length;
-        if (!list.length) return '';
-        return `<li><div class="row"><span>${esc(d.name)}</span><span class="muted">${learned} öğrenildi · ${seen} / ${list.length} görüldü</span></div>
-          <div class="bar"><i style="width:${list.length ? (learned / list.length) * 100 : 0}%"></i></div></li>`;
+        let ok = 0, n = 0;
+        for (const it of list) { const r = rec(it.key); if (r) { ok += r.ok; n += r.ok + r.bad; } }
+        return `<li><div class="row"><span>${esc(d.name)}</span><span class="muted">${n ? `%${Math.round((ok / n) * 100)} doğru · ` : ''}${seen} / ${list.length} görüldü</span></div>
+          <div class="bar"><i style="width:${(learned / list.length) * 100}%"></i></div></li>`;
       }).join('')}
     </ul>
+    <p class="small muted" style="margin-top:6px">Çubuk öğrenilen oranı gösterir.</p>
 
     <h2>Ayarlar</h2>
     <div class="settings">
@@ -963,6 +1236,7 @@ function renderProgress(view) {
     <button class="btn btn-ghost danger" id="reset" style="margin-top:10px">İlerlemeyi sıfırla</button>
   `;
 
+  view.querySelectorAll('[data-topic]').forEach((b) => b.addEventListener('click', () => startSession(b.dataset.topic)));
   const setNum = (id, key) => $('#' + id).addEventListener('change', (e) => { S.settings[key] = +e.target.value; save(); toast('Kaydedildi.'); });
   setNum('goal', 'dailyGoal');
   setNum('size', 'sessionSize');
@@ -985,13 +1259,13 @@ function renderProgress(view) {
       const data = JSON.parse(await f.text());
       if (!data || typeof data.items !== 'object') throw new Error();
       if (!confirm('Yedekteki ilerleme mevcut ilerlemenin yerine geçecek. Devam edilsin mi?')) return;
-      S.items = data.items; S.days = data.days || {}; S.settings = { ...DEFAULT_SETTINGS, ...(data.settings || {}) };
+      S.items = data.items; S.days = data.days || {}; S.exams = data.exams || []; S.settings = { ...DEFAULT_SETTINGS, ...(data.settings || {}) };
       save(); applyTheme(); toast('Yedek yüklendi.'); render();
     } catch { toast('Bu dosya bir YDS Master yedeği değil.'); }
   });
   $('#reset').addEventListener('click', () => {
     if (!confirm('Tüm ilerlemen, kutuların ve istatistiklerin silinecek. Bu geri alınamaz. Emin misin?')) return;
-    S.items = {}; S.days = {}; save(); toast('İlerleme sıfırlandı.'); render();
+    S.items = {}; S.days = {}; S.exams = []; save(); toast('İlerleme sıfırlandı.'); render();
   });
 }
 

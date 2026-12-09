@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "sc001",
+  "q": "If the polar ice sheets melted completely, ___.",
+  "options": [
+   "global sea levels would rise by several dozen metres",
+   "global sea levels would have risen dramatically last century",
+   "global sea levels will rise by a few metres within days",
+   "unless coastal cities built higher walls to protect themselves",
+   "coastal cities would become much safer from flooding"
+  ],
+  "answer": "global sea levels would rise by several dozen metres",
+  "topic": "condition",
+  "tr": "Kutup buz tabakaları tamamen erirse küresel deniz seviyesi birkaç düzine metre yükselirdi.",
+  "why": "'If + past simple' ikinci tip koşuldur ve ana cümlede 'would + V1' ister. 'will' birinci tipe, 'would have risen' üçüncü tipe aittir; kıyıların güvenli hale gelmesi mantığa aykırıdır, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc002",
+  "q": "For more than a century, ___.",
+  "options": [
+   "scientists are debating the exact causes of the dinosaurs' extinction",
+   "scientists have been debating the exact causes of the dinosaurs' extinction",
+   "scientists will debate the exact causes of the dinosaurs' extinction",
+   "scientists debate the exact causes of the dinosaurs' extinction",
+   "scientists debated the exact causes of the dinosaurs' extinction only last year"
+  ],
+  "answer": "scientists have been debating the exact causes of the dinosaurs' extinction",
+  "topic": "tense",
+  "tr": "Yüz yılı aşkın süredir bilim insanları dinozorların yok oluşunun kesin nedenlerini tartışıyor.",
+  "why": "'For more than a century' geçmişte başlayıp hâlâ süren bir eylemi anlatır ve present perfect (continuous) ister. 'only last year' süreyle çelişir; gelecek zaman, geniş zaman ve present continuous 'for + süre' ile kullanılmaz."
+ },
+ {
+  "id": "sc003",
+  "q": "Compared with children who play outdoors regularly, ___.",
+  "options": [
+   "because indoor activities often involve long hours of close-up work on screens",
+   "children who stay indoors all day will have been far more active last year",
+   "children who spend most of their time indoors are more likely to become short-sighted",
+   "children who play outside every day have much better eyesight",
+   "playing outdoors is known to improve the eyesight of young children"
+  ],
+  "answer": "children who spend most of their time indoors are more likely to become short-sighted",
+  "topic": "comparison",
+  "tr": "Düzenli olarak dışarıda oynayan çocuklarla karşılaştırıldığında zamanlarının çoğunu içeride geçiren çocukların miyop olma olasılığı daha yüksektir.",
+  "why": "'Compared with' iki farklı grubu karşılaştırır; ana cümlenin öznesi başka bir çocuk grubu olmalıdır. Dışarıda oynayan çocukları kendileriyle kıyaslamak anlamsızdır, 'playing outdoors' karşılaştırılabilir özne değildir, 'because' ana cümle değildir, son seçenek zaman çelişkisi içerir."
+ },
+ {
+  "id": "sc004",
+  "q": "By the time the new space telescope is launched next year, ___.",
+  "options": [
+   "engineers would have to spend more than a decade designing and testing it",
+   "engineers have spent more than a decade designing and testing it",
+   "engineers spent more than a decade designing and testing it",
+   "engineers will have spent more than a decade designing and testing it",
+   "engineers had spent more than a decade designing and testing it"
+  ],
+  "answer": "engineers will have spent more than a decade designing and testing it",
+  "topic": "tense",
+  "tr": "Yeni uzay teleskobu gelecek yıl fırlatıldığında mühendisler onu tasarlayıp test etmek için on yıldan fazla zaman harcamış olacak.",
+  "why": "'By the time + present simple' ve 'next year' gelecekteki bir ana kadar tamamlanacak eylemi anlatır; future perfect gerekir. Present perfect, past perfect, past simple ve 'would' bu yapıya uymaz."
+ },
+ {
+  "id": "sc005",
+  "q": "Supposing the Earth had no Moon, ___.",
+  "options": [
+   "unless the Sun's gravity were strong enough to replace it",
+   "its ocean tides will be much stronger than they are today",
+   "its ocean tides would be exactly as strong as they are now",
+   "its ocean tides are caused mainly by the gravity of the Moon",
+   "its ocean tides would be much weaker than they are today"
+  ],
+  "answer": "its ocean tides would be much weaker than they are today",
+  "topic": "condition",
+  "tr": "Dünya'nın Ay'ı olmadığını varsayalım; o zaman okyanus gelgitleri bugünkünden çok daha zayıf olurdu.",
+  "why": "'Supposing + past simple' hayali bir durum (ikinci tip koşul) kurar ve 'would + V1' ister. 'will' ve geniş zaman koşul yapısına uymaz; Ay'ın etkisi ortadan kalkınca gelgitlerin aynı kalması mantıksızdır, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc006",
+  "q": "Governments set aside protected areas such as national parks so that ___.",
+  "options": [
+   "endangered species have places where they can live and breed safely",
+   "wild animals are forced to leave their natural habitats",
+   "although tourism in these areas brings in significant income",
+   "endangered species had disappeared from the area long before",
+   "property developers can build new roads and large housing estates in these regions"
+  ],
+  "answer": "endangered species have places where they can live and breed safely",
+  "topic": "purpose",
+  "tr": "Hükümetler nesli tükenmekte olan türlerin güvenle yaşayıp üreyebileceği yerler olsun diye milli parklar gibi koruma alanları ayırır.",
+  "why": "Koruma alanlarının amacı türleri korumaktır. Yol ve konut inşası ile hayvanların yerinden edilmesi amaca ters düşer; 'had disappeared' amaç bildirmez, 'so that although' dilbilgisel değildir."
+ },
+ {
+  "id": "sc007",
+  "q": "___ for nearly three hours by the time the rescue team finally reached him.",
+  "options": [
+   "The injured climber waits patiently in the freezing cold",
+   "The injured climber had been waiting in the freezing cold",
+   "The injured climber is waiting patiently in the freezing cold",
+   "The injured climber has been waiting in the freezing cold",
+   "The injured climber will have been waiting in the freezing cold"
+  ],
+  "answer": "The injured climber had been waiting in the freezing cold",
+  "topic": "tense",
+  "tr": "Kurtarma ekibi sonunda ona ulaştığında yaralı dağcı neredeyse üç saattir dondurucu soğukta bekliyordu.",
+  "why": "'by the time + past simple' ve süre bildiren 'for nearly three hours', geçmişteki bir ana kadar süren eylem için past perfect continuous ister. Present perfect continuous, future perfect continuous, şimdiki zaman ve geniş zaman uyumsuzdur."
+ },
+ {
+  "id": "sc008",
+  "q": "The drought lasted for three consecutive years, ___.",
+  "options": [
+   "so farmers will have harvested enough grain to export",
+   "because local farmers had planted drought-resistant crops the previous spring",
+   "so many farmers were forced to sell their livestock and leave the land",
+   "which caused rivers in the area to overflow their banks",
+   "so crop yields across the whole region reached record levels for the first time"
+  ],
+  "answer": "so many farmers were forced to sell their livestock and leave the land",
+  "topic": "result",
+  "tr": "Kuraklık üç yıl üst üste sürdü, bu yüzden birçok çiftçi hayvanlarını satıp topraklarını terk etmek zorunda kaldı.",
+  "why": "Uzun kuraklığın sonucu olumsuz olmalıdır. Rekor verim ve taşan nehirler mantıkla çelişir; kuraklığa dayanıklı ürünler kuraklığın nedeni olamaz, 'will have harvested' geçmiş zamanlı cümleye uymaz."
+ },
+ {
+  "id": "sc009",
+  "q": "The new antibiotic is so effective against resistant bacteria that ___.",
+  "options": [
+   "it is rarely recommended for serious hospital infections",
+   "it was withdrawn from the market shortly after its release",
+   "because resistant strains are becoming increasingly common",
+   "doctors hope it will save thousands of lives every year",
+   "doctors have stopped prescribing it to patients with infections"
+  ],
+  "answer": "doctors hope it will save thousands of lives every year",
+  "topic": "result",
+  "tr": "Yeni antibiyotik dirençli bakterilere karşı o kadar etkili ki doktorlar her yıl binlerce hayat kurtaracağını umuyor.",
+  "why": "'so ... that' yapısı ilk yarıdaki niteliğin (çok etkili) doğal sonucunu ister. Kullanımın bırakılması, nadiren önerilmesi ve piyasadan çekilmesi bu etkiyle çelişir; 'that because' dilbilgisel değildir."
+ },
+ {
+  "id": "sc010",
+  "q": "Because sleep plays a key role in consolidating memories, ___.",
+  "options": [
+   "students are advised to stay awake all night revising before an important exam",
+   "most memories had been stored mainly during the waking hours of the day",
+   "although many students sleep fewer than six hours a night",
+   "a lack of sleep has no effect at all on how well students learn and remember",
+   "students who sleep poorly before an exam may struggle to recall what they studied"
+  ],
+  "answer": "students who sleep poorly before an exam may struggle to recall what they studied",
+  "topic": "cause",
+  "tr": "Uyku anıların pekiştirilmesinde kilit bir rol oynadığından sınavdan önce kötü uyuyan öğrenciler çalıştıklarını hatırlamakta zorlanabilir.",
+  "why": "Uykunun hafızadaki rolü, uykusuzluğun hatırlamayı zorlaştırmasını gerektirir. Bütün gece uyanık kalmak ve uykusuzluğun etkisiz olması mantıkla çelişir; 'although' ana cümle değildir, son seçenek hem çelişir hem zaman uyumsuzdur."
+ },
+ {
+  "id": "sc011",
+  "q": "Unless urgent action is taken to reduce emissions, ___.",
+  "options": [
+   "many coastal communities will face severe flooding by the end of the century",
+   "global temperatures will stabilize on their own without any further effort from governments",
+   "the climate would have remained stable for centuries",
+   "so many governments have introduced new carbon taxes",
+   "many coastal communities would have been flooded long ago"
+  ],
+  "answer": "many coastal communities will face severe flooding by the end of the century",
+  "topic": "condition",
+  "tr": "Emisyonları azaltmak için acil önlem alınmazsa birçok kıyı topluluğu yüzyılın sonuna kadar ciddi sel felaketleriyle karşılaşacak.",
+  "why": "'Unless' = if not; birinci tip koşul olduğundan ana cümle 'will' ister ve önlem alınmamasının olumsuz sonucunu anlatmalıdır. Sıcaklıkların kendiliğinden dengelenmesi mantıksızdır, 'would have' yapıları zaman uyumunu bozar, 'so' bağlanamaz."
+ },
+ {
+  "id": "sc012",
+  "q": "Until the telescope was invented in the early seventeenth century, ___.",
+  "options": [
+   "astronomers will rely on increasingly powerful instruments",
+   "astronomers could observe the sky only with the naked eye",
+   "astronomers can observe distant galaxies in great detail",
+   "astronomers had been able to see the moons of Jupiter clearly",
+   "astronomers have observed distant galaxies in great detail"
+  ],
+  "answer": "astronomers could observe the sky only with the naked eye",
+  "topic": "time",
+  "tr": "Teleskop on yedinci yüzyılın başlarında icat edilene kadar gökbilimciler gökyüzünü yalnızca çıplak gözle gözlemleyebiliyordu.",
+  "why": "'Until + past simple' o ana kadar süren geçmişteki bir durumu ister. 'can', present perfect ve 'will' zaman uyumunu bozar; teleskop öncesinde Jüpiter'in uydularını net görmek mantıksızdır."
+ },
+ {
+  "id": "sc013",
+  "q": "Although early humans lacked written language, ___.",
+  "options": [
+   "their knowledge was largely lost because nothing could be recorded in permanent form",
+   "which is why historians know very little about their beliefs",
+   "they developed rich oral traditions to preserve and transmit their knowledge",
+   "they will have relied on symbols carved into stone tablets",
+   "so they had no reliable way of sharing what they learned"
+  ],
+  "answer": "they developed rich oral traditions to preserve and transmit their knowledge",
+  "topic": "concession",
+  "tr": "Erken dönem insanlar yazılı dilden yoksun olsalar da bilgilerini korumak ve aktarmak için zengin sözlü gelenekler geliştirdiler.",
+  "why": "Although beklenenin tersini ister: yazı yokluğuna rağmen bilginin korunması. Bilginin kaybolması beklenen sonuçtur; 'so' ve 'which' ile başlayan seçenekler Although ile bağlanamaz, 'will have relied' zaman uyumunu bozar."
+ },
+ {
+  "id": "sc014",
+  "q": "Bamboo grows extremely quickly; moreover, ___.",
+  "options": [
+   "it grows so slowly that it is rarely used in construction",
+   "however, it is rarely used as a building material today",
+   "although it requires very little water or fertilizer",
+   "it absorbs large amounts of carbon dioxide as it grows",
+   "it had been harvested only by a few small communities"
+  ],
+  "answer": "it absorbs large amounts of carbon dioxide as it grows",
+  "topic": "addition",
+  "tr": "Bambu son derece hızlı büyür; üstelik büyürken büyük miktarda karbondioksit emer.",
+  "why": "'Moreover' önceki olumlu bilgiye aynı yönde yeni bir bilgi ekler. Yavaş büyüme ilk yarıyla çelişir, 'moreover, however' iki zıt bağlacı yan yana getirir, 'although' tek başına cümle kuramaz, past perfect seçenek ek bilgi sunmaz ve zaman uyumsuzdur."
+ },
+ {
+  "id": "sc015",
+  "q": "Children ___ tend to develop stronger reading skills later in life.",
+  "options": [
+   "which parents read to them regularly from an early age",
+   "whose parents never read to them at an early age",
+   "that parents read to them regularly from an early age",
+   "who their parents read to them regularly from an early age",
+   "whose parents read to them regularly from an early age"
+  ],
+  "answer": "whose parents read to them regularly from an early age",
+  "topic": "relative",
+  "tr": "Ebeveynleri onlara erken yaştan itibaren düzenli olarak kitap okuyan çocuklar ileride daha güçlü okuma becerileri geliştirme eğilimindedir.",
+  "why": "'Children' ile 'parents' arasında iyelik ilişkisi vardır, bu yüzden 'whose' gerekir. 'who their', 'which' ve 'that ... them' yapıları dilbilgisel olarak bozuktur; hiç kitap okunmaması güçlü okuma becerisini açıklamaz."
+ },
+ {
+  "id": "sc016",
+  "q": "___, many amphibian species are now at risk of extinction.",
+  "options": [
+   "Because their habitats are being destroyed and a deadly fungus is spreading",
+   "Although they are threatened by pollution and habitat loss",
+   "Because conservation efforts have fully restored their natural habitats across the world",
+   "Since amphibians first appeared about 370 million years ago",
+   "Because their populations have grown rapidly in recent years"
+  ],
+  "answer": "Because their habitats are being destroyed and a deadly fungus is spreading",
+  "topic": "cause",
+  "tr": "Yaşam alanları yok edildiği ve ölümcül bir mantar yayıldığı için birçok amfibi türü şu anda yok olma tehlikesiyle karşı karşıya.",
+  "why": "Yok olma tehlikesinin nedeni olumsuz bir gelişme olmalıdır. Nüfus artışı ve habitatların onarılması mantıkla çelişir; tehditler yok olma riskini açıkladığı için 'Although' zıtlık kuramaz, 370 milyon yıl önceki ortaya çıkış neden değildir."
+ },
+ {
+  "id": "sc017",
+  "q": "Archaeologists now believe that ___.",
+  "options": [
+   "the cave paintings have been created since forty thousand years",
+   "the cave paintings were created more than forty thousand years ago",
+   "the cave paintings have been created more than forty thousand years ago",
+   "the cave paintings are created more than forty thousand years ago",
+   "the cave paintings will be created more than forty thousand years ago"
+  ],
+  "answer": "the cave paintings were created more than forty thousand years ago",
+  "topic": "tense",
+  "tr": "Arkeologlar artık mağara resimlerinin kırk bin yıldan daha uzun bir süre önce yapıldığına inanıyor.",
+  "why": "'ago' belirli bir geçmiş zaman bildirir ve past simple ister; present perfect 'ago' ile kullanılmaz. Gelecek ve geniş zaman anlamsızdır, 'since forty thousand years' yanlış bir yapıdır."
+ },
+ {
+  "id": "sc018",
+  "q": "In contrast to earlier theories that viewed intelligence as fixed, ___.",
+  "options": [
+   "intelligence tests were first introduced to schools in the early twentieth century",
+   "because intelligence is largely inherited from one's parents and grandparents",
+   "modern research suggests that cognitive abilities can be developed through practice",
+   "these theories had been widely accepted by educators of the time",
+   "early psychologists believed that it was determined entirely at birth"
+  ],
+  "answer": "modern research suggests that cognitive abilities can be developed through practice",
+  "topic": "contrast",
+  "tr": "Zekâyı sabit kabul eden önceki teorilerin aksine modern araştırmalar bilişsel yeteneklerin pratikle geliştirilebileceğini öne sürüyor.",
+  "why": "'In contrast to' önceki teorilere karşıt bir görüş ister: zekânın geliştirilebilir olması. Erken psikologlar ve dönemin eğitimcileri aynı görüşü temsil eder, test tarihi ilgisizdir, 'because' ile başlayan seçenek ana cümle değildir."
+ },
+ {
+  "id": "sc019",
+  "q": "While the astronauts were repairing the space telescope, ___.",
+  "options": [
+   "although the repair took much longer than expected",
+   "the telescope had been launched into orbit for the first time",
+   "mission control will monitor their progress very closely",
+   "mission control monitored their every move from the ground",
+   "mission control has monitored every move they make"
+  ],
+  "answer": "mission control monitored their every move from the ground",
+  "topic": "time",
+  "tr": "Astronotlar uzay teleskobunu onarırken görev kontrol merkezi her hareketlerini yerden izledi.",
+  "why": "'While + past continuous' geçmişte eş zamanlı bir eylem ister, bu yüzden ana cümle past simple ya da past continuous olmalıdır. 'will' ve present perfect uyumsuzdur, teleskobun ilk kez fırlatılması onarımla aynı anda olamaz, 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc020",
+  "q": "Owing to a sharp rise in global oil prices, ___.",
+  "options": [
+   "the price of petrol will fall considerably next year",
+   "which seriously affected the economies of many oil-importing developing countries",
+   "airlines were able to cut fares on most international routes",
+   "because demand for crude oil had dropped dramatically",
+   "transportation costs increased and many airlines raised their ticket prices"
+  ],
+  "answer": "transportation costs increased and many airlines raised their ticket prices",
+  "topic": "cause",
+  "tr": "Küresel petrol fiyatlarındaki keskin artış nedeniyle ulaşım maliyetleri yükseldi ve birçok havayolu bilet fiyatlarını artırdı.",
+  "why": "'Owing to' neden bildirir; petrol fiyat artışı maliyet artışına yol açar. Bilet ücretlerinin düşmesi ve benzin fiyatının düşmesi mantıksızdır; 'because' ve 'which' ile başlayan seçenekler ana cümle değildir."
+ },
+ {
+  "id": "sc021",
+  "q": "Many cities have introduced bike-sharing schemes and car-free zones; ___.",
+  "options": [
+   "such measures aim to cut traffic congestion and improve air quality",
+   "this measure aims to cut traffic congestion and improve air quality",
+   "such measures will have increased car use dramatically last year",
+   "these cities had banned bicycles from all of their streets",
+   "it aims to encourage more people to drive into city centres"
+  ],
+  "answer": "such measures aim to cut traffic congestion and improve air quality",
+  "topic": "reference",
+  "tr": "Birçok şehir bisiklet paylaşım sistemleri ve araçsız bölgeler uygulamaya koydu; bu tür önlemler trafik sıkışıklığını azaltmayı ve hava kalitesini iyileştirmeyi amaçlıyor.",
+  "why": "İki önlemden söz edildiği için çoğul 'such measures' gerekir; tekil 'this measure' ve 'it' sayı uyumunu bozar. Araç kullanımını artırmak ve bisikletleri yasaklamak anlamla çelişir."
+ },
+ {
+  "id": "sc022",
+  "q": "At present, ___.",
+  "options": [
+   "researchers were testing several new drugs at that very moment",
+   "researchers are testing several new drugs that may slow the progress of the disease",
+   "researchers tested several new drugs for the disease ten years later",
+   "researchers will have tested several promising new drugs for this disease last year",
+   "researchers had tested several new drugs before the disease appeared"
+  ],
+  "answer": "researchers are testing several new drugs that may slow the progress of the disease",
+  "topic": "tense",
+  "tr": "Şu anda araştırmacılar hastalığın ilerlemesini yavaşlatabilecek birkaç yeni ilacı test ediyor.",
+  "why": "'At present' şu anda devam eden bir eylemi anlatır ve present continuous ister. Past simple, past perfect, 'will have ... last year' ve past continuous bu zaman ifadesine uymaz."
+ },
+ {
+  "id": "sc023",
+  "q": "As long as children feel safe and supported at school, ___.",
+  "options": [
+   "they rarely show any interest in learning new things",
+   "they would have been more motivated in the past",
+   "they are more likely to participate actively in classroom activities",
+   "they were much less likely to take an active part in classroom activities",
+   "unless their teachers provide clear guidance and feedback"
+  ],
+  "answer": "they are more likely to participate actively in classroom activities",
+  "topic": "condition",
+  "tr": "Çocuklar okulda kendilerini güvende ve desteklenmiş hissettikleri sürece sınıf etkinliklerine aktif olarak katılma olasılıkları daha yüksektir.",
+  "why": "'As long as' şart bildirir; olumlu koşul olumlu bir sonuç ister. İlgisizlik mantığa aykırıdır, 'were' ve 'would have been' zaman uyumunu bozar, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc024",
+  "q": "Plastic waste gradually breaks down into tiny particles known as microplastics; ___.",
+  "options": [
+   "these have now completely disappeared from the world's oceans",
+   "such particles are too large to pass through most filters easily",
+   "he has now found them in seawater, soil and even human blood",
+   "these have now been found in seawater, soil and even human blood",
+   "they will have been found in human blood several decades ago"
+  ],
+  "answer": "these have now been found in seawater, soil and even human blood",
+  "topic": "reference",
+  "tr": "Plastik atıklar zamanla mikroplastik olarak bilinen küçük parçacıklara ayrışır; bunlar artık deniz suyunda, toprakta ve hatta insan kanında bulunmuştur.",
+  "why": "'these' çoğul 'microplastics' kelimesini işaret eder. 'he' karşılıksız bir zamirdir, okyanuslardan tamamen kaybolmaları ve çok büyük olmaları 'tiny particles' ile çelişir, 'will have been ... ago' zaman hatasıdır."
+ },
+ {
+  "id": "sc025",
+  "q": "By 2050, according to current projections, ___.",
+  "options": [
+   "more than two thirds of the world's population would have moved to cities",
+   "more than two thirds of the world's population have moved to cities",
+   "more than two thirds of the world's population moved to cities",
+   "more than two thirds of the world's population had moved to cities",
+   "more than two thirds of the world's population will have moved to cities"
+  ],
+  "answer": "more than two thirds of the world's population will have moved to cities",
+  "topic": "tense",
+  "tr": "Mevcut tahminlere göre 2050 yılına kadar dünya nüfusunun üçte ikisinden fazlası şehirlere taşınmış olacak.",
+  "why": "'By + gelecekteki bir tarih' o tarihe kadar tamamlanmış olacak eylemi anlatır ve future perfect ister. Past perfect, present perfect, past simple ve 'would have' gelecek tarihle uyumlu değildir."
+ },
+ {
+  "id": "sc026",
+  "q": "The researchers had just finished collecting their data when ___.",
+  "options": [
+   "a fire broke out in the laboratory and destroyed most of their samples",
+   "a fire has broken out in the laboratory and destroyed their samples",
+   "a fire had been breaking out in the laboratory for many years",
+   "a fire will break out in the laboratory and destroy their samples",
+   "a fire breaks out in the laboratory and destroys their samples"
+  ],
+  "answer": "a fire broke out in the laboratory and destroyed most of their samples",
+  "topic": "tense",
+  "tr": "Araştırmacılar verilerini toplamayı yeni bitirmişlerdi ki laboratuvarda bir yangın çıktı ve örneklerinin çoğunu yok etti.",
+  "why": "'had just finished ... when' kalıbında 'when'den sonra ani olayı anlatan past simple gelir. Present perfect, gelecek ve geniş zaman uyumsuzdur; yıllardır süren yangın ani olay anlamıyla çelişir."
+ },
+ {
+  "id": "sc027",
+  "q": "Even though antibiotics are ineffective against viral infections, ___.",
+  "options": [
+   "they are therefore never recommended for the treatment of influenza",
+   "many patients still expect a prescription when they visit a doctor with a cold",
+   "doctors rarely prescribe them for illnesses such as the common cold",
+   "which explains why they are prescribed only for serious bacterial infections in hospitals",
+   "no viral illness has ever been shown to respond to them"
+  ],
+  "answer": "many patients still expect a prescription when they visit a doctor with a cold",
+  "topic": "concession",
+  "tr": "Antibiyotikler viral enfeksiyonlara karşı etkisiz olsa da birçok hasta soğuk algınlığıyla doktora gittiğinde hâlâ reçete bekliyor.",
+  "why": "Even though zıtlık kurar; etkisiz olmasına rağmen hastaların yine de antibiyotik beklemesi beklenmedik durumdur. Diğer anlamlı seçenekler zaten beklenen sonucu verir; 'which explains' yapısı yan cümleye bağlanamaz."
+ },
+ {
+  "id": "sc028",
+  "q": "___, the researchers interviewed more than two thousand participants from different age groups.",
+  "options": [
+   "Although the study focused on attitudes towards climate change",
+   "Because the survey had been cancelled due to a lack of funding",
+   "So that their findings would reflect the views of the whole population",
+   "So that fewer people will take part in the final survey",
+   "So that their sample would include only people of exactly the same age group"
+  ],
+  "answer": "So that their findings would reflect the views of the whole population",
+  "topic": "purpose",
+  "tr": "Bulguları tüm nüfusun görüşlerini yansıtsın diye araştırmacılar farklı yaş gruplarından iki binden fazla katılımcıyla görüştü.",
+  "why": "Farklı yaş gruplarından çok sayıda kişiyle görüşmenin amacı temsil gücüdür. Tek yaş grubu ve daha az katılımcı amaca ters düşer, 'will' geçmiş zamanlı ana cümleye uymaz; iptal edilen anket ve 'Although' anlam ilişkisi kurmaz."
+ },
+ {
+  "id": "sc029",
+  "q": "___ since the government introduced the new tax in 2015.",
+  "options": [
+   "Tobacco consumption in the country will fall by almost thirty percent",
+   "Tobacco consumption in the country had fallen by almost thirty percent",
+   "Tobacco consumption in the country fell by almost thirty percent",
+   "Tobacco consumption in the country has fallen by almost thirty percent",
+   "Tobacco consumption in the country falls by almost thirty percent"
+  ],
+  "answer": "Tobacco consumption in the country has fallen by almost thirty percent",
+  "topic": "tense",
+  "tr": "Hükümet 2015'te yeni vergiyi getirdiğinden beri ülkedeki tütün tüketimi neredeyse yüzde otuz azaldı.",
+  "why": "'since + past simple' ana cümlede present perfect gerektirir. Past simple, gelecek zaman, geniş zaman ve past perfect bu yapıya uymaz."
+ },
+ {
+  "id": "sc030",
+  "q": "Scientists have identified a gene ___.",
+  "options": [
+   "it appears to increase the risk of developing type 2 diabetes",
+   "that it appears to increase the risk of developing type 2 diabetes",
+   "who appears to increase the risk of developing type 2 diabetes",
+   "where appears to increase the risk of developing type 2 diabetes",
+   "that appears to increase the risk of developing type 2 diabetes"
+  ],
+  "answer": "that appears to increase the risk of developing type 2 diabetes",
+  "topic": "relative",
+  "tr": "Bilim insanları tip 2 diyabet gelişme riskini artırıyor gibi görünen bir gen tespit etti.",
+  "why": "Gen bir nesnedir ve ilgi cümlesinde öznedir; bu yüzden 'that/which' + fiil gelir. 'who' kişiler içindir, 'where' özne olamaz, 'it' ilgi zamiri yerine geçemez, 'that it' gereksiz bir özne ekler."
+ },
+ {
+  "id": "sc031",
+  "q": "Farmers rotate their crops each season to make sure that ___.",
+  "options": [
+   "the soil does not lose the nutrients that particular plants need",
+   "because the same crop had been planted for many years",
+   "the soil gradually loses all of the essential nutrients that crops depend on",
+   "they had harvested less food than their neighbours",
+   "pests will have spread more widely than ever before"
+  ],
+  "answer": "the soil does not lose the nutrients that particular plants need",
+  "topic": "purpose",
+  "tr": "Çiftçiler toprağın belirli bitkilerin ihtiyaç duyduğu besinleri kaybetmemesini sağlamak için her mevsim ürün rotasyonu yapar.",
+  "why": "'To make sure that' amaçlanan olumlu sonucu ister. Toprağın besin kaybetmesi ve zararlıların yayılması amaca ters düşer; 'that because' dilbilgisel değildir, 'had harvested' amaç bildirmez."
+ },
+ {
+  "id": "sc032",
+  "q": "Provided that participants follow the diet strictly, ___.",
+  "options": [
+   "they had gained weight during the first few weeks",
+   "they can expect to lose a significant amount of weight within three months",
+   "they would have lost weight much more slowly than expected",
+   "they are unlikely to see any change in their weight",
+   "although the diet is rather difficult for most people to maintain over long periods"
+  ],
+  "answer": "they can expect to lose a significant amount of weight within three months",
+  "topic": "condition",
+  "tr": "Katılımcılar diyete sıkı sıkıya uydukları sürece üç ay içinde önemli miktarda kilo vermeyi bekleyebilirler.",
+  "why": "'Provided that' = şartıyla; şimdiki zamanlı koşul olumlu ve gerçekleşebilir bir sonuç ister. Değişim görmemek koşulla çelişir, 'would have lost' ve 'had gained' zaman uyumunu bozar, 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc033",
+  "q": "Deforestation reduces the number of trees that absorb carbon dioxide; ___.",
+  "options": [
+   "because forests cover nearly a third of the Earth's land surface",
+   "therefore, global temperatures had been falling steadily for several centuries",
+   "as a result, more of this gas stays in the atmosphere and adds to warming",
+   "however, it also removes carbon dioxide from the atmosphere",
+   "as a result, the level of carbon dioxide in the atmosphere falls significantly"
+  ],
+  "answer": "as a result, more of this gas stays in the atmosphere and adds to warming",
+  "topic": "result",
+  "tr": "Ormansızlaşma karbondioksit emen ağaçların sayısını azaltır; sonuç olarak bu gazın daha fazlası atmosferde kalır ve ısınmayı artırır.",
+  "why": "Daha az ağaç daha fazla karbondioksit demektir; 'as a result' ile bu sonuç gelmelidir. CO2 seviyesinin düşmesi ve sıcaklıkların düşmesi mantıkla çelişir, 'because' noktalı virgülden sonra tek başına cümle kuramaz."
+ },
+ {
+  "id": "sc034",
+  "q": "The reading programme improved students' test scores; ___.",
+  "options": [
+   "in addition, they will have increased their reading the year before",
+   "in addition, it had raised their scores before it even began",
+   "although it increased their motivation to read outside school",
+   "in addition, it increased their motivation to read outside school",
+   "in addition, it significantly lowered their test scores"
+  ],
+  "answer": "in addition, it increased their motivation to read outside school",
+  "topic": "addition",
+  "tr": "Okuma programı öğrencilerin sınav puanlarını yükseltti; ayrıca okul dışında okuma motivasyonlarını da artırdı.",
+  "why": "'In addition' olumlu ilk sonuca aynı yönde yeni bir fayda ekler. Puanları düşürmek çelişkilidir, 'will have ... the year before' zaman hatasıdır, program başlamadan sonuç doğuramaz, 'although' noktalı virgülden sonra tek başına cümle kuramaz."
+ },
+ {
+  "id": "sc035",
+  "q": "So far this year, ___.",
+  "options": [
+   "the region will experience three major floods and two heatwaves",
+   "the region had experienced three major floods and two heatwaves",
+   "the region was experiencing three major floods at that time",
+   "the region experienced three major floods and two heatwaves during the previous year",
+   "the region has experienced three major floods and two severe heatwaves"
+  ],
+  "answer": "the region has experienced three major floods and two severe heatwaves",
+  "topic": "tense",
+  "tr": "Bu yıl şimdiye kadar bölge üç büyük sel ve iki şiddetli sıcak hava dalgası yaşadı.",
+  "why": "'So far this year' henüz bitmemiş bir zaman dilimini anlatır ve present perfect ister. 'previous year' ifadeyle çelişir; gelecek, past perfect ve past continuous uyumsuzdur."
+ },
+ {
+  "id": "sc036",
+  "q": "The new battery stores energy as efficiently ___.",
+  "options": [
+   "as the best models currently available, yet it costs far less",
+   "than the best models currently available, yet it costs far less",
+   "as more than the best models currently available on the market",
+   "like the best models currently available, yet it costs far less",
+   "so the best models currently available, yet it costs far less"
+  ],
+  "answer": "as the best models currently available, yet it costs far less",
+  "topic": "comparison",
+  "tr": "Yeni pil, enerjiyi şu anda mevcut en iyi modeller kadar verimli depoluyor, ancak çok daha ucuz.",
+  "why": "'as efficiently as' eşitlik kalıbı ikinci 'as' ile tamamlanır. 'than', 'like' ve 'so' bu kalıba uymaz; 'as more than' karışık ve anlamsız bir yapıdır."
+ },
+ {
+  "id": "sc037",
+  "q": "Honeybees tell other members of the hive where food is by performing a series of movements; ___.",
+  "options": [
+   "such a sound is produced by vibrating their wings very rapidly",
+   "this behaviour is commonly known as the waggle dance",
+   "these flowers are commonly known as the waggle dance",
+   "it was first described by scientists who studied ants",
+   "she is commonly known as the queen of the whole colony"
+  ],
+  "answer": "this behaviour is commonly known as the waggle dance",
+  "topic": "reference",
+  "tr": "Bal arıları bir dizi hareket yaparak kovandaki diğer arılara yiyeceğin yerini bildirir; bu davranış genellikle 'sallanma dansı' olarak bilinir.",
+  "why": "'this behaviour' ilk yarıda anlatılan hareket dizisini karşılar. 'these flowers' ve 'she' cümlede karşılığı olmayan gönderimlerdir; 'such a sound' hareketlerle uyuşmaz, 'it ... ants' yanlış canlıyı işaret eder."
+ },
+ {
+  "id": "sc038",
+  "q": "___ shortly after the dam was completed in 1970.",
+  "options": [
+   "Several villages in the valley have been flooded and permanently abandoned",
+   "Several villages in the valley are flooded every few years",
+   "Several villages in the valley were flooded and permanently abandoned",
+   "Although the villagers had been warned about the danger",
+   "Several villages in the valley will be flooded and abandoned"
+  ],
+  "answer": "Several villages in the valley were flooded and permanently abandoned",
+  "topic": "time",
+  "tr": "Baraj 1970'te tamamlandıktan kısa süre sonra vadideki birkaç köy sular altında kaldı ve kalıcı olarak terk edildi.",
+  "why": "Belirli bir geçmiş zaman (1970) past simple ister. Geniş zaman, gelecek zaman ve present perfect belirli geçmiş zaman ifadesiyle kullanılamaz; 'Although' ana cümle değildir."
+ },
+ {
+  "id": "sc039",
+  "q": "The Library of Alexandria held hundreds of thousands of scrolls, ___.",
+  "options": [
+   "most of them were lost when the library was eventually destroyed",
+   "most of which will be digitized by historians next year",
+   "most of whom were lost when the library was eventually destroyed",
+   "most of which were lost when the library was eventually destroyed",
+   "none of which had ever been written down on any material"
+  ],
+  "answer": "most of which were lost when the library was eventually destroyed",
+  "topic": "reference",
+  "tr": "İskenderiye Kütüphanesi yüz binlerce parşömene ev sahipliği yapıyordu ve bunların çoğu kütüphane sonunda yıkıldığında kayboldu.",
+  "why": "Virgülden sonra bağlaç olmadan yeni bir cümle gelemeyeceği için 'most of which' gerekir; 'which' parşömenleri işaret eder. 'most of them' iki cümleyi bağlaçsız birleştirir, 'whom' kişiler içindir, kayıp parşömenler dijitalleştirilemez, yazılmamış parşömen çelişkilidir."
+ },
+ {
+  "id": "sc040",
+  "q": "___, the patient would not have survived the operation.",
+  "options": [
+   "If the surgeons act quickly and carefully",
+   "Unless the surgeons had not acted so quickly",
+   "If the operation had been performed by highly skilled surgeons",
+   "Provided that the surgeons acted quickly enough",
+   "If the surgeons had not acted so quickly"
+  ],
+  "answer": "If the surgeons had not acted so quickly",
+  "topic": "condition",
+  "tr": "Cerrahlar bu kadar hızlı davranmasaydı hasta ameliyattan sağ çıkamazdı.",
+  "why": "'would not have survived' üçüncü tip koşuldur ve 'If + had + V3' ister. 'act' ve 'acted' zaman uyumunu bozar; uzman cerrahların hastayı kurtaramaması mantıksızdır, 'Unless ... not' çift olumsuzluk yaratır."
+ },
+ {
+  "id": "sc041",
+  "q": "Once a species becomes extinct, ___.",
+  "options": [
+   "it is lost forever and cannot be brought back by natural processes",
+   "it would have been brought back to life by modern conservation efforts",
+   "unless scientists manage to preserve some of its DNA",
+   "it had been lost forever since prehistoric times",
+   "it quickly recovers if its habitat is protected"
+  ],
+  "answer": "it is lost forever and cannot be brought back by natural processes",
+  "topic": "time",
+  "tr": "Bir tür yok olduktan sonra sonsuza dek kaybolur ve doğal süreçlerle geri getirilemez.",
+  "why": "'Once' (… -dikten sonra) genel bir gerçeği anlatır ve geniş zamanlı bir ana cümle ister. Türün hızla toparlanması nesli tükenmekle çelişir, 'had been' ve 'would have been' zaman uyumunu bozar, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc042",
+  "q": "The more physically active older adults are, ___.",
+  "options": [
+   "so their risk of developing heart disease steadily decreases",
+   "the lower their risk of developing heart disease tends to be",
+   "the lowest their risk of heart disease will become",
+   "their risk of developing heart disease becomes lower",
+   "the higher their risk of developing heart disease becomes"
+  ],
+  "answer": "the lower their risk of developing heart disease tends to be",
+  "topic": "comparison",
+  "tr": "Yaşlı yetişkinler fiziksel olarak ne kadar aktif olursa kalp hastalığı geliştirme riskleri de o kadar düşük olma eğilimindedir.",
+  "why": "'The more ..., the + comparative' kalıbı ikinci yarıda da 'the + karşılaştırma' ister. 'the' eksik olan, üstünlük derecesi kullanan ve 'so' ile başlayan seçenekler kalıba uymaz; riskin artması mantıkla çelişir."
+ },
+ {
+  "id": "sc043",
+  "q": "The region ___ has suffered from severe water shortages for decades.",
+  "options": [
+   "who the ancient civilization once flourished so remarkably",
+   "whose the ancient civilization once flourished so remarkably",
+   "where the ancient civilization once flourished so remarkably",
+   "which the ancient civilization once flourished so remarkably",
+   "when the ancient civilization once flourished so remarkably"
+  ],
+  "answer": "where the ancient civilization once flourished so remarkably",
+  "topic": "relative",
+  "tr": "Antik uygarlığın bir zamanlar olağanüstü biçimde geliştiği bölge on yıllardır ciddi su kıtlığı çekiyor.",
+  "why": "İlgi cümlesi tam bir cümle (özne + yüklem) olduğundan ve yer bildirdiğinden 'where' (= in which) gerekir. 'which' eksik öğeli cümle ister, 'who' kişi, 'when' zaman içindir, 'whose' arkasından artikel gelemez."
+ },
+ {
+  "id": "sc044",
+  "q": "While some economists argue that raising the minimum wage reduces employment, ___.",
+  "options": [
+   "many studies have confirmed that higher wages inevitably cause widespread job losses",
+   "they also claim that it lowers the number of available jobs",
+   "so governments are reluctant to increase wages too quickly",
+   "others maintain that it boosts consumer spending and benefits the wider economy",
+   "which has led several countries to freeze wages entirely"
+  ],
+  "answer": "others maintain that it boosts consumer spending and benefits the wider economy",
+  "topic": "contrast",
+  "tr": "Bazı ekonomistler asgari ücreti artırmanın istihdamı azalttığını savunurken diğerleri bunun tüketici harcamalarını artırdığını ve genel ekonomiye fayda sağladığını ileri sürer.",
+  "why": "'Some ... while others' kalıbı karşıt görüşleri karşılaştırır. Aynı görüşü destekleyen seçenekler zıtlık oluşturmaz; 'so' ve 'which' while ile başlayan yan cümleye bağlanamaz."
+ },
+ {
+  "id": "sc045",
+  "q": "Just as fingerprints differ from one person to another, ___.",
+  "options": [
+   "whereas the patterns in the human eye are unique to each person",
+   "the patterns of the retina will have changed every few days",
+   "because the retina contains millions of light-sensitive cells",
+   "the patterns of blood vessels in the retina are identical in every single person",
+   "the patterns of blood vessels in the retina are unique to each individual"
+  ],
+  "answer": "the patterns of blood vessels in the retina are unique to each individual",
+  "topic": "comparison",
+  "tr": "Parmak izleri kişiden kişiye farklılık gösterdiği gibi retinadaki kan damarlarının desenleri de her bireye özgüdür.",
+  "why": "'Just as' benzerlik kurar; ikinci yarıda parmak izi gibi kişiye özgü bir şey gerekir. Herkeste aynı olmak benzerliği bozar, 'whereas' ve 'because' ana cümle değildir, son seçenek zaman ve anlam açısından uyumsuzdur."
+ },
+ {
+  "id": "sc046",
+  "q": "It was not until the late nineteenth century that ___.",
+  "options": [
+   "scientists finally proved that many diseases are caused by microorganisms",
+   "scientists stopped believing that microorganisms could cause any human diseases",
+   "because scientists lacked sufficiently powerful microscopes",
+   "scientists will finally prove that germs cause many diseases",
+   "scientists have finally proved that germs cause many diseases"
+  ],
+  "answer": "scientists finally proved that many diseases are caused by microorganisms",
+  "topic": "time",
+  "tr": "Bilim insanlarının birçok hastalığa mikroorganizmaların neden olduğunu nihayet kanıtlaması ancak on dokuzuncu yüzyılın sonlarında oldu.",
+  "why": "'It was not until ... that' (ancak ... -de) geçmiş zamanlı bir ana eylem ve 'finally' anlamı ister. 'will' ve present perfect uyumsuzdur, 'that because' dilbilgisel değildir, mikropların hastalık yapmadığına inanmak 'not until' mantığıyla çelişir."
+ },
+ {
+  "id": "sc047",
+  "q": "Screen use before bed suppresses a hormone that regulates sleep; ___.",
+  "options": [
+   "although blue-light filters are now available on many devices",
+   "hence, late-night device users often find it hard to fall asleep",
+   "hence, people who use devices at night tend to fall asleep faster",
+   "nevertheless, heavy device users usually sleep rather poorly",
+   "hence, the hormone had been discovered in the early twentieth century"
+  ],
+  "answer": "hence, late-night device users often find it hard to fall asleep",
+  "topic": "result",
+  "tr": "Yatmadan önce ekran kullanımı uykuyu düzenleyen bir hormonu baskılar; bu nedenle gece geç saatte cihaz kullananlar genellikle uykuya dalmakta zorlanır.",
+  "why": "'Hence' hormon baskılanmasının doğal sonucunu ister. Daha hızlı uyumak çelişkilidir, keşif tarihi sonuç değildir; kötü uyku beklenen sonuç olduğu için 'nevertheless' yanlış ilişki kurar, 'although' noktalı virgülden sonra tek başına cümle kuramaz."
+ },
+ {
+  "id": "sc048",
+  "q": "As well as being the largest organ of the human body, ___.",
+  "options": [
+   "the skin has no other important function in the body",
+   "scientists consider the skin a barrier against harmful microbes",
+   "the skin acts as a barrier that protects us from harmful microbes",
+   "because the skin protects us from many harmful microbes",
+   "the skin is actually the smallest organ in the human body"
+  ],
+  "answer": "the skin acts as a barrier that protects us from harmful microbes",
+  "topic": "addition",
+  "tr": "İnsan vücudunun en büyük organı olmasının yanı sıra deri bizi zararlı mikroplardan koruyan bir bariyer görevi görür.",
+  "why": "'As well as being' yapısının öznesi en büyük organ olan 'the skin' olmalı ve ek bir bilgi gelmelidir. 'scientists' özne uyumunu bozar, en küçük organ olmak çelişkilidir, başka işlevi olmaması 'as well as' ile uyuşmaz, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc049",
+  "q": "The archaeologists finally located the tomb ___.",
+  "options": [
+   "whose ancient texts had described in remarkable detail",
+   "that ancient texts will describe in remarkable detail",
+   "which ancient texts had described it in remarkable detail",
+   "that ancient texts had described in remarkable detail",
+   "who ancient texts had described in remarkable detail"
+  ],
+  "answer": "that ancient texts had described in remarkable detail",
+  "topic": "relative",
+  "tr": "Arkeologlar sonunda antik metinlerin dikkat çekici ayrıntılarla tarif ettiği mezarı buldu.",
+  "why": "Mezar ilgi cümlesinde nesnedir; 'that/which' gelir ve ilgi cümlesinde ayrıca 'it' kullanılmaz. 'who' kişiler içindir, 'whose' iyelik bildirir; 'will describe' mezarın bulunmasından önceki tarif anlamıyla çelişir."
+ },
+ {
+  "id": "sc050",
+  "q": "Had the warning signs been noticed earlier, ___.",
+  "options": [
+   "the bridge will have been repaired before it collapsed",
+   "the bridge would collapse within the next few years",
+   "the collapse of the bridge can be prevented next time",
+   "the engineers would certainly have ignored them as usual",
+   "the collapse of the bridge might have been prevented"
+  ],
+  "answer": "the collapse of the bridge might have been prevented",
+  "topic": "condition",
+  "tr": "Uyarı işaretleri daha erken fark edilseydi köprünün çökmesi önlenebilirdi.",
+  "why": "'Had + V3' devrik üçüncü tip koşuldur (If the signs had been noticed) ve 'might/would have + V3' ister. 'can', 'would collapse' ve 'will have been' zaman uyumunu bozar; uyarıları görmezden gelmek koşulun mantığıyla çelişir."
+ },
+ {
+  "id": "sc051",
+  "q": "Ancient Greek and Chinese scholars both studied the movements of the planets, ___.",
+  "options": [
+   "but they reached their conclusions entirely independently of each other",
+   "but it reached its conclusions entirely independently of the other",
+   "so they had never shown any interest in astronomy at all",
+   "but neither of them had ever looked up at the night sky",
+   "but he reached his conclusions without any help from scholars in other lands"
+  ],
+  "answer": "but they reached their conclusions entirely independently of each other",
+  "topic": "reference",
+  "tr": "Antik Yunan ve Çinli akademisyenler gezegenlerin hareketlerini incelediler, ancak sonuçlarına birbirlerinden tamamen bağımsız olarak ulaştılar.",
+  "why": "Özne çoğul (Greek and Chinese scholars) olduğu için 'they/their' gerekir; 'it/its' ve 'he/his' uyumsuzdur. Astronomiye ilgisizlik ve gökyüzüne hiç bakmamak gezegen çalışmalarıyla çelişir."
+ },
+ {
+  "id": "sc052",
+  "q": "The researchers interviewed local farmers, many of ___.",
+  "options": [
+   "who had lost their entire harvest in the recent floods",
+   "whom had lost their entire harvest in the recent floods",
+   "whom will lose their entire harvest in last year's floods",
+   "which had lost their entire harvest in the recent floods",
+   "them had lost their entire harvest in the recent floods"
+  ],
+  "answer": "whom had lost their entire harvest in the recent floods",
+  "topic": "relative",
+  "tr": "Araştırmacılar, çoğu son sellerde tüm hasadını kaybetmiş olan yerel çiftçilerle görüştü.",
+  "why": "'many of' gibi miktar ifadelerinden sonra kişiler için 'whom' kullanılır. 'of who' yanlıştır, 'them' iki cümleyi bağlaçsız birleştirir, 'which' kişiler için kullanılmaz, 'will lose ... last year' zaman çelişkisidir."
+ },
+ {
+  "id": "sc053",
+  "q": "By the time the firefighters arrived, ___.",
+  "options": [
+   "the fire has already spread to the neighbouring houses",
+   "the fire destroys most of the building",
+   "the fire had already destroyed most of the building",
+   "the fire will have destroyed most of the building",
+   "the fire was only just starting in the basement"
+  ],
+  "answer": "the fire had already destroyed most of the building",
+  "topic": "time",
+  "tr": "İtfaiyeciler geldiğinde yangın binanın çoğunu çoktan yok etmişti.",
+  "why": "'By the time + past simple' yapısında ana cümle, o andan önce tamamlanmış eylemi anlatan past perfect ister. Geniş, gelecek ve present perfect zamanlar uyumsuzdur; yangının henüz başlıyor olması 'by the time' anlamıyla çelişir."
+ },
+ {
+  "id": "sc054",
+  "q": "Since the bridge was built without considering the effects of strong winds, ___.",
+  "options": [
+   "although it was made of the strongest steel available",
+   "it is now regarded as a model of safe engineering design",
+   "engineers have praised its remarkable stability in all weather conditions",
+   "it began to sway dangerously only a few months after it opened",
+   "it has withstood every storm for more than a century"
+  ],
+  "answer": "it began to sway dangerously only a few months after it opened",
+  "topic": "cause",
+  "tr": "Köprü güçlü rüzgârların etkileri dikkate alınmadan inşa edildiği için açılışından yalnızca birkaç ay sonra tehlikeli bir şekilde sallanmaya başladı.",
+  "why": "Tasarım hatası olumsuz bir sonuç gerektirir. Fırtınalara dayanma, mühendislerin övgüsü ve güvenli tasarım örneği olma mantıkla çelişir; 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc055",
+  "q": "People who keep a daily gratitude journal report higher levels of well-being; ___.",
+  "options": [
+   "she suggests that gratitude has no effect on people's happiness",
+   "such a journal is therefore likely to be harmful to people's sense of well-being",
+   "it had suggested that daily habits rarely influence mental health",
+   "these suggest that journals are written mainly by unhappy people",
+   "this suggests that simple habits can have a measurable effect on mental health"
+  ],
+  "answer": "this suggests that simple habits can have a measurable effect on mental health",
+  "topic": "reference",
+  "tr": "Günlük şükran günlüğü tutan insanlar daha yüksek düzeyde iyi oluş bildiriyor; bu, basit alışkanlıkların ruh sağlığı üzerinde ölçülebilir bir etkisi olabileceğini gösteriyor.",
+  "why": "'this' ilk yarıdaki bulgunun tamamını işaret eder ve mantıklı bir yorum getirir. 'she' karşılıksız bir zamirdir; mutsuz yazarlar, etkisizlik ve zarar ifadeleri bulguyla çelişir."
+ },
+ {
+  "id": "sc056",
+  "q": "___, the ancient city was rediscovered only in the nineteenth century.",
+  "options": [
+   "Although it had once been one of the largest trading centres of its time",
+   "Whereas its exact location had always been well known to scholars",
+   "Although it will be excavated by an international team next year",
+   "Although it had lain completely hidden beneath desert sand for centuries",
+   "Since archaeologists had been studying its ruins continuously since ancient times"
+  ],
+  "answer": "Although it had once been one of the largest trading centres of its time",
+  "topic": "concession",
+  "tr": "Bir zamanlar döneminin en büyük ticaret merkezlerinden biri olmasına rağmen antik kent ancak on dokuzuncu yüzyılda yeniden keşfedildi.",
+  "why": "Önemli bir merkez olup unutulması beklenmedik bir durumdur, bu yüzden Although uygundur. Kumun altında gizli kalmak geç keşfin nedenidir, zıtlık değildir; 'will be excavated' zaman uyumunu bozar, diğer iki seçenek 'rediscovered' fikriyle çelişir."
+ },
+ {
+  "id": "sc057",
+  "q": "The northern provinces enjoyed rapid economic growth during the decade, ___.",
+  "options": [
+   "even though investors were eager to open new factories there",
+   "while the southern regions continued to struggle with high unemployment",
+   "whereas they will face a severe recession in the years ahead",
+   "whereas the northern provinces had grown rapidly as well",
+   "but their average household incomes rose steadily throughout the whole period"
+  ],
+  "answer": "while the southern regions continued to struggle with high unemployment",
+  "topic": "contrast",
+  "tr": "Kuzey eyaletleri o on yıl boyunca hızlı bir ekonomik büyüme yaşarken güney bölgeleri yüksek işsizlikle mücadele etmeye devam etti.",
+  "why": "Ana cümle olumlu bir gelişme veriyor; while ile başka bir bölgenin olumsuz durumu karşılaştırılmalı. 'but' iki olumlu bilgiyi bağlayamaz, yatırımcı ilgisi büyümeyi destekler, 'will face' zaman uyumunu bozar, son seçenek aynı bölgeyi tekrar eder."
+ },
+ {
+  "id": "sc058",
+  "q": "Some planets in our solar system are composed mainly of rock, ___.",
+  "options": [
+   "whereas they had collided with large asteroids billions of years ago",
+   "whereas they will be explored by robotic missions in the future",
+   "while others consist largely of gases such as hydrogen and helium",
+   "while Mercury, Venus, Earth and Mars are also rocky worlds",
+   "but others are likewise made up of solid rock and metal"
+  ],
+  "answer": "while others consist largely of gases such as hydrogen and helium",
+  "topic": "contrast",
+  "tr": "Güneş sistemimizdeki bazı gezegenler esas olarak kayadan oluşurken diğerleri büyük ölçüde hidrojen ve helyum gibi gazlardan oluşur.",
+  "why": "'Some ..., while others' farklı özellikleri karşılaştırır. 'also' ve 'likewise' benzerlik bildirdiği için zıtlıkla çelişir; gelecekteki keşif ve asteroit çarpışması karşılaştırılabilir bir özellik sunmaz."
+ },
+ {
+  "id": "sc059",
+  "q": "Without the invention of the printing press, ___.",
+  "options": [
+   "books will become cheaper and more widely available",
+   "knowledge spreads more quickly than ever before",
+   "because books had to be copied out by hand",
+   "knowledge would have spread far more slowly across Europe",
+   "knowledge would have spread much faster across the whole of Europe"
+  ],
+  "answer": "knowledge would have spread far more slowly across Europe",
+  "topic": "condition",
+  "tr": "Matbaanın icadı olmasaydı bilgi Avrupa'ya çok daha yavaş yayılırdı.",
+  "why": "'Without' burada gizli bir koşul kurar (If it had not been invented) ve geçmişe ait olduğu için 'would have + V3' ister. Bilginin daha hızlı yayılması mantıkla çelişir, geniş ve gelecek zamanlı seçenekler uyumsuzdur, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc060",
+  "q": "In order to slow the spread of the disease, ___.",
+  "options": [
+   "because the virus had mutated into a more dangerous form",
+   "the disease spread rapidly to several neighbouring countries within just a few weeks",
+   "so that the number of cases would increase dramatically",
+   "health authorities encouraged large public gatherings in major cities",
+   "health authorities introduced strict quarantine measures in the affected areas"
+  ],
+  "answer": "health authorities introduced strict quarantine measures in the affected areas",
+  "topic": "purpose",
+  "tr": "Hastalığın yayılmasını yavaşlatmak için sağlık yetkilileri etkilenen bölgelerde sıkı karantina önlemleri uyguladı.",
+  "why": "'In order to' bir amacı belirtir; ana cümlede bu amaca hizmet eden bilinçli bir eylem ve onu yapan bir özne gerekir. Hastalığın yayılması bir eylem değildir, toplu etkinlikler amaca ters düşer, 'because' ve 'so that' ana cümle değildir."
+ },
+ {
+  "id": "sc061",
+  "q": "Despite the fact that the region receives very little rainfall, ___.",
+  "options": [
+   "farmers there grow a surprising variety of crops through careful irrigation",
+   "because local farmers depend heavily on underground water sources",
+   "few crops can survive there without some form of artificial irrigation or watering",
+   "the region is consequently known for its barren and empty landscape",
+   "its soil is therefore too dry to support most kinds of plants"
+  ],
+  "answer": "farmers there grow a surprising variety of crops through careful irrigation",
+  "topic": "concession",
+  "tr": "Bölge çok az yağış almasına rağmen oradaki çiftçiler dikkatli sulama sayesinde şaşırtıcı çeşitlilikte ürün yetiştiriyor.",
+  "why": "Despite the fact that beklenmedik bir sonuç ister: az yağışa rağmen çok ürün. Ürünlerin yaşayamaması ve toprağın kuru olması beklenen sonuçlardır; 'because' ile başlayan seçenek ana cümle değildir."
+ },
+ {
+  "id": "sc062",
+  "q": "Many universities now offer online courses so that ___.",
+  "options": [
+   "fewer people would be able to access higher education",
+   "students who live far from campus can study without having to relocate",
+   "students had attended classes in person for centuries",
+   "although traditional lectures remain popular among younger students",
+   "students living far away will have to move closer to campus"
+  ],
+  "answer": "students who live far from campus can study without having to relocate",
+  "topic": "purpose",
+  "tr": "Birçok üniversite artık kampüsten uzakta yaşayan öğrencilerin taşınmak zorunda kalmadan okuyabilmesi için çevrimiçi dersler sunuyor.",
+  "why": "'So that' amaç bildirir ve genellikle can/will (geçmişte could/would) ile kurulur. Taşınmak zorunda kalmak ve erişimin azalması amaca ters düşer, 'would' şimdiki zamanlı ana cümleye uymaz, 'although' amaç bildirmez."
+ },
+ {
+  "id": "sc063",
+  "q": "___, whereas older adults are far more vulnerable to serious complications.",
+  "options": [
+   "Young patients had been excluded from the earliest clinical trials",
+   "The virus spreads most easily in crowded indoor environments",
+   "Most young people recover from the infection within a few days",
+   "Older patients often require hospital treatment for several weeks",
+   "Although children rarely show any symptoms of the disease"
+  ],
+  "answer": "Most young people recover from the infection within a few days",
+  "topic": "contrast",
+  "tr": "Gençlerin çoğu enfeksiyondan birkaç gün içinde iyileşirken yaşlı yetişkinler ciddi komplikasyonlara karşı çok daha savunmasızdır.",
+  "why": "Whereas'ın karşısında yaşlılarla zıtlık oluşturacak bir grup (gençler) ve hafif seyir gerekir. Yaşlı hastalardan bahseden seçenek zıtlık kurmaz; 'Although' iki yan cümleyi ana cümlesiz bırakır, diğerleri karşılaştırma içermez."
+ },
+ {
+  "id": "sc064",
+  "q": "Regular exercise not only strengthens the heart ___.",
+  "options": [
+   "although it can sometimes lead to injuries in older adults",
+   "and also improves mood and reduces the risk of depression",
+   "but also weakens the muscles and bones over time",
+   "but also improves mood and reduces the risk of depression",
+   "so it also improves mood and reduces the risk of depression"
+  ],
+  "answer": "but also improves mood and reduces the risk of depression",
+  "topic": "addition",
+  "tr": "Düzenli egzersiz yalnızca kalbi güçlendirmekle kalmaz, aynı zamanda ruh halini iyileştirir ve depresyon riskini azaltır.",
+  "why": "'not only ... but also' kalıbı aynı yönde iki bilgiyi ekler. 'and also', 'so' ve 'although' kalıbı tamamlamaz; kas ve kemikleri zayıflatmak olumlu ilk bilgiyle aynı yönde değildir."
+ },
+ {
+  "id": "sc065",
+  "q": "Interest rates were raised several times within a single year; consequently, ___.",
+  "options": [
+   "consumers will take out more loans to buy new homes",
+   "borrowing became much cheaper for both ordinary households and small businesses",
+   "although inflation continued to rise at an alarming rate",
+   "banks had lowered their lending rates to attract customers",
+   "borrowing became more expensive and consumer spending slowed considerably"
+  ],
+  "answer": "borrowing became more expensive and consumer spending slowed considerably",
+  "topic": "result",
+  "tr": "Faiz oranları tek bir yıl içinde birkaç kez artırıldı; sonuç olarak borçlanma pahalılaştı ve tüketici harcamaları önemli ölçüde yavaşladı.",
+  "why": "'Consequently' faiz artışının sonucunu ister: borçlanmanın pahalanması. Ucuzlama ve faiz indirimi mantıkla çelişir, 'will take out' zaman uyumunu bozar, 'although' sonuç bağlacından sonra ana cümle kuramaz."
+ },
+ {
+  "id": "sc066",
+  "q": "Learning a second language enhances cognitive flexibility; what is more, ___.",
+  "options": [
+   "it may help to delay the onset of dementia in older adults",
+   "it has no measurable effect on the brain whatsoever",
+   "although it may delay the onset of dementia in older adults",
+   "they had delayed the onset of dementia in older adults",
+   "it may speed up the onset of dementia in older adults"
+  ],
+  "answer": "it may help to delay the onset of dementia in older adults",
+  "topic": "addition",
+  "tr": "İkinci bir dil öğrenmek bilişsel esnekliği artırır; üstelik yaşlı yetişkinlerde demansın başlangıcını geciktirmeye yardımcı olabilir.",
+  "why": "'What is more' olumlu ilk bilgiye aynı yönde ek bir fayda getirir. Demansı hızlandırmak ve etkisiz olmak ilk yarıyla çelişir, 'although' tek başına cümle kuramaz, 'they' karşılıksız bir zamirdir ve zaman uyumsuzdur."
+ },
+ {
+  "id": "sc067",
+  "q": "___, the experiment would yield more reliable results.",
+  "options": [
+   "If the researchers used a smaller and more biased sample",
+   "If the researchers used a much larger sample",
+   "Because the researchers will use a much larger sample",
+   "If the researchers use a much larger sample",
+   "Unless the researchers used a much larger sample"
+  ],
+  "answer": "If the researchers used a much larger sample",
+  "topic": "condition",
+  "tr": "Araştırmacılar çok daha büyük bir örneklem kullansalardı deney daha güvenilir sonuçlar verirdi.",
+  "why": "'would yield' ikinci tip koşuldur ve 'If + past simple' ister. 'use' birinci tipe aittir; küçük ve yanlı örneklem güvenilirliği artırmaz, 'Unless' anlamı tersine çevirir, 'Because ... will' hem bağlaç hem zaman açısından uyumsuzdur."
+ },
+ {
+  "id": "sc068",
+  "q": "No sooner had the new policy been announced than ___.",
+  "options": [
+   "because citizens had not been consulted beforehand",
+   "thousands of citizens have taken to the streets in protest",
+   "thousands of citizens took to the streets to protest against it",
+   "thousands of citizens will take to the streets in protest",
+   "thousands of citizens had protested against it a year earlier"
+  ],
+  "answer": "thousands of citizens took to the streets to protest against it",
+  "topic": "time",
+  "tr": "Yeni politika açıklanır açıklanmaz binlerce vatandaş protesto etmek için sokaklara döküldü.",
+  "why": "'No sooner had ... than' kalıbında 'than'dan sonra past simple gelir ve iki olay art arda olur. 'will' ve present perfect uyumsuzdur; bir yıl önceki protesto açıklamadan önce olamaz, 'than because' dilbilgisel değildir."
+ },
+ {
+  "id": "sc069",
+  "q": "In the early nineteenth century, ___.",
+  "options": [
+   "most people in Europe now work in offices in large cities",
+   "most people in Europe had been working in factories since 1950",
+   "most people in Europe will work on farms and live in villages",
+   "most people in Europe still worked on farms and lived in small villages",
+   "most people in Europe have worked on farms and have lived in small villages"
+  ],
+  "answer": "most people in Europe still worked on farms and lived in small villages",
+  "topic": "tense",
+  "tr": "On dokuzuncu yüzyılın başlarında Avrupa'daki insanların çoğu hâlâ çiftliklerde çalışıyor ve küçük köylerde yaşıyordu.",
+  "why": "Geçmişteki belirli bir dönemi anlatan zaman ifadesi past simple ister. 'now work', present perfect ve 'will' bu döneme uymaz; 1950 tarihi on dokuzuncu yüzyılla çelişir."
+ },
+ {
+  "id": "sc070",
+  "q": "___ when the earthquake struck the city early in the morning.",
+  "options": [
+   "Most residents will be sleeping in their homes",
+   "Most residents have been sleeping in their homes",
+   "Most residents are sleeping peacefully in their homes",
+   "Although most residents had already left the city",
+   "Most residents were still sleeping in their homes"
+  ],
+  "answer": "Most residents were still sleeping in their homes",
+  "topic": "time",
+  "tr": "Deprem sabah erken saatlerde şehri vurduğunda sakinlerin çoğu hâlâ evlerinde uyuyordu.",
+  "why": "'When + past simple' ile kesilen, o sırada devam eden eylem past continuous ile anlatılır. Present perfect continuous, future continuous ve present continuous geçmiş zamanlı yan cümleye uymaz; 'Although' ana cümle değildir."
+ },
+ {
+  "id": "sc071",
+  "q": "The researchers had to repeat the experiment because ___.",
+  "options": [
+   "the samples had been contaminated during the initial stage of the analysis",
+   "they will publish their findings in a leading journal next month",
+   "so the data could be compared with those of other laboratories",
+   "the first trial will have produced entirely reliable data",
+   "the results had confirmed their original hypothesis beyond any reasonable doubt"
+  ],
+  "answer": "the samples had been contaminated during the initial stage of the analysis",
+  "topic": "cause",
+  "tr": "Örnekler analizin ilk aşamasında kirlendiği için araştırmacılar deneyi tekrarlamak zorunda kaldı.",
+  "why": "Deneyi tekrarlamanın nedeni bir sorun olmalıdır: örneklerin kirlenmesi. Hipotezin doğrulanması ve güvenilir veriler tekrar gerektirmez, gelecek zamanlı seçenekler geçmişteki zorunluluğu açıklayamaz, 'because so' dilbilgisel değildir."
+ },
+ {
+  "id": "sc072",
+  "q": "Today's smartphones are far more powerful ___.",
+  "options": [
+   "from the computers that guided the first astronauts to the Moon",
+   "than the computers that guided the first astronauts to the Moon",
+   "than the computers that will guide the first astronauts to the Moon",
+   "that the computers that guided the first astronauts to the Moon",
+   "as the computers that guided the first astronauts to the Moon"
+  ],
+  "answer": "than the computers that guided the first astronauts to the Moon",
+  "topic": "comparison",
+  "tr": "Günümüzün akıllı telefonları ilk astronotları Ay'a yönlendiren bilgisayarlardan çok daha güçlüdür.",
+  "why": "'more powerful' karşılaştırması 'than' ister; 'as', 'that' ve 'from' bu yapıda kullanılamaz. İlk astronotlar geçmişte Ay'a gittiği için 'will guide' zaman açısından mantıksızdır."
+ },
+ {
+  "id": "sc073",
+  "q": "___, but its effects on mental health are only beginning to be understood.",
+  "options": [
+   "Scientists are only now starting to examine air pollution's physical effects",
+   "Although air pollution damages both the heart and the lungs",
+   "The impact of air pollution on the lungs has been documented for decades",
+   "Air pollution has rarely been studied by medical researchers",
+   "Because air pollution is linked to many respiratory diseases"
+  ],
+  "answer": "The impact of air pollution on the lungs has been documented for decades",
+  "topic": "contrast",
+  "tr": "Hava kirliliğinin akciğerler üzerindeki etkisi on yıllardır belgelenmektedir, ancak ruh sağlığı üzerindeki etkileri ancak yeni anlaşılmaya başlıyor.",
+  "why": "'but ... only beginning' yeni olan bir durumu, uzun süredir bilinen bir şeyle karşılaştırır. Az çalışıldığını ya da yeni incelendiğini söyleyen seçenekler zıtlık kurmaz; 'Although' ve 'Because' ile başlayan yan cümleler 'but' ile birleşemez."
+ },
+ {
+  "id": "sc074",
+  "q": "Even if renewable energy becomes much cheaper in the coming decades, ___.",
+  "options": [
+   "most countries will abandon coal and oil almost overnight as a result",
+   "fossil fuels were already being replaced by wind power in most industrial countries",
+   "it had become the main source of electricity in many regions",
+   "fossil fuels are likely to remain part of the global energy mix for some time",
+   "so governments have little reason to invest in solar power"
+  ],
+  "answer": "fossil fuels are likely to remain part of the global energy mix for some time",
+  "topic": "concession",
+  "tr": "Yenilenebilir enerji önümüzdeki on yıllarda çok daha ucuz hale gelse bile fosil yakıtlar muhtemelen bir süre daha küresel enerji karışımının parçası olmaya devam edecek.",
+  "why": "'Even if' gerçekleşse bile sonucun değişmeyeceğini anlatır, gelecek anlamlı bir ana cümle ister. 'as a result' ile biten seçenek zıtlık değil beklenen sonuçtur; geçmiş zamanlı seçenekler gelecek koşuluna uymaz, 'so' bağlanamaz."
+ },
+ {
+  "id": "sc075",
+  "q": "Given that the drug had caused serious side effects in animal trials, ___.",
+  "options": [
+   "it will be approved for public use without any further testing",
+   "regulators praised it as the safest treatment ever developed",
+   "researchers immediately began large-scale trials on hundreds of human patients",
+   "even though its effects on humans remained completely unknown",
+   "researchers decided not to proceed with testing it on human volunteers"
+  ],
+  "answer": "researchers decided not to proceed with testing it on human volunteers",
+  "topic": "cause",
+  "tr": "İlacın hayvan deneylerinde ciddi yan etkilere yol açtığı düşünüldüğünde araştırmacılar onu gönüllü insanlar üzerinde test etmeye devam etmemeye karar verdi.",
+  "why": "'Given that' = göz önüne alındığında; ciddi yan etkiler temkinli bir karar gerektirir. İnsan denemelerine başlamak, onay ve övgü mantıkla çelişir; 'even though' ana cümle değildir."
+ },
+ {
+  "id": "sc076",
+  "q": "Mangrove forests protect coastlines from storm surges, and ___.",
+  "options": [
+   "they also serve as nurseries for many species of young fish",
+   "they will also have destroyed many fish nurseries by then",
+   "so that they also serve as nurseries for young fish",
+   "however, they serve as nurseries for many young fish",
+   "they also expose coastlines to more severe flooding"
+  ],
+  "answer": "they also serve as nurseries for many species of young fish",
+  "topic": "addition",
+  "tr": "Mangrov ormanları kıyıları fırtına kabarmalarından korur ve aynı zamanda birçok genç balık türü için yuva işlevi görür.",
+  "why": "'and ... also' olumlu ilk bilgiye aynı yönde bir bilgi ekler. Kıyıları sele açık hale getirmek ve yuvaları yok etmek ilk yarıyla çelişir; 'and however' ve 'and so that' dilbilgisel olarak bozuktur."
+ },
+ {
+  "id": "sc077",
+  "q": "In the trial, the new vaccine proved superior ___.",
+  "options": [
+   "to the existing one, which prevented severe illness far more effectively",
+   "to the existing one in preventing severe illness among elderly patients",
+   "from the existing one in preventing severe illness among older patients",
+   "than the existing one in preventing severe illness among elderly patients",
+   "as the existing one in preventing severe illness among elderly patients"
+  ],
+  "answer": "to the existing one in preventing severe illness among elderly patients",
+  "topic": "comparison",
+  "tr": "Denemede yeni aşı, yaşlı hastalarda ağır hastalığı önlemede mevcut aşıdan üstün olduğunu kanıtladı.",
+  "why": "'superior' Latince kökenli bir karşılaştırma sıfatıdır ve 'than' değil 'to' alır; 'as' ve 'from' de yanlıştır. Mevcut aşının çok daha etkili olması 'superior' anlamıyla çelişir."
+ },
+ {
+  "id": "sc078",
+  "q": "Fewer students enrolled in the program than had been expected, ___.",
+  "options": [
+   "because its tuition fees were lower than those of other institutions",
+   "so the university had to hire many additional lecturers",
+   "so the university decided to reduce the number of courses offered",
+   "which led to severe overcrowding in most of its lecture halls",
+   "so the university will open two new campuses next year"
+  ],
+  "answer": "so the university decided to reduce the number of courses offered",
+  "topic": "result",
+  "tr": "Programa beklenenden daha az öğrenci kaydoldu, bu yüzden üniversite sunulan ders sayısını azaltmaya karar verdi.",
+  "why": "Az kayıt, kaynakların azaltılmasını gerektirir. Yeni öğretim görevlisi, yeni kampüs ve kalabalık sınıflar düşük kayıtla çelişir; düşük ücret az kaydın mantıklı nedeni değildir."
+ },
+ {
+  "id": "sc079",
+  "q": "The Ottoman architect Mimar Sinan designed more than three hundred buildings; ___.",
+  "options": [
+   "among these, the Selimiye Mosque in Edirne is often regarded as her masterpiece",
+   "despite these, he never designed a single mosque during his career",
+   "among this, the Selimiye Mosque in Edirne is often regarded as his masterpiece",
+   "among these, the Selimiye Mosque in Edirne is often regarded as his masterpiece",
+   "among them, he regarded the Selimiye Mosque in Edirne as their masterpiece"
+  ],
+  "answer": "among these, the Selimiye Mosque in Edirne is often regarded as his masterpiece",
+  "topic": "reference",
+  "tr": "Osmanlı mimarı Mimar Sinan üç yüzden fazla yapı tasarladı; bunlar arasında Edirne'deki Selimiye Camii genellikle onun başyapıtı kabul edilir.",
+  "why": "'these' çoğul binaları, 'his' ise Sinan'ı işaret eder. 'her' ve 'their' yanlış kişiyi gösterir, 'this' çoğul isimle uyumsuzdur; hiç cami tasarlamamış olması Selimiye bilgisiyle çelişir."
+ },
+ {
+  "id": "sc080",
+  "q": "The year ___ marked the beginning of a long economic depression.",
+  "options": [
+   "when the stock market will suddenly crash",
+   "which the stock market suddenly crashed",
+   "where the stock market suddenly crashed",
+   "in which the stock market rose to record highs",
+   "in which the stock market suddenly crashed"
+  ],
+  "answer": "in which the stock market suddenly crashed",
+  "topic": "relative",
+  "tr": "Borsanın aniden çöktüğü yıl uzun bir ekonomik bunalımın başlangıcı oldu.",
+  "why": "Zaman bildiren 'the year' için 'in which' (= when) kullanılır ve ardından tam cümle gelir. Edatsız 'which' eksik kalır, 'where' yer içindir, 'will' geçmiş zamanlı cümleye uymaz; rekor yükseliş bunalımın başlangıcı olamaz."
+ },
+ {
+  "id": "sc081",
+  "q": "Women in the country now live, on average, ten years longer ___.",
+  "options": [
+   "than they did at the beginning of the twentieth century",
+   "as they did at the beginning of the twentieth century",
+   "than they had done by the end of this century",
+   "than they will at the beginning of the twentieth century",
+   "then they did at the beginning of the twentieth century"
+  ],
+  "answer": "than they did at the beginning of the twentieth century",
+  "topic": "comparison",
+  "tr": "Ülkedeki kadınlar artık ortalama olarak yirminci yüzyılın başında olduğundan on yıl daha uzun yaşıyor.",
+  "why": "'longer' karşılaştırması 'than' ister ve geçmişle kıyaslandığı için 'did' kullanılır. 'as' ve 'then' yanlış kelimelerdir; 'will' geçmiş yüzyılla, 'had done by the end of this century' ise zamanla çelişir."
+ },
+ {
+  "id": "sc082",
+  "q": "The Black Death killed roughly a third of Europe's population in the fourteenth century; ___.",
+  "options": [
+   "because of it, the population of Europe doubled within a decade",
+   "as a result of this catastrophe, labour became scarce and wages rose sharply",
+   "as a result of these wars, many of the continent's cities were completely destroyed",
+   "as a result of this growth, labour became cheap and plentiful",
+   "despite this catastrophe, labour became scarce and wages rose sharply"
+  ],
+  "answer": "as a result of this catastrophe, labour became scarce and wages rose sharply",
+  "topic": "reference",
+  "tr": "Kara Ölüm on dördüncü yüzyılda Avrupa nüfusunun yaklaşık üçte birini öldürdü; bu felaketin sonucunda işgücü azaldı ve ücretler keskin bir şekilde yükseldi.",
+  "why": "'this catastrophe' salgını doğru şekilde işaret eder ve işgücü kıtlığı onun doğal sonucudur. 'this growth' ve 'these wars' ilk yarıda karşılığı olmayan ifadelerdir, nüfusun ikiye katlanması çelişkilidir; kıtlık beklenen sonuç olduğu için 'despite' yanlıştır."
+ },
+ {
+  "id": "sc083",
+  "q": "The Roman town of Pompeii, ___, was buried under volcanic ash in AD 79.",
+  "options": [
+   "who was a thriving commercial centre at that time",
+   "that was a thriving commercial centre at that time",
+   "whose ruins were rediscovered in the eighteenth century",
+   "which ruins were rediscovered in the eighteenth century",
+   "where its ruins were rediscovered in the eighteenth century"
+  ],
+  "answer": "whose ruins were rediscovered in the eighteenth century",
+  "topic": "relative",
+  "tr": "Kalıntıları on sekizinci yüzyılda yeniden keşfedilen Roma kenti Pompeii, MS 79 yılında volkanik kül altında kaldı.",
+  "why": "Kalıntılar kente ait olduğundan iyelik bildiren 'whose' gerekir. 'which ruins' yanlıştır, 'where its' gereksiz zamir içerir, 'who' kişiler içindir, 'that' virgülden sonra kullanılmaz."
+ },
+ {
+  "id": "sc084",
+  "q": "Twice as many students applied to the engineering faculty this year ___.",
+  "options": [
+   "as twice as many had applied the year before",
+   "than had applied in the previous academic year",
+   "as will apply in the previous academic year",
+   "as had applied in the previous academic year",
+   "so had applied in the previous academic year"
+  ],
+  "answer": "as had applied in the previous academic year",
+  "topic": "comparison",
+  "tr": "Bu yıl mühendislik fakültesine geçen akademik yıl başvuranların iki katı öğrenci başvurdu.",
+  "why": "'twice as many ... as' kalıbı ikinci 'as' ile tamamlanır ve önceki yılla kıyaslandığı için geçmiş zaman gerekir. 'than' ve 'so' kalıba uymaz, 'will apply in the previous year' zaman çelişkisidir, son seçenek kalıbı tekrarlar."
+ },
+ {
+  "id": "sc085",
+  "q": "Whenever the immune system detects a foreign invader, ___.",
+  "options": [
+   "although some invaders manage to avoid detection entirely",
+   "it stops producing antibodies in order to save energy",
+   "it produced antibodies only during early childhood",
+   "it will have produced antibodies many years ago",
+   "it produces antibodies designed to recognize and destroy it"
+  ],
+  "answer": "it produces antibodies designed to recognize and destroy it",
+  "topic": "time",
+  "tr": "Bağışıklık sistemi yabancı bir istilacı tespit ettiğinde onu tanımak ve yok etmek için tasarlanmış antikorlar üretir.",
+  "why": "'Whenever + present simple' tekrarlanan genel bir durumu anlatır, ana cümle geniş zaman ister. Past simple ve 'will have ... ago' zaman uyumunu bozar, antikor üretimini durdurmak mantıksızdır, 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc086",
+  "q": "One of the reasons ___ is that they lack access to clean drinking water.",
+  "options": [
+   "why many rural communities suffer from frequent outbreaks of disease",
+   "which many rural communities suffer from frequent outbreaks of disease",
+   "why many rural communities rarely experience any health problems",
+   "when many rural communities suffer from frequent outbreaks of disease",
+   "because many rural communities suffer from frequent outbreaks of disease"
+  ],
+  "answer": "why many rural communities suffer from frequent outbreaks of disease",
+  "topic": "relative",
+  "tr": "Birçok kırsal topluluğun sık sık salgın hastalıklardan muzdarip olmasının nedenlerinden biri temiz içme suyuna erişimlerinin olmamasıdır.",
+  "why": "'the reason' kelimesinden sonra tam cümle getiren ilgi zamiri 'why' olur. 'which' eksik öğeli cümle ister, 'when' zaman bildirir, 'the reasons because' yanlıştır; sağlık sorunu yaşamamak temiz su eksikliğiyle çelişir."
+ },
+ {
+  "id": "sc087",
+  "q": "In the 1950s, doctors began to notice a sharp rise in lung cancer among smokers; ___.",
+  "options": [
+   "they were therefore encouraged to smoke more cigarettes each day",
+   "this observation led to the first major studies linking tobacco to disease",
+   "such a decline made smoking more popular than ever before",
+   "it will lead to new laws banning smoking in public places",
+   "these doctors had already proved that smoking was completely harmless to health"
+  ],
+  "answer": "this observation led to the first major studies linking tobacco to disease",
+  "topic": "reference",
+  "tr": "1950'lerde doktorlar sigara içenler arasında akciğer kanserinde keskin bir artış fark etmeye başladı; bu gözlem tütünü hastalıkla ilişkilendiren ilk büyük çalışmalara yol açtı.",
+  "why": "'this observation' doktorların fark ettiği artışı doğru şekilde işaret eder. 'such a decline' artışla çelişir, 'will lead' zaman uyumunu bozar, sigaranın zararsız olduğu ya da daha çok içilmesi gerektiği fikri mantıksızdır."
+ },
+ {
+  "id": "sc088",
+  "q": "As the global population continues to age, ___.",
+  "options": [
+   "the number of elderly people will steadily decrease",
+   "governments had spent much less on pension and healthcare systems in the past",
+   "the demand for healthcare and long-term care services is expected to rise",
+   "although birth rates in many countries are rising again",
+   "fewer people will need medical treatment in old age"
+  ],
+  "answer": "the demand for healthcare and long-term care services is expected to rise",
+  "topic": "cause",
+  "tr": "Dünya nüfusu yaşlanmaya devam ettikçe sağlık ve uzun süreli bakım hizmetlerine olan talebin artması bekleniyor.",
+  "why": "As burada 'olduğundan/olduğu ölçüde' anlamındadır; yaşlanan nüfus bakım ihtiyacını artırır. Yaşlı sayısının azalması ve tedavi ihtiyacının düşmesi mantıkla çelişir, 'had spent' zaman uyumunu bozar, 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc089",
+  "q": "Ever since humans began farming about 10,000 years ago, ___.",
+  "options": [
+   "they had stopped altering the natural landscape",
+   "they will alter the landscape to suit their needs",
+   "they altered the landscape before they settled down",
+   "they have been altering the landscape to suit their needs",
+   "they altered the landscape only during the last century"
+  ],
+  "answer": "they have been altering the landscape to suit their needs",
+  "topic": "time",
+  "tr": "İnsanlar yaklaşık 10.000 yıl önce tarım yapmaya başladığından beri doğal çevreyi ihtiyaçlarına göre değiştiriyorlar.",
+  "why": "'Ever since + past simple' geçmişte başlayıp süren bir eylem anlatır; ana cümle present perfect (continuous) ister. Past simple, 'will' ve past perfect seçenekleri bu yapıya uymaz."
+ },
+ {
+  "id": "sc090",
+  "q": "The newly discovered planet is roughly three times ___.",
+  "options": [
+   "larger as the Earth but orbits much closer to its star",
+   "the largest planet that astronomers have ever discovered before",
+   "so large as the Earth but orbits much closer to its star",
+   "as larger than the Earth and orbits much closer to its star",
+   "as large as the Earth but orbits much closer to its star"
+  ],
+  "answer": "as large as the Earth but orbits much closer to its star",
+  "topic": "comparison",
+  "tr": "Yeni keşfedilen gezegen Dünya'nın yaklaşık üç katı büyüklüğündedir ama yıldızına çok daha yakın bir yörüngede döner.",
+  "why": "Kat bildiren karşılaştırmada 'three times as + sıfat + as' kalıbı kullanılır. 'larger as', 'as larger than' ve 'so large as' karışık yapılardır; 'three times the largest' anlamsızdır."
+ },
+ {
+  "id": "sc091",
+  "q": "Besides being an important source of food, ___.",
+  "options": [
+   "the coconut palm provides materials for building, fuel and clothing",
+   "because the coconut palm grows well in tropical climates",
+   "the coconut palm is of no other practical use to local people",
+   "coconuts will have been eaten by islanders for many centuries",
+   "local farmers use the coconut palm to build their houses and make clothing"
+  ],
+  "answer": "the coconut palm provides materials for building, fuel and clothing",
+  "topic": "addition",
+  "tr": "Önemli bir besin kaynağı olmasının yanı sıra hindistancevizi ağacı inşaat, yakıt ve giyim için malzeme sağlar.",
+  "why": "'Besides being' yapısının öznesi besin kaynağı olan şey, yani 'the coconut palm' olmalıdır ve ek bir fayda gelmelidir. 'farmers' özne uyumunu bozar, başka faydası olmaması 'besides' ile çelişir, 'because' ana cümle değildir, son seçenek zaman uyumsuzdur."
+ },
+ {
+  "id": "sc092",
+  "q": "The Rosetta Stone, ___, allowed scholars to decipher Egyptian hieroglyphs.",
+  "options": [
+   "that carries the same text in three different scripts",
+   "which carries the same text in three different scripts",
+   "who was discovered by French soldiers in 1799",
+   "which was written in a single language that nobody could read",
+   "it carries the same text in three different scripts"
+  ],
+  "answer": "which carries the same text in three different scripts",
+  "topic": "relative",
+  "tr": "Aynı metni üç farklı yazıyla taşıyan Rosetta Taşı, akademisyenlerin Mısır hiyerogliflerini çözmesini sağladı.",
+  "why": "Virgüllü (tanımlamayan) ilgi cümlesinde nesneler için 'which' kullanılır, 'that' kullanılamaz; 'who' kişiler içindir, 'it' cümleyi bozar. Tek ve okunamayan bir dil çözümü sağlayamayacağı için mantıksızdır."
+ },
+ {
+  "id": "sc093",
+  "q": "Instead of treating symptoms after they appear, ___.",
+  "options": [
+   "preventive medicine had been ignored by most national health systems",
+   "doctors usually prescribe medication only once patients start to feel seriously unwell",
+   "preventive medicine aims to stop diseases from developing in the first place",
+   "because many chronic diseases develop slowly over many years",
+   "patients often wait until their symptoms become quite severe"
+  ],
+  "answer": "preventive medicine aims to stop diseases from developing in the first place",
+  "topic": "contrast",
+  "tr": "Koruyucu hekimlik, belirtiler ortaya çıktıktan sonra onları tedavi etmek yerine hastalıkların baştan gelişmesini önlemeyi amaçlar.",
+  "why": "'Instead of' yapılan işin alternatifini ister: tedavi yerine önleme. Belirti çıktıktan sonra ilaç vermek aynı şeyi tekrarlar, hastaların beklemesi alternatif değildir, 'had been ignored' anlamı tamamlamaz, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc094",
+  "q": "In the event that the main power supply fails, ___.",
+  "options": [
+   "the hospital will simply continue to rely entirely on its main power supply",
+   "a backup generator would have supplied power to the hospital",
+   "unless the backup generator has been tested recently",
+   "a backup generator will automatically provide electricity to the hospital",
+   "the hospital had installed solar panels on its roof"
+  ],
+  "answer": "a backup generator will automatically provide electricity to the hospital",
+  "topic": "condition",
+  "tr": "Ana güç kaynağının arızalanması durumunda yedek jeneratör hastaneye otomatik olarak elektrik sağlayacaktır.",
+  "why": "'In the event that' = if; birinci tip koşul olduğundan 'will' ister. Arızalı ana kaynağa güvenmeye devam etmek mantıksızdır, 'would have supplied' ve 'had installed' zaman uyumunu bozar, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc095",
+  "q": "The two populations had been separated by a mountain range for thousands of years; ___.",
+  "options": [
+   "consequently, they remained identical to each other in every respect",
+   "consequently, they will interbreed freely as soon as they meet",
+   "nevertheless, they had evolved quite different physical characteristics",
+   "because the mountains had formed during an earlier geological period",
+   "consequently, they had evolved quite different physical characteristics"
+  ],
+  "answer": "consequently, they had evolved quite different physical characteristics",
+  "topic": "result",
+  "tr": "İki popülasyon binlerce yıl boyunca bir sıradağ tarafından ayrılmıştı; sonuç olarak oldukça farklı fiziksel özellikler geliştirmişlerdi.",
+  "why": "Uzun süreli ayrılık farklılaşmaya yol açar, bu yüzden 'consequently' ile farklılık gelmelidir. Aynı içerik 'nevertheless' ile beklenmedik bir durum gibi sunulduğu için yanlıştır; tamamen aynı kalmak çelişkilidir, 'will interbreed' zaman uyumsuzdur, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc096",
+  "q": "As soon as the results of the clinical trial are published, ___.",
+  "options": [
+   "other scientists will be able to evaluate the new treatment",
+   "other scientists had already evaluated the new treatment",
+   "although other scientists have criticized its design",
+   "other scientists would have evaluated the new treatment",
+   "other scientists evaluated the new treatment in detail"
+  ],
+  "answer": "other scientists will be able to evaluate the new treatment",
+  "topic": "time",
+  "tr": "Klinik deneyin sonuçları yayımlanır yayımlanmaz diğer bilim insanları yeni tedaviyi değerlendirebilecek.",
+  "why": "Zaman bağlacından sonra present simple geldiğinde ana cümle gelecek zaman ister. Past simple, past perfect ve 'would have' uyumsuzdur; 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc097",
+  "q": "Before the invention of refrigeration, ___.",
+  "options": [
+   "because food spoiled very quickly in hot weather",
+   "people preserved food by drying, salting or smoking it",
+   "people will preserve food by freezing it at home",
+   "people have preserved food in electric refrigerators",
+   "food could easily be kept fresh for months in fridges"
+  ],
+  "answer": "people preserved food by drying, salting or smoking it",
+  "topic": "time",
+  "tr": "Soğutmanın icadından önce insanlar yiyecekleri kurutarak, tuzlayarak ya da tütsüleyerek korurdu.",
+  "why": "Buzdolabından önceki döneme ait geçmiş zamanlı bir alışkanlık gerekir. 'will' ve present perfect zaman uyumunu bozar, buzdolabından söz eden seçenekler icattan önceki dönemle çelişir, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc098",
+  "q": "___, the Roman Empire found it increasingly difficult to defend its borders.",
+  "options": [
+   "As its army grew larger and better trained than ever",
+   "Although its territory had expanded far beyond Europe",
+   "As its territory expanded across three continents",
+   "Because its enemies had all been defeated centuries earlier",
+   "Since it had no borders that needed to be protected"
+  ],
+  "answer": "As its territory expanded across three continents",
+  "topic": "cause",
+  "tr": "Toprakları üç kıtaya yayıldıkça Roma İmparatorluğu sınırlarını savunmakta giderek daha fazla zorlandı.",
+  "why": "Sınırları savunmanın zorlaşmasının mantıklı nedeni toprakların genişlemesidir. Ordunun güçlenmesi ve düşmanların yenilmesi zorluğu açıklamaz; genişleme zorluğun nedeni olduğu için 'Although' yanlış ilişki kurar, sınırı olmaması çelişkidir."
+ },
+ {
+  "id": "sc099",
+  "q": "Apart from reducing stress, ___.",
+  "options": [
+   "stress levels fall when people practise meditation regularly",
+   "meditation will have been shown to cure most serious illnesses last year",
+   "because meditation lowers the level of stress hormones",
+   "meditation has been shown to improve concentration and sleep quality",
+   "meditation has been shown to increase stress in most people"
+  ],
+  "answer": "meditation has been shown to improve concentration and sleep quality",
+  "topic": "addition",
+  "tr": "Stresi azaltmanın yanı sıra meditasyonun konsantrasyonu ve uyku kalitesini iyileştirdiği gösterilmiştir.",
+  "why": "'Apart from reducing' yapısının öznesi stresi azaltan şey, yani 'meditation' olmalıdır. 'stress levels' özne uyumunu bozar, stresi artırmak ilk bilgiyle çelişir, 'will have been ... last year' zaman hatasıdır, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc100",
+  "q": "Despite being one of the most intensively studied organs, ___.",
+  "options": [
+   "researchers now understand almost every aspect of how the human brain actually works",
+   "the human brain had been fully mapped by early anatomists",
+   "neuroscientists have studied the heart far less extensively",
+   "because it controls nearly all of the body's functions",
+   "the human brain still holds many mysteries that scientists cannot explain"
+  ],
+  "answer": "the human brain still holds many mysteries that scientists cannot explain",
+  "topic": "concession",
+  "tr": "En yoğun incelenen organlardan biri olmasına rağmen insan beyni hâlâ bilim insanlarının açıklayamadığı birçok gizem barındırıyor.",
+  "why": "'Despite being' yapısının öznesi ana cümlenin öznesi olmalıdır; organ olan şey 'the human brain'dir. 'Researchers' ve 'neuroscientists' ile başlayan seçenekler özne uyumunu bozar; tamamen haritalanmış olması zıtlık yaratmaz, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc101",
+  "q": "Some bacteria thrive in boiling hot springs, and others in highly acidic lakes; ___.",
+  "options": [
+   "such extreme environments were once thought to be incapable of supporting life",
+   "this single species was once thought to be the only form of life in such places",
+   "it was once thought to be incapable of supporting any form of life",
+   "she was the first scientist to grow them successfully in a laboratory",
+   "such a mild environment had been considered ideal for most organisms"
+  ],
+  "answer": "such extreme environments were once thought to be incapable of supporting life",
+  "topic": "reference",
+  "tr": "Bazı bakteriler kaynar sıcak su kaynaklarında, bazıları ise oldukça asidik göllerde yaşar; bu tür aşırı ortamların bir zamanlar yaşamı destekleyemeyeceği düşünülüyordu.",
+  "why": "'such extreme environments' ilk yarıdaki iki ortamı (sıcak kaynaklar ve asidik göller) doğru şekilde karşılar. 'this single species' çoğul bakterilerle, 'mild' aşırı ortamlarla çelişir; 'she' ve tekil 'it' cümlede karşılığı olmayan gönderimlerdir."
+ },
+ {
+  "id": "sc102",
+  "q": "Unlike traditional classrooms, where students mostly listen to lectures, ___.",
+  "options": [
+   "students had to memorize large amounts of information for exams",
+   "flipped classrooms devote class time to discussion and problem-solving activities",
+   "since online videos let learners study at their own pace",
+   "traditional teaching methods are still widely used in most universities around the world",
+   "lectures remain the main way of delivering content in many schools"
+  ],
+  "answer": "flipped classrooms devote class time to discussion and problem-solving activities",
+  "topic": "contrast",
+  "tr": "Öğrencilerin çoğunlukla ders dinlediği geleneksel sınıfların aksine ters yüz edilmiş sınıflar ders saatini tartışma ve problem çözme etkinliklerine ayırır.",
+  "why": "Unlike karşılaştırılabilir ve farklı bir özne ister: geleneksel sınıfların karşısında başka bir sınıf türü. Diğer anlamlı seçenekler geleneksel yöntemi tekrar eder ya da karşılaştırma yapmaz; 'since' ana cümle değildir."
+ },
+ {
+  "id": "sc103",
+  "q": "If water is heated to 100 degrees Celsius at sea level, ___.",
+  "options": [
+   "it boiled and had turned into steam",
+   "it would have frozen into solid ice",
+   "it boils and begins to turn into steam",
+   "it freezes and turns into solid ice",
+   "unless the air pressure is much lower than normal"
+  ],
+  "answer": "it boils and begins to turn into steam",
+  "topic": "condition",
+  "tr": "Su deniz seviyesinde 100 santigrat dereceye ısıtılırsa kaynar ve buhara dönüşmeye başlar.",
+  "why": "Bilimsel gerçekleri anlatan sıfır tip koşulda her iki yarı da geniş zamandadır. 'boiled/had turned' ve 'would have frozen' zaman uyumunu bozar, donmak mantıksızdır, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc104",
+  "q": "The museum digitized its entire collection so that ___.",
+  "options": [
+   "although many of its artefacts are too fragile to display",
+   "fewer visitors would ever learn about its historical treasures",
+   "researchers will be unable to examine any of its artefacts",
+   "researchers around the world could study the objects online",
+   "the original objects had been damaged by careless handling"
+  ],
+  "answer": "researchers around the world could study the objects online",
+  "topic": "purpose",
+  "tr": "Müze, dünyanın dört bir yanındaki araştırmacıların nesneleri çevrimiçi inceleyebilmesi için tüm koleksiyonunu dijitalleştirdi.",
+  "why": "Dijitalleştirmenin amacı erişimi artırmaktır ve geçmiş zamanlı ana cümleden sonra could gelir. Daha az ziyaretçi ve inceleyememek amaca ters düşer, 'had been damaged' amaç değildir, 'so that although' dilbilgisel değildir."
+ },
+ {
+  "id": "sc105",
+  "q": "Marie Curie, ___, was the first person to win Nobel Prizes in two different sciences.",
+  "options": [
+   "whose research had never been recognized by any scientific body",
+   "who her research on radioactivity transformed modern physics",
+   "which research on radioactivity transformed modern physics",
+   "that research on radioactivity transformed modern physics",
+   "whose research on radioactivity transformed modern physics"
+  ],
+  "answer": "whose research on radioactivity transformed modern physics",
+  "topic": "relative",
+  "tr": "Radyoaktivite üzerine araştırmaları modern fiziği dönüştüren Marie Curie, iki farklı bilim dalında Nobel Ödülü kazanan ilk kişiydi.",
+  "why": "Arkasından isim gelen iyelik bildiren ilgi zamiri 'whose' olmalıdır (Curie'nin araştırması). 'who her', 'which' ve 'that' bu yapıyı kuramaz; hiç tanınmamış araştırma Nobel ödülüyle çelişir."
+ },
+ {
+  "id": "sc106",
+  "q": "While social media allows people to stay in touch with distant friends, ___.",
+  "options": [
+   "some studies suggest that heavy use may actually increase feelings of loneliness",
+   "it also enables them to share news with their relatives quickly",
+   "it had originally been designed for communication between universities in the 1990s",
+   "so many users now spend several hours on it every day",
+   "that is why most people prefer it to face-to-face meetings"
+  ],
+  "answer": "some studies suggest that heavy use may actually increase feelings of loneliness",
+  "topic": "concession",
+  "tr": "Sosyal medya insanların uzaktaki arkadaşlarıyla iletişimde kalmasını sağlasa da bazı çalışmalar yoğun kullanımın aslında yalnızlık hissini artırabileceğini öne sürüyor.",
+  "why": "Burada while 'rağmen' anlamında zıtlık bildirir; olumlu bir yönün karşısına olumsuz bir sonuç gelmelidir. 'also' ekleme yapar, zıtlık yapmaz; 'so' ve 'that is why' while ile bağlanamaz; 'had been designed' ilgisiz ve zaman uyumsuzdur."
+ },
+ {
+  "id": "sc107",
+  "q": "Researchers compared two teaching methods, one based on lectures and the other on group projects; ___.",
+  "options": [
+   "the latter had been compared with three other teaching methods",
+   "the latter produced better long-term retention among the students",
+   "these one produced better long-term retention among the students",
+   "both of it produced exactly the same results in every test",
+   "the former was the one that was based on group projects"
+  ],
+  "answer": "the latter produced better long-term retention among the students",
+  "topic": "reference",
+  "tr": "Araştırmacılar biri derslere, diğeri grup projelerine dayanan iki öğretim yöntemini karşılaştırdı; ikincisi öğrenciler arasında daha iyi uzun vadeli kalıcılık sağladı.",
+  "why": "'the latter' ikinci sayılan yöntemi (grup projeleri) doğru şekilde işaret eder. Üç yöntemle karşılaştırma ilk yarıyla çelişir, 'both of it' ve 'these one' dilbilgisel değildir, 'the former' ders anlatımına dayalı yöntemi gösterir."
+ },
+ {
+  "id": "sc108",
+  "q": "Now that smartphones are widely available, ___.",
+  "options": [
+   "people had to visit libraries to find even basic information",
+   "information will be much harder to obtain than before",
+   "people can access information almost anywhere and at any time",
+   "although many older adults still prefer traditional phones",
+   "few people use the internet in their daily lives"
+  ],
+  "answer": "people can access information almost anywhere and at any time",
+  "topic": "cause",
+  "tr": "Artık akıllı telefonlar yaygın olarak bulunduğundan insanlar bilgiye neredeyse her yerde ve her zaman erişebiliyor.",
+  "why": "'Now that' = artık ... olduğuna göre; şimdiki bir durumun sonucunu ister. 'had to' geçmişi anlatır, internet kullanımının az olması ve bilginin zorlaşması mantıkla çelişir, 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc109",
+  "q": "Since the first antibiotics were introduced in the 1940s, ___.",
+  "options": [
+   "they save millions of lives in every single year",
+   "they saved millions of lives before the war began",
+   "they had been used only in the treatment of animals",
+   "they have saved millions of lives around the world",
+   "they will have saved millions of lives in the future"
+  ],
+  "answer": "they have saved millions of lives around the world",
+  "topic": "time",
+  "tr": "İlk antibiyotikler 1940'larda kullanılmaya başlandığından beri dünya genelinde milyonlarca hayat kurtardılar.",
+  "why": "'Since + past simple' (… -den beri) ana cümlede present perfect ister. Geçmiş, gelecek ve geniş zaman bu yapıya uymaz; sadece hayvanlarda kullanılmaları da anlamca uyumsuzdur."
+ },
+ {
+  "id": "sc110",
+  "q": "The company failed to adapt to the rise of digital photography, ___.",
+  "options": [
+   "and as a result its profits grew faster than ever before",
+   "so it will become the leading producer of digital cameras",
+   "which is why it dominated the digital camera market for years",
+   "because it had invested heavily in digital technology early on",
+   "and as a result it lost most of its market share within a decade"
+  ],
+  "answer": "and as a result it lost most of its market share within a decade",
+  "topic": "result",
+  "tr": "Şirket dijital fotoğrafçılığın yükselişine uyum sağlayamadı ve bunun sonucunda on yıl içinde pazar payının çoğunu kaybetti.",
+  "why": "Uyum sağlayamamanın sonucu olumsuz olmalıdır. Kâr artışı ve pazara hâkim olma mantıkla çelişir; dijitale erken yatırım yapmak başarısızlığın nedeni olamaz, 'will become' zaman uyumunu bozar."
+ },
+ {
+  "id": "sc111",
+  "q": "In addition to causing respiratory problems, ___.",
+  "options": [
+   "air pollution has been linked to heart disease and cognitive decline",
+   "because air pollution damages the delicate lining of the lungs",
+   "air pollution has been shown to improve lung function in children",
+   "air pollution had been linked to heart disease long before it was first measured",
+   "clean air has been linked to better heart health in older adults"
+  ],
+  "answer": "air pollution has been linked to heart disease and cognitive decline",
+  "topic": "addition",
+  "tr": "Solunum sorunlarına yol açmanın yanı sıra hava kirliliği kalp hastalığı ve bilişsel gerilemeyle de ilişkilendirilmiştir.",
+  "why": "'In addition to causing' yapısının öznesi solunum sorunlarına yol açan şey, yani 'air pollution' olmalıdır ve ek bir zarar gelmelidir. 'clean air' özne uyumunu bozar, akciğerleri iyileştirmek ek zarar değildir, ölçülmeden önce ilişkilendirilmek mantıksızdır, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc112",
+  "q": "Ice reflects most of the sunlight that strikes it, so when polar ice melts, ___.",
+  "options": [
+   "although sea levels around the world continue to rise",
+   "the darker ocean water absorbs more heat and warming speeds up",
+   "the ice will have reflected even more sunlight back into space than usual",
+   "more sunlight is reflected back into space than before",
+   "the oceans become cooler because they absorb less heat"
+  ],
+  "answer": "the darker ocean water absorbs more heat and warming speeds up",
+  "topic": "result",
+  "tr": "Buz üzerine düşen güneş ışığının çoğunu yansıtır, bu yüzden kutup buzları eridiğinde daha koyu okyanus suyu daha fazla ısı emer ve ısınma hızlanır.",
+  "why": "Yansıtıcı buz azalınca daha az ışık yansır, daha fazla ısı emilir. Daha fazla yansıma ve okyanusların soğuması mantıkla çelişir; erimiş buz yansıtma yapamaz, 'although' ana cümle değildir."
+ },
+ {
+  "id": "sc113",
+  "q": "No matter how much fertilizer is applied, ___.",
+  "options": [
+   "farmers had produced record harvests in the previous decades",
+   "since excess nitrogen often pollutes nearby rivers and lakes",
+   "crop yields eventually stop rising once the soil reaches its natural limit",
+   "so most farmers apply it only at the start of the season",
+   "crop yields will continue to rise indefinitely and without any natural limit"
+  ],
+  "answer": "crop yields eventually stop rising once the soil reaches its natural limit",
+  "topic": "concession",
+  "tr": "Ne kadar gübre uygulanırsa uygulansın, toprak doğal sınırına ulaştığında ürün verimi sonunda artmayı bırakır.",
+  "why": "'No matter how much' bir sınır ya da değişmeyen bir sonuç ister. Verimin sonsuz artması bu anlamla çelişir; 'had produced' zaman uyumsuzdur, 'since' ve 'so' ile başlayan seçenekler bu yapıyla dilbilgisel olarak bağlanamaz."
+ },
+ {
+  "id": "sc114",
+  "q": "The volcanic eruption released huge amounts of ash into the atmosphere, ___.",
+  "options": [
+   "although the sky remained perfectly clear and sunny for many months after the eruption",
+   "with the result that summers became unusually hot and sunny",
+   "so that farmers could plant their crops earlier than usual",
+   "with the result that global temperatures dropped noticeably the following year",
+   "with the result that temperatures will rise sharply"
+  ],
+  "answer": "with the result that global temperatures dropped noticeably the following year",
+  "topic": "result",
+  "tr": "Volkanik patlama atmosfere büyük miktarda kül saldı ve bunun sonucunda ertesi yıl küresel sıcaklıklar belirgin şekilde düştü.",
+  "why": "Kül güneş ışığını engeller ve sıcaklıkları düşürür. Sıcak ve güneşli yazlar ile berrak gökyüzü mantıkla çelişir; 'so that' amaç bildirir ve patlamanın amacı olamaz, 'will rise' zaman uyumunu bozar."
+ },
+ {
+  "id": "sc115",
+  "q": "Though the climate treaty was signed by nearly every nation, ___.",
+  "options": [
+   "which made it the most widely supported agreement in history",
+   "most of them fulfilled their commitments well before the deadline",
+   "it was therefore regarded as a great diplomatic success by all",
+   "every country has reduced its emissions exactly as promised",
+   "few of the signatories actually met the emission targets it had set"
+  ],
+  "answer": "few of the signatories actually met the emission targets it had set",
+  "topic": "concession",
+  "tr": "İklim anlaşması neredeyse her ülke tarafından imzalanmış olsa da imzacıların çok azı belirlediği emisyon hedeflerine gerçekten ulaştı.",
+  "why": "Though zıtlık ister: imza çoktu ama uygulama azdı. Hedeflere ulaşıldığını söyleyen seçenekler beklenen sonuçtur; 'therefore' zıtlıkla çelişir, 'which' ile başlayan seçenek Though cümlesine bağlanamaz."
+ },
+ {
+  "id": "sc116",
+  "q": "Whereas reptiles rely on external heat sources to regulate their body temperature, ___.",
+  "options": [
+   "mammals generate their own heat through internal metabolic processes",
+   "they often bask in the sun during the cooler morning hours",
+   "mammals had evolved from reptile-like ancestors millions of years earlier",
+   "lizards and snakes are therefore described as cold-blooded animals",
+   "because their metabolism is much slower than that of birds"
+  ],
+  "answer": "mammals generate their own heat through internal metabolic processes",
+  "topic": "contrast",
+  "tr": "Sürüngenler vücut sıcaklıklarını düzenlemek için dış ısı kaynaklarına bağımlıyken memeliler kendi ısılarını iç metabolik süreçlerle üretir.",
+  "why": "Whereas iki farklı grubu karşılaştırır; ikinci yarıda farklı bir grubun zıt özelliği gelmelidir. Güneşlenme ve 'cold-blooded' aynı fikri sürdürür, evrimsel köken karşılaştırma oluşturmaz, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc117",
+  "q": "Some people are genetically more sensitive to caffeine than others, ___.",
+  "options": [
+   "that may explain why a single cup of coffee keeps them awake all night",
+   "which may explain why a single cup of coffee keeps them awake all night",
+   "it may explain why a single cup of coffee keeps them awake all night",
+   "who explains why a single cup of coffee keeps everyone awake",
+   "which may explain why caffeine affects everyone in exactly the same way"
+  ],
+  "answer": "which may explain why a single cup of coffee keeps them awake all night",
+  "topic": "reference",
+  "tr": "Bazı insanlar genetik olarak kafeine diğerlerinden daha duyarlıdır; bu da tek bir fincan kahvenin onları neden bütün gece uyanık tuttuğunu açıklayabilir.",
+  "why": "Virgülden sonra önceki cümlenin tamamını işaret eden 'which' kullanılır. 'that' virgülden sonra gelemez, 'it' iki cümleyi bağlaçsız birleştirir, 'who' kişi içindir; herkesin aynı etkilenmesi duyarlılık farkıyla çelişir."
+ },
+ {
+  "id": "sc118",
+  "q": "Over the past two decades, ___.",
+  "options": [
+   "the number of internet users had been falling steadily",
+   "the number of internet users increases slightly each year",
+   "the number of people using the internet has increased more than tenfold",
+   "the number of internet users will increase dramatically",
+   "the number of people using the internet increased only in the year 1990"
+  ],
+  "answer": "the number of people using the internet has increased more than tenfold",
+  "topic": "tense",
+  "tr": "Son yirmi yılda internet kullanan insan sayısı on kattan fazla arttı.",
+  "why": "'Over the past two decades' geçmişten şimdiye uzanan bir süreyi anlatır ve present perfect ister. Past simple, future, past perfect ve geniş zaman bu zaman ifadesine uymaz."
+ },
+ {
+  "id": "sc119",
+  "q": "___ because the soil had been exhausted by centuries of intensive farming.",
+  "options": [
+   "The settlement's harvests increased steadily over the following decades",
+   "Farmers in the region had never practised agriculture before",
+   "Although farmers continued to cultivate the same fields",
+   "The ancient settlement was gradually abandoned by its inhabitants",
+   "The region will become one of the most fertile in the empire"
+  ],
+  "answer": "The ancient settlement was gradually abandoned by its inhabitants",
+  "topic": "cause",
+  "tr": "Toprak yüzyıllarca süren yoğun tarım nedeniyle tükendiği için antik yerleşim yeri sakinleri tarafından yavaş yavaş terk edildi.",
+  "why": "Tükenmiş toprak olumsuz bir sonuç doğurur: yerleşimin terk edilmesi. Hasat artışı ve verimlilik mantığa aykırıdır; 'Although' ile başlayan seçenek ana cümle içermez, 'never practised agriculture' yüzyıllık tarımla çelişir."
+ },
+ {
+  "id": "sc120",
+  "q": "Solar panels produce no emissions while they are operating; ___.",
+  "options": [
+   "in contrast, they will have been installed on most rooftops by then",
+   "as a result, they produce large amounts of carbon dioxide",
+   "although their manufacturing process is far from clean",
+   "however, they release no greenhouse gases while generating electricity",
+   "however, making them requires considerable energy and raw materials"
+  ],
+  "answer": "however, making them requires considerable energy and raw materials",
+  "topic": "contrast",
+  "tr": "Güneş panelleri çalışırken hiç emisyon üretmez; ancak onları üretmek önemli miktarda enerji ve hammadde gerektirir.",
+  "why": "However olumlu bilginin karşısına bir dezavantaj getirir. Emisyon olmadığını tekrar eden seçenek 'however' ile çelişir; noktalı virgülden sonra 'although' tek başına cümle kuramaz, 'as a result' ilk yarıyla çelişir."
+ },
+ {
+  "id": "sc121",
+  "q": "The new composite material is lighter than steel; furthermore, ___.",
+  "options": [
+   "it is considerably stronger and does not corrode in seawater",
+   "because it is made from recycled carbon fibres",
+   "although it is more expensive to produce than steel",
+   "it is, however, far weaker and corrodes very quickly",
+   "it is much heavier and therefore harder to transport over long distances"
+  ],
+  "answer": "it is considerably stronger and does not corrode in seawater",
+  "topic": "addition",
+  "tr": "Yeni kompozit malzeme çelikten daha hafiftir; ayrıca çok daha güçlüdür ve deniz suyunda paslanmaz.",
+  "why": "'Furthermore' ilk avantaja ek bir avantaj getirir. Daha ağır olması ilk yarıyla çelişir, 'however' ile dezavantaj sunmak 'furthermore' ile uyuşmaz, 'because' ve 'although' tek başına cümle kuramaz."
+ },
+ {
+  "id": "sc122",
+  "q": "Such was the demand for the new vaccine that ___.",
+  "options": [
+   "most clinics had to throw away unused doses at the end of the month",
+   "many clinics ran out of doses within days of its release",
+   "few people were willing to receive it during the first year",
+   "because it had been approved by health authorities worldwide",
+   "manufacturers will reduce production in the coming year"
+  ],
+  "answer": "many clinics ran out of doses within days of its release",
+  "topic": "result",
+  "tr": "Yeni aşıya olan talep o kadar yüksekti ki birçok klinikte piyasaya çıkışından birkaç gün sonra dozlar tükendi.",
+  "why": "'Such was ... that' yüksek talebin sonucunu ister: dozların tükenmesi. Kullanılmayan dozlar ve isteksizlik yüksek taleple çelişir, 'that because' dilbilgisel değildir, 'will reduce' zaman uyumunu bozar."
+ },
+ {
+  "id": "sc123",
+  "q": "The ancient Egyptians built their cities along the Nile so that ___.",
+  "options": [
+   "they would be as far as possible from any source of water",
+   "the river will flood their homes regularly every year",
+   "they could use its water for drinking, farming and transport",
+   "because the desert offered no protection from invaders",
+   "they had never needed to irrigate their fields at all"
+  ],
+  "answer": "they could use its water for drinking, farming and transport",
+  "topic": "purpose",
+  "tr": "Eski Mısırlılar şehirlerini, suyunu içmek, tarım ve ulaşım için kullanabilmek amacıyla Nil boyunca inşa ettiler.",
+  "why": "Geçmiş zamanlı ana cümleden sonra 'so that' could/would ile kurulur ve mantıklı bir amaç bildirir. Sudan uzak olmak çelişkilidir, 'will' zaman uyumunu bozar, 'so that because' dilbilgisel değildir, 'had never needed' amaç bildirmez."
+ },
+ {
+  "id": "sc124",
+  "q": "Patients ___ are more likely to make a full recovery.",
+  "options": [
+   "where physical therapy is started within days of surgery",
+   "who refuse all forms of treatment after their surgery",
+   "which begin physical therapy within days of their surgery",
+   "who begin physical therapy within days of their surgery",
+   "they begin physical therapy within days of their surgery"
+  ],
+  "answer": "who begin physical therapy within days of their surgery",
+  "topic": "relative",
+  "tr": "Ameliyatlarından sonraki birkaç gün içinde fizik tedaviye başlayan hastaların tamamen iyileşme olasılığı daha yüksektir.",
+  "why": "Kişileri niteleyen özne ilgi zamiri 'who' olmalıdır. 'which' kişiler için, 'where' yer için kullanılır; 'they' ile başlayan seçenek ikinci bir yüklem oluşturur, tedaviyi reddetmek ise iyileşmeyle çelişir."
+ },
+ {
+  "id": "sc125",
+  "q": "Many people assume that bats are blind, ___.",
+  "options": [
+   "although they will rely on echolocation in complete darkness",
+   "so they rely only on their eyes when hunting at night",
+   "but most species had lost their eyes entirely over millions of years",
+   "but scientists have confirmed that none of them has functioning eyes",
+   "but most species can actually see quite well, particularly in low light"
+  ],
+  "answer": "but most species can actually see quite well, particularly in low light",
+  "topic": "contrast",
+  "tr": "Birçok insan yarasaların kör olduğunu varsayar, ancak çoğu tür özellikle loş ışıkta aslında oldukça iyi görebilir.",
+  "why": "'Assume' yaygın bir yanlış inancı işaret eder; 'but' ile bu inancı düzelten bilgi gelmelidir. 'but' ile körlüğü doğrulayan seçenekler mantıksızdır, kör olup gözlerine güvenmeleri çelişkilidir, 'will rely' zaman uyumunu bozar."
+ },
+ {
+  "id": "sc126",
+  "q": "Coal-fired power stations emit nearly twice as much carbon dioxide ___.",
+  "options": [
+   "as natural gas plants do when generating the same amount of electricity",
+   "than natural gas plants do when generating the same amount of electricity",
+   "like natural gas plants emit when generating the same amount of electricity",
+   "so natural gas plants do when generating the same amount of electricity",
+   "as natural gas plants did when they will generate electricity"
+  ],
+  "answer": "as natural gas plants do when generating the same amount of electricity",
+  "topic": "comparison",
+  "tr": "Kömürle çalışan santraller aynı miktarda elektrik üretirken doğal gaz santrallerinin saldığının neredeyse iki katı karbondioksit salar.",
+  "why": "'twice as much ... as' kalıbı ikinci 'as' ile tamamlanır. 'than', 'like' ve 'so' kalıba uymaz; 'did ... will generate' zaman çelişkisi içerir."
+ },
+ {
+  "id": "sc127",
+  "q": "The Amazon rainforest, ___, plays a vital role in regulating the global climate.",
+  "options": [
+   "that stores vast amounts of carbon in its trees and soil",
+   "which stores vast amounts of carbon in its trees and soil",
+   "it stores vast amounts of carbon in its trees and soil",
+   "which has almost no influence on carbon levels in the atmosphere",
+   "where stores vast amounts of carbon in its trees and soil"
+  ],
+  "answer": "which stores vast amounts of carbon in its trees and soil",
+  "topic": "relative",
+  "tr": "Ağaçlarında ve toprağında çok büyük miktarda karbon depolayan Amazon yağmur ormanı küresel iklimin düzenlenmesinde hayati bir rol oynar.",
+  "why": "Virgüllü ilgi cümlesinde nesne için 'which' kullanılır. 'that' virgülden sonra gelemez, 'where' özne olamaz, 'it' cümle yapısını bozar; karbon üzerinde etkisiz olmak iklimi düzenleme rolüyle çelişir."
+ },
+ {
+  "id": "sc128",
+  "q": "___, the vaccine was approved for emergency use after only a few months of trials.",
+  "options": [
+   "Although regulators had approved it immediately without any trials at all",
+   "Even though it will be tested on much larger populations next year",
+   "Even though its long-term side effects had not yet been fully studied",
+   "Because the trials had lasted far longer than originally planned",
+   "Since its safety had been confirmed by decades of follow-up research"
+  ],
+  "answer": "Even though its long-term side effects had not yet been fully studied",
+  "topic": "concession",
+  "tr": "Uzun vadeli yan etkileri henüz tam olarak incelenmemiş olmasına rağmen aşı, yalnızca birkaç aylık denemeden sonra acil kullanım için onaylandı.",
+  "why": "Ana cümle onayın çok kısa sürede geldiğini söylüyor; zıtlık yaratan durum yan etkilerin henüz incelenmemiş olmasıdır. 'Decades' ve 'far longer' ifadeleri 'only a few months' ile çelişir, 'will be tested' ise geçmiş zamanlı ana cümleye uymaz."
+ },
+ {
+  "id": "sc129",
+  "q": "Should the trial produce positive results, ___.",
+  "options": [
+   "the company would have abandoned the project long ago",
+   "the company had applied for approval the previous year",
+   "unless further tests reveal unexpected side effects",
+   "the company plans to apply for approval within the next year",
+   "the company will stop developing the drug immediately"
+  ],
+  "answer": "the company plans to apply for approval within the next year",
+  "topic": "condition",
+  "tr": "Deneme olumlu sonuç verirse şirket önümüzdeki yıl içinde onay için başvurmayı planlıyor.",
+  "why": "'Should + V1' devrik birinci tip koşuldur (If the trial should produce) ve şimdiki/gelecek zamanlı bir ana cümle ister. Olumlu sonuca rağmen geliştirmeyi durdurmak mantıksızdır, 'would have' ve 'had applied' zaman uyumunu bozar, 'unless' ana cümle değildir."
+ },
+ {
+  "id": "sc130",
+  "q": "Both nuclear and solar power produce very little carbon dioxide, but ___.",
+  "options": [
+   "neither of them produces any carbon dioxide or harmful waste at all",
+   "the latter generates radioactive waste that must be stored safely for centuries",
+   "they are both completely free of any environmental drawbacks",
+   "it is the only one of the two that emits no carbon dioxide",
+   "the former generates radioactive waste that must be stored safely for centuries"
+  ],
+  "answer": "the former generates radioactive waste that must be stored safely for centuries",
+  "topic": "reference",
+  "tr": "Hem nükleer hem de güneş enerjisi çok az karbondioksit üretir, ancak birincisi yüzyıllarca güvenle saklanması gereken radyoaktif atık üretir.",
+  "why": "'but' bir farklılık ister; 'the former' ilk sayılan nükleer enerjiyi işaret eder ve radyoaktif atık ona aittir. 'the latter' güneş enerjisini gösterir ve yanlıştır; 'it' belirsizdir, sorunsuz olduklarını söyleyen seçenekler 'but' ile çelişir."
+ },
+ {
+  "id": "sc131",
+  "q": "To encourage people to recycle more, ___.",
+  "options": [
+   "several cities have begun charging households for the waste they throw away",
+   "so that more rubbish ends up in landfill sites",
+   "because landfills are filling up much faster than expected",
+   "recycling has become one of the most common household habits",
+   "several cities have removed all their recycling bins from public spaces"
+  ],
+  "answer": "several cities have begun charging households for the waste they throw away",
+  "topic": "purpose",
+  "tr": "İnsanları daha fazla geri dönüşüm yapmaya teşvik etmek için birçok şehir hanelerden attıkları atık için ücret almaya başladı.",
+  "why": "Amaç bildiren 'to encourage' yapısından sonra bu amaca yönelik bir eylem ve eylemi yapan bir özne gelmelidir. Geri dönüşüm kendini teşvik edemez, kutuları kaldırmak amaca ters düşer, 'because' ve 'so that' ana cümle değildir."
+ },
+ {
+  "id": "sc132",
+  "q": "___, the less likely they are to trust official sources of information.",
+  "options": [
+   "The most people rely on social media for their news",
+   "The more people rely on social media for their news",
+   "People rely more and more on social media for their news",
+   "The more people trust official news agencies and newspapers",
+   "As people rely much more on social media for their news"
+  ],
+  "answer": "The more people rely on social media for their news",
+  "topic": "comparison",
+  "tr": "İnsanlar haber için sosyal medyaya ne kadar çok güvenirse resmî bilgi kaynaklarına güvenme olasılıkları o kadar azalır.",
+  "why": "'the less ...' ile biten cümle başta 'The more/less ...' ister. 'the' olmadan kurulan ve üstünlük bildiren 'most' seçenekleri kalıba uymaz; resmî kaynaklara güvenip onlara güvenmemek ise çelişkilidir."
+ },
+ {
+  "id": "sc133",
+  "q": "Antibiotics have been overused for decades, and ___.",
+  "options": [
+   "although resistance is becoming a serious global problem",
+   "nevertheless, many bacteria have developed resistance to them",
+   "as a consequence, many bacteria have become resistant to common treatments",
+   "as a consequence, bacterial infections are now easier than ever to treat",
+   "as a consequence, doctors had rarely prescribed them in the past"
+  ],
+  "answer": "as a consequence, many bacteria have become resistant to common treatments",
+  "topic": "result",
+  "tr": "Antibiyotikler on yıllardır aşırı kullanılıyor ve bunun sonucunda birçok bakteri yaygın tedavilere karşı direnç kazandı.",
+  "why": "Aşırı kullanımın sonucu direnç gelişmesidir. Enfeksiyonların kolay tedavisi ve nadir reçete mantıkla çelişir; direnç beklenen sonuç olduğu için 'nevertheless' yanlıştır, 'and although' cümleyi tamamlamaz."
+ },
+ {
+  "id": "sc134",
+  "q": "The ancient Romans built an extensive network of roads, ___.",
+  "options": [
+   "and they also destroyed most of the roads they had built",
+   "and they will also construct aqueducts to carry water",
+   "and it also constructed aqueducts that carried water to its cities",
+   "and they also constructed aqueducts that carried water to their cities",
+   "although they had never travelled beyond the borders of Italy"
+  ],
+  "answer": "and they also constructed aqueducts that carried water to their cities",
+  "topic": "addition",
+  "tr": "Antik Romalılar geniş bir yol ağı inşa ettiler ve ayrıca şehirlerine su taşıyan su kemerleri yaptılar.",
+  "why": "'and ... also' ile Romalıların başka bir başarısı eklenmelidir. 'it/its' çoğul özneyle uyumsuzdur, 'will' geçmiş zamanla çelişir, yolları yıkmak ve İtalya dışına çıkmamak geniş yol ağı bilgisiyle çelişir."
+ },
+ {
+  "id": "sc135",
+  "q": "When the first settlers arrived on the island in the twelfth century, ___.",
+  "options": [
+   "they will find that its forests had been cleared by earlier inhabitants",
+   "they have found that its forests were cleared by earlier inhabitants",
+   "they find that its forests have already been cleared by earlier inhabitants",
+   "they found that its forests will have been cleared by earlier inhabitants",
+   "they found that its forests had already been cleared by earlier inhabitants"
+  ],
+  "answer": "they found that its forests had already been cleared by earlier inhabitants",
+  "topic": "tense",
+  "tr": "İlk yerleşimciler on ikinci yüzyılda adaya vardıklarında ormanlarının daha önceki sakinler tarafından çoktan temizlenmiş olduğunu gördüler.",
+  "why": "Geçmiş zamanlı 'when' cümlesi ana cümlede past simple ister; ormanların temizlenmesi daha önce olduğu için past perfect kullanılır. Diğer seçenekler geniş, gelecek ve present perfect zamanlarla uyumu bozar."
+ },
+ {
+  "id": "sc136",
+  "q": "___, many companies now allow employees to work from home several days a week.",
+  "options": [
+   "In order that their staff can achieve a better work-life balance",
+   "Although remote work helps staff save both time and money",
+   "In order that their offices become more crowded and noisy",
+   "Because commuting times have decreased sharply in recent years",
+   "In order that employees had spent less time with their families"
+  ],
+  "answer": "In order that their staff can achieve a better work-life balance",
+  "topic": "purpose",
+  "tr": "Birçok şirket, çalışanlarının daha iyi bir iş-yaşam dengesi kurabilmesi için artık haftada birkaç gün evden çalışmalarına izin veriyor.",
+  "why": "Evden çalışmanın amacı çalışanlara fayda sağlamaktır. Kalabalık ofisler amaca ters düşer; yolculuk sürelerinin azalması evden çalışmanın nedeni olamaz, avantajlar uygulamayı desteklediği için 'Although' zıtlık kuramaz, 'had spent' zaman uyumsuzdur."
+ },
+ {
+  "id": "sc137",
+  "q": "Engineers covered the spacecraft with special heat-resistant tiles so that ___.",
+  "options": [
+   "it will travel faster than any previous space mission",
+   "it would not burn up as it re-entered the Earth's atmosphere",
+   "it would absorb as much heat as possible during re-entry",
+   "it had been launched successfully on its very first attempt",
+   "although the mission was later cancelled for budget reasons"
+  ],
+  "answer": "it would not burn up as it re-entered the Earth's atmosphere",
+  "topic": "purpose",
+  "tr": "Mühendisler uzay aracını atmosfere yeniden girerken yanmaması için özel ısıya dayanıklı karolarla kapladı.",
+  "why": "Isıya dayanıklı karoların amacı aracı ısıdan korumaktır. Mümkün olduğunca ısı emmek amaca ters düşer; 'had been launched' amaç bildirmez, 'will' geçmiş zamanlı ana cümleye uymaz, 'so that although' dilbilgisel değildir."
+ },
+ {
+  "id": "sc138",
+  "q": "On the one hand, automation increases productivity and lowers costs; ___.",
+  "options": [
+   "on the other hand, it makes factories more efficient and profitable",
+   "in addition, it reduces the time needed to produce goods",
+   "on the other hand, it may leave many low-skilled workers without jobs",
+   "as a result, it creates millions of new jobs for unskilled workers",
+   "on the other hand, it had been invented during the industrial revolution"
+  ],
+  "answer": "on the other hand, it may leave many low-skilled workers without jobs",
+  "topic": "contrast",
+  "tr": "Bir yandan otomasyon verimliliği artırır ve maliyetleri düşürür; diğer yandan birçok vasıfsız işçiyi işsiz bırakabilir.",
+  "why": "'On the one hand' karşılığında 'on the other hand' ve karşıt bir yön (dezavantaj) ister. Yine avantaj sayan seçenek zıtlık kurmaz, icat tarihi ilgisizdir; 'as a result' ve 'in addition' kalıbı tamamlamaz."
+ },
+ {
+  "id": "sc139",
+  "q": "Much as economists would like to predict recessions accurately, ___.",
+  "options": [
+   "since economic systems are shaped by countless unpredictable factors",
+   "their forecasts have proved remarkably accurate over recent decades",
+   "so most governments rely on their forecasts when planning budgets",
+   "their models have repeatedly failed to anticipate major financial crises",
+   "they are able to foresee nearly every downturn well in advance"
+  ],
+  "answer": "their models have repeatedly failed to anticipate major financial crises",
+  "topic": "concession",
+  "tr": "Ekonomistler resesyonları doğru tahmin etmeyi ne kadar istese de modelleri büyük finansal krizleri öngörmekte defalarca başarısız oldu.",
+  "why": "'Much as' = although; isteğin aksine gerçekleşen bir durum gerekir. Doğru tahmin yapabildiklerini söyleyen iki seçenek zıtlık oluşturmaz; 'since' ile başlayan seçenek ana cümle değildir, 'so' ise 'much as' ile birlikte kullanılamaz."
+ },
+ {
+  "id": "sc140",
+  "q": "___, coral reefs support roughly a quarter of all known marine species.",
+  "options": [
+   "Even though they provide food and shelter for countless organisms",
+   "Although they will be protected by new international agreements",
+   "Since they are among the least diverse ecosystems on the planet",
+   "Whereas they had been studied by only a handful of biologists",
+   "Although they cover less than one percent of the ocean floor"
+  ],
+  "answer": "Although they cover less than one percent of the ocean floor",
+  "topic": "concession",
+  "tr": "Okyanus tabanının yüzde birinden azını kaplamalarına rağmen mercan resifleri bilinen tüm deniz türlerinin yaklaşık dörtte birini barındırır.",
+  "why": "Küçük alan ile çok sayıda tür arasındaki zıtlık Although ile kurulur. Besin ve barınak sağlamaları türleri desteklemenin nedenidir, zıtlık değildir; 'least diverse' anlamla çelişir, 'will be protected' ve 'had been studied' ilgisizdir."
+ },
+ {
+  "id": "sc141",
+  "q": "In terms of biodiversity, tropical rainforests are far richer ___.",
+  "options": [
+   "than any other type of land ecosystem on the planet",
+   "than every other ecosystems found anywhere on the planet",
+   "as any other type of land ecosystem on the planet",
+   "that any other type of land ecosystem on the planet",
+   "the most of any type of land ecosystem on the planet"
+  ],
+  "answer": "than any other type of land ecosystem on the planet",
+  "topic": "comparison",
+  "tr": "Biyolojik çeşitlilik açısından tropik yağmur ormanları gezegendeki diğer tüm kara ekosistemlerinden çok daha zengindir.",
+  "why": "'richer' karşılaştırması 'than' ister; 'than any other + tekil isim' kalıbı doğru biçimdir. 'as' ve 'that' yanlış bağlaçtır, 'every other ecosystems' tekil-çoğul uyumunu bozar, 'the most' sıfatla birleşemez."
+ },
+ {
+  "id": "sc142",
+  "q": "Some animals hibernate to survive harsh winters, ___.",
+  "options": [
+   "whereas they also lower their heart rate to save energy",
+   "whereas others migrate long distances to reach warmer regions",
+   "so their body temperature rises sharply in the cold months",
+   "and others had hibernated during the previous summer instead",
+   "whereas hibernation will help them survive the coldest months"
+  ],
+  "answer": "whereas others migrate long distances to reach warmer regions",
+  "topic": "contrast",
+  "tr": "Bazı hayvanlar zorlu kışları atlatmak için kış uykusuna yatarken diğerleri daha sıcak bölgelere ulaşmak için uzun mesafeler göç eder.",
+  "why": "'Some ..., whereas others' kalıbı farklı gruplar arasında karşıtlık kurar. Aynı hayvanlardan bahseden 'whereas' seçenekleri karşılaştırma yapmaz; vücut ısısının yükselmesi kış uykusuyla çelişir, yaz kış uykusu mantıksızdır."
+ },
+ {
+  "id": "sc143",
+  "q": "Not only did the long drought destroy crops, ___.",
+  "options": [
+   "but it will also force thousands of families to leave their villages",
+   "but it also helped farmers to produce record harvests",
+   "but it also forced thousands of families to leave their villages",
+   "and so farmers were able to export more grain than before",
+   "it also forced thousands of families to leave their villages"
+  ],
+  "answer": "but it also forced thousands of families to leave their villages",
+  "topic": "addition",
+  "tr": "Uzun süren kuraklık yalnızca ürünleri yok etmekle kalmadı, aynı zamanda binlerce aileyi köylerini terk etmeye zorladı.",
+  "why": "Devrik 'Not only did ...' cümlesi 'but (it) also' ile tamamlanır ve aynı yönde bir bilgi ekler. 'but' eksik olan seçenek kalıbı bozar, 'will' geçmiş zamanla uyumsuzdur, rekor hasat ve tahıl ihracatı kuraklıkla çelişir."
+ },
+ {
+  "id": "sc144",
+  "q": "Because the patient's immune system had been weakened by chemotherapy, ___.",
+  "options": [
+   "although she had responded well to the treatment",
+   "chemotherapy is rarely used to treat this type of cancer",
+   "her body was able to fight off infections with great ease",
+   "even a minor infection posed a serious threat to her health",
+   "she recovered from the infection more quickly than expected"
+  ],
+  "answer": "even a minor infection posed a serious threat to her health",
+  "topic": "cause",
+  "tr": "Hastanın bağışıklık sistemi kemoterapi nedeniyle zayıfladığı için küçük bir enfeksiyon bile sağlığı için ciddi bir tehdit oluşturuyordu.",
+  "why": "Zayıf bağışıklık olumsuz bir sonuç gerektirir. Hızlı iyileşme ve enfeksiyonla kolay mücadele mantıkla çelişir; 'although' ana cümle değildir, son seçenek nedenle ilgisizdir."
+ },
+ {
+  "id": "sc145",
+  "q": "Children who grow up in bilingual homes often perform well on tasks requiring attention control, ___.",
+  "options": [
+   "which means that monolingual children always outperform them at school",
+   "although they constantly switch between two different languages",
+   "so they will have learned a third language by adulthood",
+   "possibly because they rarely need to use more than one language",
+   "possibly because they constantly switch between two language systems"
+  ],
+  "answer": "possibly because they constantly switch between two language systems",
+  "topic": "cause",
+  "tr": "İki dilli evlerde büyüyen çocuklar dikkat kontrolü gerektiren görevlerde genellikle iyi performans gösterir; bunun nedeni muhtemelen sürekli iki dil sistemi arasında geçiş yapmalarıdır.",
+  "why": "Başarının nedeni olarak iki dil arasında geçiş mantıklıdır. Tek dil kullanmak iki dilli olmakla çelişir; geçiş başarıyı açıkladığı için 'although' zıtlık kuramaz, son seçenek ilk yarıyla çelişir."
+ },
+ {
+  "id": "sc146",
+  "q": "Doctors advise patients with high blood pressure to reduce their salt intake so that ___.",
+  "options": [
+   "the strain on their heart and blood vessels can be lowered",
+   "because salt is found in most processed foods",
+   "their blood pressure rises to a much higher level",
+   "they had eaten more salty food in the past",
+   "they will have suffered a heart attack by the age of fifty"
+  ],
+  "answer": "the strain on their heart and blood vessels can be lowered",
+  "topic": "purpose",
+  "tr": "Doktorlar yüksek tansiyonlu hastalara kalp ve damarları üzerindeki yükün azaltılabilmesi için tuz tüketimlerini azaltmalarını öneriyor.",
+  "why": "Tuzu azaltmanın amacı kalp ve damarları korumaktır. Tansiyonun yükselmesi ve kalp krizi amaca ters düşer; 'so that because' dilbilgisel değildir, 'had eaten' amaç bildirmez."
+ },
+ {
+  "id": "sc147",
+  "q": "The researchers used a double-blind design in the trial so that ___.",
+  "options": [
+   "the trial will be completed more quickly than other studies",
+   "neither the patients nor the doctors knew who was receiving the real drug",
+   "because the drug had already been approved by the authorities",
+   "the results would be shaped by the expectations of the participants",
+   "both the patients and the doctors knew exactly who received the drug"
+  ],
+  "answer": "neither the patients nor the doctors knew who was receiving the real drug",
+  "topic": "purpose",
+  "tr": "Araştırmacılar, ne hastaların ne de doktorların kimin gerçek ilacı aldığını bilmemesi için çalışmada çift kör bir tasarım kullandı.",
+  "why": "Çift kör tasarımın amacı kimin ilacı aldığının gizli kalmasıdır. Herkesin bilmesi ve sonuçların beklentilerden etkilenmesi amaca ters düşer; 'so that because' dilbilgisel değildir, 'will' geçmiş zamanlı ana cümleye uymaz."
+ },
+ {
+  "id": "sc148",
+  "q": "Were it not for the protective ozone layer, ___.",
+  "options": [
+   "because it absorbs most of the Sun's harmful radiation",
+   "life on land would be much safer from ultraviolet radiation",
+   "life on land would be exposed to dangerous levels of ultraviolet radiation",
+   "life on land will be exposed to more harmful radiation",
+   "life on land would have been better protected from the Sun's rays"
+  ],
+  "answer": "life on land would be exposed to dangerous levels of ultraviolet radiation",
+  "topic": "condition",
+  "tr": "Koruyucu ozon tabakası olmasaydı karadaki yaşam tehlikeli düzeyde ultraviyole radyasyona maruz kalırdı.",
+  "why": "'Were it not for' = If it were not for; ikinci tip koşul olduğundan 'would + V1' ister. Ozonsuz bir dünyada daha güvenli ya da korunaklı olmak mantıksızdır, 'will' zaman uyumunu bozar, 'because' ana cümle değildir."
+ },
+ {
+  "id": "sc149",
+  "q": "However carefully an experiment is designed, ___.",
+  "options": [
+   "its results will be entirely free from every kind of bias",
+   "the data are therefore guaranteed to be accurate and reliable",
+   "the researchers had failed to replicate the earlier findings",
+   "some degree of measurement error can never be completely eliminated",
+   "because the equipment is calibrated before every single trial"
+  ],
+  "answer": "some degree of measurement error can never be completely eliminated",
+  "topic": "concession",
+  "tr": "Bir deney ne kadar dikkatli tasarlanırsa tasarlansın, bir miktar ölçüm hatası asla tamamen ortadan kaldırılamaz.",
+  "why": "'However + sıfat/zarf' 'ne kadar ... olursa olsun' demektir ve sınırlayıcı bir sonuç ister. Hatasız sonuç ve garanti edilmiş doğruluk bu anlamla çelişir; 'had failed' geniş zamanlı yapıya uymaz, 'because' ile başlayan seçenek ana cümle değildir."
+ },
+ {
+  "id": "sc150",
+  "q": "Since bees play a crucial role in pollinating crops, ___.",
+  "options": [
+   "their declining numbers have little effect on agricultural output",
+   "farmers no longer need to worry about the survival of bee colonies",
+   "whereas most crops are actually pollinated by the wind instead",
+   "their honey has been used as a medicine since ancient times",
+   "their declining numbers pose a serious threat to global food production"
+  ],
+  "answer": "their declining numbers pose a serious threat to global food production",
+  "topic": "cause",
+  "tr": "Arılar ürünlerin tozlaşmasında hayati bir rol oynadığından sayılarının azalması küresel gıda üretimi için ciddi bir tehdit oluşturur.",
+  "why": "Since burada 'çünkü' anlamındadır; arıların önemi, azalmalarının ciddi bir sonuç doğurmasını gerektirir. Etkinin az olduğunu ya da endişeye gerek olmadığını söyleyen seçenekler çelişir, bal kullanımı ilgisizdir, 'whereas' ana cümle değildir."
+ }
+]

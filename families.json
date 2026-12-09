@@ -1,0 +1,2402 @@
+[
+ {
+  "id": "wf001",
+  "family": "implement",
+  "q": "The successful ___ of the new curriculum depends largely on adequate teacher training.",
+  "options": [
+   "implementation",
+   "implementations",
+   "implementable",
+   "implemented",
+   "unimplemented"
+  ],
+  "answer": "implementation",
+  "topic": "noun",
+  "tr": "Yeni müfredatın başarılı bir şekilde uygulanması büyük ölçüde yeterli öğretmen eğitimine bağlıdır.",
+  "why": "'The successful ___ of' yapısı: the + sıfat + boşluk + of → isim gerekir. Fiil 'depends' tekil olduğu için çoğul 'implementations' olmaz → implementation (uygulama, hayata geçirme)."
+ },
+ {
+  "id": "wf002",
+  "family": "significant",
+  "q": "Researchers have long debated the ___ of early childhood experiences for adult personality.",
+  "options": [
+   "significance",
+   "significant",
+   "significantly",
+   "signify",
+   "signifies"
+  ],
+  "answer": "significance",
+  "topic": "noun",
+  "tr": "Araştırmacılar erken çocukluk deneyimlerinin yetişkin kişiliği açısından önemini uzun süredir tartışmaktadır.",
+  "why": "'debated the ___ of' → fiilin nesnesi, 'the' ile başlayıp 'of' ile devam ediyor: isim gerekir → significance (önem). significant sıfat, significantly zarf, signify fiildir."
+ },
+ {
+  "id": "wf003",
+  "family": "accurate",
+  "q": "The ___ of the new diagnostic test was confirmed in several independent clinical trials.",
+  "options": [
+   "accuracy",
+   "accurate",
+   "accurately",
+   "inaccurate",
+   "inaccurately"
+  ],
+  "answer": "accuracy",
+  "topic": "noun",
+  "tr": "Yeni teşhis testinin doğruluğu birkaç bağımsız klinik çalışmada doğrulandı.",
+  "why": "Cümlenin öznesi 'The ___ of the new diagnostic test': the + boşluk + of → isim → accuracy (doğruluk, kesinlik). Diğerleri sıfat ya da zarf."
+ },
+ {
+  "id": "wf004",
+  "family": "abundant",
+  "q": "The sudden ___ of food in the region led to a rapid increase in the rodent population.",
+  "options": [
+   "abundance",
+   "abundant",
+   "abundantly",
+   "abound",
+   "abounded"
+  ],
+  "answer": "abundance",
+  "topic": "noun",
+  "tr": "Bölgedeki ani yiyecek bolluğu kemirgen nüfusunda hızlı bir artışa yol açtı.",
+  "why": "'The sudden ___ of food': the + sıfat (sudden) + boşluk → sıfatın nitelediği bir isim gerekir → abundance (bolluk). abundant sıfat, abound fiil."
+ },
+ {
+  "id": "wf005",
+  "family": "accommodate",
+  "q": "Finding affordable ___ near campus has become a serious problem for many students.",
+  "options": [
+   "accommodation",
+   "accommodate",
+   "accommodating",
+   "accommodated",
+   "accommodative"
+  ],
+  "answer": "accommodation",
+  "topic": "noun",
+  "tr": "Kampüs yakınında uygun fiyatlı konaklama bulmak birçok öğrenci için ciddi bir sorun haline geldi.",
+  "why": "'affordable' bir sıfattır ve kendinden sonra niteleyeceği bir isim ister; 'finding' fiilinin nesnesi de isim olmalı → accommodation (konaklama, barınma)."
+ },
+ {
+  "id": "wf006",
+  "family": "acquire",
+  "q": "The ___ of a second language after puberty is often slower and less complete.",
+  "options": [
+   "acquisition",
+   "acquire",
+   "acquired",
+   "acquisitive",
+   "acquires"
+  ],
+  "answer": "acquisition",
+  "topic": "noun",
+  "tr": "Ergenlikten sonra ikinci bir dilin edinimi genellikle daha yavaş ve daha eksiktir.",
+  "why": "Özne konumunda 'The ___ of a second language' → the + boşluk + of: isim → acquisition (edinim). acquisitive 'açgözlü, edinmeye hevesli' anlamında sıfattır."
+ },
+ {
+  "id": "wf007",
+  "family": "adhere",
+  "q": "Patients' strict ___ to the treatment plan significantly improved their recovery rates.",
+  "options": [
+   "adherence",
+   "adhere",
+   "adheres",
+   "adhered",
+   "adhering"
+  ],
+  "answer": "adherence",
+  "topic": "noun",
+  "tr": "Hastaların tedavi planına sıkı sıkıya bağlı kalması iyileşme oranlarını önemli ölçüde artırdı.",
+  "why": "İyelik (Patients') + sıfat (strict) + boşluk → isim gerekir. 'adhere to' kalıbının isim hali 'adherence to'dur → adherence (bağlılık, uyma). Fiil biçimleri sıfattan sonra gelemez."
+ },
+ {
+  "id": "wf008",
+  "family": "accumulate",
+  "q": "The gradual ___ of plastic waste in the oceans poses a serious threat to marine life.",
+  "options": [
+   "accumulation",
+   "accumulate",
+   "accumulative",
+   "accumulated",
+   "accumulates"
+  ],
+  "answer": "accumulation",
+  "topic": "noun",
+  "tr": "Okyanuslarda plastik atığın yavaş yavaş birikmesi deniz yaşamı için ciddi bir tehdit oluşturmaktadır.",
+  "why": "'The gradual ___ of' → the + sıfat + boşluk + of: isim → accumulation (birikim). 'poses' tekil fiilinin öznesidir."
+ },
+ {
+  "id": "wf009",
+  "family": "emerge",
+  "q": "The ___ of antibiotic-resistant bacteria has alarmed health authorities worldwide.",
+  "options": [
+   "emergence",
+   "emerge",
+   "emergent",
+   "emerged",
+   "emerges"
+  ],
+  "answer": "emergence",
+  "topic": "noun",
+  "tr": "Antibiyotiğe dirençli bakterilerin ortaya çıkışı dünya çapında sağlık yetkililerini alarma geçirdi.",
+  "why": "'The ___ of' kalıbı isim ister → emergence (ortaya çıkış). emergent 'yeni ortaya çıkan' anlamında sıfattır, emerge fiildir."
+ },
+ {
+  "id": "wf010",
+  "family": "erode",
+  "q": "Coastal ___ caused by rising sea levels threatens thousands of homes along the shore.",
+  "options": [
+   "erosion",
+   "erode",
+   "eroded",
+   "erodes",
+   "erosive"
+  ],
+  "answer": "erosion",
+  "topic": "noun",
+  "tr": "Yükselen deniz seviyelerinin neden olduğu kıyı erozyonu sahil boyunca binlerce evi tehdit ediyor.",
+  "why": "'Coastal' sıfatından sonra bir isim gelmeli ve bu isim 'threatens' fiilinin öznesi olmalı → erosion (aşınma, erozyon). erosive sıfat, erode fiildir."
+ },
+ {
+  "id": "wf011",
+  "family": "evolve",
+  "q": "Darwin's theory of ___ fundamentally changed the way scientists view the natural world.",
+  "options": [
+   "evolution",
+   "evolve",
+   "evolved",
+   "evolutionary",
+   "evolutionarily"
+  ],
+  "answer": "evolution",
+  "topic": "noun",
+  "tr": "Darwin'in evrim teorisi bilim insanlarının doğal dünyaya bakışını temelden değiştirdi.",
+  "why": "Edat 'of'tan sonra isim gerekir: 'theory of ___' → evolution (evrim). evolutionary sıfat, evolutionarily zarftır."
+ },
+ {
+  "id": "wf012",
+  "family": "expand",
+  "q": "The rapid ___ of cities into farmland has reduced the area available for food production.",
+  "options": [
+   "expansion",
+   "expand",
+   "expansive",
+   "expanded",
+   "expands"
+  ],
+  "answer": "expansion",
+  "topic": "noun",
+  "tr": "Şehirlerin tarım arazilerine doğru hızla genişlemesi gıda üretimi için kullanılabilecek alanı azalttı.",
+  "why": "'The rapid ___ of' → the + sıfat + boşluk + of: isim → expansion (genişleme). expansive 'geniş, kapsamlı' anlamında sıfattır."
+ },
+ {
+  "id": "wf013",
+  "family": "fluctuate",
+  "q": "Sharp ___ in oil prices make long-term economic planning extremely difficult for governments.",
+  "options": [
+   "fluctuations",
+   "fluctuation",
+   "fluctuate",
+   "fluctuating",
+   "fluctuated"
+  ],
+  "answer": "fluctuations",
+  "topic": "noun",
+  "tr": "Petrol fiyatlarındaki keskin dalgalanmalar hükümetler için uzun vadeli ekonomik planlamayı son derece zorlaştırır.",
+  "why": "Sıfat 'Sharp' + boşluk → isim gerekir. Fiil 'make' çoğul olduğundan özne de çoğul olmalı; ayrıca sayılabilir tekil isim artikelsiz kullanılamaz → fluctuations (dalgalanmalar)."
+ },
+ {
+  "id": "wf014",
+  "family": "inflate",
+  "q": "High ___ reduces the purchasing power of ordinary families and discourages saving.",
+  "options": [
+   "inflation",
+   "inflate",
+   "inflated",
+   "inflationary",
+   "inflates"
+  ],
+  "answer": "inflation",
+  "topic": "noun",
+  "tr": "Yüksek enflasyon sıradan ailelerin satın alma gücünü azaltır ve tasarrufu caydırır.",
+  "why": "'High' sıfatından sonra 'reduces' fiilinin öznesi olacak bir isim gerekir → inflation (enflasyon). inflationary 'enflasyonist' sıfattır."
+ },
+ {
+  "id": "wf015",
+  "family": "innovate",
+  "q": "Technological ___ has transformed the way people communicate, work and learn.",
+  "options": [
+   "innovation",
+   "innovate",
+   "innovative",
+   "innovatively",
+   "innovated"
+  ],
+  "answer": "innovation",
+  "topic": "noun",
+  "tr": "Teknolojik yenilik insanların iletişim kurma, çalışma ve öğrenme biçimini dönüştürdü.",
+  "why": "'Technological' sıfatı bir isim niteler ve 'has transformed' fiilinin öznesi isimdir → innovation (yenilik). innovative sıfattır."
+ },
+ {
+  "id": "wf016",
+  "family": "perceive",
+  "q": "Public ___ of risk is often shaped more by media coverage than by actual statistics.",
+  "options": [
+   "perception",
+   "perceive",
+   "perceptive",
+   "perceptible",
+   "perceived"
+  ],
+  "answer": "perception",
+  "topic": "noun",
+  "tr": "Kamuoyunun risk algısı genellikle gerçek istatistiklerden çok medyadaki haberler tarafından şekillenir.",
+  "why": "'Public' sıfatından sonra 'of' ile devam eden ve 'is shaped' fiilinin öznesi olan bir isim gerekir → perception (algı). perceptive 'sezgili', perceptible 'fark edilebilir' sıfatlardır."
+ },
+ {
+  "id": "wf017",
+  "family": "prevalent",
+  "q": "The ___ of obesity among children has nearly tripled over the past three decades.",
+  "options": [
+   "prevalence",
+   "prevalent",
+   "prevalently",
+   "prevail",
+   "prevailing"
+  ],
+  "answer": "prevalence",
+  "topic": "noun",
+  "tr": "Çocuklar arasında obezite yaygınlığı son otuz yılda neredeyse üç katına çıktı.",
+  "why": "'The ___ of obesity' → the + boşluk + of: isim → prevalence (yaygınlık). prevalent ve prevailing sıfat, prevail fiildir."
+ },
+ {
+  "id": "wf018",
+  "family": "scarce",
+  "q": "Water ___ is expected to become one of the major causes of conflict in this century.",
+  "options": [
+   "scarcity",
+   "scarce",
+   "scarcely",
+   "scarcer",
+   "scarcest"
+  ],
+  "answer": "scarcity",
+  "topic": "noun",
+  "tr": "Su kıtlığının bu yüzyılda çatışmanın başlıca nedenlerinden biri haline gelmesi bekleniyor.",
+  "why": "'Water ___' bir isim tamlamasıdır ve 'is expected' fiilinin öznesidir; boşluğa isim gelmeli → scarcity (kıtlık). scarce sıfat, scarcely 'neredeyse hiç' anlamında zarftır."
+ },
+ {
+  "id": "wf019",
+  "family": "sustain",
+  "q": "Environmental ___ requires a balance between economic growth and the protection of natural resources.",
+  "options": [
+   "sustainability",
+   "sustain",
+   "sustainable",
+   "sustainably",
+   "sustained"
+  ],
+  "answer": "sustainability",
+  "topic": "noun",
+  "tr": "Çevresel sürdürülebilirlik, ekonomik büyüme ile doğal kaynakların korunması arasında bir denge gerektirir.",
+  "why": "'Environmental' sıfatından sonra 'requires' fiilinin öznesi olacak bir isim gerekir → sustainability (sürdürülebilirlik). sustainable sıfat, sustainably zarftır."
+ },
+ {
+  "id": "wf020",
+  "family": "consume",
+  "q": "Reducing energy ___ in buildings is a key strategy for fighting climate change.",
+  "options": [
+   "consumption",
+   "consume",
+   "consumes",
+   "consumed",
+   "consumptive"
+  ],
+  "answer": "consumption",
+  "topic": "noun",
+  "tr": "Binalarda enerji tüketimini azaltmak iklim değişikliğiyle mücadelede temel bir stratejidir.",
+  "why": "'Reducing' fiilinin nesnesi 'energy ___' isim tamlamasıdır; boşluğa isim gelir → consumption (tüketim)."
+ },
+ {
+  "id": "wf021",
+  "family": "contaminate",
+  "q": "The ___ of drinking water with heavy metals poses a serious threat to public health.",
+  "options": [
+   "contamination",
+   "contaminate",
+   "contaminated",
+   "contaminates",
+   "uncontaminated"
+  ],
+  "answer": "contamination",
+  "topic": "noun",
+  "tr": "İçme suyunun ağır metallerle kirlenmesi halk sağlığı için ciddi bir tehdit oluşturur.",
+  "why": "'The ___ of drinking water' → the + boşluk + of: isim → contamination (kirlenme, bulaşma). contaminated/uncontaminated sıfat olarak kullanılan ortaçlardır."
+ },
+ {
+  "id": "wf022",
+  "family": "compensate",
+  "q": "Workers injured on the job are legally entitled to financial ___ from their employers.",
+  "options": [
+   "compensation",
+   "compensate",
+   "compensatory",
+   "compensated",
+   "compensates"
+  ],
+  "answer": "compensation",
+  "topic": "noun",
+  "tr": "İş başında yaralanan işçiler yasal olarak işverenlerinden maddi tazminat almaya hak kazanır.",
+  "why": "'entitled to' + sıfat (financial) + boşluk → sıfatın nitelediği isim gerekir → compensation (tazminat). compensatory sıfattır."
+ },
+ {
+  "id": "wf023",
+  "family": "comply",
+  "q": "Companies found to be in ___ with the new regulations will receive tax benefits.",
+  "options": [
+   "compliance",
+   "comply",
+   "compliant",
+   "complied",
+   "complies"
+  ],
+  "answer": "compliance",
+  "topic": "noun",
+  "tr": "Yeni düzenlemelere uygun olduğu tespit edilen şirketler vergi avantajları elde edecek.",
+  "why": "'in ___ with' kalıbında edat 'in'den sonra isim gerekir: 'in compliance with' (-e uygun olarak) → compliance (uyum). compliant sıfattır."
+ },
+ {
+  "id": "wf024",
+  "family": "cooperate",
+  "q": "International ___ is essential for addressing global problems such as pandemics and climate change.",
+  "options": [
+   "cooperation",
+   "cooperate",
+   "cooperatively",
+   "cooperated",
+   "cooperates"
+  ],
+  "answer": "cooperation",
+  "topic": "noun",
+  "tr": "Salgınlar ve iklim değişikliği gibi küresel sorunların ele alınması için uluslararası işbirliği şarttır.",
+  "why": "'International' sıfatından sonra 'is' fiilinin öznesi olacak bir isim gelir → cooperation (işbirliği)."
+ },
+ {
+  "id": "wf025",
+  "family": "interpret",
+  "q": "Different ___ of the same historical event can lead to very different political conclusions.",
+  "options": [
+   "interpretations",
+   "interpretation",
+   "interpret",
+   "interpretive",
+   "interpreted"
+  ],
+  "answer": "interpretations",
+  "topic": "noun",
+  "tr": "Aynı tarihi olayın farklı yorumları çok farklı siyasi sonuçlara yol açabilir.",
+  "why": "'Different' sıfatından sonra isim gerekir. Sayılabilir tekil isim artikelsiz kullanılamayacağı için (a different interpretation olmalıydı) çoğul gelir → interpretations (yorumlar)."
+ },
+ {
+  "id": "wf026",
+  "family": "intervene",
+  "q": "Early medical ___ can prevent many chronic conditions from becoming life-threatening.",
+  "options": [
+   "intervention",
+   "intervene",
+   "intervened",
+   "intervenes",
+   "interventional"
+  ],
+  "answer": "intervention",
+  "topic": "noun",
+  "tr": "Erken tıbbi müdahale birçok kronik rahatsızlığın hayati tehlike oluşturur hale gelmesini önleyebilir.",
+  "why": "'Early medical' iki sıfattır, ardından 'can prevent' fiilinin öznesi olan bir isim gelmeli → intervention (müdahale). interventional sıfattır."
+ },
+ {
+  "id": "wf027",
+  "family": "maintain",
+  "q": "Regular ___ of bridges and roads is far cheaper than rebuilding them after they collapse.",
+  "options": [
+   "maintenance",
+   "maintain",
+   "maintained",
+   "maintainable",
+   "maintains"
+  ],
+  "answer": "maintenance",
+  "topic": "noun",
+  "tr": "Köprü ve yolların düzenli bakımı, çöktükten sonra yeniden inşa edilmelerinden çok daha ucuzdur.",
+  "why": "'Regular ___ of' → sıfat + boşluk + of: isim → maintenance (bakım). maintainable 'sürdürülebilir, bakımı yapılabilir' sıfattır."
+ },
+ {
+  "id": "wf028",
+  "family": "tend",
+  "q": "There is a growing ___ among young people to delay marriage until their thirties.",
+  "options": [
+   "tendency",
+   "tendencies",
+   "tend",
+   "tends",
+   "tended"
+  ],
+  "answer": "tendency",
+  "topic": "noun",
+  "tr": "Gençler arasında evliliği otuzlu yaşlara erteleme yönünde giderek artan bir eğilim var.",
+  "why": "'a growing ___' → a + sıfat + boşluk: tekil isim gerekir ('a' çoğul isimle kullanılmaz) → tendency (eğilim)."
+ },
+ {
+  "id": "wf029",
+  "family": "reliable",
+  "q": "Questions have been raised about the ___ of data collected through online surveys.",
+  "options": [
+   "reliability",
+   "reliable",
+   "reliably",
+   "unreliable",
+   "rely"
+  ],
+  "answer": "reliability",
+  "topic": "noun",
+  "tr": "Çevrimiçi anketlerle toplanan verilerin güvenilirliği hakkında sorular gündeme geldi.",
+  "why": "Edat 'about'tan sonra 'the ___ of' kalıbı gelir: isim gerekir → reliability (güvenilirlik). reliable/unreliable sıfat, rely fiildir."
+ },
+ {
+  "id": "wf030",
+  "family": "contribute",
+  "q": "Her ___ to the field of genetics earned her international recognition and several awards.",
+  "options": [
+   "contributions",
+   "contribute",
+   "contributes",
+   "contributed",
+   "contributory"
+  ],
+  "answer": "contributions",
+  "topic": "noun",
+  "tr": "Genetik alanına yaptığı katkılar ona uluslararası tanınırlık ve birkaç ödül kazandırdı.",
+  "why": "İyelik sıfatı 'Her'den sonra isim gelir ve 'earned' fiilinin öznesidir → contributions (katkılar). Diğer seçenekler fiil veya sıfattır."
+ },
+ {
+  "id": "wf031",
+  "family": "assume",
+  "q": "The research is based on the ___ that all participants answered the questions honestly.",
+  "options": [
+   "assumption",
+   "assume",
+   "assumed",
+   "assuming",
+   "assumes"
+  ],
+  "answer": "assumption",
+  "topic": "noun",
+  "tr": "Araştırma, tüm katılımcıların soruları dürüstçe yanıtladığı varsayımına dayanmaktadır.",
+  "why": "'based on the ___ that' → edat + the + boşluk: isim gerekir → assumption (varsayım). 'the assumption that...' yapısı isim cümleciği alır."
+ },
+ {
+  "id": "wf032",
+  "family": "deteriorate",
+  "q": "A gradual ___ in air quality has been observed in most industrial cities since 2010.",
+  "options": [
+   "deterioration",
+   "deteriorate",
+   "deteriorated",
+   "deteriorating",
+   "deteriorates"
+  ],
+  "answer": "deterioration",
+  "topic": "noun",
+  "tr": "2010'dan bu yana çoğu sanayi şehrinde hava kalitesinde kademeli bir bozulma gözlemlendi.",
+  "why": "'A gradual ___ in' → a + sıfat + boşluk: tekil isim → deterioration (bozulma, kötüleşme). deteriorating sıfat olarak ismin önünde kullanılır, burada isim yok."
+ },
+ {
+  "id": "wf033",
+  "family": "distinct",
+  "q": "Scientists draw a clear ___ between weather, which changes daily, and climate, which reflects long-term patterns.",
+  "options": [
+   "distinction",
+   "distinct",
+   "distinctly",
+   "distinctive",
+   "distinguish"
+  ],
+  "answer": "distinction",
+  "topic": "noun",
+  "tr": "Bilim insanları her gün değişen hava durumu ile uzun vadeli örüntüleri yansıtan iklim arasında net bir ayrım yapar.",
+  "why": "'draw a clear ___ between' → a + sıfat + boşluk: isim gerekir; 'draw a distinction between' kalıbı 'arasında ayrım yapmak' demektir → distinction (ayrım)."
+ },
+ {
+  "id": "wf034",
+  "family": "eliminate",
+  "q": "The complete ___ of malaria remains a distant goal in many tropical countries.",
+  "options": [
+   "elimination",
+   "eliminate",
+   "eliminated",
+   "eliminates",
+   "eliminatory"
+  ],
+  "answer": "elimination",
+  "topic": "noun",
+  "tr": "Sıtmanın tamamen ortadan kaldırılması birçok tropik ülkede hâlâ uzak bir hedef.",
+  "why": "'The complete ___ of' → the + sıfat + boşluk + of: isim → elimination (ortadan kaldırma, yok etme)."
+ },
+ {
+  "id": "wf035",
+  "family": "exploit",
+  "q": "The ___ of child labour in some industries continues despite international agreements.",
+  "options": [
+   "exploitation",
+   "exploitative",
+   "exploitable",
+   "exploited",
+   "exploits"
+  ],
+  "answer": "exploitation",
+  "topic": "noun",
+  "tr": "Uluslararası anlaşmalara rağmen bazı sektörlerde çocuk işçiliğin sömürülmesi devam ediyor.",
+  "why": "'The ___ of child labour' → the + boşluk + of: isim → exploitation (sömürü). 'exploits' çoğul isim olsa bile tekil fiil 'continues' ile uyuşmaz ve 'kahramanlıklar' anlamına gelir."
+ },
+ {
+  "id": "wf036",
+  "family": "migrate",
+  "q": "Rural-to-urban ___ has dramatically changed the demographic structure of the country.",
+  "options": [
+   "migration",
+   "migrate",
+   "migratory",
+   "migrated",
+   "migrates"
+  ],
+  "answer": "migration",
+  "topic": "noun",
+  "tr": "Kırdan kente göç ülkenin demografik yapısını büyük ölçüde değiştirdi.",
+  "why": "'Rural-to-urban' sıfat görevindedir ve ardından 'has changed' fiilinin öznesi olan bir isim gelir → migration (göç). migratory sıfattır."
+ },
+ {
+  "id": "wf037",
+  "family": "persist",
+  "q": "Success in academic life often depends more on ___ than on natural talent.",
+  "options": [
+   "persistence",
+   "persist",
+   "persistent",
+   "persistently",
+   "persisted"
+  ],
+  "answer": "persistence",
+  "topic": "noun",
+  "tr": "Akademik hayatta başarı çoğu zaman doğal yetenekten çok azme bağlıdır.",
+  "why": "Edat 'on'dan sonra isim gerekir; 'on natural talent' ile paralel yapı da isim ister → persistence (azim, sebat)."
+ },
+ {
+  "id": "wf038",
+  "family": "precise",
+  "q": "The ___ of modern instruments allows scientists to measure distances of a few nanometres.",
+  "options": [
+   "precision",
+   "precise",
+   "precisely",
+   "imprecise",
+   "imprecisely"
+  ],
+  "answer": "precision",
+  "topic": "noun",
+  "tr": "Modern cihazların hassasiyeti bilim insanlarının birkaç nanometrelik mesafeleri ölçmesine olanak tanır.",
+  "why": "'The ___ of modern instruments' → the + boşluk + of ve 'allows' fiilinin öznesi: isim → precision (hassasiyet, kesinlik)."
+ },
+ {
+  "id": "wf039",
+  "family": "prosper",
+  "q": "Decades of economic ___ transformed the small fishing village into a busy commercial centre.",
+  "options": [
+   "prosperity",
+   "prosper",
+   "prosperous",
+   "prosperously",
+   "prospered"
+  ],
+  "answer": "prosperity",
+  "topic": "noun",
+  "tr": "Onlarca yıllık ekonomik refah küçük balıkçı köyünü hareketli bir ticaret merkezine dönüştürdü.",
+  "why": "'of' edatı + sıfat (economic) + boşluk → isim gerekir → prosperity (refah, zenginlik). prosperous sıfattır."
+ },
+ {
+  "id": "wf040",
+  "family": "equal",
+  "q": "Gender ___ in education has improved considerably in most developing countries.",
+  "options": [
+   "equality",
+   "equal",
+   "equally",
+   "equalize",
+   "equalized"
+  ],
+  "answer": "equality",
+  "topic": "noun",
+  "tr": "Eğitimde cinsiyet eşitliği gelişmekte olan ülkelerin çoğunda önemli ölçüde iyileşti.",
+  "why": "'Gender ___' isim tamlaması ve 'has improved' fiilinin öznesidir; boşluğa isim gelir → equality (eşitlik)."
+ },
+ {
+  "id": "wf041",
+  "family": "considerable",
+  "q": "The government has invested a ___ amount of money in renewable energy projects.",
+  "options": [
+   "considerable",
+   "considerably",
+   "consider",
+   "consideration",
+   "considers"
+  ],
+  "answer": "considerable",
+  "topic": "adjective",
+  "tr": "Hükümet yenilenebilir enerji projelerine önemli miktarda para yatırdı.",
+  "why": "'a ___ amount' → artikel ile isim arasındaki boşluk ismi niteleyen bir sıfat ister → considerable (hatırı sayılır, önemli). considerably zarftır, isim nitelemez."
+ },
+ {
+  "id": "wf042",
+  "family": "vary",
+  "q": "The study included participants from ___ cultural backgrounds to ensure a broad range of views.",
+  "options": [
+   "various",
+   "vary",
+   "variety",
+   "variously",
+   "varies"
+  ],
+  "answer": "various",
+  "topic": "adjective",
+  "tr": "Çalışma, geniş bir görüş yelpazesi sağlamak için çeşitli kültürel geçmişlerden katılımcıları içeriyordu.",
+  "why": "Edat 'from' + boşluk + 'cultural backgrounds' (isim) → ismi niteleyen sıfat gerekir → various (çeşitli). variety isimdir ve 'a variety of' kalıbı gerekirdi."
+ },
+ {
+  "id": "wf043",
+  "family": "benefit",
+  "q": "Regular physical activity has a ___ effect on both mental and physical health.",
+  "options": [
+   "beneficial",
+   "benefit",
+   "beneficially",
+   "beneficiary",
+   "benefited"
+  ],
+  "answer": "beneficial",
+  "topic": "adjective",
+  "tr": "Düzenli fiziksel aktivitenin hem zihinsel hem bedensel sağlık üzerinde faydalı bir etkisi vardır.",
+  "why": "'a ___ effect' → artikel + boşluk + isim: sıfat gerekir → beneficial (yararlı). beneficiary 'yararlanıcı, lehdar' anlamında isimdir."
+ },
+ {
+  "id": "wf044",
+  "family": "compete",
+  "q": "Small businesses find it difficult to remain ___ in a market dominated by large corporations.",
+  "options": [
+   "competitive",
+   "compete",
+   "competition",
+   "competitively",
+   "competed"
+  ],
+  "answer": "competitive",
+  "topic": "adjective",
+  "tr": "Küçük işletmeler büyük şirketlerin hâkim olduğu bir pazarda rekabetçi kalmakta zorlanıyor.",
+  "why": "'remain' bir bağlama fiilidir (linking verb) ve kendisinden sonra sıfat alır → competitive (rekabetçi). competitively zarftır, remain'den sonra gelmez."
+ },
+ {
+  "id": "wf045",
+  "family": "effect",
+  "q": "Vaccination remains the most ___ way to prevent the spread of infectious diseases.",
+  "options": [
+   "effective",
+   "effect",
+   "effectively",
+   "effectiveness",
+   "effects"
+  ],
+  "answer": "effective",
+  "topic": "adjective",
+  "tr": "Aşılama, bulaşıcı hastalıkların yayılmasını önlemenin en etkili yolu olmaya devam ediyor.",
+  "why": "'the most ___ way' → üstünlük yapısı 'the most' + sıfat + isim → effective (etkili). effectively zarf, effectiveness isimdir."
+ },
+ {
+  "id": "wf046",
+  "family": "depend",
+  "q": "Many developing countries are heavily ___ on agricultural exports for their income.",
+  "options": [
+   "dependent",
+   "depend",
+   "dependence",
+   "dependency",
+   "depends"
+  ],
+  "answer": "dependent",
+  "topic": "adjective",
+  "tr": "Gelişmekte olan birçok ülke gelir için büyük ölçüde tarımsal ihracata bağımlıdır.",
+  "why": "'are heavily ___ on' → be + zarf + boşluk: sıfat gerekir; 'be dependent on' (-e bağımlı olmak) kalıbı → dependent. 'are depend' dilbilgisi açısından yanlıştır."
+ },
+ {
+  "id": "wf047",
+  "family": "sense",
+  "q": "Older adults are more ___ to changes in temperature than younger people.",
+  "options": [
+   "sensitive",
+   "sense",
+   "sensitivity",
+   "sensitively",
+   "sensed"
+  ],
+  "answer": "sensitive",
+  "topic": "adjective",
+  "tr": "Yaşlı yetişkinler sıcaklık değişikliklerine gençlerden daha duyarlıdır.",
+  "why": "'are more ___ to' → be + more + boşluk + than: karşılaştırma yapısında sıfat gerekir; 'sensitive to' (-e duyarlı) kalıbı → sensitive."
+ },
+ {
+  "id": "wf048",
+  "family": "harm",
+  "q": "Exposure to ___ chemicals in the workplace can lead to long-term respiratory problems.",
+  "options": [
+   "harmful",
+   "harm",
+   "harmfully",
+   "harmed",
+   "harms"
+  ],
+  "answer": "harmful",
+  "topic": "adjective",
+  "tr": "İşyerinde zararlı kimyasallara maruz kalmak uzun vadeli solunum sorunlarına yol açabilir.",
+  "why": "Boşluk 'chemicals' ismini niteler → sıfat gerekir → harmful (zararlı). harmed 'zarar görmüş' anlamı verir ve anlamsız olur."
+ },
+ {
+  "id": "wf049",
+  "family": "differ",
+  "q": "Twins raised in ___ environments often develop surprisingly similar personalities.",
+  "options": [
+   "different",
+   "differ",
+   "difference",
+   "differently",
+   "differs"
+  ],
+  "answer": "different",
+  "topic": "adjective",
+  "tr": "Farklı ortamlarda yetiştirilen ikizler çoğu zaman şaşırtıcı derecede benzer kişilikler geliştirir.",
+  "why": "Edat 'in' + boşluk + 'environments' (isim) → ismi niteleyen sıfat gerekir → different (farklı). differently zarftır."
+ },
+ {
+  "id": "wf050",
+  "family": "strategy",
+  "q": "Choosing the location of the new port was a ___ decision with long-term consequences.",
+  "options": [
+   "strategic",
+   "strategy",
+   "strategically",
+   "strategize",
+   "strategies"
+  ],
+  "answer": "strategic",
+  "topic": "adjective",
+  "tr": "Yeni limanın yerini seçmek uzun vadeli sonuçları olan stratejik bir karardı.",
+  "why": "'a ___ decision' → artikel + boşluk + isim: sıfat → strategic (stratejik)."
+ },
+ {
+  "id": "wf051",
+  "family": "nature",
+  "q": "Floods and earthquakes are ___ disasters that can devastate entire regions within hours.",
+  "options": [
+   "natural",
+   "nature",
+   "naturally",
+   "naturalize",
+   "naturalist"
+  ],
+  "answer": "natural",
+  "topic": "adjective",
+  "tr": "Sel ve depremler bütün bölgeleri saatler içinde harap edebilen doğal afetlerdir.",
+  "why": "'are ___ disasters' → boşluk 'disasters' ismini niteler: sıfat → natural (doğal). naturalist isim (doğa bilimci), naturalize fiildir."
+ },
+ {
+  "id": "wf052",
+  "family": "theory",
+  "q": "The model remains purely ___ because it has never been tested in real conditions.",
+  "options": [
+   "theoretical",
+   "theory",
+   "theoretically",
+   "theorize",
+   "theorist"
+  ],
+  "answer": "theoretical",
+  "topic": "adjective",
+  "tr": "Model, gerçek koşullarda hiç test edilmediği için tamamen kuramsal olarak kalıyor.",
+  "why": "'remains purely ___' → linking verb 'remain' + zarf (purely) + boşluk: sıfat gerekir → theoretical (kuramsal)."
+ },
+ {
+  "id": "wf053",
+  "family": "access",
+  "q": "Public buildings should be fully ___ to people with physical disabilities.",
+  "options": [
+   "accessible",
+   "access",
+   "accessibility",
+   "accessibly",
+   "accessed"
+  ],
+  "answer": "accessible",
+  "topic": "adjective",
+  "tr": "Kamu binaları fiziksel engelli bireyler için tamamen erişilebilir olmalıdır.",
+  "why": "'should be fully ___ to' → be + zarf + boşluk: sıfat → accessible (erişilebilir); 'accessible to' kalıbı. 'accessed' edilgen olsa 'to' ile kullanılmaz."
+ },
+ {
+  "id": "wf054",
+  "family": "ambiguous",
+  "q": "The instructions were so ___ that participants interpreted them in completely different ways.",
+  "options": [
+   "ambiguous",
+   "ambiguity",
+   "ambiguities",
+   "ambiguously",
+   "unambiguously"
+  ],
+  "answer": "ambiguous",
+  "topic": "adjective",
+  "tr": "Talimatlar o kadar belirsizdi ki katılımcılar onları tamamen farklı şekillerde yorumladı.",
+  "why": "'were so ___ that' → be + so + sıfat + that yapısı: sıfat gerekir → ambiguous (belirsiz, çok anlamlı)."
+ },
+ {
+  "id": "wf055",
+  "family": "compatible",
+  "q": "The new software is not ___ with older versions of the operating system.",
+  "options": [
+   "compatible",
+   "compatibility",
+   "compatibilities",
+   "compatibly",
+   "incompatibility"
+  ],
+  "answer": "compatible",
+  "topic": "adjective",
+  "tr": "Yeni yazılım işletim sisteminin eski sürümleriyle uyumlu değil.",
+  "why": "'is not ___ with' → be + not + sıfat; 'compatible with' (ile uyumlu) kalıbı → compatible. Diğerleri isim veya zarftır."
+ },
+ {
+  "id": "wf056",
+  "family": "controversial",
+  "q": "The ___ decision to close the hospital triggered protests across the city.",
+  "options": [
+   "controversial",
+   "controversy",
+   "controversially",
+   "controversies",
+   "controvert"
+  ],
+  "answer": "controversial",
+  "topic": "adjective",
+  "tr": "Hastaneyi kapatma yönündeki tartışmalı karar şehir genelinde protestolara yol açtı.",
+  "why": "'The ___ decision' → artikel + boşluk + isim: sıfat → controversial (tartışmalı). controversy isimdir."
+ },
+ {
+  "id": "wf057",
+  "family": "fertile",
+  "q": "The ___ soil of the river valley has supported agriculture for thousands of years.",
+  "options": [
+   "fertile",
+   "fertility",
+   "fertilize",
+   "fertilizes",
+   "fertilization"
+  ],
+  "answer": "fertile",
+  "topic": "adjective",
+  "tr": "Nehir vadisinin verimli toprağı binlerce yıldır tarımı desteklemektedir.",
+  "why": "'The ___ soil' → artikel + boşluk + isim: sıfat → fertile (verimli). fertility isim, fertilize fiildir."
+ },
+ {
+  "id": "wf058",
+  "family": "nutrition",
+  "q": "A ___ diet should include a wide variety of fruits, vegetables and whole grains.",
+  "options": [
+   "nutritious",
+   "nutrition",
+   "nutritionally",
+   "nutrient",
+   "nutritionist"
+  ],
+  "answer": "nutritious",
+  "topic": "adjective",
+  "tr": "Besleyici bir diyet çok çeşitli meyve, sebze ve tam tahıllar içermelidir.",
+  "why": "'A ___ diet' → artikel + boşluk + isim: sıfat → nutritious (besleyici). nutrient (besin öğesi) ve nutritionist (diyetisyen) isimdir."
+ },
+ {
+  "id": "wf059",
+  "family": "hazard",
+  "q": "Workers handling ___ materials must wear protective clothing at all times.",
+  "options": [
+   "hazardous",
+   "hazard",
+   "hazards",
+   "hazardously",
+   "hazarded"
+  ],
+  "answer": "hazardous",
+  "topic": "adjective",
+  "tr": "Tehlikeli maddelerle çalışan işçiler her zaman koruyucu giysi giymelidir.",
+  "why": "Boşluk 'materials' ismini niteler → sıfat → hazardous (tehlikeli). hazard isim, hazardously zarftır."
+ },
+ {
+  "id": "wf060",
+  "family": "flexible",
+  "q": "Employees today expect more ___ working hours so that they can balance work and family life.",
+  "options": [
+   "flexible",
+   "flexibility",
+   "flexibilities",
+   "flexibly",
+   "flex"
+  ],
+  "answer": "flexible",
+  "topic": "adjective",
+  "tr": "Günümüzde çalışanlar iş ve aile hayatını dengeleyebilmek için daha esnek çalışma saatleri bekliyor.",
+  "why": "'more ___ working hours' → more + boşluk + isim öbeği: ismi niteleyen sıfat → flexible (esnek)."
+ },
+ {
+  "id": "wf061",
+  "family": "remark",
+  "q": "The team made ___ progress in reducing infant mortality within just five years.",
+  "options": [
+   "remarkable",
+   "remark",
+   "remarkably",
+   "remarked",
+   "remarks"
+  ],
+  "answer": "remarkable",
+  "topic": "adjective",
+  "tr": "Ekip, bebek ölümlerini azaltmada yalnızca beş yıl içinde dikkate değer bir ilerleme kaydetti.",
+  "why": "'made ___ progress' → boşluk 'progress' ismini niteler: sıfat → remarkable (dikkat çekici, olağanüstü). remarkably zarftır, isim nitelemez."
+ },
+ {
+  "id": "wf062",
+  "family": "persuade",
+  "q": "The lawyer presented a ___ argument that convinced the jury of her client's innocence.",
+  "options": [
+   "persuasive",
+   "persuade",
+   "persuasion",
+   "persuasively",
+   "persuaded"
+  ],
+  "answer": "persuasive",
+  "topic": "adjective",
+  "tr": "Avukat, jüriyi müvekkilinin masumiyetine ikna eden inandırıcı bir argüman sundu.",
+  "why": "'a ___ argument' → artikel + boşluk + isim: sıfat → persuasive (ikna edici)."
+ },
+ {
+  "id": "wf063",
+  "family": "sufficient",
+  "q": "There is ___ evidence to suggest that the drug is safe for long-term use.",
+  "options": [
+   "sufficient",
+   "sufficiency",
+   "sufficiently",
+   "suffice",
+   "suffices"
+  ],
+  "answer": "sufficient",
+  "topic": "adjective",
+  "tr": "İlacın uzun süreli kullanım için güvenli olduğunu gösteren yeterli kanıt var.",
+  "why": "'There is ___ evidence' → boşluk 'evidence' ismini niteler: sıfat → sufficient (yeterli). sufficiently zarftır, isim nitelemez."
+ },
+ {
+  "id": "wf064",
+  "family": "toxic",
+  "q": "Lead is highly ___ and can cause permanent damage to the nervous system.",
+  "options": [
+   "toxic",
+   "toxicity",
+   "toxin",
+   "toxins",
+   "toxicology"
+  ],
+  "answer": "toxic",
+  "topic": "adjective",
+  "tr": "Kurşun son derece zehirlidir ve sinir sisteminde kalıcı hasara yol açabilir.",
+  "why": "'is highly ___' → be + zarf (highly) + boşluk: sıfat → toxic (zehirli). highly bir sıfatı niteler, isimleri nitelemez."
+ },
+ {
+  "id": "wf065",
+  "family": "critic",
+  "q": "The report was highly ___ of the government's handling of the crisis.",
+  "options": [
+   "critical",
+   "criticism",
+   "critically",
+   "criticize",
+   "critic"
+  ],
+  "answer": "critical",
+  "topic": "adjective",
+  "tr": "Rapor, hükümetin krizi ele alış biçimini sert bir şekilde eleştiriyordu.",
+  "why": "'was highly ___ of' → be + zarf + boşluk: sıfat; 'be critical of' (-i eleştirmek) kalıbı → critical (eleştirel)."
+ },
+ {
+  "id": "wf066",
+  "family": "hesitate",
+  "q": "Many patients are ___ to discuss their mental health problems with their doctors.",
+  "options": [
+   "hesitant",
+   "hesitate",
+   "hesitation",
+   "hesitantly",
+   "hesitated"
+  ],
+  "answer": "hesitant",
+  "topic": "adjective",
+  "tr": "Birçok hasta ruh sağlığı sorunlarını doktorlarıyla konuşmakta tereddüt ediyor.",
+  "why": "'are ___ to discuss' → be + sıfat + to-infinitive: 'be hesitant to do' kalıbı → hesitant (tereddütlü). 'are hesitate' yanlıştır; 'hesitated' edilgen anlam vermez."
+ },
+ {
+  "id": "wf067",
+  "family": "influence",
+  "q": "She became one of the most ___ scientists of her generation.",
+  "options": [
+   "influential",
+   "influence",
+   "influentially",
+   "influenced",
+   "influences"
+  ],
+  "answer": "influential",
+  "topic": "adjective",
+  "tr": "Kuşağının en etkili bilim insanlarından biri oldu.",
+  "why": "'the most ___ scientists' → üstünlük 'the most' + sıfat + isim → influential (etkili, nüfuzlu)."
+ },
+ {
+  "id": "wf068",
+  "family": "vigorous",
+  "q": "Children need at least an hour of ___ physical activity every day.",
+  "options": [
+   "vigorous",
+   "vigour",
+   "vigorously",
+   "invigorate",
+   "invigorates"
+  ],
+  "answer": "vigorous",
+  "topic": "adjective",
+  "tr": "Çocukların her gün en az bir saat yoğun fiziksel aktiviteye ihtiyacı vardır.",
+  "why": "'of ___ physical activity' → boşluk 'physical activity' isim öbeğini niteler: sıfat → vigorous (güçlü, yoğun)."
+ },
+ {
+  "id": "wf069",
+  "family": "resist",
+  "q": "Engineers are developing materials that are ___ to extreme heat and corrosion.",
+  "options": [
+   "resistant",
+   "resist",
+   "resistance",
+   "resisted",
+   "resists"
+  ],
+  "answer": "resistant",
+  "topic": "adjective",
+  "tr": "Mühendisler aşırı ısıya ve korozyona dayanıklı malzemeler geliştiriyor.",
+  "why": "'that are ___ to' → be + sıfat: 'resistant to' (-e dayanıklı) kalıbı → resistant. 'are resisted to' yapısı yoktur."
+ },
+ {
+  "id": "wf070",
+  "family": "continue",
+  "q": "Learning a language requires ___ practice over a long period of time.",
+  "options": [
+   "continuous",
+   "continue",
+   "continuously",
+   "continuation",
+   "continuity"
+  ],
+  "answer": "continuous",
+  "topic": "adjective",
+  "tr": "Bir dil öğrenmek uzun bir süre boyunca kesintisiz pratik gerektirir.",
+  "why": "'requires ___ practice' → boşluk 'practice' ismini niteler: sıfat → continuous (sürekli, kesintisiz)."
+ },
+ {
+  "id": "wf071",
+  "family": "anxiety",
+  "q": "Students who become ___ before exams often perform below their actual ability.",
+  "options": [
+   "anxious",
+   "anxiety",
+   "anxiously",
+   "anxieties",
+   "anxiousness"
+  ],
+  "answer": "anxious",
+  "topic": "adjective",
+  "tr": "Sınavlardan önce kaygılanan öğrenciler çoğu zaman gerçek yeteneklerinin altında performans gösterir.",
+  "why": "'become' bir bağlama fiilidir ve sıfat alır → anxious (kaygılı). anxiety ve anxiousness isim, anxiously zarftır."
+ },
+ {
+  "id": "wf072",
+  "family": "optimism",
+  "q": "Despite the recession, investors remain ___ about the country's long-term prospects.",
+  "options": [
+   "optimistic",
+   "optimism",
+   "optimistically",
+   "optimist",
+   "optimists"
+  ],
+  "answer": "optimistic",
+  "topic": "adjective",
+  "tr": "Durgunluğa rağmen yatırımcılar ülkenin uzun vadeli geleceği konusunda iyimserliğini koruyor.",
+  "why": "'remain' bağlama fiilidir, sıfat alır; 'optimistic about' kalıbı → optimistic (iyimser). optimist isimdir (iyimser kişi)."
+ },
+ {
+  "id": "wf073",
+  "family": "responsible",
+  "q": "Parents are legally ___ for ensuring that their children attend school.",
+  "options": [
+   "responsible",
+   "responsibility",
+   "responsibly",
+   "responsibilities",
+   "respond"
+  ],
+  "answer": "responsible",
+  "topic": "adjective",
+  "tr": "Ebeveynler çocuklarının okula devam etmesini sağlamaktan yasal olarak sorumludur.",
+  "why": "'are legally ___ for' → be + zarf + sıfat: 'be responsible for' kalıbı → responsible (sorumlu)."
+ },
+ {
+  "id": "wf074",
+  "family": "logic",
+  "q": "The conclusion is ___ because it follows directly from the evidence presented.",
+  "options": [
+   "logical",
+   "logic",
+   "logically",
+   "logician",
+   "logicians"
+  ],
+  "answer": "logical",
+  "topic": "adjective",
+  "tr": "Sonuç mantıklıdır çünkü doğrudan sunulan kanıtlardan çıkmaktadır.",
+  "why": "'is ___ because' → özne tümleci olarak 'is'ten sonra sonucu niteleyen sıfat gerekir → logical (mantıklı). logic ve logician isimdir."
+ },
+ {
+  "id": "wf075",
+  "family": "destroy",
+  "q": "The hurricane was one of the most ___ storms ever recorded in the Caribbean.",
+  "options": [
+   "destructive",
+   "destroy",
+   "destruction",
+   "destructively",
+   "destroys"
+  ],
+  "answer": "destructive",
+  "topic": "adjective",
+  "tr": "Kasırga Karayipler'de kaydedilen en yıkıcı fırtınalardan biriydi.",
+  "why": "'the most ___ storms' → the most + sıfat + isim → destructive (yıkıcı)."
+ },
+ {
+  "id": "wf076",
+  "family": "dramatic",
+  "q": "The number of international students has increased ___ over the past decade.",
+  "options": [
+   "dramatically",
+   "dramatic",
+   "drama",
+   "dramatize",
+   "dramatized"
+  ],
+  "answer": "dramatically",
+  "topic": "adverb",
+  "tr": "Uluslararası öğrenci sayısı son on yılda çarpıcı biçimde arttı.",
+  "why": "Boşluk 'has increased' fiilini niteler (nasıl arttı?) → fiili niteleyen zarf gerekir → dramatically (çarpıcı biçimde). dramatic sıfattır, fiil nitelemez."
+ },
+ {
+  "id": "wf077",
+  "family": "gradual",
+  "q": "The patient's condition improved ___ after the new treatment was introduced.",
+  "options": [
+   "gradually",
+   "gradual",
+   "gradualism",
+   "gradualist",
+   "gradualness"
+  ],
+  "answer": "gradually",
+  "topic": "adverb",
+  "tr": "Yeni tedaviye başlandıktan sonra hastanın durumu yavaş yavaş iyileşti.",
+  "why": "'improved ___' → nesnesiz fiil 'improve'dan sonra onu niteleyen zarf gelir → gradually (kademeli olarak)."
+ },
+ {
+  "id": "wf078",
+  "family": "consequent",
+  "q": "The factory closed and, ___, hundreds of workers lost their jobs.",
+  "options": [
+   "consequently",
+   "consequent",
+   "consequence",
+   "consequential",
+   "consequences"
+  ],
+  "answer": "consequently",
+  "topic": "adverb",
+  "tr": "Fabrika kapandı ve sonuç olarak yüzlerce işçi işini kaybetti.",
+  "why": "İki virgül arasındaki boşluk bütün cümleyi niteleyen bir bağlaç-zarf ister → consequently (sonuç olarak). consequence isimdir; 'as a consequence' şeklinde kullanılması gerekirdi."
+ },
+ {
+  "id": "wf079",
+  "family": "virtual",
+  "q": "Polio has been ___ eliminated in most parts of the world thanks to vaccination.",
+  "options": [
+   "virtually",
+   "virtual",
+   "virtuality",
+   "virtualize",
+   "virtualization"
+  ],
+  "answer": "virtually",
+  "topic": "adverb",
+  "tr": "Aşılama sayesinde çocuk felci dünyanın çoğu yerinde neredeyse tamamen ortadan kaldırıldı.",
+  "why": "'has been ___ eliminated' → yardımcı fiil ile ana fiil (past participle) arasındaki boşluk zarf ister → virtually (neredeyse, hemen hemen)."
+ },
+ {
+  "id": "wf080",
+  "family": "relative",
+  "q": "The procedure is ___ simple and can be performed in a doctor's office.",
+  "options": [
+   "relatively",
+   "relative",
+   "relativity",
+   "relate",
+   "relatives"
+  ],
+  "answer": "relatively",
+  "topic": "adverb",
+  "tr": "İşlem nispeten basittir ve bir doktor muayenehanesinde yapılabilir.",
+  "why": "Boşluk 'simple' sıfatını niteler → sıfatı niteleyen zarf gerekir → relatively (nispeten, görece)."
+ },
+ {
+  "id": "wf081",
+  "family": "increase",
+  "q": "Online learning is becoming ___ popular among working adults in many countries.",
+  "options": [
+   "increasingly",
+   "increasing",
+   "increase",
+   "increased",
+   "increases"
+  ],
+  "answer": "increasingly",
+  "topic": "adverb",
+  "tr": "Çevrimiçi öğrenme birçok ülkede çalışan yetişkinler arasında giderek daha popüler hale geliyor.",
+  "why": "Boşluk 'popular' sıfatını niteler → zarf gerekir → increasingly (giderek artan biçimde). 'increasing' sıfattır ve başka bir sıfatı niteleyemez."
+ },
+ {
+  "id": "wf082",
+  "family": "express",
+  "q": "The contract ___ prohibits employees from working for competitors for two years.",
+  "options": [
+   "expressly",
+   "express",
+   "expression",
+   "expressive",
+   "expressions"
+  ],
+  "answer": "expressly",
+  "topic": "adverb",
+  "tr": "Sözleşme, çalışanların iki yıl boyunca rakip şirketlerde çalışmasını açıkça yasaklıyor.",
+  "why": "Özne (The contract) ile fiil (prohibits) arasındaki boşluk fiili niteleyen zarf ister → expressly (açıkça, özellikle)."
+ },
+ {
+  "id": "wf083",
+  "family": "efficient",
+  "q": "Solar panels now convert sunlight into electricity far more ___ than they did a decade ago.",
+  "options": [
+   "efficiently",
+   "efficient",
+   "efficiency",
+   "inefficient",
+   "inefficiency"
+  ],
+  "answer": "efficiently",
+  "topic": "adverb",
+  "tr": "Güneş panelleri artık güneş ışığını elektriğe on yıl öncesine göre çok daha verimli bir şekilde dönüştürüyor.",
+  "why": "'convert ... far more ___ than' → karşılaştırma 'convert' fiilini niteler: zarf gerekir → efficiently (verimli biçimde). efficient sıfattır, fiil nitelemez."
+ },
+ {
+  "id": "wf084",
+  "family": "rapid",
+  "q": "Infectious diseases can spread ___ in crowded urban areas with poor sanitation.",
+  "options": [
+   "rapidly",
+   "rapid",
+   "rapidity",
+   "rapids",
+   "rapidness"
+  ],
+  "answer": "rapidly",
+  "topic": "adverb",
+  "tr": "Bulaşıcı hastalıklar, sanitasyonun yetersiz olduğu kalabalık kentsel alanlarda hızla yayılabilir.",
+  "why": "'can spread ___' → nesnesiz fiil 'spread'i niteleyen zarf gerekir → rapidly (hızla). rapidity ve rapidness isimdir."
+ },
+ {
+  "id": "wf085",
+  "family": "frequent",
+  "q": "Children who read ___ tend to develop larger vocabularies than those who rarely read.",
+  "options": [
+   "frequently",
+   "frequent",
+   "frequency",
+   "frequencies",
+   "frequents"
+  ],
+  "answer": "frequently",
+  "topic": "adverb",
+  "tr": "Sık kitap okuyan çocuklar nadiren okuyanlara göre daha geniş bir kelime dağarcığı geliştirme eğilimindedir.",
+  "why": "'who read ___' → 'read' fiilini niteleyen zarf gerekir (ne sıklıkla?) → frequently (sık sık). 'rarely' ile karşıtlık da zarf olduğunu gösterir."
+ },
+ {
+  "id": "wf086",
+  "family": "substantial",
+  "q": "The cost of higher education has risen ___ in most Western countries.",
+  "options": [
+   "substantially",
+   "substantial",
+   "substance",
+   "substantiate",
+   "substantive"
+  ],
+  "answer": "substantially",
+  "topic": "adverb",
+  "tr": "Yükseköğretimin maliyeti çoğu Batı ülkesinde önemli ölçüde arttı.",
+  "why": "'has risen ___' → nesnesiz fiil 'rise'ı niteleyen zarf → substantially (önemli ölçüde). substantial sıfattır."
+ },
+ {
+  "id": "wf087",
+  "family": "primary",
+  "q": "The disease ___ affects people over the age of sixty, although younger patients are also seen.",
+  "options": [
+   "primarily",
+   "primary",
+   "primacy",
+   "prime",
+   "primaries"
+  ],
+  "answer": "primarily",
+  "topic": "adverb",
+  "tr": "Hastalık daha genç hastalarda da görülse de esas olarak altmış yaşın üzerindeki kişileri etkiler.",
+  "why": "Özne (The disease) ile fiil (affects) arasındaki boşluk fiili niteleyen zarf ister → primarily (öncelikle, esas olarak)."
+ },
+ {
+  "id": "wf088",
+  "family": "inevitable",
+  "q": "Rapid urbanization ___ leads to greater pressure on housing and transport.",
+  "options": [
+   "inevitably",
+   "inevitable",
+   "inevitability",
+   "inevitabilities",
+   "inevitableness"
+  ],
+  "answer": "inevitably",
+  "topic": "adverb",
+  "tr": "Hızlı kentleşme kaçınılmaz olarak konut ve ulaşım üzerinde daha fazla baskıya yol açar.",
+  "why": "Özne ile fiil 'leads' arasındaki boşluk zarf ister → inevitably (kaçınılmaz olarak). inevitable sıfattır, fiilden önce kullanılamaz."
+ },
+ {
+  "id": "wf089",
+  "family": "careful",
+  "q": "The data must be analysed ___ before any conclusions can be drawn.",
+  "options": [
+   "carefully",
+   "careful",
+   "care",
+   "carefulness",
+   "careless"
+  ],
+  "answer": "carefully",
+  "topic": "adverb",
+  "tr": "Herhangi bir sonuca varılmadan önce veriler dikkatle analiz edilmelidir.",
+  "why": "'must be analysed ___' → edilgen fiili niteleyen zarf gerekir → carefully (dikkatle). careful/careless sıfattır."
+ },
+ {
+  "id": "wf090",
+  "family": "heavy",
+  "q": "The region depends ___ on tourism for its economic survival.",
+  "options": [
+   "heavily",
+   "heavy",
+   "heaviness",
+   "heavier",
+   "heaviest"
+  ],
+  "answer": "heavily",
+  "topic": "adverb",
+  "tr": "Bölge ekonomik varlığını sürdürmek için büyük ölçüde turizme bağımlıdır.",
+  "why": "'depends ___ on' → fiil 'depend'i niteleyen zarf gerekir → heavily (büyük ölçüde). 'depend heavily on' sık kullanılan bir eşdizimdir."
+ },
+ {
+  "id": "wf091",
+  "family": "approximate",
+  "q": "According to the latest estimate, the project will cost ___ three million dollars.",
+  "options": [
+   "approximately",
+   "approximate",
+   "approximation",
+   "approximated",
+   "approximates"
+  ],
+  "answer": "approximately",
+  "topic": "adverb",
+  "tr": "Son tahmine göre proje yaklaşık üç milyon dolara mal olacak.",
+  "why": "Boşluk bir sayıyı (three million) niteler; sayıların önünde 'yaklaşık' anlamında zarf kullanılır → approximately. approximate sıfattır ve 'an approximate cost' gibi isim önünde gelir."
+ },
+ {
+  "id": "wf092",
+  "family": "separate",
+  "q": "The two experiments were conducted ___ by research teams in Tokyo and Berlin.",
+  "options": [
+   "separately",
+   "separate",
+   "separation",
+   "separated",
+   "separates"
+  ],
+  "answer": "separately",
+  "topic": "adverb",
+  "tr": "İki deney Tokyo ve Berlin'deki araştırma ekipleri tarafından ayrı ayrı yürütüldü.",
+  "why": "'were conducted ___' → edilgen fiili niteleyen zarf gerekir → separately (ayrı ayrı)."
+ },
+ {
+  "id": "wf093",
+  "family": "strict",
+  "q": "Access to the laboratory is ___ limited to authorized personnel.",
+  "options": [
+   "strictly",
+   "strict",
+   "strictness",
+   "stricter",
+   "strictest"
+  ],
+  "answer": "strictly",
+  "topic": "adverb",
+  "tr": "Laboratuvara erişim kesinlikle yetkili personelle sınırlıdır.",
+  "why": "'is ___ limited' → be ile past participle arasındaki boşluk zarf ister → strictly (kesinlikle, sıkı bir şekilde)."
+ },
+ {
+  "id": "wf094",
+  "family": "profound",
+  "q": "The invention of the printing press ___ changed European society and culture.",
+  "options": [
+   "profoundly",
+   "profound",
+   "profundity",
+   "profounder",
+   "profoundness"
+  ],
+  "answer": "profoundly",
+  "topic": "adverb",
+  "tr": "Matbaanın icadı Avrupa toplumunu ve kültürünü derinden değiştirdi.",
+  "why": "Özne ile fiil 'changed' arasındaki boşluk fiili niteleyen zarf ister → profoundly (derinden)."
+ },
+ {
+  "id": "wf095",
+  "family": "apparent",
+  "q": "On the surface, the two methods are ___ similar, but closer analysis reveals important differences.",
+  "options": [
+   "apparently",
+   "apparent",
+   "appear",
+   "appearance",
+   "appeared"
+  ],
+  "answer": "apparently",
+  "topic": "adverb",
+  "tr": "Yüzeyde iki yöntem görünüşte benzer, ancak daha yakından yapılan analiz önemli farklılıklar ortaya koyuyor.",
+  "why": "Boşluk 'similar' sıfatını niteler → zarf gerekir → apparently (görünüşe göre, görünüşte). apparent sıfattır, başka bir sıfatı nitelemez."
+ },
+ {
+  "id": "wf096",
+  "family": "economy",
+  "q": "The project is not ___ viable without substantial government subsidies.",
+  "options": [
+   "economically",
+   "economic",
+   "economy",
+   "economical",
+   "economize"
+  ],
+  "answer": "economically",
+  "topic": "adverb",
+  "tr": "Proje, önemli devlet sübvansiyonları olmadan ekonomik açıdan uygulanabilir değil.",
+  "why": "Boşluk 'viable' sıfatını niteler → zarf gerekir → economically (ekonomik açıdan). economic ve economical sıfattır."
+ },
+ {
+  "id": "wf097",
+  "family": "environment",
+  "q": "Consumers increasingly prefer ___ friendly products, even if they cost more.",
+  "options": [
+   "environmentally",
+   "environment",
+   "environmental",
+   "environmentalist",
+   "environments"
+  ],
+  "answer": "environmentally",
+  "topic": "adverb",
+  "tr": "Tüketiciler, daha pahalı olsalar bile giderek daha fazla çevre dostu ürünleri tercih ediyor.",
+  "why": "Boşluk 'friendly' sıfatını niteler → zarf gerekir → environmentally friendly (çevre dostu). environmental sıfattır."
+ },
+ {
+  "id": "wf098",
+  "family": "statistic",
+  "q": "The difference between the two groups was not ___ significant.",
+  "options": [
+   "statistically",
+   "statistic",
+   "statistical",
+   "statistician",
+   "statistics"
+  ],
+  "answer": "statistically",
+  "topic": "adverb",
+  "tr": "İki grup arasındaki fark istatistiksel olarak anlamlı değildi.",
+  "why": "Boşluk 'significant' sıfatını niteler → zarf gerekir → statistically (istatistiksel olarak)."
+ },
+ {
+  "id": "wf099",
+  "family": "rough",
+  "q": "Today, ___ half of the world's population lives in urban areas.",
+  "options": [
+   "roughly",
+   "rough",
+   "roughness",
+   "roughen",
+   "rougher"
+  ],
+  "answer": "roughly",
+  "topic": "adverb",
+  "tr": "Bugün dünya nüfusunun kabaca yarısı kentsel alanlarda yaşıyor.",
+  "why": "Boşluk bir miktar ifadesini (half) niteler; 'yaklaşık' anlamında zarf gerekir → roughly (kabaca, aşağı yukarı)."
+ },
+ {
+  "id": "wf100",
+  "family": "large",
+  "q": "The success of the campaign was ___ due to the support of local volunteers.",
+  "options": [
+   "largely",
+   "large",
+   "largeness",
+   "enlarge",
+   "enlargement"
+  ],
+  "answer": "largely",
+  "topic": "adverb",
+  "tr": "Kampanyanın başarısı büyük ölçüde yerel gönüllülerin desteğinden kaynaklanıyordu.",
+  "why": "'was ___ due to' → 'due to' öbeğini niteleyen zarf gerekir → largely (büyük ölçüde). large sıfattır."
+ },
+ {
+  "id": "wf101",
+  "family": "deliberate",
+  "q": "The fire was ___ started in order to claim insurance money, the police said.",
+  "options": [
+   "deliberately",
+   "deliberate",
+   "deliberation",
+   "deliberated",
+   "deliberative"
+  ],
+  "answer": "deliberately",
+  "topic": "adverb",
+  "tr": "Polise göre yangın sigorta parası almak amacıyla kasıtlı olarak çıkarıldı.",
+  "why": "'was ___ started' → be ile past participle arasında zarf gerekir → deliberately (kasten, bilerek)."
+ },
+ {
+  "id": "wf102",
+  "family": "inherent",
+  "q": "Some financial investments are ___ risky and should be avoided by inexperienced investors.",
+  "options": [
+   "inherently",
+   "inherent",
+   "inherence",
+   "inhere",
+   "inheres"
+  ],
+  "answer": "inherently",
+  "topic": "adverb",
+  "tr": "Bazı finansal yatırımlar doğası gereği risklidir ve deneyimsiz yatırımcılar tarafından kaçınılmalıdır.",
+  "why": "Boşluk 'risky' sıfatını niteler → zarf → inherently (doğası gereği, özünde)."
+ },
+ {
+  "id": "wf103",
+  "family": "regular",
+  "q": "Patients should have their blood pressure checked ___ to prevent complications.",
+  "options": [
+   "regularly",
+   "regular",
+   "regularity",
+   "regularize",
+   "regularities"
+  ],
+  "answer": "regularly",
+  "topic": "adverb",
+  "tr": "Hastalar komplikasyonları önlemek için tansiyonlarını düzenli olarak ölçtürmelidir.",
+  "why": "'have ... checked ___' → 'checked' fiilini niteleyen zarf gerekir → regularly (düzenli olarak)."
+ },
+ {
+  "id": "wf104",
+  "family": "eventual",
+  "q": "The drug was tested for ten years and was ___ approved for use in humans.",
+  "options": [
+   "eventually",
+   "eventual",
+   "eventuality",
+   "eventualities",
+   "eventuate"
+  ],
+  "answer": "eventually",
+  "topic": "adverb",
+  "tr": "İlaç on yıl boyunca test edildi ve sonunda insanlarda kullanım için onaylandı.",
+  "why": "'was ___ approved' → be ile past participle arasında zarf → eventually (sonunda, nihayetinde). eventual sıfattır."
+ },
+ {
+  "id": "wf105",
+  "family": "notable",
+  "q": "Crime rates have fallen in many large cities, ___ in New York and London.",
+  "options": [
+   "notably",
+   "notable",
+   "note",
+   "noted",
+   "notability"
+  ],
+  "answer": "notably",
+  "topic": "adverb",
+  "tr": "Suç oranları birçok büyük şehirde, özellikle New York ve Londra'da düştü.",
+  "why": "Virgülden sonra örnek veren boşluk zarf ister → notably (özellikle, başta). notable sıfattır."
+ },
+ {
+  "id": "wf106",
+  "family": "clarify",
+  "q": "The teacher tried to ___ the difference between the two grammatical structures.",
+  "options": [
+   "clarify",
+   "clarification",
+   "clarity",
+   "clarified",
+   "clarifying"
+  ],
+  "answer": "clarify",
+  "topic": "verb",
+  "tr": "Öğretmen iki dilbilgisi yapısı arasındaki farkı açıklığa kavuşturmaya çalıştı.",
+  "why": "'tried to ___ the difference' → to + yalın fiil gerekir ve ardından nesne (the difference) gelir → clarify (açıklığa kavuşturmak). clarification ve clarity isimdir."
+ },
+ {
+  "id": "wf107",
+  "family": "strength",
+  "q": "Regular exercise helps to ___ the muscles and improve balance in older adults.",
+  "options": [
+   "strengthen",
+   "strength",
+   "strong",
+   "strongly",
+   "strengthening"
+  ],
+  "answer": "strengthen",
+  "topic": "verb",
+  "tr": "Düzenli egzersiz yaşlı yetişkinlerde kasları güçlendirmeye ve dengeyi iyileştirmeye yardımcı olur.",
+  "why": "'helps to ___ the muscles' → to + yalın fiil; 'and improve' ile paralel → strengthen (güçlendirmek). -en eki sıfat/isimden fiil yapar."
+ },
+ {
+  "id": "wf108",
+  "family": "wide",
+  "q": "The city council plans to ___ the main road in order to reduce traffic congestion.",
+  "options": [
+   "widen",
+   "wide",
+   "width",
+   "widely",
+   "widened"
+  ],
+  "answer": "widen",
+  "topic": "verb",
+  "tr": "Belediye meclisi trafik sıkışıklığını azaltmak için ana yolu genişletmeyi planlıyor.",
+  "why": "'plans to ___ the main road' → to + yalın fiil + nesne → widen (genişletmek). wide sıfat, width isim, widely zarftır."
+ },
+ {
+  "id": "wf109",
+  "family": "minimum",
+  "q": "Engineers are trying to ___ the environmental impact of the new dam.",
+  "options": [
+   "minimize",
+   "minimum",
+   "minimal",
+   "minimally",
+   "minimized"
+  ],
+  "answer": "minimize",
+  "topic": "verb",
+  "tr": "Mühendisler yeni barajın çevresel etkisini en aza indirmeye çalışıyor.",
+  "why": "'trying to ___ the ... impact' → to + yalın fiil + nesne → minimize (en aza indirmek). -ize eki fiil yapar."
+ },
+ {
+  "id": "wf110",
+  "family": "simple",
+  "q": "Graphs and charts can help to ___ complex information for general readers.",
+  "options": [
+   "simplify",
+   "simple",
+   "simplicity",
+   "simply",
+   "simplification"
+  ],
+  "answer": "simplify",
+  "topic": "verb",
+  "tr": "Grafikler ve çizelgeler genel okuyucular için karmaşık bilgileri basitleştirmeye yardımcı olabilir.",
+  "why": "'help to ___ complex information' → to + yalın fiil + nesne → simplify (basitleştirmek). -ify eki fiil yapar."
+ },
+ {
+  "id": "wf111",
+  "family": "able",
+  "q": "New assistive technologies can ___ disabled people to live more independent lives.",
+  "options": [
+   "enable",
+   "able",
+   "ability",
+   "ably",
+   "enabling"
+  ],
+  "answer": "enable",
+  "topic": "verb",
+  "tr": "Yeni yardımcı teknolojiler engelli bireylerin daha bağımsız yaşamalarını sağlayabilir.",
+  "why": "Modal 'can' + yalın fiil gerekir; 'enable sb to do sth' (birinin bir şey yapmasını sağlamak) kalıbı → enable. en- öneki sıfattan fiil yapar."
+ },
+ {
+  "id": "wf112",
+  "family": "justify",
+  "q": "Scientists must ___ the use of animals in their experiments to ethics committees.",
+  "options": [
+   "justify",
+   "just",
+   "justice",
+   "justification",
+   "justifiable"
+  ],
+  "answer": "justify",
+  "topic": "verb",
+  "tr": "Bilim insanları deneylerinde hayvan kullanımını etik kurullara gerekçelendirmek zorundadır.",
+  "why": "Modal 'must' + yalın fiil + nesne (the use) → justify (gerekçelendirmek, haklı çıkarmak)."
+ },
+ {
+  "id": "wf113",
+  "family": "broad",
+  "q": "Travelling abroad can ___ a young person's understanding of other cultures.",
+  "options": [
+   "broaden",
+   "broad",
+   "breadth",
+   "broadly",
+   "broadening"
+  ],
+  "answer": "broaden",
+  "topic": "verb",
+  "tr": "Yurt dışına seyahat etmek bir gencin diğer kültürleri anlama düzeyini genişletebilir.",
+  "why": "Modal 'can' + yalın fiil + nesne → broaden (genişletmek). breadth isim, broadly zarftır."
+ },
+ {
+  "id": "wf114",
+  "family": "modern",
+  "q": "The company is planning to ___ its factories by installing automated systems.",
+  "options": [
+   "modernize",
+   "modern",
+   "modernity",
+   "modernization",
+   "modernized"
+  ],
+  "answer": "modernize",
+  "topic": "verb",
+  "tr": "Şirket, otomatik sistemler kurarak fabrikalarını modernleştirmeyi planlıyor.",
+  "why": "'planning to ___ its factories' → to + yalın fiil + nesne → modernize (modernleştirmek)."
+ },
+ {
+  "id": "wf115",
+  "family": "class",
+  "q": "Biologists can ___ living organisms into groups according to their shared characteristics.",
+  "options": [
+   "classify",
+   "classification",
+   "classifiable",
+   "classified",
+   "classifies"
+  ],
+  "answer": "classify",
+  "topic": "verb",
+  "tr": "Biyologlar canlı organizmaları ortak özelliklerine göre gruplara ayırabilir.",
+  "why": "Modal 'can' + yalın fiil; 'classify sth into groups' kalıbı → classify (sınıflandırmak). classified/classifies yalın değildir."
+ },
+ {
+  "id": "wf116",
+  "family": "emphasis",
+  "q": "The report aims to ___ the need for urgent action on climate change.",
+  "options": [
+   "emphasize",
+   "emphasis",
+   "emphatic",
+   "emphatically",
+   "emphasized"
+  ],
+  "answer": "emphasize",
+  "topic": "verb",
+  "tr": "Rapor, iklim değişikliği konusunda acil eylem ihtiyacını vurgulamayı amaçlıyor.",
+  "why": "'aims to ___ the need' → to + yalın fiil + nesne → emphasize (vurgulamak). emphasis isim, emphatic sıfattır."
+ },
+ {
+  "id": "wf117",
+  "family": "sure",
+  "q": "Governments must ___ that all children have access to free primary education.",
+  "options": [
+   "ensure",
+   "sure",
+   "surely",
+   "ensured",
+   "ensuring"
+  ],
+  "answer": "ensure",
+  "topic": "verb",
+  "tr": "Hükümetler tüm çocukların ücretsiz ilköğretime erişimini güvence altına almalıdır.",
+  "why": "Modal 'must' + yalın fiil + that-cümleciği → ensure (sağlamak, garanti etmek). 'must sure' yanlıştır; sure sıfattır."
+ },
+ {
+  "id": "wf118",
+  "family": "rich",
+  "q": "Adding organic matter can ___ poor soil and increase crop yields.",
+  "options": [
+   "enrich",
+   "rich",
+   "richness",
+   "richly",
+   "enrichment"
+  ],
+  "answer": "enrich",
+  "topic": "verb",
+  "tr": "Organik madde eklemek fakir toprağı zenginleştirebilir ve ürün verimini artırabilir.",
+  "why": "Modal 'can' + yalın fiil; 'and increase' ile paralel → enrich (zenginleştirmek)."
+ },
+ {
+  "id": "wf119",
+  "family": "identity",
+  "q": "Doctors were unable to ___ the cause of the mysterious illness.",
+  "options": [
+   "identify",
+   "identity",
+   "identical",
+   "identification",
+   "identifiable"
+  ],
+  "answer": "identify",
+  "topic": "verb",
+  "tr": "Doktorlar gizemli hastalığın nedenini belirleyemedi.",
+  "why": "'were unable to ___ the cause' → to + yalın fiil + nesne → identify (belirlemek, tanımlamak). identical 'özdeş' anlamında sıfattır."
+ },
+ {
+  "id": "wf120",
+  "family": "deep",
+  "q": "The economic crisis is likely to ___ existing social inequalities.",
+  "options": [
+   "deepen",
+   "deep",
+   "depth",
+   "deeply",
+   "deepening"
+  ],
+  "answer": "deepen",
+  "topic": "verb",
+  "tr": "Ekonomik krizin mevcut toplumsal eşitsizlikleri derinleştirmesi muhtemel.",
+  "why": "'is likely to ___' → to + yalın fiil + nesne → deepen (derinleştirmek). depth isim, deeply zarftır."
+ },
+ {
+  "id": "wf121",
+  "family": "symbol",
+  "q": "In many cultures, the colour white is used to ___ purity and peace.",
+  "options": [
+   "symbolize",
+   "symbol",
+   "symbolic",
+   "symbolically",
+   "symbolism"
+  ],
+  "answer": "symbolize",
+  "topic": "verb",
+  "tr": "Birçok kültürde beyaz renk saflığı ve barışı simgelemek için kullanılır.",
+  "why": "'is used to ___ purity' → amaç bildiren to + yalın fiil + nesne → symbolize (simgelemek)."
+ },
+ {
+  "id": "wf122",
+  "family": "threat",
+  "q": "Rising sea levels could ___ the survival of many low-lying island nations.",
+  "options": [
+   "threaten",
+   "threat",
+   "threatening",
+   "threatened",
+   "threats"
+  ],
+  "answer": "threaten",
+  "topic": "verb",
+  "tr": "Yükselen deniz seviyeleri alçak rakımlı birçok ada ülkesinin varlığını tehdit edebilir.",
+  "why": "Modal 'could' + yalın fiil + nesne → threaten (tehdit etmek). threat isimdir; -en eki fiil yapar."
+ },
+ {
+  "id": "wf123",
+  "family": "priority",
+  "q": "With limited resources, hospitals must ___ the patients who need urgent care.",
+  "options": [
+   "prioritize",
+   "priority",
+   "prior",
+   "priorities",
+   "prioritization"
+  ],
+  "answer": "prioritize",
+  "topic": "verb",
+  "tr": "Sınırlı kaynaklarla hastaneler acil bakıma ihtiyaç duyan hastalara öncelik vermelidir.",
+  "why": "Modal 'must' + yalın fiil + nesne → prioritize (önceliklendirmek)."
+ },
+ {
+  "id": "wf124",
+  "family": "stable",
+  "q": "The central bank raised interest rates in an attempt to ___ the currency.",
+  "options": [
+   "stabilize",
+   "stable",
+   "stability",
+   "stabilization",
+   "stably"
+  ],
+  "answer": "stabilize",
+  "topic": "verb",
+  "tr": "Merkez bankası para birimini istikrara kavuşturmak amacıyla faiz oranlarını yükseltti.",
+  "why": "'in an attempt to ___ the currency' → to + yalın fiil + nesne → stabilize (istikrara kavuşturmak)."
+ },
+ {
+  "id": "wf125",
+  "family": "general",
+  "q": "It is dangerous to ___ from such a small number of cases.",
+  "options": [
+   "generalize",
+   "general",
+   "generally",
+   "generalization",
+   "generality"
+  ],
+  "answer": "generalize",
+  "topic": "verb",
+  "tr": "Bu kadar az sayıda vakadan genelleme yapmak tehlikelidir.",
+  "why": "'It is dangerous to ___ from' → to + yalın fiil gerekir; 'generalize from' (-den genelleme yapmak) → generalize."
+ },
+ {
+  "id": "wf126",
+  "family": "real",
+  "q": "It took her years to ___ her dream of becoming a doctor.",
+  "options": [
+   "realize",
+   "real",
+   "reality",
+   "really",
+   "realization"
+  ],
+  "answer": "realize",
+  "topic": "verb",
+  "tr": "Doktor olma hayalini gerçekleştirmesi yıllarını aldı.",
+  "why": "'It took her years to ___ her dream' → to + yalın fiil + nesne → realize (gerçekleştirmek). Burada 'fark etmek' değil 'hayata geçirmek' anlamındadır."
+ },
+ {
+  "id": "wf127",
+  "family": "length",
+  "q": "The government decided to ___ the school year by two weeks.",
+  "options": [
+   "lengthen",
+   "length",
+   "long",
+   "lengthy",
+   "lengthwise"
+  ],
+  "answer": "lengthen",
+  "topic": "verb",
+  "tr": "Hükümet okul yılını iki hafta uzatmaya karar verdi.",
+  "why": "'decided to ___ the school year' → to + yalın fiil + nesne → lengthen (uzatmak). lengthy sıfat, lengthwise zarftır."
+ },
+ {
+  "id": "wf128",
+  "family": "summary",
+  "q": "Please ___ the main findings of the study in no more than 200 words.",
+  "options": [
+   "summarize",
+   "summary",
+   "summarily",
+   "summarization",
+   "summarized"
+  ],
+  "answer": "summarize",
+  "topic": "verb",
+  "tr": "Lütfen çalışmanın temel bulgularını en fazla 200 kelimeyle özetleyin.",
+  "why": "'Please' ile başlayan emir cümlesi yalın fiil ister → summarize (özetlemek). summarily 'derhal, usulsüzce' anlamında zarftır."
+ },
+ {
+  "id": "wf129",
+  "family": "memory",
+  "q": "Students are often required to ___ long lists of vocabulary before exams.",
+  "options": [
+   "memorize",
+   "memory",
+   "memorable",
+   "memorably",
+   "memorization"
+  ],
+  "answer": "memorize",
+  "topic": "verb",
+  "tr": "Öğrencilerden sınavlardan önce çoğu zaman uzun kelime listelerini ezberlemeleri istenir.",
+  "why": "'are required to ___ long lists' → to + yalın fiil + nesne → memorize (ezberlemek). memorable 'akılda kalıcı' anlamında sıfattır."
+ },
+ {
+  "id": "wf130",
+  "family": "less",
+  "q": "The new medicine can ___ the pain without causing serious side effects.",
+  "options": [
+   "lessen",
+   "less",
+   "lesser",
+   "lessening",
+   "lessened"
+  ],
+  "answer": "lessen",
+  "topic": "verb",
+  "tr": "Yeni ilaç ciddi yan etkilere neden olmadan ağrıyı azaltabilir.",
+  "why": "Modal 'can' + yalın fiil + nesne → lessen (azaltmak, hafifletmek). less ve lesser fiil değildir."
+ },
+ {
+  "id": "wf131",
+  "family": "interest",
+  "q": "Students who are ___ in research should contact the department for further information.",
+  "options": [
+   "interested",
+   "interesting",
+   "interest",
+   "interests",
+   "interestingly"
+  ],
+  "answer": "interested",
+  "topic": "participle",
+  "tr": "Araştırmayla ilgilenen öğrenciler daha fazla bilgi için bölümle iletişime geçmelidir.",
+  "why": "Kişinin hissini anlatan sıfatlar -ed ile biter: 'be interested in' (-e ilgi duymak). 'interesting' bir şeyin ilgi çekici olduğunu anlatır, öğrencileri değil."
+ },
+ {
+  "id": "wf132",
+  "family": "confuse",
+  "q": "Many participants felt ___ by the complex instructions and gave up.",
+  "options": [
+   "confused",
+   "confusing",
+   "confusion",
+   "confuse",
+   "confusingly"
+  ],
+  "answer": "confused",
+  "topic": "participle",
+  "tr": "Birçok katılımcı karmaşık talimatlar karşısında kafası karışmış hissetti ve vazgeçti.",
+  "why": "'felt ___ by' → kişinin hissettiği durum ve 'by' ile verilen etken -ed sıfatı ister → confused (kafası karışmış). confusing talimatları nitelerdi."
+ },
+ {
+  "id": "wf133",
+  "family": "surprise",
+  "q": "It is ___ that so few people know about this important scientific discovery.",
+  "options": [
+   "surprising",
+   "surprised",
+   "surprise",
+   "surprisingly",
+   "surprises"
+  ],
+  "answer": "surprising",
+  "topic": "participle",
+  "tr": "Bu önemli bilimsel keşiften bu kadar az kişinin haberdar olması şaşırtıcı.",
+  "why": "'It is ___ that...' → durumun kendisi şaşkınlığa neden olur: etken anlamlı -ing sıfatı → surprising (şaşırtıcı). 'surprised' kişiler için kullanılır."
+ },
+ {
+  "id": "wf134",
+  "family": "base",
+  "q": "Policies ___ on reliable evidence are more likely to succeed than those based on assumptions.",
+  "options": [
+   "based",
+   "basing",
+   "base",
+   "bases",
+   "basic"
+  ],
+  "answer": "based",
+  "topic": "participle",
+  "tr": "Güvenilir kanıtlara dayanan politikaların varsayımlara dayananlardan daha başarılı olma olasılığı daha yüksektir.",
+  "why": "Kısaltılmış edilgen sıfat cümleciği: 'Policies (which are) based on' → based (dayalı). 'be based on' kalıbı edilgendir; 'basing' etken anlam verir ve yanlıştır."
+ },
+ {
+  "id": "wf135",
+  "family": "cause",
+  "q": "Most of the damage ___ by the earthquake occurred in the old city centre.",
+  "options": [
+   "caused",
+   "causing",
+   "cause",
+   "causes",
+   "causal"
+  ],
+  "answer": "caused",
+  "topic": "participle",
+  "tr": "Depremin neden olduğu hasarın çoğu eski şehir merkezinde meydana geldi.",
+  "why": "Kısaltılmış edilgen sıfat cümleciği: 'the damage (which was) caused by the earthquake' → 'by' etkeni edilgen -ed biçimini gösterir → caused."
+ },
+ {
+  "id": "wf136",
+  "family": "live",
+  "q": "People ___ near major airports often suffer from sleep problems caused by noise.",
+  "options": [
+   "living",
+   "lived",
+   "live",
+   "lives",
+   "lively"
+  ],
+  "answer": "living",
+  "topic": "participle",
+  "tr": "Büyük havalimanlarının yakınında yaşayan insanlar genellikle gürültünün yol açtığı uyku sorunları yaşar.",
+  "why": "Kısaltılmış etken sıfat cümleciği: 'People (who live) near...' → -ing → living. Ana fiil 'suffer' olduğu için boşluğa çekimli fiil gelemez."
+ },
+ {
+  "id": "wf137",
+  "family": "exhaust",
+  "q": "After the twelve-hour night shift, most of the nurses felt completely ___.",
+  "options": [
+   "exhausted",
+   "exhausting",
+   "exhaust",
+   "exhaustion",
+   "exhaustive"
+  ],
+  "answer": "exhausted",
+  "topic": "participle",
+  "tr": "On iki saatlik gece vardiyasının ardından hemşirelerin çoğu kendini tamamen bitkin hissetti.",
+  "why": "Kişinin hissettiği durum -ed sıfatıyla anlatılır → exhausted (bitkin). 'exhausting' vardiyayı nitelerdi (yorucu); exhaustive 'kapsamlı' demektir."
+ },
+ {
+  "id": "wf138",
+  "family": "publish",
+  "q": "Studies ___ in leading journals are usually reviewed by other experts first.",
+  "options": [
+   "published",
+   "publishing",
+   "publish",
+   "publication",
+   "publisher"
+  ],
+  "answer": "published",
+  "topic": "participle",
+  "tr": "Önde gelen dergilerde yayımlanan çalışmalar genellikle önce başka uzmanlar tarafından incelenir.",
+  "why": "Kısaltılmış edilgen sıfat cümleciği: 'Studies (which are) published in...' → published. Çalışmalar yayımlanır (edilgen); ana fiil 'are reviewed'dır."
+ },
+ {
+  "id": "wf139",
+  "family": "challenge",
+  "q": "Learning a new language as an adult can be a ___ but rewarding experience.",
+  "options": [
+   "challenging",
+   "challenged",
+   "challenge",
+   "challenges",
+   "challenger"
+  ],
+  "answer": "challenging",
+  "topic": "participle",
+  "tr": "Yetişkinken yeni bir dil öğrenmek zorlayıcı ama tatmin edici bir deneyim olabilir.",
+  "why": "'a ___ but rewarding experience' → 'rewarding' ile paralel sıfat gerekir; deneyim zorluk yaratır (etken) → challenging (zorlayıcı)."
+ },
+ {
+  "id": "wf140",
+  "family": "alarm",
+  "q": "Doctors have reported an ___ increase in the number of drug-resistant infections.",
+  "options": [
+   "alarming",
+   "alarmed",
+   "alarm",
+   "alarms",
+   "alarmingly"
+  ],
+  "answer": "alarming",
+  "topic": "participle",
+  "tr": "Doktorlar ilaca dirençli enfeksiyonların sayısında endişe verici bir artış bildirdi.",
+  "why": "'an ___ increase' → isim öncesi sıfat; artış endişeye neden olur (etken) → alarming (endişe verici). 'alarmed' endişelenen kişileri anlatır."
+ },
+ {
+  "id": "wf141",
+  "family": "involve",
+  "q": "All the people ___ in the accident were taken to the nearest hospital.",
+  "options": [
+   "involved",
+   "involving",
+   "involve",
+   "involves",
+   "involvement"
+  ],
+  "answer": "involved",
+  "topic": "participle",
+  "tr": "Kazaya karışan herkes en yakın hastaneye götürüldü.",
+  "why": "Kısaltılmış sıfat cümleciği: 'the people (who were) involved in the accident' → involved (karışmış, ilgili). Ana fiil 'were taken' olduğundan çekimli fiil gelemez."
+ },
+ {
+  "id": "wf142",
+  "family": "motivate",
+  "q": "Highly ___ students tend to achieve better results regardless of their background.",
+  "options": [
+   "motivated",
+   "motivating",
+   "motivate",
+   "motivation",
+   "motivational"
+  ],
+  "answer": "motivated",
+  "topic": "participle",
+  "tr": "Yüksek motivasyonlu öğrenciler geçmişlerinden bağımsız olarak daha iyi sonuçlar elde etme eğilimindedir.",
+  "why": "'Highly ___ students' → isim öncesi sıfat; öğrenciler motive edilmiş durumdadır (edilgen) → motivated. 'motivating' başkalarını motive eden bir şeyi anlatır."
+ },
+ {
+  "id": "wf143",
+  "family": "legal",
+  "q": "Selling alcohol to minors is ___ in most countries and can result in heavy fines.",
+  "options": [
+   "illegal",
+   "legal",
+   "legally",
+   "illegally",
+   "legality"
+  ],
+  "answer": "illegal",
+  "topic": "negative",
+  "tr": "Reşit olmayanlara alkol satmak çoğu ülkede yasa dışıdır ve ağır para cezalarına yol açabilir.",
+  "why": "'is ___' → sıfat gerekir (legal / illegal). 'can result in heavy fines' (ağır para cezası) anlamı olumsuz sıfat ister → illegal (yasa dışı)."
+ },
+ {
+  "id": "wf144",
+  "family": "possible",
+  "q": "Without a reliable power supply, it is almost ___ to run a modern hospital.",
+  "options": [
+   "impossible",
+   "possible",
+   "possibly",
+   "impossibly",
+   "possibility"
+  ],
+  "answer": "impossible",
+  "topic": "negative",
+  "tr": "Güvenilir bir elektrik kaynağı olmadan modern bir hastaneyi işletmek neredeyse imkânsızdır.",
+  "why": "'it is almost ___ to' → sıfat gerekir; 'Without a reliable power supply' ve 'almost' olumsuz anlamı gösterir → impossible (imkânsız). 'almost possible' anlamsızdır."
+ },
+ {
+  "id": "wf145",
+  "family": "reverse",
+  "q": "Scientists warn that some damage to the ozone layer may be ___, even if harmful emissions stop today.",
+  "options": [
+   "irreversible",
+   "reversible",
+   "reverse",
+   "reversibly",
+   "irreversibly"
+  ],
+  "answer": "irreversible",
+  "topic": "negative",
+  "tr": "Bilim insanları, zararlı salımlar bugün dursa bile ozon tabakasındaki bazı hasarların geri döndürülemez olabileceği konusunda uyarıyor.",
+  "why": "'may be ___' → sıfat gerekir. 'warn' ve 'even if emissions stop today' (bugün dursa bile) hasarın geri alınamayacağını anlatır → irreversible (geri dönüşü olmayan)."
+ },
+ {
+  "id": "wf146",
+  "family": "agree",
+  "q": "Because experts ___ about the main causes of the crisis, no single solution has been accepted.",
+  "options": [
+   "disagree",
+   "agree",
+   "agreement",
+   "disagreement",
+   "agreeable"
+  ],
+  "answer": "disagree",
+  "topic": "negative",
+  "tr": "Uzmanlar krizin temel nedenleri konusunda anlaşamadığı için tek bir çözüm kabul edilmedi.",
+  "why": "Özne 'experts'ten sonra çekimli fiil gerekir (agree / disagree). Sonuç 'no single solution has been accepted' olduğundan anlam olumsuz fiil ister → disagree (aynı fikirde olmamak)."
+ },
+ {
+  "id": "wf147",
+  "family": "relevant",
+  "q": "The judge ruled that the evidence was ___ to the case and therefore could not be used.",
+  "options": [
+   "irrelevant",
+   "relevant",
+   "relevance",
+   "irrelevance",
+   "relevantly"
+  ],
+  "answer": "irrelevant",
+  "topic": "negative",
+  "tr": "Hâkim, delilin davayla ilgisiz olduğuna ve bu nedenle kullanılamayacağına hükmetti.",
+  "why": "'was ___ to the case' → sıfat gerekir. 'therefore could not be used' sonucu delilin ilgisiz olduğunu gösterir → irrelevant (ilgisiz, alakasız)."
+ },
+ {
+  "id": "wf148",
+  "family": "adequate",
+  "q": "Many rural schools have closed because of ___ funding from the central government.",
+  "options": [
+   "inadequate",
+   "adequate",
+   "adequately",
+   "inadequately",
+   "adequacy"
+  ],
+  "answer": "inadequate",
+  "topic": "negative",
+  "tr": "Merkezi hükümetten gelen yetersiz finansman nedeniyle birçok kırsal okul kapandı.",
+  "why": "'because of ___ funding' → isim öncesi sıfat gerekir. Okulların kapanmasının nedeni olumsuz bir durum olmalı → inadequate (yetersiz)."
+ },
+ {
+  "id": "wf149",
+  "family": "employ",
+  "q": "The economic crisis left thousands of young graduates ___ and without hope for the future.",
+  "options": [
+   "unemployed",
+   "employed",
+   "employ",
+   "employment",
+   "unemployment"
+  ],
+  "answer": "unemployed",
+  "topic": "negative",
+  "tr": "Ekonomik kriz binlerce genç mezunu işsiz ve gelecekten umutsuz bıraktı.",
+  "why": "'left sb ___' → leave + nesne + sıfat yapısı. 'economic crisis' ve 'without hope' olumsuz anlam ister → unemployed (işsiz)."
+ },
+ {
+  "id": "wf150",
+  "family": "consistent",
+  "q": "The witness's statements were ___, so the jury did not believe her account of events.",
+  "options": [
+   "inconsistent",
+   "consistent",
+   "consistently",
+   "consistency",
+   "inconsistency"
+  ],
+  "answer": "inconsistent",
+  "topic": "negative",
+  "tr": "Tanığın ifadeleri tutarsızdı, bu yüzden jüri onun olayları anlatışına inanmadı.",
+  "why": "'were ___' → sıfat gerekir. 'so the jury did not believe her' sonucu ifadelerin tutarsız olduğunu gösterir → inconsistent (tutarsız)."
+ }
+]

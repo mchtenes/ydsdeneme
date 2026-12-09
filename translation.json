@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "tr001",
+  "topic": "en-tr",
+  "q": "Although antibiotics have saved countless lives since their discovery, their excessive use in agriculture has contributed to the spread of resistant bacteria.",
+  "options": [
+   "Antibiyotikler keşfedildiklerinden bu yana sayısız hayat kurtarmış olsa da tarımda aşırı kullanımları dirençli bakterilerin yayılmasına katkıda bulunabilir.",
+   "Antibiyotikler keşfedildiklerinden bu yana sayısız hayat kurtarmış olsa da tarımda aşırı kullanımları dirençli bakterilerin yayılmasını engellemiştir.",
+   "Antibiyotiklerin tarımda aşırı kullanımı dirençli bakterilerin yayılmasına katkıda bulunmuş olsa da bunlar keşfedildiklerinden bu yana sayısız hayat kurtarmıştır.",
+   "Antibiyotikler keşfedildiklerinden bu yana sayısız hayat kurtarmış olsa da tarımda aşırı kullanımları dirençli bakterilerin yayılmasına katkıda bulunmuştur.",
+   "Antibiyotikler keşfedildiklerinden bu yana sayısız hayat kurtardığı için tarımda aşırı kullanımları dirençli bakterilerin yayılmasına katkıda bulunmuştur."
+  ],
+  "answer": "Antibiyotikler keşfedildiklerinden bu yana sayısız hayat kurtarmış olsa da tarımda aşırı kullanımları dirençli bakterilerin yayılmasına katkıda bulunmuştur.",
+  "why": "'Although' zıtlık bildirir ve ana cümle 'katkıda bulunmuştur' kısmıdır. Diğerlerinde zıtlık 'için' ile nedene dönmüş, 'bulunabilir' ile kiplik zayıflamış, 'engellemiştir' ile anlam tersine çevrilmiş ya da ana cümle ile yan cümle yer değiştirmiş."
+ },
+ {
+  "id": "tr002",
+  "topic": "en-tr",
+  "q": "Researchers have found that people who sleep fewer than six hours a night are more likely to develop cardiovascular disease than those who sleep seven to eight hours.",
+  "options": [
+   "Araştırmacılar, geceleri altı saatten az uyuyan kişilerin yedi ila sekiz saat uyuyanlara göre kalp-damar hastalığı geliştirme olasılığının daha düşük olduğunu bulmuştur.",
+   "Araştırmacılar, geceleri altı saatten fazla uyuyan kişilerin yedi ila sekiz saat uyuyanlara göre kalp-damar hastalığı geliştirme olasılığının daha yüksek olduğunu bulmuştur.",
+   "Araştırmacılar, geceleri altı saatten az uyuyan kişilerin yedi ila sekiz saat uyuyanlar kadar kalp-damar hastalığı geliştirme olasılığına sahip olduğunu bulmuştur.",
+   "Araştırmacılar, geceleri altı saatten az uyuyan kişilerin yedi ila sekiz saat uyuyanlara göre kalp-damar hastalığı geliştirme olasılığının daha yüksek olup olmadığını araştırmaktadır.",
+   "Araştırmacılar, geceleri altı saatten az uyuyan kişilerin yedi ila sekiz saat uyuyanlara göre kalp-damar hastalığı geliştirme olasılığının daha yüksek olduğunu bulmuştur."
+  ],
+  "answer": "Araştırmacılar, geceleri altı saatten az uyuyan kişilerin yedi ila sekiz saat uyuyanlara göre kalp-damar hastalığı geliştirme olasılığının daha yüksek olduğunu bulmuştur.",
+  "why": "'Fewer than' (-den az) ve 'more likely' (olasılığı daha yüksek) birlikte korunmalı. Diğerlerinde 'az' yerine 'fazla', 'yüksek' yerine 'düşük', üstünlük yerine eşitlik (kadar) kullanılmış ya da 'have found' (bulmuştur) 'araştırmaktadır' olmuş."
+ },
+ {
+  "id": "tr003",
+  "topic": "en-tr",
+  "q": "Not only did the printing press make books cheaper, but it also enabled new ideas to spread across Europe far more rapidly than before.",
+  "options": [
+   "Matbaa yalnızca kitapları daha ucuz hâle getirmekle kalmamış, aynı zamanda yeni fikirlerin Avrupa'ya eskisinden çok daha hızlı yayılmasını da sağlamıştır.",
+   "Matbaa kitapları daha ucuz hâle getirdiği için yeni fikirler Avrupa'ya eskisinden biraz daha hızlı yayılmıştır.",
+   "Matbaa yalnızca kitapları daha ucuz hâle getirmekle kalmayacak, aynı zamanda yeni fikirlerin Avrupa'ya eskisinden çok daha hızlı yayılmasını da sağlayacaktır.",
+   "Yeni fikirlerin Avrupa'ya eskisinden çok daha hızlı yayılması, matbaanın kitapları daha ucuz hâle getirmesini sağlamıştır.",
+   "Matbaa kitapları daha ucuz hâle getirmiş, ancak yeni fikirlerin Avrupa'ya eskisinden çok daha hızlı yayılmasını sağlayamamıştır."
+  ],
+  "answer": "Matbaa yalnızca kitapları daha ucuz hâle getirmekle kalmamış, aynı zamanda yeni fikirlerin Avrupa'ya eskisinden çok daha hızlı yayılmasını da sağlamıştır.",
+  "why": "'Not only... but also' iki sonucu eklemeli olarak verir (-makla kalmamış, ... da). Diğerlerinde ikinci sonuç olumsuzlanmış, neden-sonuç ilişkisi kurulup 'far more' (çok daha) zayıflatılmış, zaman geleceğe taşınmış ya da sebep-sonuç tersine çevrilmiş."
+ },
+ {
+  "id": "tr004",
+  "topic": "en-tr",
+  "q": "The more carbon dioxide the oceans absorb, the more acidic they become, which threatens coral reefs and the marine species that depend on them.",
+  "options": [
+   "Okyanuslar ne kadar çok karbondioksit emerse o kadar asidik hâle gelir ve bu durum, mercan resiflerine bağımlı olmayan deniz türlerini tehdit eder.",
+   "Okyanuslar asidik hâle geldikçe daha çok karbondioksit emer ve bu durum mercan resiflerini ve onlara bağımlı deniz türlerini tehdit edebilir.",
+   "Okyanuslar ne kadar çok karbondioksit emerse o kadar asidik hâle gelir ve bu durum mercan resiflerini ve onlara bağımlı deniz türlerini tehdit eder.",
+   "Okyanuslar ne kadar çok karbondioksit emerse o kadar asidik hâle gelir; ancak bu durum mercan resiflerini ve onlara bağımlı deniz türlerini tehdit etmez.",
+   "Okyanuslar ne kadar az karbondioksit emerse o kadar asidik hâle gelir ve bu durum mercan resiflerini ve onlara bağımlı deniz türlerini tehdit eder."
+  ],
+  "answer": "Okyanuslar ne kadar çok karbondioksit emerse o kadar asidik hâle gelir ve bu durum mercan resiflerini ve onlara bağımlı deniz türlerini tehdit eder.",
+  "why": "'The more... the more' yapısı 'ne kadar çok... o kadar' ile verilir; karbondioksit emilimi nedendir. Diğerlerinde 'çok' yerine 'az' gelmiş, tehdit olumsuzlanmış, 'bağımlı' 'bağımlı olmayan' olmuş ya da neden-sonuç tersine çevrilip kiplik eklenmiş."
+ },
+ {
+  "id": "tr005",
+  "topic": "en-tr",
+  "q": "Most economists agree that raising interest rates can reduce inflation, but some warn that doing so too quickly may trigger a recession.",
+  "options": [
+   "Çoğu iktisatçı faiz oranlarını artırmanın enflasyonu düşürebileceği konusunda hemfikirdir, ancak bazıları bunu çok hızlı yapmanın bir durgunluğu tetikleyebileceği konusunda uyarmaktadır.",
+   "Bazı iktisatçılar faiz oranlarını artırmanın enflasyonu düşürebileceği konusunda hemfikirdir, ancak çoğu bunu çok hızlı yapmanın bir durgunluğu tetikleyebileceği konusunda uyarmaktadır.",
+   "Çoğu iktisatçı faiz oranlarını düşürmenin enflasyonu azaltabileceği konusunda hemfikirdir, ancak bazıları bunu çok hızlı yapmanın bir durgunluğu tetikleyebileceği konusunda uyarmaktadır.",
+   "Çoğu iktisatçı faiz oranlarını artırmanın enflasyonu düşüreceği konusunda hemfikirdir, ancak bazıları bunu çok hızlı yapmanın kesinlikle bir durgunluğu tetikleyeceği konusunda uyarmaktadır.",
+   "Çoğu iktisatçı faiz oranlarını artırmanın enflasyonu düşürebileceği konusunda hemfikirdir, ancak bazıları bunu çok yavaş yapmanın bir durgunluğu tetikleyebileceği konusunda uyarmaktadır."
+  ],
+  "answer": "Çoğu iktisatçı faiz oranlarını artırmanın enflasyonu düşürebileceği konusunda hemfikirdir, ancak bazıları bunu çok hızlı yapmanın bir durgunluğu tetikleyebileceği konusunda uyarmaktadır.",
+  "why": "'Most' (çoğu) ve 'some' (bazıları) niceleyicileri ile 'can/may' olasılık kipleri korunmalı. Diğerlerinde niceleyiciler yer değiştirmiş, olasılık kesinliğe dönüşmüş, 'raising' 'düşürmek' olmuş ya da 'too quickly' 'çok yavaş' diye çevrilmiş."
+ },
+ {
+  "id": "tr006",
+  "topic": "en-tr",
+  "q": "The manuscript, which had been lost for nearly three centuries, was discovered in a monastery library by a team of historians in 2019.",
+  "options": [
+   "Yaklaşık üç yüzyıldır kayıp olan el yazması, 2019 yılında bir grup tarihçi tarafından bir manastır kütüphanesine bağışlandı.",
+   "Yaklaşık üç yüzyıl boyunca bir manastır kütüphanesinde saklanan el yazması, 2019 yılında bir grup tarihçi tarafından kaybedildi.",
+   "Bir grup tarihçi, 2019 yılında bir manastır kütüphanesinde yaklaşık üç yüzyıl önce kaybolduğu düşünülen el yazmasını aramaya başladı.",
+   "Yaklaşık üç yüzyıldır kayıp olan el yazması, 2019 yılında bir grup tarihçi tarafından bir manastır kütüphanesinde bulundu.",
+   "Yaklaşık üç yüzyıldır kayıp olan el yazmasının, 2019 yılında bir grup tarihçi tarafından bir manastır kütüphanesinde bulunacağı tahmin ediliyor."
+  ],
+  "answer": "Yaklaşık üç yüzyıldır kayıp olan el yazması, 2019 yılında bir grup tarihçi tarafından bir manastır kütüphanesinde bulundu.",
+  "why": "Edilgen ana fiil 'was discovered' (bulundu) ve sıfat cümleciği 'kayıp olan' korunmalı. Diğerlerinde bulma eylemi 'aramaya başladı', 'kaybedildi' ya da 'bağışlandı' olmuş veya gerçekleşmiş olay bir tahmine dönüştürülmüş."
+ },
+ {
+  "id": "tr007",
+  "topic": "en-tr",
+  "q": "Unless governments invest more in renewable energy, it will be almost impossible to meet the emission targets set by the Paris Agreement.",
+  "options": [
+   "Hükümetler yenilenebilir enerjiye daha fazla yatırım yapmadıkça Paris Anlaşması'nda belirlenen emisyon hedeflerine ulaşmak tamamen imkânsız olabilir.",
+   "Hükümetler yenilenebilir enerjiye daha fazla yatırım yapmadıkça Paris Anlaşması'nda belirlenen emisyon hedeflerine ulaşmak neredeyse imkânsız olacaktır.",
+   "Hükümetler yenilenebilir enerjiye daha fazla yatırım yapmadığı için Paris Anlaşması'nda belirlenen emisyon hedeflerine ulaşmak neredeyse imkânsız hâle gelmiştir.",
+   "Hükümetler yenilenebilir enerjiye daha fazla yatırım yaparsa Paris Anlaşması'nda belirlenen emisyon hedeflerine ulaşmak neredeyse imkânsız olacaktır.",
+   "Hükümetler yenilenebilir enerjiye daha fazla yatırım yapmadıkça Paris Anlaşması'nda belirlenen emisyon hedeflerine ulaşmak oldukça kolay olacaktır."
+  ],
+  "answer": "Hükümetler yenilenebilir enerjiye daha fazla yatırım yapmadıkça Paris Anlaşması'nda belirlenen emisyon hedeflerine ulaşmak neredeyse imkânsız olacaktır.",
+  "why": "'Unless' olumsuz koşul (-madıkça) bildirir ve 'will be almost impossible' (neredeyse imkânsız olacaktır) korunmalı. Diğerlerinde koşul olumluya dönmüş, sonuç 'kolay' olmuş, koşul nedene ve geçmişe çevrilmiş ya da 'almost' atılıp kiplik eklenmiş."
+ },
+ {
+  "id": "tr008",
+  "topic": "en-tr",
+  "q": "Children who are exposed to two languages from birth tend to develop stronger problem-solving skills than those raised in monolingual environments.",
+  "options": [
+   "Tek dilli ortamlarda yetiştirilen çocuklar, doğumdan itibaren iki dile maruz kalanlara göre daha güçlü problem çözme becerileri geliştirme eğilimindedir.",
+   "Doğumdan itibaren iki dile maruz kalan çocuklar, tek dilli ortamlarda yetiştirilenlere göre daha güçlü problem çözme becerileri geliştirme eğilimindedir.",
+   "Doğumdan itibaren iki dile maruz kalan çocuklar, tek dilli ortamlarda yetiştirilenlere göre daha zayıf problem çözme becerileri geliştirme eğilimindedir.",
+   "Doğumdan itibaren iki dile maruz kalan çocuklar, tek dilli ortamlarda yetiştirilenlere göre her zaman daha güçlü problem çözme becerileri geliştirir.",
+   "Doğumdan itibaren iki dile maruz kalan çocuklar, tek dilli ortamlarda yetiştirilenler kadar güçlü problem çözme becerileri geliştirme eğilimindedir."
+  ],
+  "answer": "Doğumdan itibaren iki dile maruz kalan çocuklar, tek dilli ortamlarda yetiştirilenlere göre daha güçlü problem çözme becerileri geliştirme eğilimindedir.",
+  "why": "'Tend to' (eğilimindedir) ve 'stronger than' (-e göre daha güçlü) korunmalı. Diğerlerinde karşılaştırma eşitliğe dönmüş, eğilim 'her zaman' ile kesinleşmiş, karşılaştırılan gruplar yer değiştirmiş ya da 'güçlü' 'zayıf' olmuş."
+ },
+ {
+  "id": "tr009",
+  "topic": "en-tr",
+  "q": "It was not until the late nineteenth century that scientists understood that many infectious diseases are caused by microorganisms.",
+  "options": [
+   "Bilim insanları, pek çok bulaşıcı hastalığa mikroorganizmaların neden olduğunu on dokuzuncu yüzyılın sonlarında anlamaya başlamış, ancak bunu kanıtlayamamıştır.",
+   "Bilim insanları, pek çok bulaşıcı hastalığa mikroorganizmaların neden olduğunu ancak on dokuzuncu yüzyılın sonlarında anlamıştır.",
+   "Bilim insanları, pek çok bulaşıcı hastalığa mikroorganizmaların neden olduğunu on dokuzuncu yüzyılın sonlarından çok önce anlamıştı.",
+   "Bilim insanları, bulaşıcı hastalıkların tamamına mikroorganizmaların neden olduğunu ancak on dokuzuncu yüzyılın sonlarında anlamıştır.",
+   "Bilim insanları, pek çok bulaşıcı hastalığın mikroorganizmalara neden olduğunu ancak on dokuzuncu yüzyılın sonlarında anlamıştır."
+  ],
+  "answer": "Bilim insanları, pek çok bulaşıcı hastalığa mikroorganizmaların neden olduğunu ancak on dokuzuncu yüzyılın sonlarında anlamıştır.",
+  "why": "'It was not until... that' yapısı 'ancak ... -de' ile verilir. Diğerlerinde zaman 'çok önce' olmuş, 'many' 'tamamı' olmuş, edilgen yapıdaki etken (mikroorganizmalar) ile hastalık yer değiştirmiş ya da metinde olmayan 'kanıtlayamamıştır' eklenmiş."
+ },
+ {
+  "id": "tr010",
+  "topic": "en-tr",
+  "q": "Having been criticised for decades, the theory was finally accepted once new evidence from fossil records confirmed its main predictions.",
+  "options": [
+   "Onlarca yıl boyunca eleştirilmiş olan kuram, fosil kayıtlarından elde edilen yeni kanıtlar temel öngörülerini doğrularsa nihayet kabul görecektir.",
+   "Onlarca yıl boyunca eleştirilmiş olmasına rağmen kuram, fosil kayıtlarından elde edilen yeni kanıtlar temel öngörülerini doğrulamadan önce kabul gördü.",
+   "Onlarca yıl boyunca eleştirilmiş olan kuram, fosil kayıtlarından elde edilen yeni kanıtlar temel öngörülerini çürüttüğünde nihayet reddedildi.",
+   "Onlarca yıl boyunca eleştirilmiş olan kuram, fosil kayıtlarından elde edilen yeni kanıtlar temel öngörülerini doğruladığında nihayet kabul gördü.",
+   "Onlarca yıl boyunca kuramı eleştiren bilim insanları, fosil kayıtlarından elde edilen yeni kanıtlar temel öngörülerini doğruladığında görüşlerini nihayet değiştirdi."
+  ],
+  "answer": "Onlarca yıl boyunca eleştirilmiş olan kuram, fosil kayıtlarından elde edilen yeni kanıtlar temel öngörülerini doğruladığında nihayet kabul gördü.",
+  "why": "Edilgen ortaç 'having been criticised' (eleştirilmiş olan) ve 'once' (-diğinde) korunmalı. Diğerlerinde kanıtlar kuramı çürütmüş, 'once' 'önce' olmuş, geçmiş olay geleceğe yönelik koşula çevrilmiş ya da özne kuramdan bilim insanlarına kaydırılmış."
+ },
+ {
+  "id": "tr011",
+  "topic": "en-tr",
+  "q": "Whereas earlier studies focused mainly on genetic factors, recent research suggests that diet and physical activity play an equally important role in obesity.",
+  "options": [
+   "Önceki çalışmalar ağırlıklı olarak beslenme ve fiziksel etkinliğe odaklanırken son araştırmalar, genetik etkenlerin obezitede eşit derecede önemli bir rol oynadığını öne sürmektedir.",
+   "Önceki çalışmalar ağırlıklı olarak genetik etkenlere odaklanırken son araştırmalar, beslenme ve fiziksel etkinliğin obezitede eşit derecede önemli bir rol oynadığını öne sürmektedir.",
+   "Önceki çalışmalar ağırlıklı olarak genetik etkenlere odaklanırken son araştırmalar, beslenme ve fiziksel etkinliğin obezitede daha az önemli bir rol oynadığını öne sürmektedir.",
+   "Önceki çalışmalar ağırlıklı olarak genetik etkenlere odaklanırken son araştırmalar, beslenme ve fiziksel etkinliğin obezitede genetik etkenlerden çok daha önemli bir rol oynadığını öne sürmektedir.",
+   "Önceki çalışmalar yalnızca genetik etkenlere odaklandığı için son araştırmalar, beslenme ve fiziksel etkinliğin obezitede eşit derecede önemli bir rol oynadığını kanıtlamıştır."
+  ],
+  "answer": "Önceki çalışmalar ağırlıklı olarak genetik etkenlere odaklanırken son araştırmalar, beslenme ve fiziksel etkinliğin obezitede eşit derecede önemli bir rol oynadığını öne sürmektedir.",
+  "why": "'Whereas' karşıtlık (-irken), 'equally important' eşitlik, 'suggests' ihtiyatlı bir iddia bildirir. Diğerlerinde eşitlik 'daha az' ya da 'çok daha' önemliye dönmüş, etkenler yer değiştirmiş veya karşıtlık nedene, 'öne sürmek' 'kanıtlamak'a çevrilmiş."
+ },
+ {
+  "id": "tr012",
+  "topic": "en-tr",
+  "q": "The bridge, designed to withstand earthquakes of up to magnitude eight, suffered only minor damage when a powerful tremor struck the region last year.",
+  "options": [
+   "Sekiz büyüklüğe kadar olan depremlere dayanacak şekilde tasarlanan köprü, geçen yıl bölgeyi güçlü bir sarsıntı vurduğunda yalnızca küçük hasar gördü.",
+   "Sekiz büyüklüğe kadar olan depremlere dayanacak şekilde tasarlanan köprü, geçen yıl bölgeyi güçlü bir sarsıntı vurduğunda ağır hasar gördü.",
+   "Sekiz büyüklüğe kadar olan depremlere dayanacak şekilde tasarlanmamış olmasına rağmen köprü, geçen yıl bölgeyi güçlü bir sarsıntı vurduğunda yalnızca küçük hasar gördü.",
+   "Sekiz büyüklüğün üzerindeki depremlere dayanacak şekilde tasarlanan köprü, geçen yıl bölgeyi güçlü bir sarsıntı vurduğunda yalnızca küçük hasar gördü.",
+   "Sekiz büyüklüğe kadar olan depremlere dayanacak şekilde tasarlanan köprü, gelecek yıl bölgeyi güçlü bir sarsıntı vurursa yalnızca küçük hasar görecektir."
+  ],
+  "answer": "Sekiz büyüklüğe kadar olan depremlere dayanacak şekilde tasarlanan köprü, geçen yıl bölgeyi güçlü bir sarsıntı vurduğunda yalnızca küçük hasar gördü.",
+  "why": "Ortaç 'designed to withstand' (dayanacak şekilde tasarlanan), 'up to' (-e kadar) ve 'only minor damage' korunmalı. Diğerlerinde hasar 'ağır' olmuş, 'up to' 'üzerindeki' olmuş, geçmiş olay geleceğe taşınmış ya da tasarım olumsuzlanıp zıtlık eklenmiş."
+ },
+ {
+  "id": "tr013",
+  "topic": "en-tr",
+  "q": "Few historians today believe that the empire collapsed because of a single cause; instead, they point to a combination of economic, military and environmental pressures.",
+  "options": [
+   "Bugün pek çok tarihçi imparatorluğun tek bir nedenden dolayı çöktüğüne inanmaktadır ve bu nedenin ekonomik baskılar olduğunu ileri sürmektedir.",
+   "Bugün pek az tarihçi imparatorluğun tek bir nedenden dolayı çöktüğüne inanmaktadır; bunun yerine ekonomik, askerî ve çevresel baskıların bir bileşimine işaret etmektedirler.",
+   "Geçmişte pek az tarihçi imparatorluğun tek bir nedenden dolayı çöktüğüne inanıyordu; bunun yerine ekonomik, askerî ve çevresel baskıların bir bileşimine işaret ediyorlardı.",
+   "Bugün pek az tarihçi imparatorluğun tek bir nedenden dolayı çöktüğüne inanmaktadır; bunun yerine ekonomik, askerî ve çevresel baskıların imparatorluğu güçlendirdiğine işaret etmektedirler.",
+   "Bugün hiçbir tarihçi imparatorluğun tek bir nedenden dolayı çöktüğüne inanmamaktadır; bunun yerine ekonomik, askerî ve çevresel baskıların bir bileşimine işaret etmektedirler."
+  ],
+  "answer": "Bugün pek az tarihçi imparatorluğun tek bir nedenden dolayı çöktüğüne inanmaktadır; bunun yerine ekonomik, askerî ve çevresel baskıların bir bileşimine işaret etmektedirler.",
+  "why": "'Few' 'pek az' demektir; 'hiçbiri' ya da 'pek çok' değildir. Diğerlerinde niceleyici 'pek çok' veya 'hiçbir' olmuş, 'today' 'geçmişte' olmuş ya da baskıların imparatorluğu güçlendirdiği söylenerek anlam bozulmuş."
+ },
+ {
+  "id": "tr014",
+  "topic": "en-tr",
+  "q": "If the vaccine had been distributed more equitably, far fewer people in low-income countries would have died during the pandemic.",
+  "options": [
+   "Aşı daha adil bir şekilde dağıtılmış olsaydı bile salgın sırasında düşük gelirli ülkelerde çok daha fazla insan ölmüş olurdu.",
+   "Aşı daha adil bir şekilde dağıtıldığı için salgın sırasında düşük gelirli ülkelerde çok daha az insan öldü.",
+   "Aşı daha adil bir şekilde dağıtılmış olsaydı, salgın sırasında yüksek gelirli ülkelerde çok daha az insan ölmüş olurdu.",
+   "Aşı daha adil bir şekilde dağıtılırsa, salgın sırasında düşük gelirli ülkelerde çok daha az insan ölecektir.",
+   "Aşı daha adil bir şekilde dağıtılmış olsaydı, salgın sırasında düşük gelirli ülkelerde çok daha az insan ölmüş olurdu."
+  ],
+  "answer": "Aşı daha adil bir şekilde dağıtılmış olsaydı, salgın sırasında düşük gelirli ülkelerde çok daha az insan ölmüş olurdu.",
+  "why": "Geçmişe yönelik gerçek dışı koşul '-miş olsaydı... -miş olurdu' ile verilir. Diğerlerinde koşul geleceğe yönelik gerçek koşula ya da gerçekleşmiş bir nedene dönmüş, 'low-income' 'yüksek gelirli' olmuş ya da 'bile' ve 'daha fazla' ile anlam tersine çevrilmiş."
+ },
+ {
+  "id": "tr015",
+  "topic": "en-tr",
+  "q": "Social media platforms, which were initially praised for connecting people, are now increasingly blamed for spreading misinformation and deepening political divisions.",
+  "options": [
+   "Sosyal medya platformları başlangıçta insanları birbirine bağladığı için övülmüş olsa da gelecekte yanlış bilgi yaymak ve siyasi ayrışmaları derinleştirmekle suçlanabilir.",
+   "Başlangıçta insanları birbirine bağladığı için övülen sosyal medya platformları, artık giderek artan bir şekilde yanlış bilgiyle mücadele etmek ve siyasi ayrışmaları azaltmakla övülmektedir.",
+   "Başlangıçta insanları birbirine bağladığı için övülen sosyal medya platformları, artık yanlış bilgi yaymakla ve siyasi ayrışmaları derinleştirmekle giderek daha az suçlanmaktadır.",
+   "Başlangıçta insanları birbirine bağladığı için övülen sosyal medya platformları, artık giderek artan bir şekilde yanlış bilgi yaymak ve siyasi ayrışmaları derinleştirmekle suçlanmaktadır.",
+   "Başlangıçta insanları birbirinden uzaklaştırdığı için eleştirilen sosyal medya platformları, artık giderek artan bir şekilde yanlış bilgi yaymak ve siyasi ayrışmaları derinleştirmekle suçlanmaktadır."
+  ],
+  "answer": "Başlangıçta insanları birbirine bağladığı için övülen sosyal medya platformları, artık giderek artan bir şekilde yanlış bilgi yaymak ve siyasi ayrışmaları derinleştirmekle suçlanmaktadır.",
+  "why": "Sıfat cümleciği 'which were initially praised' (başlangıçta övülen) ve 'now increasingly blamed' (artık giderek daha çok suçlanmaktadır) korunmalı. Diğerlerinde ilk övgü eleştiriye, 'increasingly' 'giderek daha az'a dönmüş, suçlama övgüye çevrilmiş ya da şimdiki durum geleceğe yönelik olasılık olmuş."
+ },
+ {
+  "id": "tr016",
+  "topic": "en-tr",
+  "q": "Despite having fewer natural resources than its neighbours, the country achieved rapid economic growth by investing heavily in education and technology.",
+  "options": [
+   "Komşularından daha az doğal kaynağa sahip olmasına rağmen ülke, eğitime ve teknolojiye büyük yatırımlar yaparak hızlı bir ekonomik büyüme sağladı.",
+   "Komşularından daha az doğal kaynağa sahip olduğu için ülke, eğitime ve teknolojiye büyük yatırımlar yapmak zorunda kaldı ve bu da yavaş bir ekonomik büyümeye yol açtı.",
+   "Komşularından daha fazla doğal kaynağa sahip olduğu için ülke, eğitime ve teknolojiye büyük yatırımlar yaparak hızlı bir ekonomik büyüme sağladı.",
+   "Komşularından daha az doğal kaynağa sahip olmasına rağmen ülke, eğitime ve teknolojiye büyük yatırımlar yaparsa hızlı bir ekonomik büyüme sağlayabilir.",
+   "Komşularından daha az doğal kaynağa sahip olmasına rağmen ülke, eğitime ve teknolojiye büyük yatırımlar yapmadan hızlı bir ekonomik büyüme sağladı."
+  ],
+  "answer": "Komşularından daha az doğal kaynağa sahip olmasına rağmen ülke, eğitime ve teknolojiye büyük yatırımlar yaparak hızlı bir ekonomik büyüme sağladı.",
+  "why": "'Despite' (-e rağmen), 'fewer' (daha az) ve 'by investing' (yatırım yaparak) korunmalı. Diğerlerinde 'az' 'fazla' ve zıtlık neden olmuş, yöntem olumsuzlanmış (yapmadan), gerçekleşmiş sonuç olasılığa çevrilmiş ya da büyüme 'yavaş' olmuş."
+ },
+ {
+  "id": "tr017",
+  "topic": "en-tr",
+  "q": "Patients who were given the new drug recovered significantly faster than those who received a placebo, although several reported mild side effects.",
+  "options": [
+   "Yeni ilaç verilen hastalar plasebo alanlara göre belirgin şekilde daha hızlı iyileşti, ancak birkaçı hafif yan etkiler bildirdi.",
+   "Yeni ilaç verilen hastalar plasebo alanlara göre belirgin şekilde daha hızlı iyileşti, ancak çoğu ciddi yan etkiler bildirdi.",
+   "Plasebo verilen hastalar yeni ilacı alanlara göre belirgin şekilde daha hızlı iyileşti, ancak birkaçı hafif yan etkiler bildirdi.",
+   "Yeni ilaç verilen hastalar plasebo alanlarla hemen hemen aynı hızda iyileşti, ancak birkaçı hafif yan etkiler bildirdi.",
+   "Yeni ilaç verilen hastalar, birkaçı hafif yan etkiler bildirdiği için plasebo alanlara göre daha yavaş iyileşti."
+  ],
+  "answer": "Yeni ilaç verilen hastalar plasebo alanlara göre belirgin şekilde daha hızlı iyileşti, ancak birkaçı hafif yan etkiler bildirdi.",
+  "why": "Karşılaştırmada ilaç grubu daha hızlı iyileşmiştir ve 'several... mild' (birkaçı... hafif) korunmalı. Diğerlerinde gruplar yer değiştirmiş, 'birkaçı hafif' 'çoğu ciddi' olmuş, üstünlük eşitliğe dönmüş ya da zıtlık nedene çevrilip 'daha yavaş' denmiş."
+ },
+ {
+  "id": "tr018",
+  "topic": "en-tr",
+  "q": "The introduction of the steam engine transformed not only manufacturing but also transportation, making it possible to move goods over long distances at low cost.",
+  "options": [
+   "Malların uzun mesafelere düşük maliyetle taşınabilmesi, buhar makinesinin yalnızca üretimde değil ulaşımda da kullanılmasını mümkün kıldı.",
+   "Buhar makinesinin kullanıma girmesi yalnızca üretimi değil ulaşımı da dönüştürebilir ve malların uzun mesafelere düşük maliyetle taşınmasını mümkün kılabilir.",
+   "Buhar makinesinin kullanıma girmesi yalnızca üretimi değil ulaşımı da dönüştürerek malların kısa mesafelere yüksek maliyetle taşınmasına yol açtı.",
+   "Buhar makinesinin kullanıma girmesi yalnızca üretimi değil ulaşımı da dönüştürerek malların uzun mesafelere düşük maliyetle taşınmasını mümkün kıldı.",
+   "Buhar makinesinin kullanıma girmesi ulaşımı değil yalnızca üretimi dönüştürdü; bu nedenle malların uzun mesafelere taşınması pahalı olmayı sürdürdü."
+  ],
+  "answer": "Buhar makinesinin kullanıma girmesi yalnızca üretimi değil ulaşımı da dönüştürerek malların uzun mesafelere düşük maliyetle taşınmasını mümkün kıldı.",
+  "why": "'Not only... but also' iki alanı da kapsar ve ortaç 'making it possible' sonucu (-erek ... mümkün kıldı) bildirir. Diğerlerinde ulaşım dışlanmış, 'long/low' 'kısa/yüksek' olmuş, sebep-sonuç tersine çevrilmiş ya da geçmiş olgu olasılık kipine dönmüş."
+ },
+ {
+  "id": "tr019",
+  "topic": "en-tr",
+  "q": "Since the 1970s, the average global temperature has risen by roughly one degree Celsius, a change that scientists attribute largely to human activities.",
+  "options": [
+   "1970'lerden bu yana ortalama küresel sıcaklık yaklaşık bir santigrat derece düşmüştür ve bilim insanları bu değişimi büyük ölçüde insan faaliyetlerine bağlamaktadır.",
+   "1970'lerde ortalama küresel sıcaklık yaklaşık bir santigrat derece yükselmişti ve bilim insanları bu değişimi kısmen insan faaliyetlerine bağlamaktaydı.",
+   "1970'lerden bu yana ortalama küresel sıcaklık yaklaşık bir santigrat derece yükselmiştir ve bilim insanları bu değişimin insan faaliyetleriyle hiçbir ilgisi olmadığını düşünmektedir.",
+   "1970'lerden bu yana ortalama küresel sıcaklık yaklaşık on santigrat derece yükselmiştir ve bilim insanları bu değişimi büyük ölçüde doğal süreçlere bağlamaktadır.",
+   "1970'lerden bu yana ortalama küresel sıcaklık yaklaşık bir santigrat derece yükselmiştir ve bilim insanları bu değişimi büyük ölçüde insan faaliyetlerine bağlamaktadır."
+  ],
+  "answer": "1970'lerden bu yana ortalama küresel sıcaklık yaklaşık bir santigrat derece yükselmiştir ve bilim insanları bu değişimi büyük ölçüde insan faaliyetlerine bağlamaktadır.",
+  "why": "'Since' (-den bu yana) ile present perfect, 'risen' (yükselmiştir) ve 'largely' (büyük ölçüde) korunmalı. Diğerlerinde yükseliş düşüşe dönmüş, insan etkisi reddedilmiş, zaman '1970'lerde' ve 'largely' 'kısmen' olmuş ya da miktar ve neden değiştirilmiş."
+ },
+ {
+  "id": "tr020",
+  "topic": "en-tr",
+  "q": "Because the experiment was conducted on a small sample, its findings should not be generalised to the wider population without further research.",
+  "options": [
+   "Deney küçük bir örneklem üzerinde yapıldığından araştırmacılar, bulguları genel nüfusa genellemek için daha fazla araştırma yapmıştır.",
+   "Deney küçük bir örneklem üzerinde yapıldığından bulguları, daha fazla araştırma yapılmadan genel nüfusa genellenmemelidir.",
+   "Deney küçük bir örneklem üzerinde yapıldığından bulguları, daha fazla araştırma yapılmış olsa bile genel nüfusa genellenmemelidir.",
+   "Deney geniş bir örneklem üzerinde yapıldığından bulguları, daha fazla araştırmaya gerek kalmadan genel nüfusa genellenmelidir.",
+   "Deney küçük bir örneklem üzerinde yapılmasına rağmen bulguları, daha fazla araştırma yapılmadan genel nüfusa genellenebilir."
+  ],
+  "answer": "Deney küçük bir örneklem üzerinde yapıldığından bulguları, daha fazla araştırma yapılmadan genel nüfusa genellenmemelidir.",
+  "why": "'Because' neden, 'should not' olumsuz tavsiye (-memelidir), 'without further research' koşul bildirir. Diğerlerinde neden zıtlığa ve yasak izne dönmüş, örneklem 'geniş' olmuş, 'without' 'yapılmış olsa bile' olmuş ya da tavsiye gerçekleşmiş bir eyleme çevrilmiş."
+ },
+ {
+  "id": "tr021",
+  "topic": "en-tr",
+  "q": "Many species of birds migrate thousands of kilometres each year, guided by a combination of the Earth's magnetic field, the position of the sun and familiar landmarks.",
+  "options": [
+   "Pek çok kuş türü, Dünya'nın manyetik alanı, güneşin konumu ve tanıdık yer işaretlerinin bir bileşiminin yol göstermesiyle her yıl binlerce kilometre göç eder.",
+   "Pek çok kuş türü, Dünya'nın manyetik alanı, güneşin konumu ve tanıdık yer işaretlerinin bir bileşiminin yol göstermesiyle birkaç yılda bir binlerce kilometre göç eder.",
+   "Kuş türlerinin çok azı, Dünya'nın manyetik alanı, güneşin konumu ve tanıdık yer işaretlerinin bir bileşiminin yol göstermesiyle her yıl binlerce kilometre göç eder.",
+   "Pek çok kuş türü, Dünya'nın manyetik alanı, güneşin konumu ve tanıdık yer işaretleri bozulduğu için her yıl binlerce kilometre göç etmek zorunda kalır.",
+   "Pek çok kuş türü, yalnızca Dünya'nın manyetik alanının yol göstermesiyle her yıl binlerce kilometre göç eder."
+  ],
+  "answer": "Pek çok kuş türü, Dünya'nın manyetik alanı, güneşin konumu ve tanıdık yer işaretlerinin bir bileşiminin yol göstermesiyle her yıl binlerce kilometre göç eder.",
+  "why": "Edilgen ortaç 'guided by a combination of' üç etkenin birlikte yol gösterdiğini söyler. Diğerlerinde yalnızca bir etken kalmış, 'many' 'çok azı' olmuş, yol gösterme göç nedenine dönüştürülmüş ya da 'each year' 'birkaç yılda bir' olmuş."
+ },
+ {
+  "id": "tr022",
+  "topic": "en-tr",
+  "q": "Had the central bank acted earlier, the financial crisis might have been less severe and unemployment would not have reached record levels.",
+  "options": [
+   "Merkez bankası daha erken harekete geçseydi, mali kriz kesinlikle daha az şiddetli olurdu, ancak işsizlik yine de rekor düzeylere ulaşırdı.",
+   "Merkez bankası daha geç harekete geçseydi, mali kriz daha az şiddetli olabilirdi ve işsizlik rekor düzeylere ulaşmazdı.",
+   "Merkez bankası daha erken harekete geçseydi, mali kriz daha az şiddetli olabilirdi ve işsizlik rekor düzeylere ulaşmazdı.",
+   "Merkez bankası daha erken harekete geçerse mali kriz daha az şiddetli olabilir ve işsizlik rekor düzeylere ulaşmaz.",
+   "Merkez bankası daha erken harekete geçtiği için mali kriz daha az şiddetli oldu ve işsizlik rekor düzeylere ulaşmadı."
+  ],
+  "answer": "Merkez bankası daha erken harekete geçseydi, mali kriz daha az şiddetli olabilirdi ve işsizlik rekor düzeylere ulaşmazdı.",
+  "why": "Devrik 'Had ... acted' geçmişe yönelik gerçek dışı koşuldur; 'might have' olasılık bildirir. Diğerlerinde koşul gerçekleşmiş bir nedene dönmüş, 'might' 'kesinlikle' olup ikinci sonuç tersine çevrilmiş, 'earlier' 'daha geç' olmuş ya da geleceğe yönelik gerçek koşul kurulmuş."
+ },
+ {
+  "id": "tr023",
+  "topic": "en-tr",
+  "q": "The ancient city, whose ruins were uncovered by archaeologists in the 1920s, is thought to have been home to more than fifty thousand people.",
+  "options": [
+   "1920'lerde elli binden fazla kişiye ev sahipliği yaptığı düşünülen antik kentin kalıntıları arkeologlar tarafından gün ışığına çıkarılmıştır.",
+   "Kalıntıları 1920'lerde arkeologlar tarafından gün ışığına çıkarılan antik kentin elli binden az kişiye ev sahipliği yaptığı düşünülmektedir.",
+   "Kalıntıları 1920'lerde arkeologlar tarafından tahrip edilen antik kentin elli binden fazla kişiye ev sahipliği yaptığı düşünülmektedir.",
+   "Kalıntıları 1920'lerde arkeologlar tarafından gün ışığına çıkarılan antik kentin elli binden fazla kişiye ev sahipliği yaptığı düşünülmektedir.",
+   "Kalıntıları 1920'lerde arkeologlar tarafından gün ışığına çıkarılan antik kentin elli binden fazla kişiye ev sahipliği yaptığı kesin olarak kanıtlanmıştır."
+  ],
+  "answer": "Kalıntıları 1920'lerde arkeologlar tarafından gün ışığına çıkarılan antik kentin elli binden fazla kişiye ev sahipliği yaptığı düşünülmektedir.",
+  "why": "'Whose ruins' sıfat cümleciği 1920'leri kazıya bağlar; 'is thought to' (düşünülmektedir) ihtiyatlı bir ifadedir. Diğerlerinde 'more than' 'az' olmuş, tahmin kesin kanıta dönmüş, 'uncovered' 'tahrip edilen' olmuş ya da 1920'ler nüfusa bağlanıp ana cümle değiştirilmiş."
+ },
+ {
+  "id": "tr024",
+  "topic": "en-tr",
+  "q": "While artificial intelligence can process vast amounts of data in seconds, it still struggles with tasks that require common sense and an understanding of context.",
+  "options": [
+   "Yapay zekâ çok büyük miktarda veriyi saniyeler içinde işleyebilse de sağduyu ve bağlam kavrayışı gerektiren görevlerde gelecekte zorlanabilir.",
+   "Yapay zekâ çok büyük miktarda veriyi saniyeler içinde işleyebilse de sağduyu ve bağlam kavrayışı gerektirmeyen görevlerde hâlâ zorlanmaktadır.",
+   "Yapay zekâ çok büyük miktarda veriyi saniyeler içinde işleyebilse de sağduyu ve bağlam kavrayışı gerektiren görevlerde hâlâ zorlanmaktadır.",
+   "Yapay zekâ çok büyük miktarda veriyi saniyeler içinde işleyebildiği için sağduyu ve bağlam kavrayışı gerektiren görevlerde artık zorlanmamaktadır.",
+   "Yapay zekâ sağduyu ve bağlam kavrayışı gerektiren görevlerde zorlanmasa da çok büyük miktarda veriyi saniyeler içinde işlemekte hâlâ güçlük çekmektedir."
+  ],
+  "answer": "Yapay zekâ çok büyük miktarda veriyi saniyeler içinde işleyebilse de sağduyu ve bağlam kavrayışı gerektiren görevlerde hâlâ zorlanmaktadır.",
+  "why": "Buradaki 'while' zıtlık (-se de) bildirir; 'still struggles' şu anki bir güçlüktür. Diğerlerinde zıtlık nedene dönüp güçlük olumsuzlanmış, 'require' 'gerektirmeyen' olmuş, güçlü ve zayıf yönler yer değiştirmiş ya da şimdiki durum geleceğe yönelik olasılık olmuş."
+ },
+ {
+  "id": "tr025",
+  "topic": "en-tr",
+  "q": "The report concludes that unless water consumption is reduced, nearly half of the world's population could face severe shortages by 2050.",
+  "options": [
+   "Rapor, su tüketimi azaltılmadıkça 2050 yılına kadar dünya nüfusunun yarısından fazlasının ciddi kıtlıklarla karşılaşacağı sonucuna varmaktadır.",
+   "Rapor, su tüketimi azaltılırsa 2050 yılına kadar dünya nüfusunun neredeyse yarısının ciddi kıtlıklarla karşılaşabileceği sonucuna varmaktadır.",
+   "Rapor, su tüketimi azaltıldığı için 2050 yılına kadar dünya nüfusunun neredeyse yarısının ciddi kıtlıklardan kurtulacağı sonucuna varmaktadır.",
+   "Rapor, su tüketimi azaltılmadıkça 2050 yılına kadar dünya nüfusunun neredeyse yarısının ciddi kıtlıklarla karşılaşabileceği sonucuna varmaktadır.",
+   "Rapor, su tüketimi azaltılmadıkça 2050 yılına kadar dünya nüfusunun neredeyse yarısının ciddi kıtlıklarla karşılaşıp karşılaşmayacağı sorusunu yanıtsız bırakmaktadır."
+  ],
+  "answer": "Rapor, su tüketimi azaltılmadıkça 2050 yılına kadar dünya nüfusunun neredeyse yarısının ciddi kıtlıklarla karşılaşabileceği sonucuna varmaktadır.",
+  "why": "'Unless' (-madıkça), 'nearly half' (neredeyse yarısı) ve 'could' (-abilecek) korunmalı. Diğerlerinde koşul olumluya dönmüş, oran 'yarısından fazlası' ve kiplik kesinliğe dönmüş, 'concludes' 'yanıtsız bırakmak' olmuş ya da koşul nedene çevrilip anlam tersine dönmüş."
+ },
+ {
+  "id": "tr026",
+  "topic": "en-tr",
+  "q": "Contrary to popular belief, the Great Wall of China cannot be seen from the Moon with the naked eye, as it is too narrow relative to that distance.",
+  "options": [
+   "Yaygın inanışın aksine Çin Seddi, o uzaklığa göre çok dar olmasına rağmen Ay'dan çıplak gözle görülebilir.",
+   "Yaygın inanışın aksine Çin Seddi, o uzaklığa göre çok dar olduğundan Ay'dan çıplak gözle görülemez.",
+   "Yaygın inanışın aksine Çin Seddi, Ay'dan çıplak gözle görülemese de teleskopla bile görülemeyecek kadar dardır.",
+   "Yaygın inanışın aksine Çin Seddi, o uzaklığa göre çok dar olduğundan Ay'dan yalnızca çıplak gözle görülebilir.",
+   "Yaygın inanışa uygun olarak Çin Seddi, o uzaklığa göre çok geniş olduğundan Ay'dan çıplak gözle görülebilir."
+  ],
+  "answer": "Yaygın inanışın aksine Çin Seddi, o uzaklığa göre çok dar olduğundan Ay'dan çıplak gözle görülemez.",
+  "why": "'As' burada neden (-diğinden) bildirir ve 'cannot be seen' olumsuzdur. Diğerlerinde 'contrary to' ve 'narrow' tersine çevrilmiş, neden zıtlığa dönüp görülebilirlik olumlanmış, metinde olmayan teleskop bilgisi eklenmiş ya da 'yalnızca çıplak gözle görülebilir' denerek anlam bozulmuş."
+ },
+ {
+  "id": "tr027",
+  "topic": "en-tr",
+  "q": "Studies have shown that employees who are allowed to work flexible hours are generally more productive and less likely to leave their jobs.",
+  "options": [
+   "Araştırmalar, daha üretken olan ve işlerinden ayrılma olasılığı daha düşük olan çalışanlara esnek saatlerde çalışma izni verildiğini göstermiştir.",
+   "Araştırmalar, esnek saatlerde çalışmasına izin verilen çalışanların genellikle daha üretken olduğunu ve işlerinden ayrılma olasılıklarının daha düşük olduğunu göstermiştir.",
+   "Araştırmalar, esnek saatlerde çalışmasına izin verilen çalışanların genellikle daha az üretken olduğunu ve işlerinden ayrılma olasılıklarının daha yüksek olduğunu göstermiştir.",
+   "Araştırmalar, esnek saatlerde çalışmasına izin verilmeyen çalışanların genellikle daha üretken olduğunu ve işlerinden ayrılma olasılıklarının daha düşük olduğunu göstermiştir.",
+   "Araştırmalar, esnek saatlerde çalışmasına izin verilen çalışanların her zaman daha üretken olduğunu, ancak işlerinden ayrılma olasılıklarının daha yüksek olduğunu göstermiştir."
+  ],
+  "answer": "Araştırmalar, esnek saatlerde çalışmasına izin verilen çalışanların genellikle daha üretken olduğunu ve işlerinden ayrılma olasılıklarının daha düşük olduğunu göstermiştir.",
+  "why": "Sıfat cümleciği 'who are allowed' (izin verilen), 'generally' (genellikle) ve 'less likely' (olasılığı daha düşük) korunmalı. Diğerlerinde karşılaştırmalar tersine dönmüş, izin olumsuzlanmış, 'generally' 'her zaman' olup ikinci sonuç ters çevrilmiş ya da sebep-sonuç ilişkisi değiştirilmiş."
+ },
+ {
+  "id": "tr028",
+  "topic": "en-tr",
+  "q": "The museum's collection, much of which was donated by private individuals, includes artefacts that date back to the Bronze Age.",
+  "options": [
+   "Büyük bölümü özel kişiler tarafından bağışlanan müze koleksiyonu, yalnızca Tunç Çağı'ndan sonraki dönemlere ait eserler içermektedir.",
+   "Müze, büyük bölümü Tunç Çağı'na kadar uzanan eserlerden oluşan koleksiyonunu özel kişilere bağışlamıştır.",
+   "Büyük bölümü özel kişilerden satın alınan müze koleksiyonu, Tunç Çağı'na kadar uzanan eserler içermektedir.",
+   "Küçük bir bölümü özel kişiler tarafından bağışlanan müze koleksiyonu, Tunç Çağı'na kadar uzanan eserler içermektedir.",
+   "Büyük bölümü özel kişiler tarafından bağışlanan müze koleksiyonu, Tunç Çağı'na kadar uzanan eserler içermektedir."
+  ],
+  "answer": "Büyük bölümü özel kişiler tarafından bağışlanan müze koleksiyonu, Tunç Çağı'na kadar uzanan eserler içermektedir.",
+  "why": "'Much of which' (büyük bölümü) koleksiyona bağlanan edilgen bir sıfat cümleciğidir. Diğerlerinde 'much' 'küçük bir bölümü' olmuş, 'donated' 'satın alınan' olmuş, 'date back to' 'sonraki dönemlere ait' olmuş ya da bağışlayan ve bağışlanan yer değiştirmiş."
+ },
+ {
+  "id": "tr029",
+  "topic": "en-tr",
+  "q": "Although the treatment proved effective in laboratory animals, it has yet to be tested on humans, so its safety remains uncertain.",
+  "options": [
+   "Tedavi laboratuvar hayvanlarında etkili olduğunu kanıtlamış olsa da henüz insanlar üzerinde test edilmemiştir; buna rağmen güvenliği kesin olarak bilinmektedir.",
+   "Tedavi laboratuvar hayvanlarında etkisiz kalmış olsa da henüz insanlar üzerinde test edilmemiştir; bu nedenle güvenliği belirsizliğini korumaktadır.",
+   "Tedavi laboratuvar hayvanlarında etkili olduğunu kanıtlamış ve insanlar üzerinde de test edilmiştir; bu nedenle güvenliği kesinlik kazanmıştır.",
+   "Tedavi laboratuvar hayvanlarında etkili olduğunu kanıtlamış olsa da henüz insanlar üzerinde test edilmemiştir; bu nedenle güvenliği belirsizliğini korumaktadır.",
+   "Tedavi henüz insanlar üzerinde test edilmediği için laboratuvar hayvanlarında etkili olup olmadığı belirsizliğini korumaktadır."
+  ],
+  "answer": "Tedavi laboratuvar hayvanlarında etkili olduğunu kanıtlamış olsa da henüz insanlar üzerinde test edilmemiştir; bu nedenle güvenliği belirsizliğini korumaktadır.",
+  "why": "'Has yet to be tested' 'henüz test edilmemiştir' demektir; 'so' sonucu belirsizliğe bağlar. Diğerlerinde test yapılmış sayılmış, 'effective' 'etkisiz' olmuş, sonuç bağlacı zıtlığa dönüp güvenlik kesinleşmiş ya da belirsizlik hayvanlardaki etkinliğe kaydırılmış."
+ },
+ {
+  "id": "tr030",
+  "topic": "en-tr",
+  "q": "Urbanisation has brought considerable economic benefits to developing countries, but it has also placed enormous pressure on housing, transport and public health systems.",
+  "options": [
+   "Kentleşme gelişmekte olan ülkelere kayda değer ekonomik faydalar getirdiği için barınma, ulaşım ve halk sağlığı sistemleri üzerindeki baskıyı azaltmıştır.",
+   "Kentleşme gelişmekte olan ülkelere kayda değer ekonomik faydalar getirmiştir, ancak barınma, ulaşım ve halk sağlığı sistemleri üzerinde de muazzam bir baskı oluşturmuştur.",
+   "Kentleşme gelişmekte olan ülkelere kayda değer ekonomik faydalar getirebilir, ancak barınma, ulaşım ve halk sağlığı sistemleri üzerinde de muazzam bir baskı oluşturabilir.",
+   "Kentleşme gelişmiş ülkelere kayda değer ekonomik faydalar getirmiştir, ancak barınma, ulaşım ve halk sağlığı sistemleri üzerinde de muazzam bir baskı oluşturmuştur.",
+   "Kentleşme gelişmekte olan ülkelere çok az ekonomik fayda getirmiştir ve barınma, ulaşım ve halk sağlığı sistemleri üzerinde de muazzam bir baskı oluşturmuştur."
+  ],
+  "answer": "Kentleşme gelişmekte olan ülkelere kayda değer ekonomik faydalar getirmiştir, ancak barınma, ulaşım ve halk sağlığı sistemleri üzerinde de muazzam bir baskı oluşturmuştur.",
+  "why": "'But... also' zıtlık ve ekleme bildirir, iki yüklem de present perfecttir. Diğerlerinde zıtlık nedene dönüp baskı azalmış, 'developing' 'gelişmiş' olmuş, olgu olasılık kipine çevrilmiş ya da 'considerable' 'çok az' olmuş."
+ },
+ {
+  "id": "tr031",
+  "topic": "en-tr",
+  "q": "The longer a patient waits before seeking treatment for a stroke, the greater the risk of permanent brain damage becomes.",
+  "options": [
+   "Bir hasta inme tedavisi için başvurmadan önce ne kadar uzun beklerse kalıcı beyin hasarı riski o kadar azalır.",
+   "Bir hasta inme tedavisi için başvurmadan önce ne kadar kısa beklerse kalıcı beyin hasarı riski o kadar artar.",
+   "Bir hasta inme tedavisi için başvurmadan önce uzun süre beklese bile kalıcı beyin hasarı riski artmaz.",
+   "Kalıcı beyin hasarı riski ne kadar büyükse hasta inme tedavisi için başvurmadan önce o kadar uzun bekler.",
+   "Bir hasta inme tedavisi için başvurmadan önce ne kadar uzun beklerse kalıcı beyin hasarı riski o kadar artar."
+  ],
+  "answer": "Bir hasta inme tedavisi için başvurmadan önce ne kadar uzun beklerse kalıcı beyin hasarı riski o kadar artar.",
+  "why": "'The longer... the greater' yapısı bekleme süresi uzadıkça riskin arttığını söyler. Diğerlerinde 'uzun' 'kısa' olmuş, risk 'azalır' denmiş, neden ile sonuç yer değiştirmiş ya da ilişki 'bile... artmaz' ile tamamen reddedilmiş."
+ },
+ {
+  "id": "tr032",
+  "topic": "en-tr",
+  "q": "Ancient Egyptians, who believed in life after death, went to great lengths to preserve the bodies of their dead through mummification.",
+  "options": [
+   "Eski Mısırlılar ölümden sonraki yaşama inandıkları hâlde ölülerinin bedenlerini korumak için pek çaba harcamadılar.",
+   "Ölülerinin bedenlerini mumyalama yoluyla korumak için büyük çaba harcayan eski Mısırlılar, ölümden sonraki yaşama inanmaya başladılar.",
+   "Ölümden sonraki yaşama inanan eski Mısırlılar, ölülerinin bedenlerini mumyalama yoluyla korumak için büyük çaba harcamış olabilir.",
+   "Ölümden sonraki yaşama inanmayan eski Mısırlılar, ölülerinin bedenlerini mumyalama yoluyla korumak için büyük çaba harcadılar.",
+   "Ölümden sonraki yaşama inanan eski Mısırlılar, ölülerinin bedenlerini mumyalama yoluyla korumak için büyük çaba harcadılar."
+  ],
+  "answer": "Ölümden sonraki yaşama inanan eski Mısırlılar, ölülerinin bedenlerini mumyalama yoluyla korumak için büyük çaba harcadılar.",
+  "why": "Sıfat cümleciği 'who believed' (inanan) özneyi niteler; ana yüklem 'went to great lengths' (büyük çaba harcadılar) kesin bir geçmiş bilgidir. Diğerlerinde inanç olumsuzlanmış, çaba reddedilmiş, ana cümle ile sıfat cümleciği yer değiştirmiş ya da olgu olasılığa çevrilmiş."
+ },
+ {
+  "id": "tr033",
+  "topic": "en-tr",
+  "q": "Compared with traditional lectures, active learning methods have been shown to improve students' exam performance and reduce failure rates.",
+  "options": [
+   "Geleneksel derslerle karşılaştırıldığında etkin öğrenme yöntemlerinin öğrencilerin sınav başarısını artırabileceği, ancak başarısızlık oranlarını etkilemediği ileri sürülmüştür.",
+   "Geleneksel derslerle karşılaştırıldığında etkin öğrenme yöntemlerinin öğrencilerin sınav başarısını artırdığı ve başarısızlık oranlarını düşürdüğü gösterilmiştir.",
+   "Etkin öğrenme yöntemleriyle karşılaştırıldığında geleneksel derslerin öğrencilerin sınav başarısını artırdığı ve başarısızlık oranlarını düşürdüğü gösterilmiştir.",
+   "Geleneksel derslerle karşılaştırıldığında etkin öğrenme yöntemlerinin öğrencilerin sınav başarısını düşürdüğü ve başarısızlık oranlarını artırdığı gösterilmiştir.",
+   "Geleneksel derslerle karşılaştırıldığında etkin öğrenme yöntemlerinin öğrencilerin sınav başarısını artırıp artırmadığı ve başarısızlık oranlarını düşürüp düşürmediği henüz gösterilmemiştir."
+  ],
+  "answer": "Geleneksel derslerle karşılaştırıldığında etkin öğrenme yöntemlerinin öğrencilerin sınav başarısını artırdığı ve başarısızlık oranlarını düşürdüğü gösterilmiştir.",
+  "why": "Edilgen 'have been shown' (gösterilmiştir) iki olumlu sonucu da kesinleştirir. Diğerlerinde sonuçlar tersine dönmüş, karşılaştırılan yöntemler yer değiştirmiş, kanıt 'ileri sürülmüştür' ile zayıflatılıp ikinci sonuç reddedilmiş ya da gösterme olumsuzlanmış."
+ },
+ {
+  "id": "tr034",
+  "topic": "en-tr",
+  "q": "Even though the population of the city has doubled over the past twenty years, the number of hospitals has remained almost the same.",
+  "options": [
+   "Kentin nüfusu son yirmi yılda iki katına çıktığı için hastane sayısı da neredeyse iki katına çıkmıştır.",
+   "Kentin nüfusu son yirmi yılda iki katına çıkmış olsa da hastane sayısı neredeyse aynı kalmıştır.",
+   "Kentin nüfusu son yirmi yılda iki katına çıkmış olsa da hastane sayısı tamamen aynı kalmıştır.",
+   "Kentin nüfusu son yirmi yılda yarıya inmiş olsa da hastane sayısı neredeyse aynı kalmıştır.",
+   "Hastane sayısı son yirmi yılda iki katına çıkmış olsa da kentin nüfusu neredeyse aynı kalmıştır."
+  ],
+  "answer": "Kentin nüfusu son yirmi yılda iki katına çıkmış olsa da hastane sayısı neredeyse aynı kalmıştır.",
+  "why": "'Even though' zıtlık (-miş olsa da), 'doubled' (iki katına çıkmış) ve 'almost' (neredeyse) korunmalı. Diğerlerinde zıtlık nedene dönmüş, 'doubled' 'yarıya inmiş' olmuş, 'almost' 'tamamen' olmuş ya da nüfus ile hastane sayısı yer değiştirmiş."
+ },
+ {
+  "id": "tr035",
+  "topic": "en-tr",
+  "q": "Scientists warn that if deforestation in the Amazon continues at its current rate, the rainforest could turn into a dry savannah within decades.",
+  "options": [
+   "Bilim insanları, Amazon'daki ormansızlaşma mevcut hızıyla sürerse yağmur ormanının birkaç on yıl içinde kesinlikle kuru bir savana dönüşeceğini kanıtlamıştır.",
+   "Bilim insanları, Amazon'daki ormansızlaşma mevcut hızıyla sürmese bile yağmur ormanının birkaç on yıl içinde kuru bir savana dönüşebileceği konusunda uyarıyor.",
+   "Bilim insanları, Amazon'daki ormansızlaşma mevcut hızıyla sürerse yağmur ormanının birkaç on yıl içinde kuru bir savana dönüşebileceği konusunda uyarıyor.",
+   "Bilim insanları, Amazon'daki ormansızlaşma mevcut hızıyla sürdüğü için yağmur ormanının birkaç on yıl önce kuru bir savana dönüştüğünü belirtiyor.",
+   "Bilim insanları, Amazon'daki ormansızlaşma mevcut hızıyla sürerse kuru savanların birkaç on yıl içinde yağmur ormanına dönüşebileceği konusunda uyarıyor."
+  ],
+  "answer": "Bilim insanları, Amazon'daki ormansızlaşma mevcut hızıyla sürerse yağmur ormanının birkaç on yıl içinde kuru bir savana dönüşebileceği konusunda uyarıyor.",
+  "why": "'If' koşulu (-erse), 'could' olasılığı (-ebileceği) ve 'warn' (uyarıyor) korunmalı. Diğerlerinde koşul 'sürmese bile' olmuş, olasılık gerçekleşmiş geçmiş bir olaya dönmüş, 'could' 'kesinlikle' ve 'warn' 'kanıtlamıştır' olmuş ya da dönüşümün yönü tersine çevrilmiş."
+ },
+ {
+  "id": "tr036",
+  "topic": "en-tr",
+  "q": "The discovery of penicillin in 1928 was largely accidental, yet it marked the beginning of a new era in the treatment of bacterial infections.",
+  "options": [
+   "Penisilinin 1928'de keşfi kısmen tesadüfiydi, ancak viral enfeksiyonların tedavisinde yeni bir çağın başlangıcı oldu.",
+   "Penisilinin 1928'de keşfi büyük ölçüde planlı bir araştırmanın sonucuydu ve bakteriyel enfeksiyonların tedavisinde yeni bir çağın başlangıcı oldu.",
+   "Penisilinin 1928'de keşfi büyük ölçüde tesadüfiydi, ancak bakteriyel enfeksiyonların tedavisinde yeni bir çağın sonu oldu.",
+   "Penisilinin 1928'de keşfi büyük ölçüde tesadüfiydi, ancak bakteriyel enfeksiyonların tedavisinde yeni bir çağın başlangıcı oldu.",
+   "Penisilinin 1928'de keşfi büyük ölçüde tesadüfi olduğu için bakteriyel enfeksiyonların tedavisinde pek bir değişiklik yaratmadı."
+  ],
+  "answer": "Penisilinin 1928'de keşfi büyük ölçüde tesadüfiydi, ancak bakteriyel enfeksiyonların tedavisinde yeni bir çağın başlangıcı oldu.",
+  "why": "'Largely accidental' (büyük ölçüde tesadüfi) ve 'yet' (ancak) ile kurulan zıtlık korunmalı. Diğerlerinde keşif planlı sayılmış, zıtlık nedene dönüp etki reddedilmiş, 'beginning' 'sonu' olmuş ya da 'largely' 'kısmen', 'bacterial' 'viral' olmuş."
+ },
+ {
+  "id": "tr037",
+  "topic": "en-tr",
+  "q": "People tend to overestimate how much others notice their mistakes, a bias that psychologists call the spotlight effect.",
+  "options": [
+   "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini küçümseme eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+   "İnsanlar başkalarının hatalarını ne kadar fark ettiklerini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+   "İnsanlar kendi hatalarını başkalarının hatalarından daha çok fark etme eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+   "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+   "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini her zaman doğru tahmin eder; psikologlar bu beceriye spot ışığı etkisi adını verir."
+  ],
+  "answer": "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+  "why": "Abartılan şey, başkalarının kişinin kendi hatalarını ne kadar fark ettiğidir. Diğerlerinde 'overestimate' 'küçümseme' olmuş, iki tür hata karşılaştırılmış, fark eden ile hatanın sahibi yer değiştirmiş ya da yanlılık doğru tahmine dönmüş."
+ },
+ {
+  "id": "tr038",
+  "topic": "en-tr",
+  "q": "Although renewable energy sources are becoming cheaper, fossil fuels still account for the majority of the world's electricity production.",
+  "options": [
+   "Yenilenebilir enerji kaynakları giderek pahalılaşsa da dünyadaki elektrik üretiminin büyük kısmı hâlâ fosil yakıtlardan sağlanmaktadır.",
+   "Yenilenebilir enerji kaynakları giderek ucuzlasa da dünyadaki elektrik üretiminin büyük kısmı hâlâ fosil yakıtlardan sağlanmaktadır.",
+   "Yenilenebilir enerji kaynakları giderek ucuzladığı için dünyadaki elektrik üretiminin büyük kısmı artık bu kaynaklardan sağlanmaktadır.",
+   "Fosil yakıtlar giderek ucuzlasa da dünyadaki elektrik üretiminin büyük kısmı hâlâ yenilenebilir enerji kaynaklarından sağlanmaktadır.",
+   "Yenilenebilir enerji kaynakları giderek ucuzlasa da dünyadaki elektrik üretiminin küçük bir kısmı hâlâ fosil yakıtlardan sağlanmaktadır."
+  ],
+  "answer": "Yenilenebilir enerji kaynakları giderek ucuzlasa da dünyadaki elektrik üretiminin büyük kısmı hâlâ fosil yakıtlardan sağlanmaktadır.",
+  "why": "'Although' zıtlık, 'majority' (büyük kısmı) ve 'still' (hâlâ) korunmalı. Diğerlerinde 'cheaper' 'pahalılaşsa' olmuş, zıtlık nedene dönüp kaynak değişmiş, 'majority' 'küçük bir kısmı' olmuş ya da iki enerji türü yer değiştirmiş."
+ },
+ {
+  "id": "tr039",
+  "topic": "en-tr",
+  "q": "By the time the rescue team arrived, the flood waters had already destroyed most of the houses in the village.",
+  "options": [
+   "Kurtarma ekibi gelene kadar sel suları köydeki evlerin çoğunu yıkmış olacak.",
+   "Kurtarma ekibi geldiğinde sel suları köydeki evlerin çoğunu çoktan yıkmıştı.",
+   "Kurtarma ekibi geldiğinde sel suları köydeki evlerin hiçbirini yıkmamıştı.",
+   "Kurtarma ekibi geldikten sonra sel suları köydeki evlerin çoğunu yıktı.",
+   "Kurtarma ekibi gelmeden önce sel suları köydeki evlerin birkaçını yıkmıştı."
+  ],
+  "answer": "Kurtarma ekibi geldiğinde sel suları köydeki evlerin çoğunu çoktan yıkmıştı.",
+  "why": "'By the time' ve past perfect, yıkımın ekip gelmeden tamamlandığını gösterir; 'most' 'çoğu'dur. Diğerlerinde 'most' 'birkaçı' olmuş, yıkım ekipten sonraya kaymış, zaman geleceğe taşınmış ya da yıkım olumsuzlanmış."
+ },
+ {
+  "id": "tr040",
+  "topic": "en-tr",
+  "q": "The study, which involved more than ten thousand participants, found no significant link between moderate coffee consumption and heart disease.",
+  "options": [
+   "On binden az katılımcının yer aldığı çalışma, ölçülü kahve tüketimi ile kalp hastalığı arasında anlamlı bir bağlantı bulmamıştır.",
+   "On binden fazla katılımcının yer aldığı çalışma, ölçülü kahve tüketimi ile kalp hastalığı arasında anlamlı bir bağlantı bulmuştur.",
+   "On binden fazla katılımcının yer aldığı çalışma, ölçülü kahve tüketiminin kalp hastalığını önlediğini bulmuştur.",
+   "On binden fazla katılımcının yer aldığı çalışma, ölçülü kahve tüketimi ile kalp hastalığı arasında anlamlı bir bağlantı bulmamıştır.",
+   "On binden fazla katılımcının yer aldığı çalışma, aşırı kahve tüketimi ile kalp hastalığı arasında anlamlı bir bağlantı bulmamıştır."
+  ],
+  "answer": "On binden fazla katılımcının yer aldığı çalışma, ölçülü kahve tüketimi ile kalp hastalığı arasında anlamlı bir bağlantı bulmamıştır.",
+  "why": "'Found no significant link' olumsuz bir bulgudur; 'more than' ve 'moderate' korunmalı. Diğerlerinde bulgu olumluya dönmüş, 'more than' 'az' olmuş, 'moderate' 'aşırı' olmuş ya da bağlantı yokluğu koruyucu bir etkiye çevrilmiş."
+ },
+ {
+  "id": "tr041",
+  "topic": "en-tr",
+  "q": "Many developing countries depend heavily on agriculture, which makes their economies particularly vulnerable to droughts and floods caused by climate change.",
+  "options": [
+   "Pek çok gelişmekte olan ülke büyük ölçüde tarıma bağımlı olmasına rağmen ekonomileri iklim değişikliğinin neden olduğu kuraklık ve sellere karşı oldukça dirençlidir.",
+   "Pek çok gelişmekte olan ülke büyük ölçüde sanayiye bağımlıdır ve bu durum ekonomilerini iklim değişikliğinin neden olduğu kuraklık ve sellere karşı özellikle savunmasız kılar.",
+   "Pek çok gelişmekte olan ülke büyük ölçüde tarıma bağımlıdır ve bu durum ekonomilerini iklim değişikliğinin neden olduğu kuraklık ve sellere karşı özellikle savunmasız kılar.",
+   "Gelişmekte olan ülkelerin pek azı büyük ölçüde tarıma bağımlıdır ve bu durum ekonomilerini iklim değişikliğinin neden olduğu kuraklık ve sellere karşı özellikle savunmasız kılar.",
+   "Pek çok gelişmekte olan ülke, ekonomileri iklim değişikliğinin neden olduğu kuraklık ve sellere karşı savunmasız olduğu için tarıma bağımlı hâle gelmiştir."
+  ],
+  "answer": "Pek çok gelişmekte olan ülke büyük ölçüde tarıma bağımlıdır ve bu durum ekonomilerini iklim değişikliğinin neden olduğu kuraklık ve sellere karşı özellikle savunmasız kılar.",
+  "why": "Cümleye bağlanan 'which' tarıma bağımlılığın sonucunu (savunmasızlık) verir. Diğerlerinde sonuç 'dirençli' olup zıtlığa dönmüş, 'many' 'pek azı' olmuş, sebep-sonuç tersine çevrilmiş ya da 'agriculture' 'sanayi' olmuş."
+ },
+ {
+  "id": "tr042",
+  "topic": "en-tr",
+  "q": "It is widely believed that the Industrial Revolution began in Britain partly because the country had abundant supplies of coal and iron.",
+  "options": [
+   "Sanayi Devrimi'nin kısmen ülkenin bol miktarda kömür ve demir kaynağına sahip olması nedeniyle Britanya'da başladığı kesin olarak kanıtlanmıştır.",
+   "Sanayi Devrimi'nin yalnızca ülkenin bol miktarda kömür ve demir kaynağına sahip olması nedeniyle Britanya'da başladığına yaygın olarak inanılmaktadır.",
+   "Sanayi Devrimi'nin, ülkenin kömür ve demir kaynakları kıt olmasına rağmen Britanya'da başladığına yaygın olarak inanılmaktadır.",
+   "Pek az kişi, Sanayi Devrimi'nin kısmen ülkenin bol miktarda kömür ve demir kaynağına sahip olması nedeniyle Britanya'da başladığına inanmaktadır.",
+   "Sanayi Devrimi'nin kısmen ülkenin bol miktarda kömür ve demir kaynağına sahip olması nedeniyle Britanya'da başladığına yaygın olarak inanılmaktadır."
+  ],
+  "answer": "Sanayi Devrimi'nin kısmen ülkenin bol miktarda kömür ve demir kaynağına sahip olması nedeniyle Britanya'da başladığına yaygın olarak inanılmaktadır.",
+  "why": "'Partly because' (kısmen ... nedeniyle) ve 'it is widely believed' (yaygın olarak inanılmaktadır) korunmalı. Diğerlerinde 'partly' 'yalnızca' olmuş, neden zıtlığa ve kaynak kıtlığına dönmüş, inanç kesin kanıta çevrilmiş ya da 'widely' 'pek az kişi' olmuş."
+ },
+ {
+  "id": "tr043",
+  "topic": "en-tr",
+  "q": "Smartphones have made information more accessible than ever before, but they have also been linked to shorter attention spans among young people.",
+  "options": [
+   "Akıllı telefonlar bilgiyi eskisinden daha az erişilebilir kılmıştır ve gençler arasında dikkat süresinin kısalmasıyla da ilişkilendirilmiştir.",
+   "Akıllı telefonlar bilgiyi hiç olmadığı kadar erişilebilir kılmıştır, ancak yaşlılar arasında dikkat süresinin kısalmasıyla da ilişkilendirilmiştir.",
+   "Akıllı telefonlar bilgiyi hiç olmadığı kadar erişilebilir kıldığı için gençler arasında dikkat süresinin kısalmasına kesinlikle neden olmuştur.",
+   "Akıllı telefonlar bilgiyi hiç olmadığı kadar erişilebilir kılmıştır, ancak gençler arasında dikkat süresinin uzamasıyla da ilişkilendirilmiştir.",
+   "Akıllı telefonlar bilgiyi hiç olmadığı kadar erişilebilir kılmıştır, ancak gençler arasında dikkat süresinin kısalmasıyla da ilişkilendirilmiştir."
+  ],
+  "answer": "Akıllı telefonlar bilgiyi hiç olmadığı kadar erişilebilir kılmıştır, ancak gençler arasında dikkat süresinin kısalmasıyla da ilişkilendirilmiştir.",
+  "why": "'Have been linked to' (ilişkilendirilmiştir) bir ilişki bildirir, kesin nedensellik değil; 'but also' zıtlık ve ekleme yapar. Diğerlerinde erişilebilirlik azalmış, 'shorter' 'uzaması' olmuş, ilişki kesin nedene dönüştürülmüş ya da 'young people' 'yaşlılar' olmuş."
+ },
+ {
+  "id": "tr044",
+  "topic": "en-tr",
+  "q": "Unlike most mammals, which rely primarily on their sense of smell, humans depend mainly on vision to gather information about their surroundings.",
+  "options": [
+   "Esas olarak görme duyusuna dayanan çoğu memelinin aksine insanlar, çevreleri hakkında bilgi toplamak için ağırlıklı olarak koku alma duyusuna bağımlıdır.",
+   "Çoğu memeli gibi insanlar da çevreleri hakkında bilgi toplamak için ağırlıklı olarak koku alma duyusuna bağımlıdır.",
+   "Esas olarak koku alma duyusuna dayanan çoğu memelinin aksine insanlar, çevreleri hakkında bilgi toplamak için görme duyusunu nadiren kullanır.",
+   "Esas olarak koku alma duyusuna dayanan çoğu memelinin aksine insanlar, çevreleri hakkında bilgi toplamak için ağırlıklı olarak görme duyusuna bağımlıdır.",
+   "Esas olarak koku alma duyusuna dayanan bazı memelilerin aksine insanlar, çevreleri hakkında bilgi toplamak için yalnızca görme duyusunu kullanır."
+  ],
+  "answer": "Esas olarak koku alma duyusuna dayanan çoğu memelinin aksine insanlar, çevreleri hakkında bilgi toplamak için ağırlıklı olarak görme duyusuna bağımlıdır.",
+  "why": "'Unlike' (-in aksine) karşıtlık kurar; memeliler kokuya, insanlar görmeye dayanır. Diğerlerinde karşıtlık benzerliğe dönmüş, duyular yer değiştirmiş, 'most' 'bazı' ve 'mainly' 'yalnızca' olmuş ya da 'depend mainly on' 'nadiren kullanır' olmuş."
+ },
+ {
+  "id": "tr045",
+  "topic": "en-tr",
+  "q": "The government announced that the new tax, which will be introduced next year, is expected to generate billions of dollars in additional revenue.",
+  "options": [
+   "Hükümet, gelecek yıl yürürlüğe girecek olan yeni verginin milyarlarca dolarlık ek gelir sağlamasının beklendiğini açıkladı.",
+   "Hükümet, milyarlarca dolarlık ek gelir sağlaması beklenen yeni vergiyi gelecek yıl yürürlüğe koymayacağını açıkladı.",
+   "Hükümet, geçen yıl yürürlüğe giren yeni verginin milyarlarca dolarlık ek gelir sağladığını açıkladı.",
+   "Hükümet, gelecek yıl yürürlüğe girmesi planlanan yeni verginin ek gelir sağlayıp sağlamayacağının henüz bilinmediğini açıkladı.",
+   "Hükümet, gelecek yıl yürürlüğe girecek olan yeni verginin milyarlarca dolarlık gelir kaybına yol açmasının beklendiğini açıkladı."
+  ],
+  "answer": "Hükümet, gelecek yıl yürürlüğe girecek olan yeni verginin milyarlarca dolarlık ek gelir sağlamasının beklendiğini açıkladı.",
+  "why": "Sıfat cümleciği 'which will be introduced next year' gelecek zamanı, 'is expected to' beklentiyi bildirir. Diğerlerinde zaman geçmişe ve beklenti gerçekleşmiş olguya dönmüş, gelir 'kayıp' olmuş, beklenti belirsizliğe çevrilmiş ya da vergi uygulanmayacakmış gibi verilmiş."
+ },
+ {
+  "id": "tr046",
+  "topic": "en-tr",
+  "q": "Whether or not life exists elsewhere in the universe remains one of the most important unanswered questions in science.",
+  "options": [
+   "Evrenin başka bir yerinde yaşam olduğu, bilimin yakın zamanda yanıtladığı en önemli sorulardan biridir.",
+   "Evrenin başka bir yerinde yaşam olup olmadığı, bilimdeki en az önemli yanıtlanmamış sorulardan biri olmayı sürdürmektedir.",
+   "Evrenin başka bir yerinde yaşam olup olmadığı, bilimdeki en önemli yanıtlanmamış sorulardan biri olmaya başlamıştır.",
+   "Evrenin başka bir yerinde yaşam olup olmadığı, bilimdeki tek yanıtlanmamış soru olmayı sürdürmektedir.",
+   "Evrenin başka bir yerinde yaşam olup olmadığı, bilimdeki en önemli yanıtlanmamış sorulardan biri olmayı sürdürmektedir."
+  ],
+  "answer": "Evrenin başka bir yerinde yaşam olup olmadığı, bilimdeki en önemli yanıtlanmamış sorulardan biri olmayı sürdürmektedir.",
+  "why": "'Whether or not' (olup olmadığı) belirsizlik, 'remains' (sürdürmektedir) süreklilik, 'one of the most' (en ... -lerden biri) bildirir. Diğerlerinde soru yanıtlanmış sayılmış, 'most' 'en az' olmuş, 'one of' 'tek' olmuş ya da 'remains' 'başlamıştır' olmuş."
+ },
+ {
+  "id": "tr047",
+  "topic": "en-tr",
+  "q": "Vitamin D, which the body produces when the skin is exposed to sunlight, plays an essential role in keeping bones strong.",
+  "options": [
+   "Cilt güneş ışığına maruz kaldığında vücudun ürettiği D vitamini, kemiklerin zayıflamasına yol açar.",
+   "Vücut, kemikler güçlü kaldığında cilt güneş ışığına maruz kalmasa bile D vitamini üretir.",
+   "Cilt güneş ışığından korunduğunda vücudun ürettiği D vitamini, kemiklerin güçlü kalmasında temel bir rol oynar.",
+   "Cilt güneş ışığına maruz kaldığında vücudun ürettiği D vitamini, kemiklerin güçlü kalmasında temel bir rol oynar.",
+   "Cilt güneş ışığına maruz kaldığında vücudun ürettiği D vitamini, kemiklerin güçlü kalmasında önemsiz bir rol oynar."
+  ],
+  "answer": "Cilt güneş ışığına maruz kaldığında vücudun ürettiği D vitamini, kemiklerin güçlü kalmasında temel bir rol oynar.",
+  "why": "Sıfat cümleciği üretim koşulunu (güneşe maruz kalma), ana cümle D vitamininin kemikteki temel rolünü verir. Diğerlerinde koşul 'korunduğunda' olmuş, 'essential' 'önemsiz' olmuş, etki tersine dönmüş ya da cümlenin yapısı ve anlamı tamamen değiştirilmiş."
+ },
+ {
+  "id": "tr048",
+  "topic": "en-tr",
+  "q": "The ancient Romans built an extensive network of roads, many of which are still in use today, to move their armies quickly across the empire.",
+  "options": [
+   "Eski Romalılar, ordularını imparatorluk boyunca hızla hareket ettirebildikleri için birçoğu bugün hâlâ kullanılan geniş bir yol ağı inşa ettiler.",
+   "Eski Romalılar, ordularını imparatorluk boyunca hızla hareket ettirmek için hiçbiri bugün kullanılmayan geniş bir yol ağı inşa ettiler.",
+   "Eski Romalılar, ordularını imparatorluk boyunca hızla hareket ettirmek için birçoğu bugün hâlâ kullanılan geniş bir yol ağı inşa ettiler.",
+   "Eski Romalılar, ticaret mallarını imparatorluk boyunca hızla taşımak için birçoğu bugün hâlâ kullanılan geniş bir yol ağı inşa ettiler.",
+   "Eski Romalılar, ordularını imparatorluk boyunca hızla hareket ettirmek için birkaçı bugün hâlâ kullanılan dar bir yol ağı inşa ettiler."
+  ],
+  "answer": "Eski Romalılar, ordularını imparatorluk boyunca hızla hareket ettirmek için birçoğu bugün hâlâ kullanılan geniş bir yol ağı inşa ettiler.",
+  "why": "'Many of which' (birçoğu) ve amaç bildiren 'to move' (-mek için) korunmalı. Diğerlerinde 'many' 'hiçbiri' olmuş, amaç ticarete kaymış, amaç nedene (-dikleri için) dönmüş ya da 'many' 'birkaçı', 'extensive' 'dar' olmuş."
+ },
+ {
+  "id": "tr049",
+  "topic": "en-tr",
+  "q": "Because bees pollinate a large proportion of the crops we eat, their declining numbers pose a serious threat to global food security.",
+  "options": [
+   "Arılar yediğimiz ürünlerin büyük bir bölümünü tozlaştırdığından sayılarının artması küresel gıda güvenliği için ciddi bir tehdit oluşturmaktadır.",
+   "Küresel gıda güvenliğine yönelik ciddi tehditler, arıların yediğimiz ürünlerin büyük bir bölümünü tozlaştırmasını engellemektedir.",
+   "Arılar yediğimiz ürünlerin küçük bir bölümünü tozlaştırdığından sayılarının azalması küresel gıda güvenliği için ciddi bir tehdit oluşturmamaktadır.",
+   "Arılar yediğimiz ürünlerin büyük bir bölümünü tozlaştırsa da sayılarının azalması küresel gıda güvenliği için ciddi bir tehdit oluşturmamaktadır.",
+   "Arılar yediğimiz ürünlerin büyük bir bölümünü tozlaştırdığından sayılarının azalması küresel gıda güvenliği için ciddi bir tehdit oluşturmaktadır."
+  ],
+  "answer": "Arılar yediğimiz ürünlerin büyük bir bölümünü tozlaştırdığından sayılarının azalması küresel gıda güvenliği için ciddi bir tehdit oluşturmaktadır.",
+  "why": "'Because' neden, 'a large proportion' (büyük bir bölüm), 'declining' (azalması) korunmalı. Diğerlerinde oran 'küçük' olup tehdit reddedilmiş, neden zıtlığa dönmüş, 'declining' 'artması' olmuş ya da sebep-sonuç ilişkisi bozulmuş."
+ },
+ {
+  "id": "tr050",
+  "topic": "en-tr",
+  "q": "Neither the government nor the opposition parties were willing to compromise, so the negotiations collapsed after only three days.",
+  "options": [
+   "Müzakereler yalnızca üç gün sonra çöktüğü için ne hükümet ne de muhalefet partileri uzlaşmaya istekli oldu.",
+   "Ne hükümet ne de muhalefet partileri uzlaşmaya istekliydi; bu yüzden müzakereler yalnızca üç gün sonra çöktü.",
+   "Hem hükümet hem de muhalefet partileri uzlaşmaya istekliydi; bu yüzden müzakereler yalnızca üç gün içinde sonuçlandı.",
+   "Hükümet uzlaşmaya istekli olmasına rağmen muhalefet partileri değildi; bu yüzden müzakereler yalnızca üç gün sonra çöktü.",
+   "Ne hükümet ne de muhalefet partileri uzlaşmaya istekliydi; buna rağmen müzakereler üç hafta boyunca sürdü."
+  ],
+  "answer": "Ne hükümet ne de muhalefet partileri uzlaşmaya istekliydi; bu yüzden müzakereler yalnızca üç gün sonra çöktü.",
+  "why": "'Neither... nor' iki tarafı da olumsuzlar, 'so' sonucu bağlar. Diğerlerinde iki taraf da istekli gösterilmiş, yalnızca bir taraf olumsuzlanmış, sonuç bağlacı zıtlığa dönüp süre değişmiş ya da sebep-sonuç tersine çevrilmiş."
+ },
+ {
+  "id": "tr051",
+  "topic": "en-tr",
+  "q": "Climate scientists predict that sea levels will continue to rise for centuries, even if greenhouse gas emissions are reduced dramatically in the near future.",
+  "options": [
+   "İklim bilimciler, yakın gelecekte sera gazı salımları büyük ölçüde azaltılsa bile deniz seviyelerinin yüzyıllar boyunca düşmeye devam edeceğini öngörmektedir.",
+   "İklim bilimciler, yakın gelecekte sera gazı salımları büyük ölçüde azaltılmadıkça deniz seviyelerinin yüzyıllar boyunca yükselmeye devam edeceğini öngörmektedir.",
+   "İklim bilimciler, yakın gelecekte sera gazı salımları büyük ölçüde azaltılsa bile deniz seviyelerinin yüzyıllar boyunca yükselmeye devam edeceğini öngörmektedir.",
+   "İklim bilimciler, deniz seviyeleri yüzyıllardır yükseldiği için sera gazı salımlarının yakın gelecekte büyük ölçüde azaltılması gerektiğini öngörmektedir.",
+   "İklim bilimciler, yakın gelecekte sera gazı salımları büyük ölçüde azaltılırsa deniz seviyelerinin yükselmesinin duracağını öngörmektedir."
+  ],
+  "answer": "İklim bilimciler, yakın gelecekte sera gazı salımları büyük ölçüde azaltılsa bile deniz seviyelerinin yüzyıllar boyunca yükselmeye devam edeceğini öngörmektedir.",
+  "why": "'Even if' (-se bile) yükselişin salımlar azaltılsa da süreceğini söyler. Diğerlerinde 'even if' 'if' ya da 'unless' koşuluna dönmüş, 'rise' 'düşme' olmuş ya da cümle bir neden ve zorunluluk cümlesine çevrilmiş."
+ },
+ {
+  "id": "tr052",
+  "topic": "en-tr",
+  "q": "The author's first novel, published when she was only nineteen, received little attention at the time but is now regarded as a classic.",
+  "options": [
+   "Yazarın henüz on dokuz yaşındayken yazdığı son romanı o dönemde pek ilgi görmedi, ancak bugün bir klasik olarak kabul edilmektedir.",
+   "Yazarın henüz on dokuz yaşındayken yayımlanan ilk romanı o dönemde büyük ilgi gördü ve bugün de bir klasik olarak kabul edilmektedir.",
+   "Yazarın on dokuz yıl önce yayımlanan ilk romanı o dönemde pek ilgi görmedi, ancak bugün bir klasik olarak kabul edilmektedir.",
+   "Yazarın henüz on dokuz yaşındayken yayımlanan ilk romanı o dönemde pek ilgi görmedi, ancak bugün bir klasik olarak kabul edilmektedir.",
+   "Yazarın henüz on dokuz yaşındayken yayımlanan ilk romanı o dönemde pek ilgi görmediği için bugün de bir klasik olarak kabul edilmemektedir."
+  ],
+  "answer": "Yazarın henüz on dokuz yaşındayken yayımlanan ilk romanı o dönemde pek ilgi görmedi, ancak bugün bir klasik olarak kabul edilmektedir.",
+  "why": "'Little attention' (pek ilgi görmedi) ile 'now regarded as a classic' arasındaki zıtlık ve ortaç 'published when she was only nineteen' korunmalı. Diğerlerinde ilgi 'büyük' olmuş, zıtlık nedene dönüp klasiklik reddedilmiş, 'first' 'son' olmuş ya da yaş bilgisi 'on dokuz yıl önce' olmuş."
+ },
+ {
+  "id": "tr053",
+  "topic": "en-tr",
+  "q": "Some researchers argue that the benefits of genetically modified crops outweigh their risks, while others insist that their long-term effects are still unknown.",
+  "options": [
+   "Bazı araştırmacılar genetiği değiştirilmiş ürünlerin yararlarının risklerinden ağır bastığını savunurken, diğerleri bu ürünlerin uzun vadeli etkilerinin hâlâ bilinmediğinde ısrar etmektedir.",
+   "Tüm araştırmacılar genetiği değiştirilmiş ürünlerin yararlarının risklerinden ağır bastığını ve uzun vadeli etkilerinin artık bilindiğini kabul etmektedir.",
+   "Bazı araştırmacılar genetiği değiştirilmiş ürünlerin yararlarının risklerinden ağır bastığını savunurken, diğerleri bu ürünlerin kısa vadeli etkilerinin hâlâ bilinmediğinde ısrar etmektedir.",
+   "Bazı araştırmacılar genetiği değiştirilmiş ürünlerin risklerinin yararlarından ağır bastığını savunurken, diğerleri bu ürünlerin uzun vadeli etkilerinin hâlâ bilinmediğinde ısrar etmektedir.",
+   "Bazı araştırmacılar genetiği değiştirilmiş ürünlerin uzun vadeli etkileri hâlâ bilinmediği için yararlarının risklerinden ağır bastığını savunmaktadır."
+  ],
+  "answer": "Bazı araştırmacılar genetiği değiştirilmiş ürünlerin yararlarının risklerinden ağır bastığını savunurken, diğerleri bu ürünlerin uzun vadeli etkilerinin hâlâ bilinmediğinde ısrar etmektedir.",
+  "why": "'Some... while others' iki karşıt görüş grubunu verir; 'outweigh' yararların ağır bastığını söyler. Diğerlerinde yarar ve risk yer değiştirmiş, 'some' 'tüm' olup görüş ayrılığı kaldırılmış, 'long-term' 'kısa vadeli' olmuş ya da iki görüş tek bir neden-sonuç cümlesine dönüştürülmüş."
+ },
+ {
+  "id": "tr054",
+  "topic": "en-tr",
+  "q": "Had it not been for the invention of the telescope, astronomers would never have discovered that Jupiter has its own moons.",
+  "options": [
+   "Teleskop icat edilmemiş olsaydı, gökbilimciler Jüpiter'in kendi uydularına sahip olduğunu asla keşfedemezlerdi.",
+   "Teleskop icat edilmemiş olsaydı, gökbilimciler Jüpiter'in kendi uydularına sahip olmadığını asla keşfedemezlerdi.",
+   "Teleskop icat edilmemiş olsaydı bile gökbilimciler Jüpiter'in kendi uydularına sahip olduğunu keşfedebilirlerdi.",
+   "Teleskop icat edilmemiş olsaydı, gökbilimciler Jüpiter'in kendi uydularına sahip olduğunu belki daha geç keşfederlerdi.",
+   "Teleskop icat edildiği için gökbilimciler Jüpiter'in kendi uydularına sahip olmadığını keşfettiler."
+  ],
+  "answer": "Teleskop icat edilmemiş olsaydı, gökbilimciler Jüpiter'in kendi uydularına sahip olduğunu asla keşfedemezlerdi.",
+  "why": "'Had it not been for' (-memiş olsaydı) gerçek dışı geçmiş koşuldur; 'never' keşfin teleskopsuz imkânsız olduğunu vurgular. Diğerlerinde koşul gerçek nedene dönüp bulgu olumsuzlanmış, 'bile... keşfedebilirlerdi' ile anlam tersine dönmüş, 'never' 'belki daha geç' olmuş ya da keşfedilen bilgi olumsuzlanmış."
+ },
+ {
+  "id": "tr055",
+  "topic": "en-tr",
+  "q": "Exercise not only strengthens the heart and muscles but also releases chemicals in the brain that can reduce feelings of anxiety.",
+  "options": [
+   "Egzersiz yalnızca kalbi ve kasları güçlendirir; beyinde kaygı duygularını azaltan kimyasallar üzerinde hiçbir etkisi yoktur.",
+   "Egzersiz yalnızca kalbi ve kasları güçlendirmekle kalmaz, aynı zamanda beyinde kaygı duygularını kesinlikle ortadan kaldıran kimyasalların salgılanmasını da sağlar.",
+   "Beyinde kaygı duygularını azaltabilen kimyasallar yalnızca kalbi ve kasları güçlendirmekle kalmaz, aynı zamanda egzersiz yapmayı da kolaylaştırır.",
+   "Egzersiz kalbi ve kasları güçlendirir, ancak beyinde kaygı duygularını artırabilen kimyasalların salgılanmasına da yol açar.",
+   "Egzersiz yalnızca kalbi ve kasları güçlendirmekle kalmaz, aynı zamanda beyinde kaygı duygularını azaltabilen kimyasalların salgılanmasını da sağlar."
+  ],
+  "answer": "Egzersiz yalnızca kalbi ve kasları güçlendirmekle kalmaz, aynı zamanda beyinde kaygı duygularını azaltabilen kimyasalların salgılanmasını da sağlar.",
+  "why": "'Not only... but also' iki olumlu etkiyi ekler; sıfat cümleciğindeki 'can reduce' olasılık bildirir. Diğerlerinde 'reduce' 'artırabilen' olmuş, ikinci etki reddedilmiş, 'can reduce' 'kesinlikle ortadan kaldıran' olmuş ya da özne egzersizden kimyasallara kaydırılmış."
+ },
+ {
+  "id": "tr056",
+  "topic": "en-tr",
+  "q": "Archaeologists believe that the cave paintings, estimated to be around 40,000 years old, were created for ritual rather than decorative purposes.",
+  "options": [
+   "Arkeologlar, yaklaşık 40.000 yıllık olduğu kesin olarak bilinen mağara resimlerinin süsleme amacıyla değil, ritüel amaçlarla yapıldığını kanıtlamıştır.",
+   "Arkeologlar, yaklaşık 40.000 yıllık olduğu tahmin edilen mağara resimlerinin hem ritüel hem de süsleme amacıyla yapıldığına inanmaktadır.",
+   "Arkeologlar, yaklaşık 40.000 yıllık olduğu tahmin edilen mağara resimlerinin ritüel amaçlarla değil, süsleme amacıyla yapıldığına inanmaktadır.",
+   "Arkeologlar, yaklaşık 40.000 yıllık olduğu tahmin edilen mağara resimlerinin süsleme amacıyla değil, ritüel amaçlarla yapıldığına inanmaktadır.",
+   "Arkeologlar, yaklaşık 4.000 yıllık olduğu tahmin edilen mağara resimlerinin süsleme amacıyla değil, ritüel amaçlarla yapıldığına inanmaktadır."
+  ],
+  "answer": "Arkeologlar, yaklaşık 40.000 yıllık olduğu tahmin edilen mağara resimlerinin süsleme amacıyla değil, ritüel amaçlarla yapıldığına inanmaktadır.",
+  "why": "'Rather than' (... değil, ...) amaçlardan birini dışlar; 'estimated' ve 'believe' ihtiyatlı ifadelerdir. Diğerlerinde amaçlar yer değiştirmiş, 'rather than' 'hem... hem de' olmuş, tahmin kesinliğe ve inanç kanıta dönmüş ya da yaş 4.000 olmuş."
+ },
+ {
+  "id": "tr057",
+  "topic": "en-tr",
+  "q": "As a result of improved sanitation and vaccination programmes, life expectancy in many parts of the world has increased considerably over the last century.",
+  "options": [
+   "İyileştirilmiş sanitasyon ve aşılama programlarına rağmen dünyanın pek çok yerinde ortalama yaşam süresi son yüzyılda önemli ölçüde azalmıştır.",
+   "İyileştirilmiş sanitasyon ve aşılama programlarının bir sonucu olarak dünyanın pek çok yerinde ortalama yaşam süresi önümüzdeki yüzyılda önemli ölçüde artacaktır.",
+   "Dünyanın pek çok yerinde ortalama yaşam süresi son yüzyılda önemli ölçüde arttığı için sanitasyon ve aşılama programları iyileştirilmiştir.",
+   "İyileştirilmiş sanitasyon ve aşılama programlarının bir sonucu olarak dünyanın birkaç yerinde ortalama yaşam süresi son yüzyılda biraz artmıştır.",
+   "İyileştirilmiş sanitasyon ve aşılama programlarının bir sonucu olarak dünyanın pek çok yerinde ortalama yaşam süresi son yüzyılda önemli ölçüde artmıştır."
+  ],
+  "answer": "İyileştirilmiş sanitasyon ve aşılama programlarının bir sonucu olarak dünyanın pek çok yerinde ortalama yaşam süresi son yüzyılda önemli ölçüde artmıştır.",
+  "why": "'As a result of' (... sonucu olarak) neden bildirir; 'many parts', 'considerably' ve 'over the last century' korunmalı. Diğerlerinde neden zıtlığa dönüp yaşam süresi azalmış, niceleyici ve derece zayıflatılmış, sebep-sonuç tersine çevrilmiş ya da zaman geleceğe taşınmış."
+ },
+ {
+  "id": "tr058",
+  "topic": "en-tr",
+  "q": "The company decided to relocate its factory abroad, where labour costs are lower, despite strong protests from local workers.",
+  "options": [
+   "Şirket, yerel işçilerin güçlü desteğiyle fabrikasını işçilik maliyetlerinin daha düşük olduğu yurt dışına taşımaya karar verdi.",
+   "Şirket, yerel işçilerin güçlü protestolarına rağmen fabrikasını işçilik maliyetlerinin daha yüksek olduğu yurt dışına taşımaya karar verdi.",
+   "Şirket, yerel işçilerin güçlü protestolarına rağmen fabrikasını işçilik maliyetlerinin daha düşük olduğu yurt dışına taşımaya karar verdi.",
+   "Şirket, yerel işçilerin güçlü protestoları nedeniyle fabrikasını yurt dışına taşıma kararından vazgeçti.",
+   "Şirket, yerel işçilerin güçlü protestolarına rağmen fabrikasını işçilik maliyetlerinin daha düşük olduğu yurt dışına taşımayı düşünebilir."
+  ],
+  "answer": "Şirket, yerel işçilerin güçlü protestolarına rağmen fabrikasını işçilik maliyetlerinin daha düşük olduğu yurt dışına taşımaya karar verdi.",
+  "why": "'Despite' (-e rağmen), 'where labour costs are lower' (maliyetlerin daha düşük olduğu) ve 'decided' (karar verdi) korunmalı. Diğerlerinde zıtlık nedene dönüp karar iptal edilmiş, 'lower' 'yüksek' olmuş, 'protests' 'destek' olmuş ya da kesin karar olasılığa çevrilmiş."
+ },
+ {
+  "id": "tr059",
+  "topic": "en-tr",
+  "q": "Only after the earthquake did the authorities realise how poorly many of the buildings in the region had been constructed.",
+  "options": [
+   "Yetkililer bölgedeki binaların yalnızca birkaçının kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+   "Yetkililer bölgedeki binaların çoğunu ancak depremden sonra kötü bir şekilde yeniden inşa etti.",
+   "Yetkililer bölgedeki binaların çoğunun ne kadar sağlam inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+   "Yetkililer bölgedeki binaların çoğunun ne kadar kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+   "Yetkililer bölgedeki binaların çoğunun ne kadar kötü inşa edilmiş olduğunu depremden çok önce fark etmişti."
+  ],
+  "answer": "Yetkililer bölgedeki binaların çoğunun ne kadar kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+  "why": "Devrik 'Only after... did' yapısı 'ancak ... -den sonra' ile verilir; 'many' ve 'poorly' korunmalı. Diğerlerinde zaman 'çok önce' olmuş, 'poorly' 'sağlam' olmuş, 'many' 'yalnızca birkaçı' olmuş ya da 'realise' 'yeniden inşa etti' olmuş."
+ },
+ {
+  "id": "tr060",
+  "topic": "en-tr",
+  "q": "Although sugar was once considered a luxury that only the wealthy could afford, it is now one of the cheapest and most widely consumed foods.",
+  "options": [
+   "Şeker bir zamanlar herkesin karşılayabildiği ucuz bir gıda olarak görülse de bugün yalnızca zenginlerin karşılayabildiği bir lükstür.",
+   "Şeker bir zamanlar yalnızca zenginlerin karşılayabildiği bir lüks olarak görülse de bugün en ucuz ve en yaygın tüketilen gıdalardan biridir.",
+   "Şeker bir zamanlar yalnızca zenginlerin karşılayabildiği bir lüks olarak görülse de bugün en ucuz ama en az tüketilen gıdalardan biridir.",
+   "Şeker bir zamanlar yalnızca zenginlerin karşılayabildiği bir lüks olarak görülse de gelecekte en ucuz ve en yaygın tüketilen gıdalardan biri olabilir.",
+   "Şeker bir zamanlar yalnızca zenginlerin karşılayabildiği bir lüks olarak görüldüğü için bugün en pahalı gıdalardan biridir."
+  ],
+  "answer": "Şeker bir zamanlar yalnızca zenginlerin karşılayabildiği bir lüks olarak görülse de bugün en ucuz ve en yaygın tüketilen gıdalardan biridir.",
+  "why": "'Although' ile geçmiş (lüks) ve bugün (en ucuz, en yaygın) arasında zıtlık kurulur. Diğerlerinde geçmiş ve bugün yer değiştirmiş, zıtlık nedene dönüp 'en pahalı' denmiş, 'most widely' 'en az' olmuş ya da 'now' 'gelecekte... olabilir' olmuş."
+ },
+ {
+  "id": "tr061",
+  "topic": "tr-en",
+  "q": "Son yıllarda yapılan araştırmalar, düzenli olarak kitap okuyan yaşlı bireylerin bilişsel gerilemeyi daha geç yaşadığını ortaya koymuştur.",
+  "options": [
+   "Research conducted in recent years has revealed that elderly individuals experience cognitive decline later, which is why they read books regularly.",
+   "Research conducted in recent years has revealed that elderly individuals who read books regularly experience cognitive decline later.",
+   "Research conducted in recent years has revealed that elderly individuals who rarely read books experience cognitive decline later.",
+   "Research conducted in recent years has revealed that elderly individuals who read books regularly experience cognitive decline earlier.",
+   "Research conducted in recent years may reveal that elderly individuals who read books regularly experience cognitive decline later."
+  ],
+  "answer": "Research conducted in recent years has revealed that elderly individuals who read books regularly experience cognitive decline later.",
+  "why": "'Ortaya koymuştur' present perfect (has revealed), 'düzenli olarak okuyan' sıfat cümleciği ve 'daha geç' korunmalı. Diğerlerinde 'later' 'earlier' olmuş, 'regularly' 'rarely' olmuş, kesin bulgu 'may reveal' ile olasılığa dönmüş ya da sebep-sonuç tersine çevrilmiş."
+ },
+ {
+  "id": "tr062",
+  "topic": "tr-en",
+  "q": "Okyanus akıntılarındaki değişiklikler yalnızca deniz yaşamını etkilemekle kalmaz, aynı zamanda kıyı bölgelerindeki hava koşullarını da önemli ölçüde değiştirebilir.",
+  "options": [
+   "Changes in ocean currents not only affect marine life but have also significantly altered weather conditions in inland regions.",
+   "Changes in ocean currents only affect marine life in coastal regions, where weather conditions have significantly altered them.",
+   "Changes in ocean currents not only affect marine life but can also significantly alter weather conditions in coastal regions.",
+   "Changes in ocean currents affect marine life, but they cannot significantly alter weather conditions in coastal regions.",
+   "Changes in weather conditions in coastal regions not only affect marine life but can also significantly alter ocean currents."
+  ],
+  "answer": "Changes in ocean currents not only affect marine life but can also significantly alter weather conditions in coastal regions.",
+  "why": "'Yalnızca... -makla kalmaz, aynı zamanda... da' yapısı 'not only... but also' ile, '-ebilir' 'can' ile verilir. Diğerlerinde ikinci etki olumsuzlanmış, yapı ve anlam bozulmuş, kiplik present perfecte dönüp 'kıyı' 'inland' olmuş ya da akıntılar ile hava koşulları yer değiştirmiş."
+ },
+ {
+  "id": "tr063",
+  "topic": "tr-en",
+  "q": "Hükümetin uyguladığı tasarruf önlemleri bütçe açığını azaltmış olsa da işsizliğin artmasına neden olduğu için geniş çapta eleştirilmiştir.",
+  "options": [
+   "Although the austerity measures implemented by the government have reduced the budget deficit, they have been widely criticised because they caused unemployment to rise.",
+   "Although the austerity measures implemented by the government have increased the budget deficit, they have been widely criticised because they caused unemployment to rise.",
+   "Because the austerity measures implemented by the government have reduced the budget deficit, they have been widely praised even though they caused unemployment to rise.",
+   "Although the austerity measures implemented by the government may reduce the budget deficit, they will be widely criticised if they cause unemployment to rise.",
+   "Although the austerity measures implemented by the government have reduced the budget deficit, they have been criticised by only a few people because they caused unemployment to fall."
+  ],
+  "answer": "Although the austerity measures implemented by the government have reduced the budget deficit, they have been widely criticised because they caused unemployment to rise.",
+  "why": "'-miş olsa da' zıtlık (although), '-dığı için' neden (because) ve 'geniş çapta eleştirilmiştir' korunmalı. Diğerlerinde zıtlık nedene, eleştiri övgüye dönmüş, 'azaltmış' 'increased' olmuş, 'geniş çapta' 'only a few' ve 'artması' 'fall' olmuş ya da geçmiş olgu geleceğe yönelik koşula çevrilmiş."
+ },
+ {
+  "id": "tr064",
+  "topic": "tr-en",
+  "q": "Uzmanlar, çocukların ekran başında geçirdiği sürenin sınırlandırılmaması hâlinde uyku sorunlarının daha da yaygınlaşacağı konusunda uyarıyor.",
+  "options": [
+   "Experts warn that unless children's sleep problems are treated, the time they spend in front of screens will increase even further.",
+   "Experts warn that if the time children spend in front of screens is limited, sleep problems will become even more widespread.",
+   "Experts warn that unless the time children spend in front of screens is limited, sleep problems will become less common.",
+   "Experts warn that unless the time children spend in front of screens is limited, sleep problems will become even more widespread.",
+   "Experts warn that since the time children spend in front of screens has not been limited, sleep problems have become even more widespread."
+  ],
+  "answer": "Experts warn that unless the time children spend in front of screens is limited, sleep problems will become even more widespread.",
+  "why": "'Sınırlandırılmaması hâlinde' olumsuz koşuldur (unless... is limited) ve sonuç gelecek zamandadır. Diğerlerinde koşul olumluya dönmüş, 'daha da yaygınlaşacak' 'less common' olmuş, koşul geçmişteki bir nedene çevrilmiş ya da koşul ile sonuç yer değiştirmiş."
+ },
+ {
+  "id": "tr065",
+  "topic": "tr-en",
+  "q": "Bilim insanlarının çoğu, insan faaliyetlerinin iklim değişikliğinin başlıca nedeni olduğu konusunda hemfikir olsa da değişimin hızı konusunda görüş ayrılıkları sürmektedir.",
+  "options": [
+   "Although most scientists agree on the pace of climate change, disagreements persist over whether human activities are its main cause.",
+   "Although most scientists agree that human activities are the main cause of climate change, disagreements persist over the pace of the change.",
+   "Since most scientists agree that human activities are the main cause of climate change, there are no longer disagreements over the pace of the change.",
+   "Although few scientists agree that human activities are the main cause of climate change, disagreements persist over the pace of the change.",
+   "Although most scientists agree that human activities are one of the minor causes of climate change, disagreements persist over the pace of the change."
+  ],
+  "answer": "Although most scientists agree that human activities are the main cause of climate change, disagreements persist over the pace of the change.",
+  "why": "'Çoğu' (most), 'başlıca neden' (main cause) ve '-se de' zıtlığı korunmalı. Diğerlerinde zıtlık nedene dönüp görüş ayrılığı reddedilmiş, 'most' 'few' olmuş, 'main' 'minor' olmuş ya da uzlaşılan ve tartışılan konular yer değiştirmiş."
+ },
+ {
+  "id": "tr066",
+  "topic": "tr-en",
+  "q": "On sekizinci yüzyılda inşa edilen ve yıllarca terk edilmiş hâlde kalan saray, kapsamlı bir restorasyonun ardından geçen ay ziyarete açıldı.",
+  "options": [
+   "The palace, which was restored in the eighteenth century and remained abandoned for years, was opened to visitors last month without any restoration.",
+   "The palace, which was built in the eighteenth century and remained abandoned for years, was opened to visitors last month before an extensive restoration began.",
+   "The palace, which was built in the eighteenth century and remained abandoned for years, will be opened to visitors next month following an extensive restoration.",
+   "The palace, which was built in the eighteenth century and has been visited for years, was abandoned last month following an extensive restoration.",
+   "The palace, which was built in the eighteenth century and remained abandoned for years, was opened to visitors last month following an extensive restoration."
+  ],
+  "answer": "The palace, which was built in the eighteenth century and remained abandoned for years, was opened to visitors last month following an extensive restoration.",
+  "why": "Sıfat cümleciği ('inşa edilen ve terk edilmiş hâlde kalan') ve ana yüklem 'geçen ay ziyarete açıldı' ile 'restorasyonun ardından' korunmalı. Diğerlerinde zaman geleceğe taşınmış, terk edilme ile ziyaret yer değiştirmiş, restorasyon reddedilmiş ya da 'ardından' 'before' olmuş."
+ },
+ {
+  "id": "tr067",
+  "topic": "tr-en",
+  "q": "İnsan beyninin yalnızca yüzde onunu kullandığımız yönündeki yaygın inanış, sinirbilimciler tarafından defalarca çürütülmüştür.",
+  "options": [
+   "The popular belief that we use at least ten per cent of the human brain has been repeatedly refuted by neuroscientists.",
+   "Neuroscientists have repeatedly claimed that we use only ten per cent of the human brain, contrary to popular belief.",
+   "The popular belief that we use only ten per cent of the human brain has been repeatedly confirmed by neuroscientists.",
+   "The popular belief that we use only ten per cent of the human brain has rarely been questioned by neuroscientists.",
+   "The popular belief that we use only ten per cent of the human brain has been repeatedly refuted by neuroscientists."
+  ],
+  "answer": "The popular belief that we use only ten per cent of the human brain has been repeatedly refuted by neuroscientists.",
+  "why": "Edilgen 'çürütülmüştür' (has been refuted) ve 'defalarca' (repeatedly) korunmalı. Diğerlerinde 'refuted' 'confirmed' olmuş, iddia sinirbilimcilere atfedilmiş, 'only' 'at least' olmuş ya da 'defalarca çürütülmüş' 'rarely questioned' olmuş."
+ },
+ {
+  "id": "tr068",
+  "topic": "tr-en",
+  "q": "Gelişmiş ülkelerde doğum oranları düştükçe, emeklilik sistemlerini finanse edecek çalışan nüfus da giderek azalmaktadır.",
+  "options": [
+   "As birth rates rise in developed countries, the working population that will finance pension systems is also gradually shrinking.",
+   "As the working population that finances pension systems shrinks in developed countries, birth rates are also gradually falling.",
+   "As birth rates fall in developed countries, the working population that will finance pension systems is gradually growing.",
+   "As birth rates fall in developed countries, the working population that will finance pension systems is also gradually shrinking.",
+   "Although birth rates are falling in developing countries, the working population that will finance pension systems is not shrinking."
+  ],
+  "answer": "As birth rates fall in developed countries, the working population that will finance pension systems is also gradually shrinking.",
+  "why": "'-dikçe' (as) iki eşzamanlı değişimi bağlar: doğum oranı düşer, çalışan nüfus azalır. Diğerlerinde 'düştükçe' 'rise' olmuş, 'azalmaktadır' 'growing' olmuş, bağlaç zıtlığa ve 'gelişmiş' 'developing'e dönmüş ya da neden ile sonuç yer değiştirmiş."
+ },
+ {
+  "id": "tr069",
+  "topic": "tr-en",
+  "q": "Kuraklığa dayanıklı tohum türlerinin geliştirilmesi, su kıtlığı yaşanan bölgelerde tarımsal verimliliği artırmanın en etkili yollarından biri olarak görülmektedir.",
+  "options": [
+   "The development of drought-resistant seed varieties is seen as the only effective way of increasing agricultural productivity in regions experiencing water shortages.",
+   "The development of drought-resistant seed varieties is seen as one of the least effective ways of increasing agricultural productivity in regions experiencing water shortages.",
+   "The development of drought-resistant seed varieties has been proven to be the most effective way of increasing agricultural productivity in regions with abundant water.",
+   "Increasing agricultural productivity in regions experiencing water shortages is seen as one of the most effective ways of developing drought-resistant seed varieties.",
+   "The development of drought-resistant seed varieties is seen as one of the most effective ways of increasing agricultural productivity in regions experiencing water shortages."
+  ],
+  "answer": "The development of drought-resistant seed varieties is seen as one of the most effective ways of increasing agricultural productivity in regions experiencing water shortages.",
+  "why": "'En etkili yollarından biri' (one of the most effective ways) ve 'görülmektedir' (is seen as) korunmalı. Diğerlerinde 'one of' 'the only' olmuş, 'most' 'least' olmuş, görüş kanıta ve 'su kıtlığı' 'abundant water'a dönmüş ya da amaç ile araç yer değiştirmiş."
+ },
+ {
+  "id": "tr070",
+  "topic": "tr-en",
+  "q": "Antik Yunan'da tiyatro yalnızca bir eğlence aracı değil, aynı zamanda vatandaşların toplumsal ve ahlaki sorunları tartıştığı bir platformdu.",
+  "options": [
+   "In ancient Greece, theatre may have been not merely a means of entertainment but also a platform on which citizens discussed social and moral issues.",
+   "In ancient Greece, theatre was merely a means of entertainment rather than a platform on which citizens discussed social and moral issues.",
+   "In ancient Greece, theatre was not merely a means of entertainment but also a platform on which citizens avoided discussing social and moral issues.",
+   "In ancient Greece, theatre was not a means of entertainment but a platform on which only politicians discussed social and moral issues.",
+   "In ancient Greece, theatre was not merely a means of entertainment but also a platform on which citizens discussed social and moral issues."
+  ],
+  "answer": "In ancient Greece, theatre was not merely a means of entertainment but also a platform on which citizens discussed social and moral issues.",
+  "why": "'Yalnızca... değil, aynı zamanda' 'not merely... but also' ile verilir; iki işlev de geçerlidir ve yüklem kesin bir geçmiş bildirir. Diğerlerinde ikinci işlev dışlanmış, eğlence işlevi reddedilip özne 'politicians' olmuş, 'tartıştığı' 'avoided' olmuş ya da kesin bilgi 'may have been' ile olasılığa çevrilmiş."
+ },
+ {
+  "id": "tr071",
+  "topic": "tr-en",
+  "q": "Eğer antibiyotikler gereksiz yere reçete edilmeye devam ederse, basit enfeksiyonlar bile gelecekte tedavi edilemez hâle gelebilir.",
+  "options": [
+   "If antibiotics continue to be prescribed unnecessarily, even simple infections will certainly become treatable in the future.",
+   "Because antibiotics have been prescribed unnecessarily, even simple infections have become untreatable.",
+   "If antibiotics continue to be prescribed unnecessarily, only complex infections may become untreatable in the future.",
+   "If antibiotics continue to be prescribed unnecessarily, even simple infections may become untreatable in the future.",
+   "Unless antibiotics continue to be prescribed, even simple infections may become untreatable in the future."
+  ],
+  "answer": "If antibiotics continue to be prescribed unnecessarily, even simple infections may become untreatable in the future.",
+  "why": "'Eğer... -se' koşul, 'bile' (even) ve '-ebilir' (may) korunmalı. Diğerlerinde 'basit... bile' 'only complex' olmuş, koşul 'unless' ile tersine çevrilip 'gereksiz yere' atılmış, koşul gerçekleşmiş bir nedene dönmüş ya da 'tedavi edilemez' 'treatable' ve 'may' 'certainly' olmuş."
+ },
+ {
+  "id": "tr072",
+  "topic": "tr-en",
+  "q": "Pek çok ekonomist, asgari ücretteki ani bir artışın küçük işletmeleri çalışan sayısını azaltmaya zorlayabileceğini ileri sürmektedir.",
+  "options": [
+   "Many economists argue that small businesses could force a sudden increase in the minimum wage by reducing their number of employees.",
+   "Many economists argue that a gradual increase in the minimum wage could force small businesses to reduce their number of employees.",
+   "Many economists argue that a sudden increase in the minimum wage could encourage small businesses to increase their number of employees.",
+   "Few economists argue that a sudden increase in the minimum wage could force small businesses to reduce their number of employees.",
+   "Many economists argue that a sudden increase in the minimum wage could force small businesses to reduce their number of employees."
+  ],
+  "answer": "Many economists argue that a sudden increase in the minimum wage could force small businesses to reduce their number of employees.",
+  "why": "'Pek çok' (many), 'ani' (sudden), '-abileceği' (could) ve 'azaltmaya zorlamak' korunmalı. Diğerlerinde 'many' 'few' olmuş, 'sudden' 'gradual' olmuş, zorlama teşvike ve azaltma artırmaya dönmüş ya da etkileyen ile etkilenen yer değiştirmiş."
+ },
+ {
+  "id": "tr073",
+  "topic": "tr-en",
+  "q": "Arkeologlar, bölgede bulunan çanak çömlek parçalarının, kentin sanıldığından çok daha eski olduğunu gösterdiğini belirtmektedir.",
+  "options": [
+   "Archaeologists state that the pottery fragments found in the area are much older than the city was thought to be.",
+   "Archaeologists state that the pottery fragments found in the area show that the city is much younger than was thought.",
+   "Archaeologists state that the pottery fragments found in the area do not show whether the city is older than was thought.",
+   "Archaeologists state that the pottery fragments found in the area show that the city is much older than was thought.",
+   "Archaeologists state that the pottery fragments found in the area show that the city is slightly older than was thought."
+  ],
+  "answer": "Archaeologists state that the pottery fragments found in the area show that the city is much older than was thought.",
+  "why": "Karşılaştırma kentin yaşıyla ilgilidir: 'sanıldığından çok daha eski' (much older than was thought). Diğerlerinde 'older' 'younger' olmuş, 'çok daha' 'slightly' olmuş, karşılaştırılan şey parçalara kaymış ya da bulgu belirsizliğe çevrilmiş."
+ },
+ {
+  "id": "tr074",
+  "topic": "tr-en",
+  "q": "Uykusuzluk, dikkat ve hafızayı olumsuz etkilemesinin yanı sıra bağışıklık sistemini de zayıflatarak kişiyi hastalıklara karşı daha savunmasız bırakır.",
+  "options": [
+   "In addition to adversely affecting attention and memory, sleep deprivation may weaken the immune system, but it does not make a person more vulnerable to illness.",
+   "Because the immune system is weakened, sleep deprivation adversely affects attention and memory and leaves a person more vulnerable to illness.",
+   "Although sleep deprivation adversely affects attention and memory, it strengthens the immune system, leaving a person less vulnerable to illness.",
+   "In addition to adversely affecting attention and memory, sleep deprivation also weakens the immune system, leaving a person more vulnerable to illness.",
+   "In addition to positively affecting attention and memory, sleep deprivation also weakens the immune system, leaving a person more vulnerable to illness."
+  ],
+  "answer": "In addition to adversely affecting attention and memory, sleep deprivation also weakens the immune system, leaving a person more vulnerable to illness.",
+  "why": "'-in yanı sıra' (in addition to) ekleme, '-arak' (leaving) sonuç bildirir. Diğerlerinde ekleme zıtlığa dönüp bağışıklık güçlenmiş, kesinlik 'may' ile zayıflatılıp sonuç reddedilmiş, neden-sonuç ilişkisi değiştirilmiş ya da 'olumsuz' 'positively' olmuş."
+ },
+ {
+  "id": "tr075",
+  "topic": "tr-en",
+  "q": "Yeni metro hattı tamamlandığında, şehir merkezi ile havalimanı arasındaki yolculuk süresinin yarı yarıya kısalması beklenmektedir.",
+  "options": [
+   "When the new metro line is completed, the journey time between the city centre and the airport is expected to double.",
+   "When the new metro line is completed, the journey time between the city centre and the airport is expected to be cut by half.",
+   "Since the new metro line was completed, the journey time between the city centre and the airport has been cut by half.",
+   "When the new metro line is completed, the journey time between the city centre and the airport is expected to be cut by a third.",
+   "Even if the new metro line is completed, the journey time between the city centre and the airport is not expected to be cut by half."
+  ],
+  "answer": "When the new metro line is completed, the journey time between the city centre and the airport is expected to be cut by half.",
+  "why": "'Tamamlandığında' gelecekteki bir zamanı, 'beklenmektedir' beklentiyi, 'yarı yarıya' oranı bildirir. Diğerlerinde olay geçmişte tamamlanmış ve gerçekleşmiş sayılmış, kısalma iki katına çıkmaya dönmüş, beklenti olumsuzlanmış ya da oran üçte bir olmuş."
+ },
+ {
+  "id": "tr076",
+  "topic": "tr-en",
+  "q": "Yapılan anketlere göre gençlerin çoğu, haberleri geleneksel gazetelerden değil, sosyal medya aracılığıyla takip etmektedir.",
+  "options": [
+   "According to surveys, most young people no longer follow the news, either through social media or traditional newspapers.",
+   "According to surveys, most young people follow the news through social media rather than traditional newspapers.",
+   "According to surveys, most young people follow the news through traditional newspapers rather than social media.",
+   "According to surveys, most young people follow the news through both social media and traditional newspapers.",
+   "According to surveys, few young people follow the news through social media rather than traditional newspapers."
+  ],
+  "answer": "According to surveys, most young people follow the news through social media rather than traditional newspapers.",
+  "why": "'Çoğu' (most) ve '... değil, ...' yapısı (rather than) korunmalı. Diğerlerinde kaynaklar yer değiştirmiş, 'most' 'few' olmuş, 'rather than' 'both... and' olmuş ya da haber takibi tamamen reddedilmiş."
+ },
+ {
+  "id": "tr077",
+  "topic": "tr-en",
+  "q": "Mars'ta bir zamanlar sıvı suyun bulunduğuna dair kanıtlar, gezegenin geçmişte yaşamı destekleyebilmiş olabileceği ihtimalini güçlendirmektedir.",
+  "options": [
+   "Evidence that liquid water still exists on Mars strengthens the possibility that the planet can support life today.",
+   "Evidence that liquid water once existed on Mars proves that the planet supported life in the past.",
+   "Evidence that liquid water once existed on Mars strengthens the possibility that the planet may have been able to support life in the past.",
+   "Evidence that life once existed on Mars strengthens the possibility that the planet may have had liquid water in the past.",
+   "Evidence that liquid water once existed on Mars weakens the possibility that the planet may have been able to support life in the past."
+  ],
+  "answer": "Evidence that liquid water once existed on Mars strengthens the possibility that the planet may have been able to support life in the past.",
+  "why": "'Bir zamanlar' (once), 'ihtimalini güçlendirmek' (strengthens the possibility) ve '-ebilmiş olabileceği' (may have been able to) korunmalı. Diğerlerinde zaman şimdiye taşınmış, 'güçlendirmek' 'weakens' olmuş, ihtimal kesin kanıta dönmüş ya da su ile yaşam yer değiştirmiş."
+ },
+ {
+  "id": "tr078",
+  "topic": "tr-en",
+  "q": "Kadınların iş gücüne katılım oranı son elli yılda belirgin şekilde artmış olsa da üst düzey yönetim pozisyonlarında hâlâ yetersiz temsil edilmektedirler.",
+  "options": [
+   "Although women's participation in the workforce has increased slightly over the last five years, they are still under-represented in senior management positions.",
+   "Although women's participation in the workforce has decreased markedly over the last fifty years, they are still under-represented in senior management positions.",
+   "Although women are well represented in senior management positions, their participation in the workforce has not increased over the last fifty years.",
+   "Although women's participation in the workforce has increased markedly over the last fifty years, they are still under-represented in senior management positions.",
+   "Since women's participation in the workforce has increased markedly over the last fifty years, they are now well represented in senior management positions."
+  ],
+  "answer": "Although women's participation in the workforce has increased markedly over the last fifty years, they are still under-represented in senior management positions.",
+  "why": "'-miş olsa da' zıtlık, 'belirgin şekilde artmış' ve 'hâlâ yetersiz temsil' korunmalı. Diğerlerinde zıtlık nedene dönüp temsil yeterli sayılmış, 'artmış' 'decreased' olmuş, 'belirgin' ve 'elli' 'slightly' ve 'five' olmuş ya da iki yan yer değiştirip anlam ters çevrilmiş."
+ },
+ {
+  "id": "tr079",
+  "topic": "tr-en",
+  "q": "Fosil yakıtların yakılmasıyla açığa çıkan karbondioksit, atmosferde ısıyı hapsederek küresel ısınmaya katkıda bulunur.",
+  "options": [
+   "The carbon dioxide absorbed by burning fossil fuels contributes to global warming by trapping heat in the atmosphere.",
+   "The carbon dioxide released by burning fossil fuels contributes to global warming by trapping heat in the atmosphere.",
+   "The carbon dioxide released by burning fossil fuels may contribute to global warming, although it does not trap heat in the atmosphere.",
+   "Global warming contributes to the burning of fossil fuels by trapping carbon dioxide in the atmosphere.",
+   "The carbon dioxide released by burning fossil fuels prevents global warming by releasing heat from the atmosphere."
+  ],
+  "answer": "The carbon dioxide released by burning fossil fuels contributes to global warming by trapping heat in the atmosphere.",
+  "why": "Ortaç 'açığa çıkan' (released), '-erek' yöntem (by trapping) ve geniş zaman 'katkıda bulunur' korunmalı. Diğerlerinde katkı engellemeye ve hapsetme salmaya dönmüş, 'released' 'absorbed' olmuş, özne ve nesne yer değiştirmiş ya da yöntem reddedilip kiplik eklenmiş."
+ },
+ {
+  "id": "tr080",
+  "topic": "tr-en",
+  "q": "Dil öğrenmeye ne kadar erken başlanırsa, ana dili konuşanlarınkine yakın bir telaffuz edinme olasılığı o kadar yüksek olur.",
+  "options": [
+   "The earlier one starts learning a language, the more likely one is to acquire a pronunciation close to that of native speakers.",
+   "The later one starts learning a language, the more likely one is to acquire a pronunciation close to that of native speakers.",
+   "However early one starts learning a language, one is unlikely to acquire a pronunciation close to that of native speakers.",
+   "The more one's pronunciation resembles that of native speakers, the earlier one is likely to start learning a language.",
+   "The earlier one starts learning a language, the less likely one is to acquire a pronunciation close to that of native speakers."
+  ],
+  "answer": "The earlier one starts learning a language, the more likely one is to acquire a pronunciation close to that of native speakers.",
+  "why": "'Ne kadar... o kadar' yapısı 'the earlier... the more likely' ile verilir. Diğerlerinde 'erken' 'later' olmuş, 'yüksek' 'less likely' olmuş, neden ile sonuç yer değiştirmiş ya da ilişki 'however early... unlikely' ile reddedilmiş."
+ },
+ {
+  "id": "tr081",
+  "topic": "tr-en",
+  "q": "Osmanlı İmparatorluğu, on altıncı yüzyılda Kanuni Sultan Süleyman döneminde siyasi ve askerî gücünün zirvesine ulaşmış ve üç kıtaya yayılan geniş bir coğrafyayı kontrol etmiştir.",
+  "options": [
+   "The Ottoman Empire reached the peak of its political and military power in the sixteenth century under Suleiman the Magnificent and controlled a vast territory spanning three continents.",
+   "The Ottoman Empire began to lose its political and military power in the sixteenth century under Suleiman the Magnificent, although it still controlled a vast territory spanning three continents.",
+   "The Ottoman Empire reached the peak of its political and military power in the seventeenth century under Suleiman the Magnificent and controlled a vast territory spanning three continents.",
+   "The Ottoman Empire reached the peak of its political and military power in the sixteenth century under Suleiman the Magnificent but controlled only a small territory on a single continent.",
+   "The Ottoman Empire, which controlled a vast territory spanning three continents in the sixteenth century, reached the peak of its power only after Suleiman the Magnificent's reign."
+  ],
+  "answer": "The Ottoman Empire reached the peak of its political and military power in the sixteenth century under Suleiman the Magnificent and controlled a vast territory spanning three continents.",
+  "why": "Zirveye ulaşma Kanuni dönemine ve on altıncı yüzyıla bağlıdır; iki yüklem 've' ile eklenir. Diğerlerinde yüzyıl değişmiş, zirve gerilemeye dönüp zıtlık eklenmiş, 'geniş... üç kıta' 'small... single continent' olmuş ya da zirve Kanuni sonrasına kaydırılmış."
+ },
+ {
+  "id": "tr082",
+  "topic": "tr-en",
+  "q": "Bazı hayvan türleri, yaşam alanlarının hızla yok olması nedeniyle yeni çevre koşullarına uyum sağlayacak zaman bulamamaktadır.",
+  "options": [
+   "Some animal species are unable to find time to adapt to new environmental conditions because their habitats are disappearing rapidly.",
+   "Some animal species were unable to find time to adapt to new environmental conditions because their habitats had disappeared slowly.",
+   "Some animal species are able to adapt quickly to new environmental conditions even though their habitats are disappearing rapidly.",
+   "Some animal species are unable to find time to adapt to new environmental conditions, which is why their habitats are disappearing rapidly.",
+   "Most animal species are unable to find time to adapt to new environmental conditions because their habitats are disappearing rapidly."
+  ],
+  "answer": "Some animal species are unable to find time to adapt to new environmental conditions because their habitats are disappearing rapidly.",
+  "why": "'Bazı' (some), 'nedeniyle' (because) ve 'hızla' (rapidly) korunmalı; zaman şimdiki zamandır. Diğerlerinde 'some' 'most' olmuş, uyum sağlayamama olumluya ve neden zıtlığa dönmüş, sebep-sonuç tersine çevrilmiş ya da zaman geçmişe ve 'hızla' 'slowly'ye dönmüş."
+ },
+ {
+  "id": "tr083",
+  "topic": "tr-en",
+  "q": "Yapay zekâ uygulamalarının sağlık alanında yaygınlaşması, teşhis sürecini hızlandırmakla birlikte hasta mahremiyetine ilişkin ciddi kaygılara da yol açmaktadır.",
+  "options": [
+   "Because the spread of artificial intelligence applications in healthcare speeds up the diagnostic process, it eliminates concerns about patient privacy.",
+   "Although the spread of artificial intelligence applications in healthcare slows down the diagnostic process, it also raises serious concerns about patient privacy.",
+   "Although the spread of artificial intelligence applications in healthcare speeds up the diagnostic process, it also raises serious concerns about patient privacy.",
+   "Although the spread of artificial intelligence applications in healthcare could speed up the diagnostic process, it might also raise serious concerns about doctors' privacy.",
+   "Although the spread of artificial intelligence applications in healthcare speeds up the diagnostic process, it raises only minor concerns about patient privacy."
+  ],
+  "answer": "Although the spread of artificial intelligence applications in healthcare speeds up the diagnostic process, it also raises serious concerns about patient privacy.",
+  "why": "'-makla birlikte' zıtlık (although), 'ciddi kaygılar' ve 'hasta mahremiyeti' korunmalı. Diğerlerinde zıtlık nedene dönüp kaygılar ortadan kalkmış, 'hızlandırmak' 'slows down' olmuş, 'ciddi' 'only minor' olmuş ya da kiplik eklenip 'hasta' 'doctors' olmuş."
+ },
+ {
+  "id": "tr084",
+  "topic": "tr-en",
+  "q": "Rönesans döneminde sanatçılar, Orta Çağ'ın dinî temalarından uzaklaşarak insanı ve doğayı daha gerçekçi bir biçimde tasvir etmeye başladılar.",
+  "options": [
+   "During the Renaissance, artists who had depicted humans and nature realistically began to focus on the religious themes of the Middle Ages.",
+   "During the Renaissance, artists moved away from the religious themes of the Middle Ages, although they continued to depict humans and nature in a less realistic way.",
+   "During the Renaissance, artists returned to the religious themes of the Middle Ages and stopped depicting humans and nature realistically.",
+   "During the Renaissance, artists moved away from the religious themes of the Middle Ages and began to depict humans and nature in a more realistic way.",
+   "During the Middle Ages, artists moved away from the religious themes of the Renaissance and began to depict humans and nature in a more realistic way."
+  ],
+  "answer": "During the Renaissance, artists moved away from the religious themes of the Middle Ages and began to depict humans and nature in a more realistic way.",
+  "why": "'Uzaklaşarak' ve 'daha gerçekçi' ifadeleri Rönesans'taki değişimin yönünü verir. Diğerlerinde uzaklaşma geri dönüşe çevrilmiş, iki dönem yer değiştirmiş, 'daha gerçekçi' 'less realistic' olup zıtlık eklenmiş ya da değişimin yönü tersine çevrilmiş."
+ },
+ {
+  "id": "tr085",
+  "topic": "tr-en",
+  "q": "Hava kirliliğine uzun süre maruz kalmak, yalnızca solunum yolu hastalıklarını değil, kalp krizi ve felç riskini de artırmaktadır.",
+  "options": [
+   "Short-term exposure to air pollution increases the risk not only of respiratory diseases but also of heart attacks and strokes.",
+   "Long-term exposure to air pollution reduces the risk not only of respiratory diseases but also of heart attacks and strokes.",
+   "Long-term exposure to air pollution may increase the risk of respiratory diseases, which in turn cause heart attacks and strokes.",
+   "Long-term exposure to air pollution increases the risk not only of respiratory diseases but also of heart attacks and strokes.",
+   "Long-term exposure to air pollution increases the risk of respiratory diseases but not of heart attacks and strokes."
+  ],
+  "answer": "Long-term exposure to air pollution increases the risk not only of respiratory diseases but also of heart attacks and strokes.",
+  "why": "'Yalnızca... değil, ... de' yapısı 'not only... but also' ile verilir; 'uzun süre' ve 'artırmaktadır' korunmalı. Diğerlerinde ikinci risk dışlanmış, 'uzun süre' 'short-term' olmuş, 'artırmak' 'reduces' olmuş ya da olasılık ve metinde olmayan bir neden zinciri eklenmiş."
+ },
+ {
+  "id": "tr086",
+  "topic": "tr-en",
+  "q": "Tarihçiler, bu antlaşmanın imzalanmasının iki ülke arasındaki uzun süreli düşmanlığı sona erdirmediğini, yalnızca geçici olarak askıya aldığını öne sürmektedir.",
+  "options": [
+   "Historians suggest that the signing of this treaty ended the long-standing hostility between the two countries permanently.",
+   "Historians suggest that the signing of this treaty did not end the brief hostility between the two countries but only suspended it temporarily.",
+   "Historians suggest that the long-standing hostility between the two countries prevented the treaty from being signed and only delayed it temporarily.",
+   "Historians suggest that the signing of this treaty did not end the long-standing hostility between the two countries and even intensified it.",
+   "Historians suggest that the signing of this treaty did not end the long-standing hostility between the two countries but only suspended it temporarily."
+  ],
+  "answer": "Historians suggest that the signing of this treaty did not end the long-standing hostility between the two countries but only suspended it temporarily.",
+  "why": "'Sona erdirmediğini, yalnızca geçici olarak askıya aldığını' iki parçalı bir düzeltme bildirir. Diğerlerinde düşmanlık kalıcı olarak sona ermiş, askıya alma 'intensified' olmuş, antlaşma ile düşmanlığın rolü değiştirilmiş ya da 'uzun süreli' 'brief' olmuş."
+ },
+ {
+  "id": "tr087",
+  "topic": "tr-en",
+  "q": "Birçok gelişmekte olan ülkede, kırsal kesimden kentlere göç eden insanlar genellikle kayıt dışı sektörde düşük ücretli işlerde çalışmak zorunda kalmaktadır.",
+  "options": [
+   "In many developing countries, people who migrate from rural areas to cities often choose to work in well-paid jobs in the formal sector.",
+   "In many developing countries, people who migrate from rural areas to cities often have to work in low-paid jobs in the informal sector.",
+   "In many developing countries, people who migrate from rural areas to cities rarely have to work in low-paid jobs in the informal sector.",
+   "In a few developing countries, people who migrate from rural areas to cities always have to work in low-paid jobs in the informal sector.",
+   "In many developing countries, people who migrate from cities to rural areas often have to work in low-paid jobs in the informal sector."
+  ],
+  "answer": "In many developing countries, people who migrate from rural areas to cities often have to work in low-paid jobs in the informal sector.",
+  "why": "Göçün yönü (kırsaldan kente), 'genellikle' (often) ve 'zorunda kalmak' (have to) korunmalı. Diğerlerinde göçün yönü tersine dönmüş, 'often' 'rarely' olmuş, zorunluluk tercihe ve işler iyi ücretli resmî sektöre dönmüş ya da 'birçok' 'a few', 'genellikle' 'always' olmuş."
+ },
+ {
+  "id": "tr088",
+  "topic": "tr-en",
+  "q": "Okul öncesi eğitime erişimi olan çocukların ilkokulda akranlarına göre daha başarılı oldukları birçok çalışmada gösterilmiştir.",
+  "options": [
+   "A few studies have suggested that children who have access to pre-school education are as successful in primary school as their peers.",
+   "Many studies have shown that children who have access to pre-school education are more successful in primary school than their peers.",
+   "Many studies have shown that children who have access to pre-school education are less successful in primary school than their peers.",
+   "Many studies have shown that children who have no access to pre-school education are more successful in primary school than their peers.",
+   "Many studies have shown that children who are more successful in primary school than their peers are given access to pre-school education."
+  ],
+  "answer": "Many studies have shown that children who have access to pre-school education are more successful in primary school than their peers.",
+  "why": "'Birçok çalışmada gösterilmiştir' (many studies have shown), sıfat cümleciği 'erişimi olan' ve 'daha başarılı' korunmalı. Diğerlerinde erişim olumsuzlanmış, 'birçok' 'a few' ve üstünlük eşitlik olmuş, sebep-sonuç tersine çevrilmiş ya da 'daha başarılı' 'less successful' olmuş."
+ },
+ {
+  "id": "tr089",
+  "topic": "tr-en",
+  "q": "Volkanik patlamalar, atmosfere büyük miktarda kül ve gaz salarak birkaç yıl boyunca küresel sıcaklıkların düşmesine neden olabilir.",
+  "options": [
+   "Volcanic eruptions always cause global temperatures to fall for several years, although they release little ash and gas into the atmosphere.",
+   "Volcanic eruptions can cause global temperatures to rise for several years by releasing large amounts of ash and gas into the atmosphere.",
+   "Falling global temperatures can cause volcanic eruptions for several years by releasing large amounts of ash and gas into the atmosphere.",
+   "Volcanic eruptions can cause global temperatures to fall for several centuries by releasing small amounts of ash and gas into the atmosphere.",
+   "Volcanic eruptions can cause global temperatures to fall for several years by releasing large amounts of ash and gas into the atmosphere."
+  ],
+  "answer": "Volcanic eruptions can cause global temperatures to fall for several years by releasing large amounts of ash and gas into the atmosphere.",
+  "why": "'-arak' yöntem (by releasing), 'düşmesine' (fall), 'birkaç yıl' ve '-abilir' (can) korunmalı. Diğerlerinde 'düşme' 'rise' olmuş, süre ve miktar değişmiş, 'can' 'always' olup yöntem zıtlığa dönmüş ya da neden ile sonuç yer değiştirmiş."
+ },
+ {
+  "id": "tr090",
+  "topic": "tr-en",
+  "q": "Ekonomik krizler sırasında insanlar harcamalarını kısmaya eğilim gösterdiğinden, lüks tüketim mallarına olan talep genellikle keskin bir düşüş yaşar.",
+  "options": [
+   "Since people tend to increase their spending during economic crises, demand for luxury consumer goods usually falls slightly.",
+   "Since people tend to cut back on their spending during economic crises, demand for basic consumer goods usually falls sharply.",
+   "Since demand for luxury consumer goods usually falls sharply during economic crises, people tend to cut back on their spending.",
+   "Since people tend to cut back on their spending during economic crises, demand for luxury consumer goods usually falls sharply.",
+   "Although people tend to cut back on their spending during economic crises, demand for luxury consumer goods usually rises sharply."
+  ],
+  "answer": "Since people tend to cut back on their spending during economic crises, demand for luxury consumer goods usually falls sharply.",
+  "why": "'-diğinden' neden (since), 'lüks' (luxury) ve 'keskin bir düşüş' (falls sharply) korunmalı. Diğerlerinde neden zıtlığa dönüp talep artmış, 'luxury' 'basic' olmuş, 'kısmak' 'increase' ve 'keskin' 'slightly' olmuş ya da neden ile sonuç yer değiştirmiş."
+ },
+ {
+  "id": "tr091",
+  "topic": "tr-en",
+  "q": "İnternetin yaygınlaşmasından önce, bilimsel makalelere erişim büyük ölçüde üniversite kütüphanelerinin abonelikleriyle sınırlıydı.",
+  "options": [
+   "Before the spread of the internet, university libraries largely limited their subscriptions to scientific articles.",
+   "Before the spread of the internet, access to scientific articles was largely unlimited thanks to the subscriptions of university libraries.",
+   "Before the spread of the internet, access to scientific articles was only partly dependent on the subscriptions of university libraries.",
+   "Since the spread of the internet, access to scientific articles has been largely limited to the subscriptions of university libraries.",
+   "Before the spread of the internet, access to scientific articles was largely limited to the subscriptions of university libraries."
+  ],
+  "answer": "Before the spread of the internet, access to scientific articles was largely limited to the subscriptions of university libraries.",
+  "why": "'-den önce' (before), 'büyük ölçüde' (largely) ve 'sınırlıydı' (was limited) korunmalı. Diğerlerinde 'önce' 'since' olmuş, 'büyük ölçüde' 'only partly' olmuş, sınırlanan şey erişimden aboneliklere kaymış ya da 'sınırlı' 'unlimited' olmuş."
+ },
+ {
+  "id": "tr092",
+  "topic": "tr-en",
+  "q": "Depresyon tedavisinde ilaçlar etkili olabilmekle birlikte, en iyi sonuçlar genellikle ilaç tedavisinin psikoterapiyle birleştirildiği durumlarda elde edilmektedir.",
+  "options": [
+   "Because medication is effective in treating depression, psychotherapy is usually unnecessary for achieving the best results.",
+   "Although medication can be effective in treating depression, the best results are usually achieved when drug treatment is combined with psychotherapy.",
+   "Although psychotherapy can be effective in treating depression, the best results are usually achieved when it is combined with physical exercise.",
+   "Although medication can be effective in treating depression, the best results are usually achieved when psychotherapy is used instead of drug treatment.",
+   "Although medication can be effective in treating depression, the best results are always achieved when drug treatment is combined with psychotherapy."
+  ],
+  "answer": "Although medication can be effective in treating depression, the best results are usually achieved when drug treatment is combined with psychotherapy.",
+  "why": "'-mekle birlikte' zıtlık (although), 'genellikle' (usually) ve 'birleştirildiği' (combined with) korunmalı. Diğerlerinde zıtlık nedene dönüp psikoterapi gereksiz sayılmış, birleştirme 'instead of' olmuş, 'usually' 'always' olmuş ya da ilaç yerine psikoterapi ve egzersiz konmuş."
+ },
+ {
+  "id": "tr093",
+  "topic": "tr-en",
+  "q": "Çin Seddi, tek bir hükümdar döneminde değil, yüzyıllar boyunca farklı hanedanlar tarafından aşamalı olarak inşa edilmiştir.",
+  "options": [
+   "The Great Wall of China was built rapidly during the reign of a single ruler rather than over centuries by different dynasties.",
+   "The Great Wall of China may have been built gradually over centuries by different dynasties, although most historians attribute it to a single ruler.",
+   "The Great Wall of China was built gradually over centuries by different dynasties rather than during the reign of a single ruler.",
+   "The Great Wall of China was built gradually over centuries by a single dynasty rather than during the reign of one ruler.",
+   "The Great Wall of China was destroyed gradually over centuries by different dynasties rather than during the reign of a single ruler."
+  ],
+  "answer": "The Great Wall of China was built gradually over centuries by different dynasties rather than during the reign of a single ruler.",
+  "why": "'... değil, ...' yapısı 'rather than' ile verilir; inşa eden 'farklı hanedanlar'dır ve yüklem kesin bir edilgendir. Diğerlerinde karşıtlığın iki yanı yer değiştirmiş, 'farklı hanedanlar' 'a single dynasty' olmuş, 'inşa edilmiş' 'destroyed' olmuş ya da kesin bilgi olasılığa çevrilip metinde olmayan bir görüş eklenmiş."
+ },
+ {
+  "id": "tr094",
+  "topic": "tr-en",
+  "q": "Mikroplastikler artık yalnızca okyanuslarda değil, içme suyunda, gıdalarda ve hatta insan kanında da tespit edilmektedir.",
+  "options": [
+   "Microplastics were once detected not only in the oceans but also in drinking water, food and even human blood.",
+   "Microplastics are now being detected only in drinking water, food and human blood, not in the oceans.",
+   "Microplastics are now being detected not only in the oceans but also in drinking water, food and even human blood.",
+   "Microplastics are now being detected in the oceans but not in drinking water, food or human blood.",
+   "Microplastics may soon be detected not only in the oceans but also in drinking water, food and even human blood."
+  ],
+  "answer": "Microplastics are now being detected not only in the oceans but also in drinking water, food and even human blood.",
+  "why": "'Artık' (now), 'yalnızca... değil, ... da' (not only... but also) ve 'hatta' (even) korunmalı. Diğerlerinde ikinci kısım olumsuzlanmış, 'artık' 'once' ile geçmişe taşınmış, okyanuslar dışlanmış ya da gerçekleşen tespit 'may soon' ile olasılığa çevrilmiş."
+ },
+ {
+  "id": "tr095",
+  "topic": "tr-en",
+  "q": "Bazı dilbilimciler, dünyada konuşulan yaklaşık yedi bin dilin yarısının bu yüzyılın sonuna kadar yok olabileceğini tahmin etmektedir.",
+  "options": [
+   "Some linguists estimate that almost all of the roughly seven thousand languages spoken in the world could disappear by the end of this century.",
+   "Some linguists estimate that half of the roughly seven thousand languages spoken in the world could disappear by the end of this century.",
+   "Some linguists estimate that half of the roughly seven thousand languages spoken in the world disappeared by the end of the last century.",
+   "Most linguists estimate that half of the roughly seven thousand languages spoken in the world could disappear by the end of this century.",
+   "Some linguists estimate that half of the roughly seven thousand languages spoken in the world will certainly survive beyond the end of this century."
+  ],
+  "answer": "Some linguists estimate that half of the roughly seven thousand languages spoken in the world could disappear by the end of this century.",
+  "why": "'Bazı' (some), 'yarısı' (half), 'bu yüzyılın sonuna kadar' ve '-abileceği' (could) korunmalı. Diğerlerinde 'some' 'most' olmuş, 'half' 'almost all' olmuş, tahmin geçmiş yüzyıla taşınmış ya da yok olma 'certainly survive' ile tersine çevrilmiş."
+ },
+ {
+  "id": "tr096",
+  "topic": "tr-en",
+  "q": "Kentlerdeki yeşil alanların artırılması, yalnızca hava kalitesini iyileştirmekle kalmayıp sakinlerin ruh sağlığına da olumlu katkı sağlamaktadır.",
+  "options": [
+   "Increasing green spaces in cities not only improves air quality but also makes a positive contribution to residents' mental health.",
+   "Increasing green spaces in cities improves air quality but has no effect on residents' mental health.",
+   "Increasing green spaces in cities not only improves air quality but also harms residents' mental health.",
+   "Residents with better mental health not only improve air quality but also contribute to increasing green spaces in cities.",
+   "Reducing green spaces in cities not only improves air quality but also makes a positive contribution to residents' mental health."
+  ],
+  "answer": "Increasing green spaces in cities not only improves air quality but also makes a positive contribution to residents' mental health.",
+  "why": "'Yalnızca... -mekle kalmayıp... da' 'not only... but also' ile verilir; iki etki de olumludur. Diğerlerinde ikinci etki reddedilmiş, 'artırılması' 'reducing' olmuş, 'olumlu katkı' 'harms' olmuş ya da özne ile etkilenen yer değiştirmiş."
+ },
+ {
+  "id": "tr097",
+  "topic": "tr-en",
+  "q": "Çalışmaya katılan gönüllülerin hiçbiri, kendilerine verilen hapın aslında etkisiz bir plasebo olduğunun farkında değildi.",
+  "options": [
+   "Few of the volunteers participating in the study were aware that the pill they had been given was actually an ineffective placebo.",
+   "None of the volunteers participating in the study were aware that the pill they had been given was actually an ineffective placebo.",
+   "None of the researchers conducting the study were aware that the pill they had given the volunteers was actually an ineffective placebo.",
+   "None of the volunteers participating in the study were aware that the pill they had been given was actually an effective drug.",
+   "All of the volunteers participating in the study were aware that the pill they had been given was actually an ineffective placebo."
+  ],
+  "answer": "None of the volunteers participating in the study were aware that the pill they had been given was actually an ineffective placebo.",
+  "why": "'Hiçbiri... farkında değildi' 'none of... were aware' ile verilir. Diğerlerinde 'none' 'all' ya da 'few' olmuş (few, birkaçının farkında olduğunu ima eder), 'etkisiz plasebo' 'effective drug' olmuş ya da farkında olmayanlar gönüllülerden araştırmacılara kaydırılmış."
+ },
+ {
+  "id": "tr098",
+  "topic": "tr-en",
+  "q": "Telefonun icadı, insanların uzak mesafelerde anında iletişim kurmasını sağlayarak iş dünyasında köklü değişikliklere yol açmıştır.",
+  "options": [
+   "The invention of the telephone may bring about fundamental changes in the business world by enabling people to communicate instantly over long distances.",
+   "The invention of the telephone brought about fundamental changes in the business world by enabling people to communicate instantly over short distances.",
+   "The invention of the telephone brought about only minor changes in the business world, although it enabled people to communicate instantly over long distances.",
+   "The invention of the telephone brought about fundamental changes in the business world by enabling people to communicate instantly over long distances.",
+   "Fundamental changes in the business world led to the invention of the telephone, which enabled people to communicate instantly over long distances."
+  ],
+  "answer": "The invention of the telephone brought about fundamental changes in the business world by enabling people to communicate instantly over long distances.",
+  "why": "'-arak' yöntem (by enabling), 'köklü değişiklikler' ve 'yol açmıştır' (brought about) korunmalı. Diğerlerinde 'köklü' 'only minor' olup zıtlık eklenmiş, sebep-sonuç tersine çevrilmiş, geçmiş olgu 'may bring about' olmuş ya da 'uzak' 'short' olmuş."
+ },
+ {
+  "id": "tr099",
+  "topic": "tr-en",
+  "q": "Uzun süreli stresin, vücudun kortizol düzeyini yükselterek kalp hastalıkları ve obezite gibi sorunlara zemin hazırladığı bilinmektedir.",
+  "options": [
+   "It is known that long-term stress paves the way for problems such as heart disease and obesity by lowering the body's cortisol levels.",
+   "It is thought that short-term stress may prevent problems such as heart disease and obesity by raising the body's cortisol levels.",
+   "It is known that long-term stress paves the way for problems such as heart disease and obesity by raising the body's cortisol levels.",
+   "It is not yet known whether long-term stress paves the way for problems such as heart disease and obesity by raising the body's cortisol levels.",
+   "It is known that heart disease and obesity pave the way for long-term stress by raising the body's cortisol levels."
+  ],
+  "answer": "It is known that long-term stress paves the way for problems such as heart disease and obesity by raising the body's cortisol levels.",
+  "why": "'Bilinmektedir' (it is known), 'uzun süreli' ve 'yükselterek' (by raising) korunmalı. Diğerlerinde 'yükseltmek' 'lowering' olmuş, 'uzun süreli' 'short-term' ve 'zemin hazırlamak' 'prevent' olmuş, neden ile sonuç yer değiştirmiş ya da bilgi belirsizliğe çevrilmiş."
+ },
+ {
+  "id": "tr100",
+  "topic": "tr-en",
+  "q": "Birinci Dünya Savaşı'nın ardından imzalanan barış antlaşmaları, kalıcı bir barış sağlamak yerine yeni çatışmaların tohumlarını ekmiştir.",
+  "options": [
+   "The peace treaties signed before the First World War sowed the seeds of new conflicts instead of ensuring a lasting peace.",
+   "The peace treaties signed after the First World War sowed the seeds of new conflicts instead of ensuring a lasting peace.",
+   "New conflicts that broke out after the First World War prevented the peace treaties from ensuring a lasting peace.",
+   "The peace treaties signed after the First World War sowed the seeds of new conflicts as well as ensuring a lasting peace.",
+   "The peace treaties signed after the First World War ensured a lasting peace and prevented new conflicts."
+  ],
+  "answer": "The peace treaties signed after the First World War sowed the seeds of new conflicts instead of ensuring a lasting peace.",
+  "why": "'-mek yerine' (instead of) iki sonuçtan birini dışlar; 'ardından' (after) korunmalı. Diğerlerinde dışlanan sonuç gerçekleşmiş sayılmış, 'after' 'before' olmuş, 'instead of' 'as well as' olmuş ya da özne antlaşmalardan çatışmalara kaydırılıp sebep-sonuç değiştirilmiş."
+ },
+ {
+  "id": "tr101",
+  "topic": "tr-en",
+  "q": "Elektrikli araçların satışı hızla artsa da şarj istasyonlarının yetersizliği pek çok tüketiciyi bu araçları satın almaktan alıkoymaktadır.",
+  "options": [
+   "Although sales of electric vehicles are rising rapidly, the shortage of charging stations is preventing many consumers from buying these vehicles.",
+   "Although sales of electric vehicles are rising rapidly, the shortage of charging stations is preventing few consumers from buying these vehicles.",
+   "Although sales of electric vehicles are falling rapidly, the shortage of charging stations is preventing many consumers from buying these vehicles.",
+   "Because sales of electric vehicles are rising rapidly, the number of charging stations is encouraging many consumers to buy these vehicles.",
+   "Although sales of electric vehicles are rising rapidly, the shortage of charging stations prevented many consumers from buying these vehicles in the past."
+  ],
+  "answer": "Although sales of electric vehicles are rising rapidly, the shortage of charging stations is preventing many consumers from buying these vehicles.",
+  "why": "'-se de' zıtlık (although), 'pek çok' (many) ve şimdiki zaman 'alıkoymaktadır' (is preventing) korunmalı. Diğerlerinde zıtlık nedene ve alıkoyma teşvike dönmüş, 'artsa' 'falling' olmuş, 'many' 'few' olmuş ya da zaman geçmişe taşınmış."
+ },
+ {
+  "id": "tr102",
+  "topic": "tr-en",
+  "q": "Pek çok bitki türü tozlaşma için belirli böcek türlerine bağımlı olduğundan, bu böceklerin yok olması bitkilerin de yok olmasına yol açabilir.",
+  "options": [
+   "Since many plant species depend on specific insect species for pollination, the extinction of these insects has already led to the extinction of the plants.",
+   "Since many insect species depend on specific plant species for food, the extinction of these plants could lead to the extinction of the insects as well.",
+   "Since many plant species depend on specific insect species for pollination, the extinction of these insects could lead to the extinction of the plants as well.",
+   "Since few plant species depend on specific insect species for pollination, the extinction of these insects could lead to the extinction of the plants as well.",
+   "Although many plant species depend on specific insect species for pollination, the extinction of these insects would not affect the plants."
+  ],
+  "answer": "Since many plant species depend on specific insect species for pollination, the extinction of these insects could lead to the extinction of the plants as well.",
+  "why": "'-dığından' neden (since), 'pek çok' (many) ve '-abilir' (could) korunmalı. Diğerlerinde neden zıtlığa dönüp etki reddedilmiş, 'many' 'few' olmuş, bitki ve böcek yer değiştirmiş ya da olasılık gerçekleşmiş bir olguya çevrilmiş."
+ },
+ {
+  "id": "tr103",
+  "topic": "tr-en",
+  "q": "Sosyal psikologlar, insanların bir grubun içindeyken tek başına olduklarından daha riskli kararlar alma eğiliminde olduklarını gözlemlemişlerdir.",
+  "options": [
+   "Social psychologists have observed that people who make riskier decisions tend to prefer being in a group rather than alone.",
+   "Social psychologists have observed that people tend to make riskier decisions when they are in a group than when they are alone.",
+   "Social psychologists have observed that people tend to make riskier decisions when they are alone than when they are in a group.",
+   "Social psychologists have observed that people tend to make safer decisions when they are in a group than when they are alone.",
+   "Social psychologists have observed that people always make riskier decisions when they are in a group than when they are alone."
+  ],
+  "answer": "Social psychologists have observed that people tend to make riskier decisions when they are in a group than when they are alone.",
+  "why": "Karşılaştırma grup içi (daha riskli) ile tek başınalık arasındadır; 'eğiliminde' (tend to) korunmalı. Diğerlerinde 'riskier' 'safer' olmuş, durumlar yer değiştirmiş, 'tend to' 'always' olmuş ya da sebep-sonuç tersine çevrilmiş."
+ },
+ {
+  "id": "tr104",
+  "topic": "tr-en",
+  "q": "Gelir eşitsizliği ne kadar büyükse toplumdaki sosyal güven düzeyinin o kadar düşük olduğu birçok ülkede gözlemlenmiştir.",
+  "options": [
+   "It has been observed in a few countries that income inequality has no effect on the level of social trust in society.",
+   "It has been observed in many countries that income inequality grows because the level of social trust in society is low.",
+   "It has been observed in many countries that the smaller income inequality is, the lower the level of social trust in society is.",
+   "It has been observed in many countries that the greater income inequality is, the higher the level of social trust in society is.",
+   "It has been observed in many countries that the greater income inequality is, the lower the level of social trust in society is."
+  ],
+  "answer": "It has been observed in many countries that the greater income inequality is, the lower the level of social trust in society is.",
+  "why": "'Ne kadar... o kadar' karşılaştırması 'the greater... the lower' ile verilir; gözlem bir eşlik ilişkisidir, nedensellik değil. Diğerlerinde 'lower' 'higher' ya da 'greater' 'smaller' olmuş, ilişki reddedilip 'birçok' 'a few' olmuş ya da ilişki tek yönlü bir nedenselliğe çevrilmiş."
+ },
+ {
+  "id": "tr105",
+  "topic": "tr-en",
+  "q": "Bu bölgede yapılan kazılarda ortaya çıkarılan aletler, insanların burada sanıldığından en az on bin yıl önce yaşadığını göstermektedir.",
+  "options": [
+   "The tools uncovered in excavations in this region show that humans lived here at most ten thousand years earlier than was thought.",
+   "The tools uncovered in excavations in this region show that humans lived here at least ten thousand years earlier than was thought.",
+   "The tools uncovered in excavations in this region show that humans lived here at least ten thousand years ago, as was thought.",
+   "The tools uncovered in excavations in this region show that humans lived here ten thousand years later than was thought.",
+   "The tools uncovered in excavations in this region may suggest that humans lived here at least a thousand years earlier than was thought."
+  ],
+  "answer": "The tools uncovered in excavations in this region show that humans lived here at least ten thousand years earlier than was thought.",
+  "why": "'Sanıldığından en az on bin yıl önce' (at least ten thousand years earlier than was thought) bir karşılaştırmadır. Diğerlerinde 'at least' 'at most' olmuş, 'önce' 'later' olmuş, karşılaştırma kaldırılıp beklentiyle uyum söylenmiş ya da kesinlik 'may suggest' ile azaltılıp süre bin yıla inmiş."
+ },
+ {
+  "id": "tr106",
+  "topic": "tr-en",
+  "q": "Hükümet, enflasyonla mücadele etmek amacıyla bazı temel gıda ürünlerinden alınan vergileri geçici olarak kaldırma kararı almıştır.",
+  "options": [
+   "The government has decided to temporarily remove the taxes on some basic food products because inflation has been brought under control.",
+   "The government has decided to permanently remove the taxes on some basic food products in order to combat inflation.",
+   "The government has decided to temporarily raise the taxes on some basic food products in order to combat inflation.",
+   "The government has decided to temporarily remove the taxes on some basic food products in order to combat inflation.",
+   "The government has decided to temporarily remove the taxes on all luxury products in order to combat inflation."
+  ],
+  "answer": "The government has decided to temporarily remove the taxes on some basic food products in order to combat inflation.",
+  "why": "'Amacıyla' amaç (in order to), 'geçici olarak' (temporarily) ve 'bazı temel gıda' korunmalı. Diğerlerinde 'temporarily' 'permanently' olmuş, 'kaldırmak' 'raise' olmuş, 'bazı temel gıda' 'all luxury' olmuş ya da amaç bir nedene dönüştürülmüş."
+ },
+ {
+  "id": "tr107",
+  "topic": "tr-en",
+  "q": "Kutuplardaki buzulların erimesi, deniz seviyesini yükseltmenin yanı sıra okyanus akıntılarını da bozarak küresel iklim düzenini tehdit etmektedir.",
+  "options": [
+   "The melting of polar glaciers threatens the global climate system by disrupting ocean currents in addition to raising sea levels.",
+   "The melting of polar glaciers stabilises the global climate system by regulating ocean currents in addition to raising sea levels.",
+   "The melting of polar glaciers could threaten the global climate system by disrupting ocean currents in addition to lowering sea levels.",
+   "Disrupted ocean currents threaten the global climate system by causing polar glaciers to melt and sea levels to rise.",
+   "The melting of polar glaciers threatens the global climate system by raising sea levels, but it does not disrupt ocean currents."
+  ],
+  "answer": "The melting of polar glaciers threatens the global climate system by disrupting ocean currents in addition to raising sea levels.",
+  "why": "'-in yanı sıra' (in addition to) ve '-arak' (by disrupting) iki etkiyi birlikte verir; yüklem kesin şimdiki zamandır. Diğerlerinde ikinci etki reddedilmiş, tehdit 'stabilises' olmuş, neden ile sonuç yer değiştirmiş ya da 'could' eklenip 'yükseltmek' 'lowering' olmuş."
+ },
+ {
+  "id": "tr108",
+  "topic": "tr-en",
+  "q": "Pandemi döneminde uzaktan çalışmaya geçen şirketlerin bir kısmı, verimlilikte beklenmedik bir artış yaşadıklarını bildirmiştir.",
+  "options": [
+   "Some of the companies that switched to remote working after the pandemic reported that they expected an increase in productivity.",
+   "Some of the companies that had experienced an unexpected increase in productivity reported that they switched to remote working during the pandemic.",
+   "Some of the companies that switched to remote working during the pandemic reported that they had experienced an expected decrease in productivity.",
+   "Some of the companies that switched to remote working during the pandemic reported that they had experienced an unexpected increase in productivity.",
+   "Most of the companies that switched to remote working during the pandemic reported that they had experienced an unexpected increase in productivity."
+  ],
+  "answer": "Some of the companies that switched to remote working during the pandemic reported that they had experienced an unexpected increase in productivity.",
+  "why": "'Bir kısmı' (some of), 'döneminde' (during) ve 'beklenmedik bir artış' korunmalı. Diğerlerinde 'some' 'most' olmuş, 'beklenmedik artış' 'expected decrease' olmuş, 'during' 'after' olup yaşanan artış beklentiye dönmüş ya da sıfat cümleciği ile bildirilen bilgi yer değiştirmiş."
+ },
+ {
+  "id": "tr109",
+  "topic": "tr-en",
+  "q": "Erken teşhis edildiğinde birçok kanser türünün başarıyla tedavi edilebildiği göz önüne alındığında, düzenli taramaların önemi açıkça ortaya çıkmaktadır.",
+  "options": [
+   "Considering that many types of cancer can be treated successfully when diagnosed early, the importance of regular screening becomes clear.",
+   "Considering that regular screening is important, many types of cancer must be diagnosed early so that they can be treated successfully.",
+   "Considering that many types of cancer cannot be treated successfully even when diagnosed early, regular screening seems unnecessary.",
+   "Considering that few types of cancer can be treated successfully when diagnosed early, the importance of regular screening becomes clear.",
+   "Considering that many types of cancer can be treated successfully even when diagnosed late, the importance of regular screening becomes questionable."
+  ],
+  "answer": "Considering that many types of cancer can be treated successfully when diagnosed early, the importance of regular screening becomes clear.",
+  "why": "'Göz önüne alındığında' (considering that) gerekçeyi, 'birçok' (many) ve 'erken teşhis edildiğinde' koşulu verir. Diğerlerinde 'many' 'few' olmuş, 'erken' 'late' olup önem sorgulanmış, tedavi olumsuzlanmış ya da gerekçe ile sonuç yer değiştirip zorunluluk eklenmiş."
+ },
+ {
+  "id": "tr110",
+  "topic": "tr-en",
+  "q": "Matematikçiler yüzyıllardır bu problemi çözmeye çalışmış, ancak ilk kesin kanıt ancak 1995 yılında ortaya konabilmiştir.",
+  "options": [
+   "Mathematicians had tried to solve this problem for centuries, but the first definitive proof could only be presented in 1995.",
+   "Mathematicians had tried to solve this problem for centuries, and several definitive proofs were presented long before 1995.",
+   "Because mathematicians had tried to solve this problem for centuries, the first definitive proof was easily presented in 1995.",
+   "Mathematicians have tried to solve this problem since 1995, but no definitive proof has yet been presented.",
+   "Mathematicians had tried to solve this problem for decades, but the first definitive proof could only be presented in 1995."
+  ],
+  "answer": "Mathematicians had tried to solve this problem for centuries, but the first definitive proof could only be presented in 1995.",
+  "why": "'Yüzyıllardır' (for centuries), 'ancak' zıtlığı ve 'ancak 1995 yılında' (could only be presented in 1995) korunmalı. Diğerlerinde çaba 1995'ten başlatılıp kanıt reddedilmiş, kanıtlar 1995'ten çok önceye taşınmış, 'centuries' 'decades' olmuş ya da zıtlık nedene dönüp 'easily' eklenmiş."
+ },
+ {
+  "id": "tr111",
+  "topic": "tr-en",
+  "q": "Göçmen işçilerin gönderdiği paralar, birçok düşük gelirli ülkenin ekonomisinde dış yardımdan daha büyük bir paya sahiptir.",
+  "options": [
+   "The money sent by migrant workers accounts for a larger share of the economies of many high-income countries than foreign aid does.",
+   "The money sent by migrant workers accounts for a larger share of the economies of many low-income countries than foreign aid does.",
+   "The money sent by migrant workers accounts for as large a share of the economies of many low-income countries as foreign aid does.",
+   "Foreign aid accounts for a larger share of the economies of many low-income countries than the money sent by migrant workers does.",
+   "The money sent by migrant workers accounts for a smaller share of the economies of many low-income countries than foreign aid does."
+  ],
+  "answer": "The money sent by migrant workers accounts for a larger share of the economies of many low-income countries than foreign aid does.",
+  "why": "Karşılaştırmada göçmen gelirleri dış yardımdan 'daha büyük' paya sahiptir; 'düşük gelirli' korunmalı. Diğerlerinde 'larger' 'smaller' olmuş, karşılaştırılan kalemler yer değiştirmiş, 'low-income' 'high-income' olmuş ya da üstünlük eşitliğe dönmüş."
+ },
+ {
+  "id": "tr112",
+  "topic": "tr-en",
+  "q": "Arıların dans ederek yiyecek kaynaklarının yerini birbirlerine bildirdiği ilk kez yirminci yüzyılın ortalarında keşfedilmiştir.",
+  "options": [
+   "It was first discovered in the mid-twentieth century that bees communicate the location of food sources to one another by dancing.",
+   "It was first discovered in the mid-nineteenth century that bees communicate the location of food sources to one another by dancing.",
+   "It has not yet been discovered how bees communicate the location of food sources to one another by dancing.",
+   "It was first discovered in the mid-twentieth century that bees communicate the location of predators to one another by dancing.",
+   "It was first discovered in the mid-twentieth century that bees communicate the location of food sources to one another by smell rather than by dancing."
+  ],
+  "answer": "It was first discovered in the mid-twentieth century that bees communicate the location of food sources to one another by dancing.",
+  "why": "'İlk kez... yirminci yüzyılın ortalarında keşfedilmiştir', 'dans ederek' (by dancing) ve 'yiyecek kaynakları' korunmalı. Diğerlerinde yüzyıl değişmiş, 'yiyecek' 'predators' olmuş, yöntem kokuya çevrilip dans dışlanmış ya da keşif olumsuzlanmış."
+ },
+ {
+  "id": "tr113",
+  "topic": "tr-en",
+  "q": "Okuma alışkanlığı kazanmış çocukların kelime dağarcığı, kitap okumayan yaşıtlarınınkinden belirgin şekilde daha geniştir.",
+  "options": [
+   "Children with a significantly larger vocabulary than their peers tend to acquire a reading habit.",
+   "The vocabulary of children who have acquired a reading habit is significantly smaller than that of their peers who do not read books.",
+   "The vocabulary of children who have acquired a reading habit may be slightly larger than that of their peers who do not read books.",
+   "The vocabulary of children who have acquired a reading habit is roughly the same as that of their peers who do not read books.",
+   "The vocabulary of children who have acquired a reading habit is significantly larger than that of their peers who do not read books."
+  ],
+  "answer": "The vocabulary of children who have acquired a reading habit is significantly larger than that of their peers who do not read books.",
+  "why": "Karşılaştırma 'belirgin şekilde daha geniş' (significantly larger than that of) ile kurulur ve kesin bir yargıdır. Diğerlerinde 'larger' 'smaller' olmuş, üstünlük eşitliğe dönmüş, sebep-sonuç tersine çevrilmiş ya da 'may' ve 'slightly' ile hem kesinlik hem derece zayıflatılmış."
+ },
+ {
+  "id": "tr114",
+  "topic": "tr-en",
+  "q": "Rüzgâr türbinleri temiz enerji üretmesine karşın, bazı çevreciler bunların göçmen kuşlar için tehlike oluşturduğunu ileri sürmektedir.",
+  "options": [
+   "Although wind turbines produce clean energy, most environmentalists have proven that they pose a danger to migratory birds.",
+   "Although wind turbines produce clean energy, some environmentalists claim that migratory birds pose a danger to them.",
+   "Although wind turbines do not produce clean energy, some environmentalists claim that they pose a danger to migratory birds.",
+   "Although wind turbines produce clean energy, some environmentalists claim that they pose a danger to migratory birds.",
+   "Because wind turbines produce clean energy, some environmentalists claim that they pose no danger to migratory birds."
+  ],
+  "answer": "Although wind turbines produce clean energy, some environmentalists claim that they pose a danger to migratory birds.",
+  "why": "'-mesine karşın' zıtlık (although), 'bazı' (some) ve 'ileri sürmek' (claim) korunmalı. Diğerlerinde zıtlık nedene dönüp tehlike reddedilmiş, 'some... claim' 'most... have proven' olmuş, tehlikenin yönü tersine çevrilmiş ya da temiz enerji üretimi olumsuzlanmış."
+ },
+ {
+  "id": "tr115",
+  "topic": "tr-en",
+  "q": "Geçen yıl yürürlüğe giren yeni yasa, işverenlerin çalışanlarına mesai saatleri dışında e-posta göndermesini büyük ölçüde yasaklamaktadır.",
+  "options": [
+   "The new law, which came into force last year, completely prohibits employers from sending emails to their employees during working hours.",
+   "The new law, which came into force last year, largely prohibits employees from sending emails to their employers outside working hours.",
+   "The new law, which came into force last year, largely prohibits employers from sending emails to their employees outside working hours.",
+   "The new law, which will come into force next year, largely prohibits employers from sending emails to their employees outside working hours.",
+   "The new law, which came into force last year, largely allows employers to send emails to their employees outside working hours."
+  ],
+  "answer": "The new law, which came into force last year, largely prohibits employers from sending emails to their employees outside working hours.",
+  "why": "Sıfat cümleciği 'geçen yıl yürürlüğe giren', 'büyük ölçüde yasaklamak' ve 'mesai saatleri dışında' korunmalı. Diğerlerinde zaman geleceğe taşınmış, yasak izne dönmüş, 'largely' 'completely' ve 'dışında' 'during' olmuş ya da işveren ile çalışan yer değiştirmiş."
+ },
+ {
+  "id": "tr116",
+  "topic": "tr-en",
+  "q": "Bazı tarihçilere göre Roma İmparatorluğu'nun çöküşü, ani bir olaydan çok yüzyıllar süren yavaş bir gerilemenin sonucuydu.",
+  "options": [
+   "According to some historians, the fall of the Roman Empire was the result of a sudden event rather than a slow decline lasting centuries.",
+   "According to some historians, the fall of the Roman Empire was the result of both a sudden event and a slow decline lasting decades.",
+   "According to some historians, the fall of the Roman Empire was the result of a slow decline lasting centuries rather than a sudden event.",
+   "According to all historians, the fall of the Roman Empire was the result of a slow decline lasting centuries rather than a sudden event.",
+   "According to some historians, the slow decline of the Roman Empire lasting centuries was the result of a sudden event."
+  ],
+  "answer": "According to some historians, the fall of the Roman Empire was the result of a slow decline lasting centuries rather than a sudden event.",
+  "why": "'-den çok' (rather than) iki açıklamadan birini öne çıkarır; 'bazı tarihçilere göre' korunmalı. Diğerlerinde karşıtlığın iki yanı yer değiştirmiş, 'some' 'all' olmuş, 'rather than' 'both... and' ve 'centuries' 'decades' olmuş ya da çöküş ile gerileme arasındaki ilişki tersine çevrilmiş."
+ },
+ {
+  "id": "tr117",
+  "topic": "tr-en",
+  "q": "Gen tedavisi alanındaki gelişmeler umut verici olsa da bu yöntemlerin uzun vadeli güvenliği hakkında daha fazla araştırmaya ihtiyaç vardır.",
+  "options": [
+   "Although developments in the field of gene therapy are promising, more research is needed on the short-term effectiveness of these methods.",
+   "Although developments in the field of gene therapy are disappointing, more research is needed on the long-term safety of these methods.",
+   "Although developments in the field of gene therapy are promising, more research is needed on the long-term safety of these methods.",
+   "Although developments in the field of gene therapy were promising, research on the long-term safety of these methods has already been completed.",
+   "Since developments in the field of gene therapy are promising, no further research is needed on the long-term safety of these methods."
+  ],
+  "answer": "Although developments in the field of gene therapy are promising, more research is needed on the long-term safety of these methods.",
+  "why": "'-se de' zıtlık (although), 'umut verici' (promising) ve 'uzun vadeli güvenlik' korunmalı. Diğerlerinde zıtlık nedene dönüp araştırma gereksiz sayılmış, 'promising' 'disappointing' olmuş, 'uzun vadeli güvenlik' 'short-term effectiveness' olmuş ya da ihtiyaç tamamlanmış bir araştırmaya çevrilmiş."
+ },
+ {
+  "id": "tr118",
+  "topic": "tr-en",
+  "q": "Kıtlık dönemlerinde hayatta kalabilmek için vücudun fazla enerjiyi yağ olarak depolaması, evrimsel açıdan bir avantajdı.",
+  "options": [
+   "Surviving periods of famine was an evolutionary advantage because it allowed the body to burn excess fat as energy.",
+   "Storing excess energy as fat in order to survive periods of famine is still an advantage from an evolutionary point of view.",
+   "Storing excess energy as fat in order to survive periods of famine was an advantage from an evolutionary point of view.",
+   "Storing excess energy as fat in order to survive periods of abundance was an advantage from an evolutionary point of view.",
+   "Storing excess energy as fat in order to survive periods of famine was a disadvantage from an evolutionary point of view."
+  ],
+  "answer": "Storing excess energy as fat in order to survive periods of famine was an advantage from an evolutionary point of view.",
+  "why": "Amaç bildiren '-mek için' (in order to), 'kıtlık' (famine) ve geçmiş zaman 'avantajdı' (was an advantage) korunmalı. Diğerlerinde 'advantage' 'disadvantage' olmuş, 'kıtlık' 'abundance' olmuş, özne ve neden değiştirilip depolama yakmaya dönmüş ya da geçmiş zaman 'is still' ile şimdiye taşınmış."
+ },
+ {
+  "id": "tr119",
+  "topic": "tr-en",
+  "q": "Kahve tüketimi ile uzun ömür arasında bir ilişki bulunmuş olması, kahvenin ömrü uzattığı anlamına gelmez.",
+  "options": [
+   "The fact that a link has been found between coffee consumption and longevity does not mean that coffee prolongs life.",
+   "The fact that a link has been found between coffee consumption and longevity does not mean that coffee shortens life.",
+   "The fact that coffee prolongs life does not mean that a link has been found between coffee consumption and longevity.",
+   "The fact that a link has been found between coffee consumption and longevity means that coffee prolongs life.",
+   "The fact that no link has been found between coffee consumption and longevity means that coffee does not prolong life."
+  ],
+  "answer": "The fact that a link has been found between coffee consumption and longevity does not mean that coffee prolongs life.",
+  "why": "Cümle ilişkinin bulunduğunu, ancak bunun nedensellik anlamına 'gelmediğini' söyler. Diğerlerinde olumsuzluk kaldırılmış, ilişki 'no link' ile reddedilmiş, 'prolongs' 'shortens' olmuş ya da öncül ile sonuç yer değiştirmiş."
+ },
+ {
+  "id": "tr120",
+  "topic": "tr-en",
+  "q": "Dijital okuryazarlık eğitimi verilen öğrencilerin, sahte haberleri tanımada diğer öğrencilere göre çok daha başarılı oldukları görülmüştür.",
+  "options": [
+   "Students who were not given digital literacy training were found to be much more successful at recognising fake news than other students.",
+   "Students who were given digital literacy training were found to be only slightly more successful at recognising fake news than other students.",
+   "Students who were given digital literacy training were found to be much more successful at recognising fake news than other students.",
+   "Students who were given digital literacy training were found to be much less successful at recognising fake news than other students.",
+   "Students who were good at recognising fake news were found to be more willing to receive digital literacy training than other students."
+  ],
+  "answer": "Students who were given digital literacy training were found to be much more successful at recognising fake news than other students.",
+  "why": "Edilgen sıfat cümleciği 'eğitimi verilen' (who were given) ve 'çok daha başarılı' (much more successful) korunmalı. Diğerlerinde 'more' 'less' olmuş, eğitim olumsuzlanmış, 'çok daha' 'only slightly' olmuş ya da sebep-sonuç ilişkisi tersine çevrilmiş."
+ }
+]

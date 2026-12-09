@@ -1,0 +1,1122 @@
+[
+ {
+  "id": "ir001",
+  "topic": "biology",
+  "sentences": [
+   "Honeybees rely on a remarkably precise system of communication to inform their nestmates about the location of profitable food sources.",
+   "When a forager returns to the hive, it performs a so-called waggle dance on the vertical surface of the honeycomb.",
+   "The angle of the dance relative to gravity indicates the direction of the food in relation to the position of the sun.",
+   "Beekeepers, however, value their hives mainly for the honey they produce, which forms a significant part of rural incomes in many regions.",
+   "Meanwhile, the duration of the waggling portion of the dance tells the other workers roughly how far they will need to fly."
+  ],
+  "answer": 4,
+  "why": "Paragraf bal arılarının yiyecek kaynağının yerini birbirine nasıl bildirdiğini (sallanma dansı) anlatıyor. IV. cümle ise arıcıların baldan elde ettiği gelire geçiyor; iletişim konusuyla ilgisi yok. V. cümledeki 'Meanwhile' doğrudan III. cümleye bağlanıyor.",
+  "tr": "Bal arıları, sallanma dansıyla yiyeceğin yönünü ve uzaklığını kovandaki diğer işçilere aktarır."
+ },
+ {
+  "id": "ir002",
+  "topic": "biology",
+  "sentences": [
+   "Tardigrades, microscopic animals often called water bears, are famous for surviving conditions that would quickly kill almost any other organism.",
+   "They were first described in 1773 by a German pastor, who called them little water bears because of their clumsy, bear-like gait.",
+   "When their surroundings dry out, they retract their legs and enter a state called cryptobiosis, reducing their metabolism to almost undetectable levels.",
+   "In this condition, they can withstand extreme temperatures, intense radiation and even the vacuum of outer space for extended periods.",
+   "Once water becomes available again, they rehydrate and resume normal activity within a few hours, apparently without lasting damage."
+  ],
+  "answer": 2,
+  "why": "Paragraf su ayılarının (tardigrad) aşırı koşullarda nasıl hayatta kaldığını anlatıyor. II. cümle ise canlının ilk kez ne zaman tanımlandığına ve adının kökenine, yani tarihsel bir ayrıntıya kayıyor.",
+  "tr": "Su ayıları kuruyunca metabolizmalarını neredeyse durdurarak aşırı koşullara dayanır ve suyla yeniden canlanır."
+ },
+ {
+  "id": "ir003",
+  "topic": "biology",
+  "sentences": [
+   "Batesian mimicry occurs when a harmless species evolves to resemble a harmful or unpleasant one in order to deter predators.",
+   "A familiar example is the hoverfly, whose black and yellow stripes closely resemble those of stinging wasps.",
+   "Birds that have been stung after attacking a wasp tend to leave hoverflies alone as well.",
+   "However, this protection works only as long as the mimics remain less common than the models they copy; otherwise predators learn the deception.",
+   "Wasps also play a valuable ecological role, since many species control crop pests by feeding them to their larvae."
+  ],
+  "answer": 5,
+  "why": "Paragraf zararsız bir türün tehlikeli bir türü taklit ederek korunmasını (Bates taklitçiliği) anlatıyor. V. cümle ise eşek arılarının tarımsal zararlıları kontrol etmedeki ekolojik rolüne geçiyor; taklitçilikle bağı kalmıyor.",
+  "tr": "Zararsız türler, tehlikeli türlere benzeyerek avcılardan korunur; ancak bu koruma taklitçiler azınlıkta kaldığı sürece işe yarar."
+ },
+ {
+  "id": "ir004",
+  "topic": "biology",
+  "sentences": [
+   "Like animals, plants possess internal circadian clocks that allow them to anticipate the daily cycle of light and darkness.",
+   "These clocks regulate a wide range of processes, from the opening of the pores on their leaves to the timing of flowering.",
+   "Photosynthesis converts light energy into chemical energy and takes place mainly in the chloroplasts of leaf cells.",
+   "Experiments show that plants whose internal clocks match the external day grow faster and survive better than those with mismatched rhythms.",
+   "Such findings suggest that an accurate internal timekeeper gives plants a significant competitive advantage in natural environments."
+  ],
+  "answer": 3,
+  "why": "Paragraf bitkilerin iç biyolojik saatlerini ve bunun sağladığı avantajı anlatıyor. III. cümle fotosentezin genel tanımını veriyor; 'light' ve 'leaf' kelimelerini paylaşsa da biyolojik saat konusundan kopuyor.",
+  "tr": "Bitkilerin iç biyolojik saatleri, gün döngüsüne uyum sağlamalarına ve rakiplerine üstün gelmelerine yardımcı olur."
+ },
+ {
+  "id": "ir005",
+  "topic": "biology",
+  "sentences": [
+   "Reef-building corals depend on a close partnership with microscopic algae that live inside the tissues of their polyps.",
+   "The algae supply the coral with sugars produced through photosynthesis, covering most of the animal's energy needs.",
+   "In return, the coral provides the algae with shelter and with nutrients such as nitrogen derived from its waste products.",
+   "Coral reefs also attract millions of tourists every year, making them a major source of revenue for many coastal nations.",
+   "When water temperatures rise too high, however, this partnership breaks down and the corals expel their algae, a process known as bleaching."
+  ],
+  "answer": 4,
+  "why": "Paragraf mercanlar ile algler arasındaki ortak yaşamı ve bu ilişkinin bozulmasını anlatıyor. IV. cümle mercan resiflerinin turizm gelirine değiniyor; ekonomik bir konuya kayıyor.",
+  "tr": "Mercanlar ile içlerinde yaşayan algler karşılıklı fayda ilişkisi içindedir; sıcaklık artınca bu ortaklık bozulur."
+ },
+ {
+  "id": "ir006",
+  "topic": "biology",
+  "sentences": [
+   "Pacific salmon hatch in freshwater streams, migrate to the ocean as juveniles and spend several years feeding at sea.",
+   "When they reach maturity, most of them return to the very stream in which they were born in order to spawn.",
+   "Researchers believe that young salmon memorise the distinctive chemical odour of their home stream before leaving it.",
+   "Years later, adult fish appear to use this stored olfactory memory to select the correct branch at each river junction.",
+   "Salmon is also one of the most widely consumed fish in the world, valued for its high content of omega-3 fatty acids."
+  ],
+  "answer": 5,
+  "why": "Paragraf somonların doğdukları dereye koku hafızasıyla nasıl geri döndüğünü anlatıyor. V. cümle somonun besin değerine ve tüketimine geçerek konudan sapıyor.",
+  "tr": "Somonlar, doğdukları derenin kokusunu hatırlayarak yıllar sonra yumurtlamak için aynı dereye döner."
+ },
+ {
+  "id": "ir007",
+  "topic": "medicine",
+  "sentences": [
+   "Antibiotic resistance arises when bacteria evolve mechanisms that allow them to survive drugs that once killed them easily.",
+   "Every time an antibiotic is used, susceptible bacteria die while the rare resistant ones survive and multiply.",
+   "Penicillin, the first widely used antibiotic, was discovered by accident in 1928 when mould contaminated a bacterial culture.",
+   "For this reason, the unnecessary prescription of antibiotics for viral infections such as the common cold accelerates the problem.",
+   "Health authorities therefore urge doctors to prescribe these drugs only when a bacterial infection has been clearly established."
+  ],
+  "answer": 3,
+  "why": "Paragraf antibiyotik direncinin nasıl oluştuğunu ve gereksiz kullanımın sorunu nasıl büyüttüğünü anlatıyor. III. cümle penisilinin keşif tarihine geçiyor; IV. cümledeki 'For this reason' aslında II. cümleye bağlanıyor.",
+  "tr": "Her antibiyotik kullanımı dirençli bakterileri seçtiği için gereksiz reçeteler direnç sorununu hızlandırır."
+ },
+ {
+  "id": "ir008",
+  "topic": "medicine",
+  "sentences": [
+   "The placebo effect refers to a genuine improvement in symptoms that occurs after a patient receives an inactive treatment.",
+   "Its strength depends largely on the patient's expectations, which are shaped by the doctor's manner and the appearance of the treatment.",
+   "For instance, studies have found that two placebo pills tend to be more effective than one, and injections more effective than pills.",
+   "Brain imaging has also shown that placebos can trigger the release of the body's own painkilling chemicals, known as endorphins.",
+   "Endorphins are also released during intense physical exercise, which partly explains the feeling of euphoria reported by long-distance runners."
+  ],
+  "answer": 5,
+  "why": "Paragraf plasebo etkisini ve bunun beklentiyle ilişkisini anlatıyor. V. cümle, IV. cümledeki 'endorphins' kelimesini alıp egzersiz ve koşucuların mutluluk hissine geçiyor; plasebo konusundan uzaklaşıyor.",
+  "tr": "Plasebo etkisi hastanın beklentisine bağlı gerçek bir iyileşmedir ve beyinde doğal ağrı kesicilerin salgılanmasını tetikleyebilir."
+ },
+ {
+  "id": "ir009",
+  "topic": "medicine",
+  "sentences": [
+   "Herd immunity occurs when a sufficiently large proportion of a population becomes immune to an infectious disease.",
+   "Smallpox vaccination was first developed by Edward Jenner in the late eighteenth century using material taken from cowpox lesions.",
+   "Once this threshold is reached, the pathogen can no longer spread easily, because most of the people it encounters cannot be infected.",
+   "As a result, individuals who cannot be vaccinated, such as newborns or patients with weakened immune systems, are indirectly protected.",
+   "The threshold varies between diseases; highly contagious infections such as measles require immunity in about 95 per cent of the population."
+  ],
+  "answer": 2,
+  "why": "Paragraf sürü bağışıklığının nasıl işlediğini ve eşiğin hastalığa göre değiştiğini anlatıyor. II. cümle çiçek aşısının tarihçesine geçiyor; III. cümledeki 'this threshold' ise I. cümleye gönderme yapıyor.",
+  "tr": "Toplumun yeterli bir kısmı bağışık olduğunda hastalık yayılamaz ve aşılanamayan kişiler de dolaylı olarak korunur."
+ },
+ {
+  "id": "ir010",
+  "topic": "medicine",
+  "sentences": [
+   "Type 2 diabetes develops when the body's cells gradually become less responsive to insulin, the hormone that regulates blood sugar.",
+   "Although genetic factors play a role, the condition is strongly associated with excess body weight and physical inactivity.",
+   "Encouragingly, large clinical trials have shown that modest weight loss and regular exercise can delay or even prevent its onset.",
+   "Type 1 diabetes, by contrast, is an autoimmune disorder that usually appears in childhood and requires lifelong insulin injections.",
+   "In one well-known study, lifestyle changes reduced the risk of developing the disease by more than half among high-risk adults."
+  ],
+  "answer": 4,
+  "why": "Paragraf Tip 2 diyabetin yaşam tarzıyla ilişkisini ve yaşam tarzı değişiklikleriyle önlenebileceğini anlatıyor. IV. cümle Tip 1 diyabete geçiyor; V. cümledeki 'the disease' yine Tip 2'yi kastettiği için akış bozuluyor.",
+  "tr": "Tip 2 diyabet büyük ölçüde kilo ve hareketsizlikle ilişkilidir ve yaşam tarzı değişiklikleriyle geciktirilebilir ya da önlenebilir."
+ },
+ {
+  "id": "ir011",
+  "topic": "medicine",
+  "sentences": [
+   "Hospital-acquired infections affect millions of patients worldwide each year and are a major cause of preventable deaths.",
+   "Many of these infections are transmitted from one patient to another on the hands of healthcare workers.",
+   "Hospitals in many countries are also struggling with staff shortages, as nurses leave the profession because of low pay and long shifts.",
+   "Consequently, regular hand hygiene with soap or an alcohol-based rub is considered the single most effective preventive measure.",
+   "Nevertheless, observational studies repeatedly show that staff clean their hands on fewer than half of the occasions when it is required."
+  ],
+  "answer": 3,
+  "why": "Paragraf hastane enfeksiyonlarının sağlık çalışanlarının elleriyle yayıldığını ve el hijyeninin önemini anlatıyor. III. cümle hemşire açığı ve düşük ücret gibi personel sorunlarına geçiyor.",
+  "tr": "Hastane enfeksiyonlarını önlemenin en etkili yolu el hijyenidir, ancak personel buna yeterince uymamaktadır."
+ },
+ {
+  "id": "ir012",
+  "topic": "medicine",
+  "sentences": [
+   "Although fever is often treated as a problem to be eliminated, it is actually part of the body's defence against infection.",
+   "A raised body temperature slows the reproduction of many bacteria and viruses, which thrive best at normal temperatures.",
+   "Heat also appears to enhance the activity of certain white blood cells, helping the immune system to clear pathogens more quickly.",
+   "For this reason, some physicians argue that moderate fevers in otherwise healthy adults should not automatically be suppressed with medication.",
+   "Body temperature is usually measured with a thermometer placed under the tongue, in the armpit or in the ear."
+  ],
+  "answer": 5,
+  "why": "Paragraf ateşin vücudun savunma sisteminin bir parçası olduğunu ve her zaman düşürülmemesi gerektiğini savunuyor. V. cümle vücut sıcaklığının nasıl ölçüldüğüne geçerek konudan kopuyor.",
+  "tr": "Ateş, enfeksiyona karşı bir savunma mekanizmasıdır; bu yüzden hafif ateşin her zaman ilaçla bastırılması gerekmeyebilir."
+ },
+ {
+  "id": "ir013",
+  "topic": "psychology",
+  "sentences": [
+   "Sleep plays a crucial role in consolidating the memories that we form during our waking hours.",
+   "During deep sleep, the brain appears to replay recent experiences, transferring them from temporary to long-term storage.",
+   "Consequently, students who sleep well after studying tend to recall the material better than those who stay awake all night.",
+   "Insomnia, a condition in which people have persistent difficulty falling asleep, is estimated to affect roughly one in ten adults.",
+   "These findings suggest that sacrificing sleep to gain extra study time may in fact be counterproductive."
+  ],
+  "answer": 4,
+  "why": "Paragraf uykunun hafızayı pekiştirmedeki rolünü ve öğrenciler için sonuçlarını anlatıyor. IV. cümle uykusuzluk hastalığının yaygınlığına geçiyor; V. cümledeki 'These findings' III. cümleye bağlanıyor.",
+  "tr": "Uyku anıları kalıcı hale getirdiği için ders çalışmak adına uykudan feragat etmek ters etki yapabilir."
+ },
+ {
+  "id": "ir014",
+  "topic": "psychology",
+  "sentences": [
+   "Confirmation bias is the tendency to seek out, interpret and remember information in ways that support what we already believe.",
+   "Cognitive psychology emerged as a distinct field in the 1950s, partly as a reaction against the dominance of behaviourism.",
+   "For example, people who hold strong political views usually prefer news sources that agree with them and dismiss contradictory reports as biased.",
+   "The bias also affects experts, since scientists may unconsciously give more weight to data that support their favoured hypothesis.",
+   "Recognising this tendency is the first step towards making more balanced judgements, both in everyday life and in research."
+  ],
+  "answer": 2,
+  "why": "Paragraf doğrulama yanlılığını tanımlayıp örneklerle açıklıyor. II. cümle bilişsel psikolojinin bir alan olarak ortaya çıkışına, yani disiplin tarihine geçiyor; III. cümledeki 'For example' I. cümleye bağlanıyor.",
+  "tr": "İnsanlar ve hatta bilim insanları, mevcut inançlarını destekleyen bilgilere öncelik verme eğilimindedir."
+ },
+ {
+  "id": "ir015",
+  "topic": "psychology",
+  "sentences": [
+   "The bystander effect describes the finding that people are less likely to help a victim when other witnesses are present.",
+   "One explanation is the diffusion of responsibility, as each observer assumes that someone else will take action.",
+   "Another is that people look to others to judge whether a situation is serious, and the calm faces around them suggest that it is not.",
+   "Interestingly, the effect weakens considerably when the emergency is clearly dangerous or when the bystanders know one another.",
+   "Many countries have introduced first-aid training in schools so that more citizens know how to respond to medical emergencies."
+  ],
+  "answer": 5,
+  "why": "Paragraf seyirci etkisini ve psikolojik nedenlerini anlatıyor. V. cümle okullardaki ilk yardım eğitimine geçiyor; 'emergency' kelimesini paylaşsa da konu farklı.",
+  "tr": "Başkaları da olaya tanık olduğunda insanlar sorumluluğu dağıttıkları ve birbirlerini gözledikleri için daha az yardım eder."
+ },
+ {
+  "id": "ir016",
+  "topic": "psychology",
+  "sentences": [
+   "In a famous series of experiments, young children were offered one sweet immediately or two if they could wait several minutes.",
+   "The children used various strategies to resist temptation, such as covering their eyes or singing to distract themselves.",
+   "Excessive sugar consumption in childhood has been linked to tooth decay and a higher risk of obesity later in life.",
+   "Follow-up studies initially suggested that those who waited longer achieved better academic results as adolescents.",
+   "However, later research found that this link became much weaker once family income and home environment were taken into account."
+  ],
+  "answer": 3,
+  "why": "Paragraf çocuklarda hazzı erteleme deneylerini ve sonraki başarıyla ilişkisini anlatıyor. III. cümle şeker tüketiminin sağlığa zararlarına geçiyor; 'sweet' bağlantısıyla çeldirici olsa da konu dışı.",
+  "tr": "Ödülü erteleyebilen çocukların daha başarılı olduğu düşünülmüş, ancak bu bağın aile koşulları hesaba katılınca zayıfladığı görülmüştür."
+ },
+ {
+  "id": "ir017",
+  "topic": "psychology",
+  "sentences": [
+   "Psychologists use the term flow to describe a state of complete absorption in an activity, in which people lose track of time.",
+   "Flow typically occurs when the challenge of a task closely matches the skills of the person performing it.",
+   "If the task is too easy, boredom sets in, whereas a task that is far too difficult tends to produce anxiety.",
+   "Anxiety disorders are among the most common mental health conditions and are often treated with cognitive behavioural therapy.",
+   "People who frequently experience flow report higher levels of life satisfaction, which suggests that it contributes to long-term well-being."
+  ],
+  "answer": 4,
+  "why": "Paragraf 'akış' (flow) durumunu ve iyi oluşa katkısını anlatıyor. IV. cümle, III. cümledeki 'anxiety' kelimesinden yola çıkıp kaygı bozukluklarının tedavisine geçiyor.",
+  "tr": "Görevin zorluğu kişinin becerisine uyduğunda ortaya çıkan akış durumu, yaşam doyumunu artırır."
+ },
+ {
+  "id": "ir018",
+  "topic": "psychology",
+  "sentences": [
+   "Human memory does not work like a video recording; instead, it reconstructs past events each time they are recalled.",
+   "The hippocampus, a seahorse-shaped structure deep within the brain, is essential for forming new long-term memories.",
+   "As a result, recollections can be altered by information encountered after the event, such as the wording of a question.",
+   "In one classic study, witnesses who were asked how fast cars were going when they smashed into each other gave higher speed estimates.",
+   "Such findings have led many legal experts to warn against relying too heavily on eyewitness testimony in criminal trials."
+  ],
+  "answer": 2,
+  "why": "Paragraf belleğin yeniden yapılandırıcı olduğunu ve bu yüzden tanık ifadelerinin güvenilmezliğini anlatıyor. II. cümle hipokampusun anatomisine geçiyor; III. cümledeki 'As a result' I. cümleye bağlanıyor.",
+  "tr": "Bellek olayları her hatırlayışta yeniden kurduğu için sonradan gelen bilgilerle değişebilir; bu da tanık ifadelerini güvenilmez kılar."
+ },
+ {
+  "id": "ir019",
+  "topic": "history",
+  "sentences": [
+   "The Silk Road was not a single route but a vast network of trade paths linking China with Central Asia, Persia and the Mediterranean.",
+   "Along these routes, merchants exchanged not only silk but also spices, glass, metals and precious stones.",
+   "Equally important was the movement of ideas, as religions such as Buddhism spread along the routes with travelling traders and monks.",
+   "Technologies such as papermaking also travelled westwards, eventually transforming record-keeping in the Islamic world and Europe.",
+   "Silk itself is produced from the cocoons of silkworms, which feed almost exclusively on the leaves of the mulberry tree."
+  ],
+  "answer": 5,
+  "why": "Paragraf İpek Yolu'nun mal, fikir ve teknoloji alışverişindeki rolünü anlatıyor. V. cümle ipeğin ipek böceğinden nasıl elde edildiğine geçiyor; tarihsel değil biyolojik bir ayrıntı.",
+  "tr": "İpek Yolu yalnızca malların değil, dinlerin ve teknolojilerin de doğu ile batı arasında yayılmasını sağladı."
+ },
+ {
+  "id": "ir020",
+  "topic": "history",
+  "sentences": [
+   "The introduction of the printing press in fifteenth-century Europe dramatically reduced the cost of producing books.",
+   "As a result, printed texts spread rapidly, and the number of books in circulation rose from thousands to millions within a few decades.",
+   "Before paper became widespread in Europe, many manuscripts were written on parchment made from carefully prepared animal skins.",
+   "This abundance of printed material encouraged literacy and allowed new scientific and religious ideas to reach a far wider audience.",
+   "Historians therefore regard printing as one of the key forces behind both the Reformation and the Scientific Revolution."
+  ],
+  "answer": 3,
+  "why": "Paragraf matbaanın kitapları ucuzlatıp fikirlerin yayılmasını nasıl hızlandırdığını anlatıyor. III. cümle matbaa öncesi parşömen kullanımına geçiyor; IV. cümledeki 'This abundance' II. cümleye bağlanıyor.",
+  "tr": "Matbaa kitapları ucuzlatıp çoğaltarak okuryazarlığı ve yeni fikirlerin yayılmasını hızlandırdı."
+ },
+ {
+  "id": "ir021",
+  "topic": "history",
+  "sentences": [
+   "The Black Death, which swept across Europe in the mid-fourteenth century, killed perhaps a third of the continent's population.",
+   "One of its most lasting consequences was a severe shortage of labour in the countryside.",
+   "Surviving peasants were therefore able to demand higher wages and better conditions from landowners who desperately needed workers.",
+   "The disease was caused by a bacterium that was transmitted mainly through the bites of fleas carried by rats.",
+   "In many regions, these changes contributed to the gradual decline of serfdom, the system that had bound peasants to the land."
+  ],
+  "answer": 4,
+  "why": "Paragraf Kara Ölüm'ün işgücü kıtlığı yaratarak köylülerin konumunu nasıl güçlendirdiğini anlatıyor. IV. cümle hastalığın biyolojik nedenine dönüyor; V. cümledeki 'these changes' III. cümleye bağlanıyor.",
+  "tr": "Kara Ölüm'ün yarattığı işgücü kıtlığı köylülerin ücretlerini artırmış ve serfliğin çözülmesine katkıda bulunmuştur."
+ },
+ {
+  "id": "ir022",
+  "topic": "history",
+  "sentences": [
+   "Railways transformed nineteenth-century Britain by cutting the time and cost of moving goods and people across the country.",
+   "The first steam engines had been built in the early eighteenth century to pump water out of flooded coal mines.",
+   "Fresh food such as milk and fish could now reach city markets quickly, changing the diet of urban populations.",
+   "Railways also required a standard national time, since local clocks that varied from town to town made timetables confusing.",
+   "By the end of the century, the railway had become a symbol of modernity and an essential part of everyday life."
+  ],
+  "answer": 2,
+  "why": "Paragraf demiryollarının 19. yüzyıl İngiltere'sinde günlük yaşamı nasıl dönüştürdüğünü anlatıyor. II. cümle buhar makinelerinin 18. yüzyılda madenlerde ilk kullanımına geçerek hem zaman diliminden hem de odaktan sapıyor.",
+  "tr": "Demiryolları 19. yüzyıl İngiltere'sinde ulaşımı hızlandırıp beslenmeden saat düzenine kadar günlük yaşamı değiştirdi."
+ },
+ {
+  "id": "ir023",
+  "topic": "history",
+  "sentences": [
+   "The Romans built an extensive road network that eventually stretched for more than 80,000 kilometres across their empire.",
+   "These roads were originally constructed to move legions quickly to frontier regions where unrest might break out.",
+   "Over time, however, they also became vital arteries for trade, carrying merchants, officials and messengers between provinces.",
+   "Many of them were so well engineered, with layers of stone and gravel and careful drainage, that sections remain in use today.",
+   "Roman cities, by contrast, were usually laid out on a grid plan, with two main streets crossing at a central forum."
+  ],
+  "answer": 5,
+  "why": "Paragraf Roma yol ağının amacını, ticarete katkısını ve sağlamlığını anlatıyor. V. cümle Roma şehirlerinin sokak planına geçiyor; 'streets' kelimesiyle benzerlik kursa da konu şehir planlaması.",
+  "tr": "Roma yolları askeri amaçla yapılmış, zamanla ticaretin can damarı olmuş ve bir kısmı bugün bile kullanılmaktadır."
+ },
+ {
+  "id": "ir024",
+  "topic": "history",
+  "sentences": [
+   "During the First World War, millions of men left their civilian jobs to serve in the armed forces.",
+   "To keep factories running, governments encouraged women to take up work that had previously been considered unsuitable for them.",
+   "The war itself had begun in 1914 following the assassination of Archduke Franz Ferdinand in Sarajevo.",
+   "Women thus found employment in munitions plants, on public transport and in agriculture in unprecedented numbers.",
+   "This experience strengthened arguments for female suffrage, and several countries granted women the vote shortly after the war ended."
+  ],
+  "answer": 3,
+  "why": "Paragraf Birinci Dünya Savaşı sırasında kadınların iş gücüne katılımını ve bunun oy hakkına etkisini anlatıyor. III. cümle savaşın başlama nedenine geçiyor; kadınların çalışma hayatıyla ilgisi yok.",
+  "tr": "Birinci Dünya Savaşı'nda erkeklerin yerini alan kadınların çalışması, kadınlara oy hakkı tanınmasını hızlandırdı."
+ },
+ {
+  "id": "ir025",
+  "topic": "archaeology",
+  "sentences": [
+   "Radiocarbon dating allows archaeologists to estimate the age of organic materials such as bone, wood and charcoal.",
+   "The method relies on the fact that living organisms absorb carbon, including a small amount of radioactive carbon-14, throughout their lives.",
+   "After death, no new carbon is taken in, and the carbon-14 already present decays at a known and steady rate.",
+   "Charcoal was also used by prehistoric artists as a drawing material, as the famous cave paintings of southern France demonstrate.",
+   "By measuring how much of this carbon-14 remains in a sample, scientists can calculate how long ago the organism died."
+  ],
+  "answer": 4,
+  "why": "Paragraf radyokarbon tarihlemenin nasıl çalıştığını adım adım anlatıyor. IV. cümle, I. cümledeki 'charcoal' kelimesinden yola çıkarak tarih öncesi mağara resimlerine geçiyor.",
+  "tr": "Radyokarbon yöntemi, canlının ölümünden sonra sabit hızla azalan karbon-14 miktarını ölçerek yaş tahmini yapar."
+ },
+ {
+  "id": "ir026",
+  "topic": "archaeology",
+  "sentences": [
+   "Göbekli Tepe in south-eastern Türkiye has forced archaeologists to rethink the relationship between religion and the origins of farming.",
+   "South-eastern Türkiye is today an important agricultural region, producing large quantities of cotton, wheat and pistachios.",
+   "The site's monumental stone pillars were erected around 11,000 years ago, before the domestication of plants and animals in the region.",
+   "Building such structures would have required hundreds of hunter-gatherers to gather and cooperate for long periods.",
+   "Some scholars therefore suggest that the need to feed these gatherings may have encouraged people to begin cultivating wild cereals."
+  ],
+  "answer": 2,
+  "why": "Paragraf Göbekli Tepe'nin tarımın kökenine dair görüşleri nasıl değiştirdiğini anlatıyor. II. cümle bölgenin günümüzdeki tarımsal üretimine geçiyor; 'agricultural' kelimesine rağmen zaman ve odak tamamen farklı.",
+  "tr": "Göbekli Tepe, anıtsal yapılar için bir araya gelen avcı-toplayıcıların tarıma geçişi tetiklemiş olabileceğini düşündürüyor."
+ },
+ {
+  "id": "ir027",
+  "topic": "archaeology",
+  "sentences": [
+   "Shipwrecks are often described as time capsules, because everything on board sank at the same moment.",
+   "Unlike most land sites, which accumulate material over centuries, a wreck preserves a precise snapshot of a single voyage.",
+   "Its cargo can reveal which goods were traded, while personal belongings shed light on the daily lives of sailors.",
+   "Moreover, cold and low-oxygen conditions on the seabed can preserve wood, textiles and even food remains remarkably well.",
+   "Modern cargo ships, by contrast, carry most of their goods in standardised steel containers that can be transferred directly to trains and lorries."
+  ],
+  "answer": 5,
+  "why": "Paragraf batıkların arkeoloji için neden değerli bir 'zaman kapsülü' olduğunu anlatıyor. V. cümle modern konteyner gemilerine ve taşımacılığa geçerek konudan kopuyor.",
+  "tr": "Batıklar tek bir anda battıkları ve deniz tabanında iyi korundukları için arkeologlara geçmişin net bir kesitini sunar."
+ },
+ {
+  "id": "ir028",
+  "topic": "archaeology",
+  "sentences": [
+   "The analysis of ancient DNA has become one of the most powerful tools available to archaeologists in recent decades.",
+   "Genetic material extracted from skeletons can reveal the sex, family relationships and geographical origins of people who died thousands of years ago.",
+   "Commercial DNA tests are now also offered to consumers who wish to learn more about their ancestry for a modest fee.",
+   "Such data have shown, for example, that large-scale migrations reshaped the population of Europe several times during prehistory.",
+   "However, ancient samples are easily contaminated by modern DNA, so laboratories must follow strict cleanliness procedures."
+  ],
+  "answer": 3,
+  "why": "Paragraf antik DNA analizinin arkeolojiye katkısını ve zorluklarını anlatıyor. III. cümle bireylere satılan ticari soy testlerine geçiyor; IV. cümledeki 'Such data' iskeletlerden elde edilen verileri kastediyor.",
+  "tr": "Antik DNA analizi geçmiş toplumların kökenleri ve göçleri hakkında güçlü bilgiler verir, ancak kirlenmeye karşı titizlik gerektirir."
+ },
+ {
+  "id": "ir029",
+  "topic": "archaeology",
+  "sentences": [
+   "Archaeologists can reconstruct past landscapes by examining microscopic pollen grains preserved in lake sediments and peat bogs.",
+   "Because each plant species produces pollen of a distinctive shape, the grains can be identified under a microscope.",
+   "A sudden decline in tree pollen accompanied by a rise in cereal pollen, for instance, often indicates forest clearance for farming.",
+   "Pollen is also a common cause of seasonal allergies, which affect a growing share of the population in industrialised countries.",
+   "In this way, layers of sediment provide a continuous record of how human activity altered vegetation over thousands of years."
+  ],
+  "answer": 4,
+  "why": "Paragraf polen analiziyle geçmiş bitki örtüsünün nasıl yeniden kurulduğunu anlatıyor. IV. cümle polenin günümüzde yol açtığı alerjilere geçiyor; arkeolojik yöntemle ilgisi yok.",
+  "tr": "Tortullardaki polenler, insan faaliyetlerinin binlerce yıl içinde bitki örtüsünü nasıl değiştirdiğini gösterir."
+ },
+ {
+  "id": "ir030",
+  "topic": "archaeology",
+  "sentences": [
+   "The eruption of Mount Vesuvius in AD 79 buried the Roman town of Pompeii under several metres of volcanic ash.",
+   "Vesuvius remains one of the most dangerous volcanoes in the world, since around three million people now live near it.",
+   "Paradoxically, this catastrophe preserved the town in extraordinary detail, from wall paintings to loaves of bread in ovens.",
+   "Excavations have uncovered houses, shops, baths and even graffiti that reveal the opinions and jokes of ordinary citizens.",
+   "As a result, Pompeii offers an unparalleled picture of everyday urban life in the Roman world."
+  ],
+  "answer": 2,
+  "why": "Paragraf Pompeii'nin volkanik külle örtülerek nasıl korunduğunu ve Roma günlük yaşamına ışık tuttuğunu anlatıyor. II. cümle Vezüv'ün bugünkü tehlikesine geçerek zaman dilimini ve odağı değiştiriyor.",
+  "tr": "Vezüv patlaması Pompeii'yi yok ederken kenti korumuş ve Roma'daki günlük yaşamın eşsiz bir resmini bırakmıştır."
+ },
+ {
+  "id": "ir031",
+  "topic": "environment",
+  "sentences": [
+   "Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect.",
+   "Dark surfaces such as asphalt and roofs absorb solar energy during the day and release it slowly at night.",
+   "In addition, the lack of vegetation reduces cooling through evaporation, while traffic and air conditioners add waste heat.",
+   "To counter this, planners are planting more trees, creating green roofs and using reflective paving materials.",
+   "Rural areas, meanwhile, face their own environmental challenges, such as soil erosion and the pollution of rivers by fertilisers."
+  ],
+  "answer": 5,
+  "why": "Paragraf kentsel ısı adası etkisinin nedenlerini ve çözümlerini anlatıyor. V. cümle kırsal alanların erozyon ve gübre kirliliği gibi farklı sorunlarına geçiyor.",
+  "tr": "Şehirler koyu yüzeyler, az bitki örtüsü ve atık ısı nedeniyle kırsaldan daha sıcaktır; ağaçlandırma gibi önlemlerle bu etki azaltılabilir."
+ },
+ {
+  "id": "ir032",
+  "topic": "environment",
+  "sentences": [
+   "Microplastics, fragments of plastic smaller than five millimetres, have now been found in almost every environment on Earth.",
+   "Many originate from the gradual breakdown of larger items, such as bottles and bags, exposed to sunlight and waves.",
+   "Plastic was first mass-produced in the early twentieth century and was initially celebrated as a cheap and versatile wonder material.",
+   "Others are released directly, for example as synthetic fibres shed from clothing during washing.",
+   "Once in the environment, these particles are swallowed by marine animals and can move up the food chain to humans."
+  ],
+  "answer": 3,
+  "why": "Paragraf mikroplastiklerin kaynaklarını ve besin zincirine girişini anlatıyor. III. cümle plastiğin tarihçesine geçiyor; IV. cümledeki 'Others' II. cümledeki 'Many' ile eşleşiyor.",
+  "tr": "Mikroplastikler büyük plastiklerin parçalanması ve sentetik liflerle çevreye yayılır ve besin zinciri yoluyla insana ulaşır."
+ },
+ {
+  "id": "ir033",
+  "topic": "environment",
+  "sentences": [
+   "Wetlands are among the most valuable ecosystems on the planet, even though they cover only a small fraction of its surface.",
+   "They act as natural sponges, absorbing excess rainwater and reducing the risk of flooding in nearby settlements.",
+   "They also filter pollutants from water and provide breeding grounds for numerous species of birds, fish and amphibians.",
+   "Birdwatching has become a popular hobby, and many enthusiasts travel long distances to observe rare migratory species.",
+   "Despite these benefits, around a third of the world's wetlands have been drained for agriculture or urban development since 1970."
+  ],
+  "answer": 4,
+  "why": "Paragraf sulak alanların faydalarını ve hızla yok olduklarını anlatıyor. IV. cümle kuş gözlemciliği hobisine geçiyor; V. cümledeki 'these benefits' II-III. cümlelere bağlanıyor.",
+  "tr": "Sulak alanlar taşkınları önleme ve suyu temizleme gibi büyük faydalar sağlasa da hızla kurutulmaktadır."
+ },
+ {
+  "id": "ir034",
+  "topic": "environment",
+  "sentences": [
+   "Artificial light at night, often called light pollution, is increasingly recognised as a serious threat to wildlife.",
+   "Modern LED street lamps consume far less electricity than older lamps, helping cities to cut their energy bills considerably.",
+   "Many nocturnal insects are drawn to street lamps, where they circle until exhausted or are eaten by predators.",
+   "Newly hatched sea turtles, which normally find the sea by moving towards the bright horizon, may crawl inland towards illuminated roads instead.",
+   "Migrating birds can also become disoriented by brightly lit buildings, which often leads to fatal collisions."
+  ],
+  "answer": 2,
+  "why": "Paragraf ışık kirliliğinin yaban hayatına verdiği zararları örneklerle anlatıyor. II. cümle LED lambaların belediyelere sağladığı enerji tasarrufuna geçiyor; 'street lamps' ortak olsa da konu ekonomik.",
+  "tr": "Gece yapay ışığı böcekleri, deniz kaplumbağası yavrularını ve göçmen kuşları olumsuz etkileyen bir tehdittir."
+ },
+ {
+  "id": "ir035",
+  "topic": "environment",
+  "sentences": [
+   "Invasive species are organisms introduced, deliberately or accidentally, into regions where they did not previously occur.",
+   "Freed from the predators and diseases of their native range, some of them multiply rapidly in their new home.",
+   "They may then outcompete local species for food and space, or prey on animals that have never evolved defences against them.",
+   "On many islands, for instance, introduced rats have driven ground-nesting birds to the brink of extinction.",
+   "Islands also attract scientists because their isolation makes them natural laboratories for studying evolution."
+  ],
+  "answer": 5,
+  "why": "Paragraf istilacı türlerin yerli türlere verdiği zararı anlatıyor. V. cümle IV. cümledeki 'islands' kelimesinden yola çıkıp adaların evrim araştırmalarındaki önemine geçiyor.",
+  "tr": "Yeni bölgelere taşınan istilacı türler doğal düşmanlarından kurtulup yerli türleri yok olma noktasına getirebilir."
+ },
+ {
+  "id": "ir036",
+  "topic": "environment",
+  "sentences": [
+   "Tropical forests play a central role in regulating the global climate by storing enormous quantities of carbon.",
+   "When these forests are cleared or burned, much of that carbon is released into the atmosphere as carbon dioxide.",
+   "Tropical forests are also home to many indigenous communities whose languages and traditions are increasingly under threat.",
+   "In addition, the loss of trees reduces the amount of moisture returned to the air, which can make the regional climate drier.",
+   "Scientists warn that beyond a certain point of deforestation, parts of the Amazon could turn permanently into savanna."
+  ],
+  "answer": 3,
+  "why": "Paragraf tropikal ormanların iklimi düzenlemedeki rolünü ve ormansızlaşmanın iklim üzerindeki etkilerini anlatıyor. III. cümle yerli toplulukların dil ve kültürüne geçiyor; iklimle bağlantısı yok.",
+  "tr": "Tropikal ormanların yok edilmesi karbon salımını artırıp bölgesel iklimi kuraklaştırarak iklim dengesini bozar."
+ },
+ {
+  "id": "ir037",
+  "topic": "economics",
+  "sentences": [
+   "Inflation refers to a general rise in prices over time, which reduces the purchasing power of money.",
+   "Moderate inflation is generally considered normal, and many central banks aim to keep it at around two per cent a year.",
+   "When inflation becomes high and unpredictable, however, households and firms find it difficult to plan for the future.",
+   "Central banks were originally established to lend money to governments, particularly in times of war.",
+   "Savers are also hurt, since the real value of their deposits shrinks if interest rates fail to keep pace with rising prices."
+  ],
+  "answer": 4,
+  "why": "Paragraf enflasyonun tanımını ve yüksek enflasyonun zararlarını anlatıyor. IV. cümle, II. cümledeki 'central banks' ifadesinden yola çıkarak merkez bankalarının tarihsel kuruluş amacına geçiyor.",
+  "tr": "Ilımlı enflasyon normal sayılsa da yüksek ve öngörülemez enflasyon planlamayı zorlaştırır ve tasarrufları eritir."
+ },
+ {
+  "id": "ir038",
+  "topic": "economics",
+  "sentences": [
+   "The theory of comparative advantage holds that countries benefit from trade even if one of them is more efficient at producing everything.",
+   "International trade has grown enormously since the Second World War, partly because shipping costs have fallen dramatically.",
+   "What matters is not absolute efficiency but the relative cost of producing one good compared with another.",
+   "If each country specialises in the goods it produces at the lowest opportunity cost, total output increases.",
+   "Both trading partners can then consume more than they could have produced on their own."
+  ],
+  "answer": 2,
+  "why": "Paragraf karşılaştırmalı üstünlük teorisinin mantığını açıklıyor. II. cümle savaş sonrası ticaret hacminin artışına ve nakliye maliyetlerine geçerek teorinin açıklamasından kopuyor.",
+  "tr": "Karşılaştırmalı üstünlüğe göre ülkeler en düşük fırsat maliyetli ürünlerde uzmanlaşırsa ticaretten iki taraf da kazançlı çıkar."
+ },
+ {
+  "id": "ir039",
+  "topic": "economics",
+  "sentences": [
+   "Traditional economic theory assumes that people make rational decisions by carefully weighing costs and benefits.",
+   "Behavioural economists, however, have shown that choices are strongly influenced by the way options are presented.",
+   "A striking example concerns pension schemes: when employees are enrolled automatically, participation rates rise dramatically.",
+   "Although they remain free to opt out, most workers simply accept the default rather than make an active decision.",
+   "Pension systems in many ageing societies are under pressure, because fewer workers are supporting a growing number of retirees."
+  ],
+  "answer": 5,
+  "why": "Paragraf davranışsal iktisadın, seçeneklerin sunuluş biçiminin kararları etkilediğini gösterdiğini anlatıyor. V. cümle yaşlanan toplumlarda emeklilik sistemlerinin mali baskısına geçiyor; 'pension' ortak olsa da konu farklı.",
+  "tr": "İnsanlar her zaman rasyonel karar vermez; örneğin emeklilik planına otomatik kayıt, katılımı büyük ölçüde artırır."
+ },
+ {
+  "id": "ir040",
+  "topic": "economics",
+  "sentences": [
+   "Microfinance institutions provide small loans to poor entrepreneurs who lack access to conventional banks.",
+   "Because borrowers usually have no collateral, many programmes lend to groups whose members guarantee each other's repayments.",
+   "Conventional banks have been criticised for paying their senior executives large bonuses even after periods of poor performance.",
+   "This peer pressure has helped to keep repayment rates surprisingly high in many countries.",
+   "Nevertheless, rigorous studies suggest that the effect of microloans on household income is often more modest than early supporters claimed."
+  ],
+  "answer": 3,
+  "why": "Paragraf mikrofinans kurumlarının yoksullara grup garantisiyle nasıl kredi verdiğini anlatıyor. III. cümle geleneksel banka yöneticilerinin ikramiyelerine geçiyor; IV. cümledeki 'This peer pressure' II. cümledeki grup garantisine bağlanıyor.",
+  "tr": "Mikrofinans, grup garantisiyle yoksullara kredi sağlayıp yüksek geri ödeme oranı yakalar, ancak gelire etkisi sınırlıdır."
+ },
+ {
+  "id": "ir041",
+  "topic": "economics",
+  "sentences": [
+   "Remittances, the money that migrants send to relatives in their home countries, have become a major source of external finance for developing economies.",
+   "In several small countries, these transfers now exceed the value of foreign aid and direct investment combined.",
+   "Unlike investment flows, remittances tend to remain stable or even increase during economic crises in the receiving country.",
+   "Migrants often face difficulties in their host countries, including language barriers and discrimination in the labour market.",
+   "The money is mostly spent on food, education and health care, thus directly improving the living standards of recipient households."
+  ],
+  "answer": 4,
+  "why": "Paragraf göçmenlerin ülkelerine gönderdiği paranın (döviz havalesi) ekonomik önemini anlatıyor. IV. cümle göçmenlerin gittikleri ülkelerde yaşadığı dil ve ayrımcılık sorunlarına geçiyor.",
+  "tr": "Göçmenlerin ülkelerine gönderdiği para, krizlerde bile istikrarlı kalan ve hane refahını doğrudan artıran önemli bir finansman kaynağıdır."
+ },
+ {
+  "id": "ir042",
+  "topic": "economics",
+  "sentences": [
+   "A speculative bubble forms when the price of an asset rises far above any reasonable estimate of its underlying value.",
+   "Such bubbles are typically fuelled by investors who buy not because of the asset's earnings but because they expect prices to keep rising.",
+   "As more people join in, rising prices seem to confirm the optimism, attracting yet more buyers.",
+   "Eventually, when new buyers can no longer be found, prices collapse, often leaving late investors with heavy losses.",
+   "Investors are generally advised to diversify their savings across different types of assets in order to reduce their overall risk."
+  ],
+  "answer": 5,
+  "why": "Paragraf spekülatif balonların nasıl oluşup patladığını süreç olarak anlatıyor. V. cümle yatırımcılara genel bir tavsiye olan portföy çeşitlendirmesine geçiyor; balon mekanizmasıyla ilgisi yok.",
+  "tr": "Spekülatif balonlar fiyatların artmaya devam edeceği beklentisiyle şişer ve yeni alıcı kalmayınca çöker."
+ },
+ {
+  "id": "ir043",
+  "topic": "technology",
+  "sentences": [
+   "The rapid growth of electric vehicles depends largely on improvements in lithium-ion battery technology.",
+   "Over the past decade, the cost of these batteries has fallen by roughly 90 per cent, while their energy density has steadily increased.",
+   "Lithium is also used in medicine, where it has long been prescribed as a mood stabiliser for patients with bipolar disorder.",
+   "As a result, electric cars can now travel several hundred kilometres on a single charge at a price closer to that of petrol cars.",
+   "Further progress, many engineers believe, will make electric vehicles cheaper to buy than conventional ones within a few years."
+  ],
+  "answer": 3,
+  "why": "Paragraf lityum-iyon batarya gelişmelerinin elektrikli araçları nasıl yaygınlaştırdığını anlatıyor. III. cümle lityumun tıpta ilaç olarak kullanımına geçiyor; IV. cümledeki 'As a result' II. cümleye bağlanıyor.",
+  "tr": "Ucuzlayan ve gelişen lityum-iyon bataryalar elektrikli araçları menzil ve fiyat açısından rekabetçi hale getiriyor."
+ },
+ {
+  "id": "ir044",
+  "topic": "technology",
+  "sentences": [
+   "Machine translation has improved dramatically since developers abandoned rule-based systems in favour of neural networks.",
+   "Human translators have historically played an important diplomatic role, interpreting negotiations between rulers who spoke different languages.",
+   "Rather than following hand-written grammar rules, neural systems learn patterns from millions of sentences translated by humans.",
+   "This allows them to produce output that is far more fluent and natural than that of earlier programs.",
+   "Nevertheless, they still struggle with idioms, rare languages and texts that require cultural knowledge to interpret correctly."
+  ],
+  "answer": 2,
+  "why": "Paragraf makine çevirisinin sinir ağlarıyla nasıl geliştiğini ve sınırlarını anlatıyor. II. cümle insan çevirmenlerin tarihteki diplomatik rolüne geçiyor; teknolojiyle bağı kopuyor.",
+  "tr": "Sinir ağlarına dayalı makine çevirisi çok daha akıcı sonuçlar verse de deyimler ve kültürel bağlamda hâlâ zorlanmaktadır."
+ },
+ {
+  "id": "ir045",
+  "topic": "technology",
+  "sentences": [
+   "Additive manufacturing, commonly known as 3D printing, builds objects layer by layer from a digital design.",
+   "Unlike traditional methods, which cut material away from a solid block, it uses only the material that is actually needed.",
+   "This makes it possible to produce complex shapes, such as lightweight aircraft parts with internal channels, that could not be machined conventionally.",
+   "Aircraft manufacturers are currently facing long delivery delays because of shortages of skilled workers and components.",
+   "It also allows small batches of customised products to be made economically, since no expensive moulds are required."
+  ],
+  "answer": 4,
+  "why": "Paragraf 3B yazıcı teknolojisinin geleneksel üretime göre avantajlarını anlatıyor. IV. cümle III. cümledeki 'aircraft' kelimesinden yola çıkıp uçak üreticilerinin teslimat gecikmelerine geçiyor.",
+  "tr": "3B baskı, nesneleri katman katman üreterek malzeme tasarrufu, karmaşık şekiller ve ekonomik kişiselleştirme sağlar."
+ },
+ {
+  "id": "ir046",
+  "topic": "technology",
+  "sentences": [
+   "The Global Positioning System relies on a constellation of satellites that continuously broadcast signals containing the precise time.",
+   "A receiver on the ground compares the arrival times of signals from at least four satellites to calculate its position.",
+   "Because the signals travel at the speed of light, even an error of one microsecond would produce a positional error of about 300 metres.",
+   "The satellites therefore carry extremely accurate atomic clocks, which are regularly corrected from control stations on Earth.",
+   "Before satellite navigation existed, sailors determined their position using instruments such as the sextant and detailed star charts."
+  ],
+  "answer": 5,
+  "why": "Paragraf GPS'in zaman sinyallerine dayanarak nasıl konum hesapladığını anlatıyor. V. cümle uydu öncesi denizcilerin kullandığı yöntemlere geçerek zaman dilimini ve konuyu değiştiriyor.",
+  "tr": "GPS, uydulardan gelen zaman sinyallerini karşılaştırarak konum belirler; bu yüzden uydularda son derece hassas atom saatleri bulunur."
+ },
+ {
+  "id": "ir047",
+  "topic": "technology",
+  "sentences": [
+   "Phishing attacks attempt to trick users into revealing passwords or other sensitive information by impersonating trusted organisations.",
+   "A typical message imitates the design of a bank or delivery company and urges the recipient to act quickly.",
+   "Online banking has made it far more convenient for customers to pay bills and transfer money without visiting a branch.",
+   "This sense of urgency is deliberate, since people under time pressure are less likely to notice suspicious details.",
+   "Security experts therefore advise users to check the sender's address carefully and never to click links in unexpected messages."
+  ],
+  "answer": 3,
+  "why": "Paragraf oltalama (phishing) saldırılarının nasıl işlediğini ve korunma yollarını anlatıyor. III. cümle internet bankacılığının kolaylıklarına geçiyor; IV. cümledeki 'This sense of urgency' II. cümleye bağlanıyor.",
+  "tr": "Oltalama saldırıları güvenilir kurumları taklit edip aciliyet hissi yaratarak kullanıcıları kandırmaya çalışır."
+ },
+ {
+  "id": "ir048",
+  "topic": "technology",
+  "sentences": [
+   "Open-source software is distributed together with its source code, so that anyone can study, modify and share it.",
+   "Software piracy remains a serious problem for commercial developers, costing the industry billions of dollars each year.",
+   "Much of it is developed collaboratively by volunteers and company employees spread across many countries.",
+   "Because the code is open to inspection, errors and security flaws can be detected and corrected by a large community.",
+   "Today, open-source programs power most of the world's web servers and form the basis of the Android mobile operating system."
+  ],
+  "answer": 2,
+  "why": "Paragraf açık kaynak yazılımın özelliklerini ve yaygınlığını anlatıyor. II. cümle ticari yazılımlardaki korsanlık sorununa geçiyor; III. cümledeki 'Much of it' açık kaynak yazılımı kastediyor.",
+  "tr": "Kaynak kodu herkese açık olan yazılımlar toplulukça geliştirilir, hataları hızla düzeltilir ve bugün çok yaygındır."
+ },
+ {
+  "id": "ir049",
+  "topic": "education",
+  "sentences": [
+   "Research in educational psychology has repeatedly shown that testing is not merely a way of measuring learning but also a way of strengthening it.",
+   "When students try to retrieve information from memory, the act of recall makes that information easier to access later.",
+   "In several experiments, learners who took practice quizzes remembered far more a week later than those who simply reread their notes.",
+   "Many students experience test anxiety, which can lower their performance in high-stakes examinations such as university entrance tests.",
+   "Teachers can therefore improve long-term retention by including short, low-stakes quizzes in their regular lessons."
+  ],
+  "answer": 4,
+  "why": "Paragraf hatırlama pratiğinin (sınav etkisi) öğrenmeyi nasıl güçlendirdiğini anlatıyor. IV. cümle sınav kaygısına ve yüksek riskli sınavlara geçiyor; V. cümledeki 'therefore' III. cümledeki deney sonucuna bağlanıyor.",
+  "tr": "Bilgiyi hafızadan geri çağırmak öğrenmeyi pekiştirir; bu yüzden kısa ve düşük riskli quizler kalıcılığı artırır."
+ },
+ {
+  "id": "ir050",
+  "topic": "education",
+  "sentences": [
+   "High-quality early childhood education can have effects that last well into adulthood.",
+   "Long-term studies have followed children who attended intensive preschool programmes in the 1960s and 1970s.",
+   "Compared with similar children who did not attend, participants were more likely to finish secondary school and hold steady jobs.",
+   "They were also less likely to be arrested, suggesting that the programmes influenced social behaviour as well as academic skills.",
+   "In many countries, primary school teachers are now required to hold a university degree in education."
+  ],
+  "answer": 5,
+  "why": "Paragraf nitelikli okul öncesi eğitimin yetişkinliğe uzanan etkilerini anlatıyor. V. cümle ilkokul öğretmenlerinin diploma şartına geçiyor; okul öncesi eğitimin uzun vadeli etkileriyle ilgisi yok.",
+  "tr": "Nitelikli okul öncesi eğitim, çocukların ileride okulu bitirme, iş sahibi olma ve suçtan uzak durma olasılığını artırır."
+ },
+ {
+  "id": "ir051",
+  "topic": "education",
+  "sentences": [
+   "Reducing class size is one of the most popular yet most expensive reforms in education policy.",
+   "A large experiment in the United States found that pupils placed in smaller classes in their first school years made greater gains in reading and mathematics.",
+   "In the United States, schools are funded mainly by local and state governments rather than by the federal government.",
+   "The benefits were especially pronounced for children from low-income families, who appeared to profit most from extra teacher attention.",
+   "Critics point out, however, that hiring many more teachers may lower average teacher quality, offsetting some of these gains."
+  ],
+  "answer": 3,
+  "why": "Paragraf sınıf mevcudunu küçültmenin öğrenme üzerindeki etkisini ve eleştirilerini anlatıyor. III. cümle ABD'de okulların nasıl finanse edildiğine geçiyor; IV. cümledeki 'The benefits' II. cümledeki deneye bağlanıyor.",
+  "tr": "Küçük sınıflar özellikle düşük gelirli ailelerin çocuklarında başarıyı artırır, ancak maliyetli ve öğretmen kalitesini düşürme riski taşır."
+ },
+ {
+  "id": "ir052",
+  "topic": "education",
+  "sentences": [
+   "In a flipped classroom, students watch recorded lectures at home and use class time for exercises and discussion.",
+   "Video-sharing platforms have become one of the most popular forms of entertainment among teenagers worldwide.",
+   "This approach allows teachers to spend more time helping individual learners with the tasks they find most difficult.",
+   "Students can also pause and replay the lectures, working through the material at their own pace.",
+   "However, the model works only if learners actually complete the preparation at home, which is not always the case."
+  ],
+  "answer": 2,
+  "why": "Paragraf ters yüz edilmiş sınıf modelini, avantajlarını ve sınırını anlatıyor. II. cümle video platformlarının gençler arasında eğlence aracı olmasına geçiyor; III. cümledeki 'This approach' I. cümleye bağlanıyor.",
+  "tr": "Ters yüz sınıfta dersler evde izlenir, sınıf zamanı bireysel destek ve uygulamaya ayrılır; ancak model öğrencinin hazırlığına bağlıdır."
+ },
+ {
+  "id": "ir053",
+  "topic": "education",
+  "sentences": [
+   "Children who begin school in a language they do not speak at home often fall behind in the early grades.",
+   "Learning to read is much easier when pupils already understand the spoken language in which the texts are written.",
+   "For this reason, many experts recommend that literacy should first be taught in the child's mother tongue.",
+   "Thousands of the world's languages have no written form at all and are passed on only orally from generation to generation.",
+   "Once basic reading skills are secure, they can be transferred relatively easily to a second language introduced later."
+  ],
+  "answer": 4,
+  "why": "Paragraf okumayı önce anadilde öğrenmenin faydasını anlatıyor. IV. cümle dünyadaki yazısız dillere geçerek pedagojik konudan uzaklaşıyor; V. cümledeki 'they' (okuma becerileri) III. cümleyi devam ettiriyor.",
+  "tr": "Okuma yazma önce çocuğun anadilinde öğretilirse kolaylaşır ve bu beceriler daha sonra ikinci dile aktarılabilir."
+ },
+ {
+  "id": "ir054",
+  "topic": "education",
+  "sentences": [
+   "The value of homework appears to depend heavily on the age of the students who are asked to do it.",
+   "For secondary school pupils, a moderate amount of homework is consistently associated with higher achievement.",
+   "Among younger children, by contrast, the link between time spent on homework and academic results is weak or even absent.",
+   "Some researchers therefore suggest that homework in primary school should focus on reading for pleasure rather than on drills.",
+   "Reading for pleasure has also been linked to greater empathy, since fiction allows readers to imagine the inner lives of others."
+  ],
+  "answer": 5,
+  "why": "Paragraf ev ödevinin faydasının öğrencinin yaşına göre değiştiğini anlatıyor. V. cümle, IV. cümledeki 'reading for pleasure' ifadesinden yola çıkıp okumanın empatiye etkisine geçiyor.",
+  "tr": "Ev ödevi ortaöğretimde başarıyla ilişkiliyken küçük çocuklarda etkisi zayıftır; bu yüzden ilkokulda keyif için okumaya odaklanmalıdır."
+ },
+ {
+  "id": "ir055",
+  "topic": "sociology",
+  "sentences": [
+   "As societies urbanise, the average number of children per family tends to decline significantly.",
+   "In rural farming communities, children often contribute labour, whereas in cities they are mainly an economic cost to their parents.",
+   "Cities generally have higher crime rates than villages, partly because residents are more anonymous to one another.",
+   "Urban life also offers women greater access to education and paid work, which encourages them to delay marriage and childbirth.",
+   "Together, these factors help explain why fertility rates have fallen fastest in rapidly growing urban centres."
+  ],
+  "answer": 3,
+  "why": "Paragraf kentleşmenin aile başına düşen çocuk sayısını neden azalttığını anlatıyor. III. cümle şehirlerdeki suç oranlarına geçiyor; doğurganlıkla ilgisi yok.",
+  "tr": "Kentleşmeyle çocukların ekonomik maliyeti artar ve kadınların eğitime erişimi genişler; bu da doğurganlığı düşürür."
+ },
+ {
+  "id": "ir056",
+  "topic": "sociology",
+  "sentences": [
+   "Sociologists have long observed that people tend to form friendships with others who resemble them, a pattern known as homophily.",
+   "Online social networks may intensify this tendency, as users follow like-minded people and block those who disagree.",
+   "Algorithms that recommend content based on past clicks can further narrow the range of views to which users are exposed.",
+   "Social media platforms earn most of their revenue from advertising, which is targeted using detailed personal data.",
+   "The result, critics argue, is the formation of echo chambers in which existing opinions are constantly reinforced."
+  ],
+  "answer": 4,
+  "why": "Paragraf insanların benzerleriyle bir araya gelme eğiliminin çevrimiçi ortamda yankı odalarına dönüşmesini anlatıyor. IV. cümle sosyal medyanın reklam gelirlerine geçiyor; V. cümledeki 'The result' III. cümleye bağlanıyor.",
+  "tr": "Benzerleriyle bir araya gelme eğilimi, sosyal ağlar ve algoritmalarla güçlenerek görüşlerin sürekli pekiştiği yankı odaları yaratır."
+ },
+ {
+  "id": "ir057",
+  "topic": "sociology",
+  "sentences": [
+   "Gentrification refers to the process by which wealthier residents move into a low-income urban neighbourhood and transform its character.",
+   "Low-income neighbourhoods are also often located near industrial sites, exposing residents to higher levels of air pollution.",
+   "New cafés, renovated housing and improved services typically follow the arrival of these newcomers.",
+   "Yet rising rents frequently force long-standing residents to leave the very area whose revival they had hoped to enjoy.",
+   "Consequently, the debate over gentrification centres on who actually benefits from urban regeneration."
+  ],
+  "answer": 2,
+  "why": "Paragraf soylulaştırmayı (gentrification) ve kimin kazançlı çıktığı tartışmasını anlatıyor. II. cümle düşük gelirli mahallelerin sanayi bölgelerine yakınlığı ve hava kirliliğine geçiyor; III. cümledeki 'these newcomers' I. cümleye bağlanıyor.",
+  "tr": "Soylulaştırma mahalleleri canlandırsa da artan kiralar eski sakinleri yerinden ederek kimin kazandığı sorusunu doğurur."
+ },
+ {
+  "id": "ir058",
+  "topic": "sociology",
+  "sentences": [
+   "A well-known sociological study found that people often obtain jobs through acquaintances rather than through close friends.",
+   "The explanation lies in what the author of the study called the strength of weak ties.",
+   "Close friends usually move in the same circles as we do, so they tend to know about the same opportunities.",
+   "Acquaintances, by contrast, connect us to different social groups and can therefore pass on information we would not otherwise receive.",
+   "Close friendships, however, are a key source of emotional support and have been linked to better physical health."
+  ],
+  "answer": 5,
+  "why": "Paragraf iş bulmada yakın arkadaşlardan çok tanıdıkların (zayıf bağların) neden etkili olduğunu anlatıyor. V. cümle yakın arkadaşlığın duygusal destek ve sağlık faydalarına geçiyor; iş bulma konusundan çıkıyor.",
+  "tr": "Tanıdıklar bizi farklı sosyal çevrelere bağladığı için iş fırsatlarına dair yeni bilgileri genellikle onlardan duyarız."
+ },
+ {
+  "id": "ir059",
+  "topic": "sociology",
+  "sentences": [
+   "In many countries, the growing share of elderly people is placing new pressures on family caregiving.",
+   "Traditionally, adult daughters provided most of the care for ageing parents within the household.",
+   "Life expectancy has risen largely thanks to improvements in sanitation, nutrition and medical treatment over the past century.",
+   "Today, however, more women are in full-time employment and fewer live close to their parents.",
+   "As a result, families increasingly rely on paid care workers, many of whom are migrants from poorer countries."
+  ],
+  "answer": 3,
+  "why": "Paragraf yaşlı bakımının aileden ücretli bakıcılara kaymasını anlatıyor. III. cümle yaşam süresinin uzamasının nedenlerine geçiyor; IV. cümledeki 'Today, however' II. cümledeki geleneksel durumla karşıtlık kuruyor.",
+  "tr": "Kadınların çalışma hayatına katılmasıyla yaşlı bakımı aile içinden çoğunlukla göçmen ücretli bakıcılara kaymaktadır."
+ },
+ {
+  "id": "ir060",
+  "topic": "sociology",
+  "sentences": [
+   "Education is often seen as the main route through which children from poor families can move up the social ladder.",
+   "Indeed, expanding access to secondary and higher education has allowed many individuals to achieve higher status than their parents.",
+   "Yet studies show that children from wealthy families still obtain better qualifications on average, owing to private tutoring and other advantages.",
+   "Private tutoring has grown into a large industry in East Asia, where some families spend a considerable share of their income on it.",
+   "Consequently, education can reproduce existing social inequalities as much as it reduces them."
+  ],
+  "answer": 4,
+  "why": "Paragraf eğitimin toplumsal hareketlilikteki çelişkili rolünü anlatıyor. IV. cümle Doğu Asya'daki özel ders sektörünün büyüklüğüne geçiyor; V. cümledeki 'Consequently' III. cümledeki zengin-yoksul farkına bağlanıyor.",
+  "tr": "Eğitim yukarı doğru hareketliliği sağlasa da varlıklı ailelerin avantajları nedeniyle eşitsizlikleri yeniden üretebilir."
+ },
+ {
+  "id": "ir061",
+  "topic": "astronomy",
+  "sentences": [
+   "Most known exoplanets have been discovered using the transit method, which detects tiny dips in the brightness of a star.",
+   "The first planets beyond our solar system were confirmed in the 1990s, more than three centuries after the invention of the telescope.",
+   "When a planet passes in front of its star as seen from Earth, it blocks a small fraction of the starlight.",
+   "By measuring how much the light dims, astronomers can estimate the size of the planet relative to that of the star.",
+   "The time between successive transits, meanwhile, reveals how long the planet takes to complete one orbit."
+  ],
+  "answer": 2,
+  "why": "Paragraf ötegezegenlerin geçiş yöntemiyle nasıl keşfedildiğini anlatıyor. II. cümle ilk ötegezegenlerin ne zaman doğrulandığına, yani tarihsel bir bilgiye geçerek yöntemin açıklamasını kesiyor.",
+  "tr": "Geçiş yönteminde gezegenin yıldızın önünden geçerken ışıkta yarattığı azalma ölçülerek gezegenin boyutu ve yörünge süresi bulunur."
+ },
+ {
+  "id": "ir062",
+  "topic": "astronomy",
+  "sentences": [
+   "The most widely accepted theory of the Moon's origin holds that it formed after a giant collision early in Earth's history.",
+   "According to this view, a Mars-sized body struck the young Earth, throwing vast amounts of molten rock into orbit.",
+   "The gravity of the Moon is responsible for the ocean tides, which rise and fall roughly twice a day along most coastlines.",
+   "This debris gradually came together to form the Moon, possibly within only a few thousand years.",
+   "The theory is supported by the fact that lunar rocks brought back by the Apollo missions closely resemble rocks from Earth's mantle."
+  ],
+  "answer": 3,
+  "why": "Paragraf Ay'ın dev bir çarpışmayla oluştuğu teorisini anlatıyor. III. cümle Ay'ın çekiminin gelgitlere etkisine geçiyor; IV. cümledeki 'This debris' II. cümledeki erimiş kayalara bağlanıyor.",
+  "tr": "Ay'ın, Mars büyüklüğünde bir cismin genç Dünya'ya çarpmasıyla saçılan enkazdan oluştuğu düşünülmektedir."
+ },
+ {
+  "id": "ir063",
+  "topic": "astronomy",
+  "sentences": [
+   "The aurora, the glowing curtains of light seen near the polar regions, is produced by particles streaming from the Sun.",
+   "This flow of charged particles, known as the solar wind, is largely deflected by Earth's magnetic field.",
+   "Near the poles, however, the field lines guide some of the particles down into the upper atmosphere.",
+   "There they collide with oxygen and nitrogen atoms, which emit green, red or violet light as a result.",
+   "The polar regions are warming faster than any other part of the planet, with dramatic consequences for sea ice."
+  ],
+  "answer": 5,
+  "why": "Paragraf kutup ışıklarının (aurora) Güneş rüzgârı ve manyetik alanla nasıl oluştuğunu anlatıyor. V. cümle 'polar regions' ifadesini kullanarak kutupların ısınmasına ve deniz buzuna geçiyor.",
+  "tr": "Güneş'ten gelen yüklü parçacıklar kutuplarda atmosfere girip atomlarla çarpışarak kutup ışıklarını oluşturur."
+ },
+ {
+  "id": "ir064",
+  "topic": "astronomy",
+  "sentences": [
+   "In the 1970s, astronomers measuring the rotation of spiral galaxies discovered something quite unexpected.",
+   "Stars in the outer regions were orbiting just as fast as those near the centre, instead of moving more slowly as predicted.",
+   "This could only be explained if the galaxies contained far more mass than could be seen in the form of stars and gas.",
+   "Spiral galaxies like our own Milky Way typically contain hundreds of billions of stars arranged in a flattened disc.",
+   "Scientists named this invisible component dark matter, and it is now thought to make up most of the matter in the universe."
+  ],
+  "answer": 4,
+  "why": "Paragraf galaksilerin dönüş hızlarının karanlık maddenin varlığına nasıl işaret ettiğini anlatıyor. IV. cümle sarmal galaksilerin genel yapısını tanımlıyor; V. cümledeki 'this invisible component' III. cümledeki görünmeyen kütleye bağlanıyor.",
+  "tr": "Galaksilerin dış bölgelerindeki yıldızların beklenenden hızlı dönmesi, görünmeyen karanlık maddenin varlığını ortaya koymuştur."
+ },
+ {
+  "id": "ir065",
+  "topic": "astronomy",
+  "sentences": [
+   "Telescopes placed in space have a major advantage over those on the ground, as they are not affected by the Earth's atmosphere.",
+   "Launching a satellite remains extremely expensive, although reusable rockets have reduced costs considerably in recent years.",
+   "Turbulence in the air causes starlight to shimmer, blurring the images captured by ground-based instruments.",
+   "Moreover, the atmosphere absorbs large parts of the infrared and ultraviolet spectrum, which therefore cannot be observed from the surface.",
+   "Above the atmosphere, astronomers can obtain sharper images and study wavelengths that are otherwise invisible."
+  ],
+  "answer": 2,
+  "why": "Paragraf uzay teleskoplarının atmosferden etkilenmemenin sağladığı avantajları anlatıyor. II. cümle uydu fırlatma maliyetlerine ve yeniden kullanılabilir roketlere geçiyor; atmosfer konusuyla bağı yok.",
+  "tr": "Uzay teleskopları atmosferin bulanıklaştırıcı ve soğurucu etkisinden kurtularak daha net görüntü ve daha geniş dalga boyu sunar."
+ },
+ {
+  "id": "ir066",
+  "topic": "linguistics",
+  "sentences": [
+   "Many linguists believe that there is a critical period during which children can acquire a language with native-like ease.",
+   "Children who are exposed to a second language before puberty usually develop an accent indistinguishable from that of native speakers.",
+   "English has become the most widely studied foreign language in the world, largely because of its role in international business.",
+   "Adults, by contrast, may master grammar and vocabulary but rarely lose their foreign accent entirely.",
+   "Some researchers attribute this difference to a gradual decline in the brain's flexibility as it matures."
+  ],
+  "answer": 3,
+  "why": "Paragraf dil ediniminde kritik dönem hipotezini, çocuk ve yetişkin farkı üzerinden anlatıyor. III. cümle İngilizcenin dünyada neden çok öğrenildiğine geçiyor; IV. cümledeki 'by contrast' II. cümledeki çocuklarla karşıtlık kuruyor.",
+  "tr": "Ergenlikten önce dil öğrenen çocuklar anadili gibi konuşurken yetişkinler aksanlarını nadiren tamamen kaybeder."
+ },
+ {
+  "id": "ir067",
+  "topic": "linguistics",
+  "sentences": [
+   "Linguists estimate that nearly half of the roughly 7,000 languages spoken today may disappear by the end of this century.",
+   "A language usually dies when parents stop passing it on to their children in favour of a more dominant language.",
+   "This shift is often driven by economic pressure, as families believe the dominant language offers better job prospects.",
+   "When the last speakers pass away, a unique body of knowledge about local plants, history and ways of thinking is lost with them.",
+   "Learning several languages has been shown to delay the onset of dementia symptoms in older adults."
+  ],
+  "answer": 5,
+  "why": "Paragraf dillerin neden ve nasıl yok olduğunu ve bununla kaybedilenleri anlatıyor. V. cümle birden fazla dil öğrenmenin bunamayı geciktirmesine geçiyor; dil ölümü konusundan kopuyor.",
+  "tr": "Ebeveynler ekonomik nedenlerle baskın dile yöneldikçe diller yok olmakta ve bu dillerle birlikte eşsiz bilgiler kaybolmaktadır."
+ },
+ {
+  "id": "ir068",
+  "topic": "linguistics",
+  "sentences": [
+   "When languages come into contact, words frequently pass from one to the other, a process known as borrowing.",
+   "Borrowed words usually fill gaps, naming objects or ideas that were previously unknown to the speakers of the receiving language.",
+   "Turkish, for instance, adopted many terms related to fashion, administration and technology from French during the nineteenth century.",
+   "French was for a long time the main language of diplomacy and was used in international treaties until the early twentieth century.",
+   "Over time, such loanwords are adapted to the sound system of the borrowing language, so that speakers no longer perceive them as foreign."
+  ],
+  "answer": 4,
+  "why": "Paragraf dillerin birbirinden kelime ödünç almasını ve bu kelimelerin uyarlanmasını anlatıyor. IV. cümle Fransızcanın diplomasi dili olmasına geçiyor; V. cümledeki 'such loanwords' III. cümledeki ödünç kelimelere bağlanıyor.",
+  "tr": "Diller temas ettiğinde yeni kavramları karşılamak için kelime ödünç alır ve bu kelimeler zamanla alıcı dilin ses yapısına uyar."
+ },
+ {
+  "id": "ir069",
+  "topic": "linguistics",
+  "sentences": [
+   "Sign languages are complete natural languages with their own grammar, not simply gestures that imitate spoken words.",
+   "Hearing loss affects a large proportion of older adults and is often treated with hearing aids or cochlear implants.",
+   "Like spoken languages, they have rules governing word order, verb agreement and the formation of questions.",
+   "They also differ from one another, so that British and American Sign Language, for example, are mutually unintelligible.",
+   "Children who are exposed to a sign language from birth acquire it in the same stages as hearing children acquire speech."
+  ],
+  "answer": 2,
+  "why": "Paragraf işaret dillerinin kendi dilbilgisi olan tam doğal diller olduğunu anlatıyor. II. cümle yaşlılarda işitme kaybının tedavisine geçiyor; III. cümledeki 'they' işaret dillerini kastediyor.",
+  "tr": "İşaret dilleri kendi dilbilgisi kuralları olan, birbirinden farklı ve konuşma dili gibi edinilen tam doğal dillerdir."
+ },
+ {
+  "id": "ir070",
+  "topic": "linguistics",
+  "sentences": [
+   "A pidgin is a simplified means of communication that develops when groups without a common language need to interact, often for trade.",
+   "It typically has a limited vocabulary and few grammatical rules, and nobody speaks it as a first language.",
+   "International trade today is conducted largely in English, which serves as a common language in many business contexts.",
+   "When children grow up speaking a pidgin as their mother tongue, however, it rapidly expands into a full language called a creole.",
+   "Within a generation or two, the new language acquires a rich vocabulary and a complex grammatical system."
+  ],
+  "answer": 3,
+  "why": "Paragraf pidgin dillerin oluşumunu ve kreol dile dönüşmesini anlatıyor. III. cümle, I. cümledeki 'trade' kelimesinden yola çıkıp günümüz ticaretinde İngilizcenin rolüne geçiyor.",
+  "tr": "Ortak dili olmayan gruplar arasında doğan basit pidginler, çocuklar tarafından anadil olarak edinilince karmaşık kreol dillere dönüşür."
+ },
+ {
+  "id": "ir071",
+  "topic": "geography",
+  "sentences": [
+   "The South Asian monsoon is a seasonal reversal of winds that brings the bulk of the region's annual rainfall.",
+   "During summer, the land heats up faster than the ocean, creating low pressure that draws in moist air from the sea.",
+   "This air rises over the land and the Himalayas, cooling and releasing heavy rain across the subcontinent.",
+   "The Himalayas contain the world's highest peaks, including Mount Everest, which attracts hundreds of climbers every year.",
+   "In winter, the pattern is reversed, and dry winds blow from the cold interior of the continent towards the ocean."
+  ],
+  "answer": 4,
+  "why": "Paragraf Güney Asya musonunun oluşum mekanizmasını anlatıyor. IV. cümle, III. cümledeki 'Himalayas' kelimesinden yola çıkıp Everest ve dağcılığa geçiyor.",
+  "tr": "Güney Asya musonu, kara ile deniz arasındaki sıcaklık farkından kaynaklanan ve mevsimsel olarak yön değiştiren rüzgârlardır."
+ },
+ {
+  "id": "ir072",
+  "topic": "geography",
+  "sentences": [
+   "River deltas form where a river slows down on entering a sea or lake and deposits the sediment it has been carrying.",
+   "Over thousands of years, these deposits build up flat and extremely fertile land.",
+   "As a result, deltas such as those of the Nile and the Ganges support some of the densest rural populations in the world.",
+   "However, many deltas are now sinking, because dams upstream trap the sediment that would otherwise replenish them.",
+   "Dams also generate hydroelectric power, which supplies a significant share of electricity in countries such as Brazil and Norway."
+  ],
+  "answer": 5,
+  "why": "Paragraf deltaların oluşumunu, verimliliğini ve bugün neden çöktüğünü anlatıyor. V. cümle, IV. cümledeki 'dams' kelimesinden yola çıkıp barajların elektrik üretimine geçiyor.",
+  "tr": "Nehirlerin taşıdığı tortularla oluşan verimli deltalar, barajların tortuyu tutması nedeniyle bugün çökme tehlikesiyle karşı karşıyadır."
+ },
+ {
+  "id": "ir073",
+  "topic": "geography",
+  "sentences": [
+   "Fjords are long, narrow inlets of the sea bordered by steep cliffs, found mainly in Norway, Chile, New Zealand and Greenland.",
+   "Norway is one of the wealthiest countries in the world, largely because of its oil and gas reserves beneath the North Sea.",
+   "They were carved during the ice ages, when massive glaciers deepened existing river valleys as they moved towards the coast.",
+   "After the ice melted, sea levels rose and seawater flooded these deep valleys.",
+   "This explains why many fjords are deeper than the adjacent sea, since glaciers eroded the valley floor well below sea level."
+  ],
+  "answer": 2,
+  "why": "Paragraf fiyortların buzullar tarafından nasıl oluşturulduğunu anlatıyor. II. cümle Norveç'in petrol zenginliğine geçiyor; III. cümledeki 'They' fiyortları kastettiği için I. cümleye bağlanıyor.",
+  "tr": "Fiyortlar, buzul çağında buzulların oyduğu vadilerin buzlar eridikten sonra deniz suyuyla dolmasıyla oluşmuştur."
+ },
+ {
+  "id": "ir074",
+  "topic": "geography",
+  "sentences": [
+   "Despite the obvious dangers, large numbers of people choose to live on the slopes of active volcanoes.",
+   "The main attraction is the soil, since volcanic ash weathers into some of the most fertile farmland on Earth.",
+   "Volcanic eruptions can also affect the global climate, as ash and gases in the upper atmosphere block incoming sunlight.",
+   "In regions such as Java, farmers can grow several crops a year on these rich soils, supporting very dense populations.",
+   "Many residents also accept the risk because eruptions are rare, while the benefits of the land are felt every year."
+  ],
+  "answer": 3,
+  "why": "Paragraf insanların tehlikeye rağmen neden aktif volkanların yamaçlarında yaşadığını anlatıyor. III. cümle volkanik patlamaların küresel iklime etkisine geçiyor; IV. cümledeki 'these rich soils' II. cümleye bağlanıyor.",
+  "tr": "Volkanik külün oluşturduğu verimli topraklar, tehlikeye rağmen pek çok insanı volkan yamaçlarında yaşamaya yöneltir."
+ },
+ {
+  "id": "ir075",
+  "topic": "geography",
+  "sentences": [
+   "Mountain ranges have a strong influence on the distribution of rainfall in the regions around them.",
+   "As moist air is forced up the windward side of a range, it cools and releases most of its moisture as rain or snow.",
+   "By the time the air descends the opposite slope, it has become dry and warms up as it sinks.",
+   "The leeward side therefore lies in a so-called rain shadow, which often results in arid or semi-arid conditions.",
+   "Mountain regions are also popular tourist destinations, offering activities such as skiing in winter and hiking in summer."
+  ],
+  "answer": 5,
+  "why": "Paragraf dağların yağış dağılımını nasıl etkilediğini (yağmur gölgesi) anlatıyor. V. cümle dağlık bölgelerin turizm faaliyetlerine geçiyor; iklim mekanizmasıyla ilgisi yok.",
+  "tr": "Nemli hava dağın rüzgâr alan yamacında yağışını bırakır; öbür yamaç ise yağmur gölgesinde kalarak kurak olur."
+ },
+ {
+  "id": "ir076",
+  "topic": "art",
+  "sentences": [
+   "During the Italian Renaissance, painters developed linear perspective, a technique for creating the illusion of depth on a flat surface.",
+   "Its central principle is that parallel lines appear to converge at a single vanishing point on the horizon.",
+   "By arranging buildings and figures according to this rule, artists could make their scenes look like views through a window.",
+   "Many Renaissance artists depended on wealthy patrons, such as the Medici family in Florence, who commissioned works for churches and palaces.",
+   "The technique quickly spread across Europe and remained the basis of realistic painting for centuries."
+  ],
+  "answer": 4,
+  "why": "Paragraf Rönesans'ta geliştirilen doğrusal perspektif tekniğini anlatıyor. IV. cümle sanatçıların zengin hamilerine geçiyor; V. cümledeki 'The technique' yine perspektifi kastediyor.",
+  "tr": "Rönesans ressamlarının geliştirdiği doğrusal perspektif, düz yüzeyde derinlik yanılsaması yaratarak yüzyıllarca gerçekçi resmin temeli oldu."
+ },
+ {
+  "id": "ir077",
+  "topic": "art",
+  "sentences": [
+   "The Impressionists of late nineteenth-century France sought to capture the fleeting effects of light and atmosphere.",
+   "France at that time was still recovering from its defeat in the Franco-Prussian War of 1870 and 1871.",
+   "To do so, they often painted outdoors rather than in the studio, working quickly before the light changed.",
+   "They applied paint in short, visible brushstrokes and placed pure colours side by side instead of mixing them on the palette.",
+   "Critics initially mocked these works as unfinished sketches, but they eventually transformed the way painting was understood."
+  ],
+  "answer": 2,
+  "why": "Paragraf İzlenimcilerin ışığı yakalamak için kullandığı teknikleri anlatıyor. II. cümle Fransa'nın savaş yenilgisine, yani siyasi tarihe geçiyor; III. cümledeki 'To do so' I. cümleye bağlanıyor.",
+  "tr": "İzlenimciler ışığın anlık etkilerini yakalamak için açık havada, hızlı ve görünür fırça darbeleriyle resim yaptılar."
+ },
+ {
+  "id": "ir078",
+  "topic": "art",
+  "sentences": [
+   "Art conservators face a difficult dilemma when deciding how much to restore a damaged painting.",
+   "Removing old varnish that has turned yellow can reveal the original brilliance of the colours.",
+   "However, aggressive cleaning risks removing delicate final layers that the artist applied deliberately.",
+   "For this reason, most conservators today follow the principle that any intervention should be minimal and, ideally, reversible.",
+   "Paintings by famous artists frequently sell for tens of millions of dollars at international auctions."
+  ],
+  "answer": 5,
+  "why": "Paragraf restoratörlerin hasarlı bir tabloya ne kadar müdahale edeceği ikilemini anlatıyor. V. cümle ünlü tabloların müzayede fiyatlarına geçiyor; restorasyonla ilgisi yok.",
+  "tr": "Tablo restorasyonunda aşırı temizlik orijinal katmanlara zarar verebileceği için müdahalenin en az düzeyde ve geri alınabilir olması gerekir."
+ },
+ {
+  "id": "ir079",
+  "topic": "art",
+  "sentences": [
+   "Some of the oldest known figurative cave paintings, discovered on islands in Indonesia, are at least 45,000 years old.",
+   "Such discoveries challenge the long-held view that representational art first emerged in Europe.",
+   "Many caves in the region are also threatened by limestone mining and by pollution from nearby cement factories.",
+   "Instead, they suggest that the capacity for symbolic expression may have been present in humans before they spread across the globe.",
+   "Researchers now think that this ability could date back to the early history of our species in Africa."
+  ],
+  "answer": 3,
+  "why": "Paragraf Endonezya'daki eski mağara resimlerinin sanatın kökenine dair görüşleri nasıl değiştirdiğini anlatıyor. III. cümle mağaraların madencilik ve kirlilik tehdidine geçiyor; IV. cümledeki 'Instead, they' II. cümledeki keşiflere bağlanıyor.",
+  "tr": "Endonezya'daki çok eski mağara resimleri, sanatsal ifadenin Avrupa'da değil, çok daha önce, belki Afrika'da başladığını düşündürüyor."
+ },
+ {
+  "id": "ir080",
+  "topic": "art",
+  "sentences": [
+   "The invention of photography in the nineteenth century had a profound effect on the art of painting.",
+   "Since cameras could now record appearances with mechanical accuracy, realistic portraiture lost much of its commercial importance.",
+   "Many painters responded by turning away from exact imitation and exploring colour, form and personal expression instead.",
+   "Early cameras required very long exposure times, so subjects had to sit perfectly still for several minutes.",
+   "In this sense, photography indirectly encouraged the movements that eventually led to abstract art."
+  ],
+  "answer": 4,
+  "why": "Paragraf fotoğrafın icadının resim sanatını nasıl dönüştürdüğünü anlatıyor. IV. cümle ilk fotoğraf makinelerinin teknik sınırlılığına geçiyor; resim sanatı üzerindeki etkiyle ilgisi yok.",
+  "tr": "Fotoğraf gerçekçi tasviri üstlenince ressamlar renk, biçim ve kişisel ifadeye yönelmiş ve bu süreç soyut sanata zemin hazırlamıştır."
+ }
+]

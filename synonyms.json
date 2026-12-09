@@ -1,0 +1,3402 @@
+[
+ {
+  "id": "sy001",
+  "word": "mitigate",
+  "q": "Planting trees along riverbanks can help mitigate the damaging effects of seasonal flooding.",
+  "focus": "mitigate",
+  "options": [
+   "neglect",
+   "exacerbate",
+   "anticipate",
+   "estimate",
+   "alleviate"
+  ],
+  "answer": "alleviate",
+  "topic": "v",
+  "tr": "Nehir kıyılarına ağaç dikmek, mevsimsel taşkınların zarar verici etkilerini hafifletmeye yardımcı olabilir.",
+  "why": "'mitigate' = hafifletmek, azaltmak; 'alleviate' da aynı anlama gelir (hafifletmek). Tuzak: 'exacerbate' = kötüleştirmek (tam zıt anlam)."
+ },
+ {
+  "id": "sy002",
+  "word": "hinder",
+  "q": "Poor infrastructure continues to hinder economic development in many rural regions.",
+  "focus": "hinder",
+  "options": [
+   "reflect",
+   "sustain",
+   "impede",
+   "measure",
+   "accelerate"
+  ],
+  "answer": "impede",
+  "topic": "v",
+  "tr": "Yetersiz altyapı, birçok kırsal bölgede ekonomik kalkınmayı engellemeye devam ediyor.",
+  "why": "'hinder' = engellemek, zorlaştırmak; 'impede' da aynı anlama gelir (engellemek). Tuzak: 'accelerate' = hızlandırmak (zıt anlam)."
+ },
+ {
+  "id": "sy003",
+  "word": "deteriorate",
+  "q": "The patient's condition deteriorated rapidly after the second infection developed.",
+  "focus": "deteriorated",
+  "options": [
+   "persisted",
+   "improved",
+   "stabilized",
+   "worsened",
+   "fluctuated"
+  ],
+  "answer": "worsened",
+  "topic": "v",
+  "tr": "İkinci enfeksiyon gelişince hastanın durumu hızla kötüleşti.",
+  "why": "'deteriorate' (deteriorated) = kötüleşmek, bozulmak; 'worsened' da aynı anlama gelir (kötüleşti). Tuzak: 'improved' = iyileşti (zıt anlam)."
+ },
+ {
+  "id": "sy004",
+  "word": "alleviate",
+  "q": "The new drug was designed to alleviate chronic pain without causing drowsiness.",
+  "focus": "alleviate",
+  "options": [
+   "intensify",
+   "diagnose",
+   "prolong",
+   "conceal",
+   "relieve"
+  ],
+  "answer": "relieve",
+  "topic": "v",
+  "tr": "Yeni ilaç, uyuşukluğa yol açmadan kronik ağrıyı hafifletmek için tasarlandı.",
+  "why": "'alleviate' = hafifletmek, azaltmak; 'relieve' da aynı anlama gelir (gidermek, rahatlatmak). Tuzak: 'intensify' = şiddetlendirmek (zıt anlam)."
+ },
+ {
+  "id": "sy005",
+  "word": "abandon",
+  "q": "Many farmers were forced to abandon their land after years of severe drought.",
+  "focus": "abandon",
+  "options": [
+   "irrigate",
+   "inherit",
+   "purchase",
+   "desert",
+   "cultivate"
+  ],
+  "answer": "desert",
+  "topic": "v",
+  "tr": "Yıllarca süren şiddetli kuraklığın ardından birçok çiftçi topraklarını terk etmek zorunda kaldı.",
+  "why": "'abandon' = terk etmek, vazgeçmek; 'desert' da aynı anlama gelir (terk etmek, bırakıp gitmek). Tuzak: 'cultivate' = işlemek, ekip biçmek."
+ },
+ {
+  "id": "sy006",
+  "word": "accelerate",
+  "q": "Rising global temperatures may accelerate the melting of polar ice sheets considerably.",
+  "focus": "accelerate",
+  "options": [
+   "prevent",
+   "slow down",
+   "speed up",
+   "measure",
+   "reverse"
+  ],
+  "answer": "speed up",
+  "topic": "v",
+  "tr": "Yükselen küresel sıcaklıklar kutup buz tabakalarının erimesini önemli ölçüde hızlandırabilir.",
+  "why": "'accelerate' = hızlandırmak, hızlanmak; 'speed up' da aynı anlama gelir (hızlandırmak). Tuzak: 'slow down' = yavaşlatmak (zıt anlam)."
+ },
+ {
+  "id": "sy007",
+  "word": "accumulate",
+  "q": "Toxic chemicals can accumulate in the tissues of fish over many years.",
+  "focus": "accumulate",
+  "options": [
+   "break down",
+   "circulate",
+   "build up",
+   "dissolve",
+   "evaporate"
+  ],
+  "answer": "build up",
+  "topic": "v",
+  "tr": "Zehirli kimyasallar yıllar içinde balıkların dokularında birikebilir.",
+  "why": "'accumulate' = biriktirmek, birikmek; 'build up' da aynı anlama gelir (birikmek). Tuzak: 'break down' = parçalanmak, ayrışmak."
+ },
+ {
+  "id": "sy008",
+  "word": "acquire",
+  "q": "Young children acquire language skills remarkably quickly during their early years.",
+  "focus": "acquire",
+  "options": [
+   "ignore",
+   "gain",
+   "lose",
+   "teach",
+   "assess"
+  ],
+  "answer": "gain",
+  "topic": "v",
+  "tr": "Küçük çocuklar ilk yıllarında dil becerilerini dikkat çekici bir hızla edinirler.",
+  "why": "'acquire' = edinmek, kazanmak; 'gain' da aynı anlama gelir (kazanmak, edinmek). Tuzak: 'lose' = kaybetmek (zıt anlam)."
+ },
+ {
+  "id": "sy009",
+  "word": "adhere",
+  "q": "All laboratories must adhere to strict safety guidelines when handling hazardous materials.",
+  "focus": "adhere to",
+  "options": [
+   "contribute to",
+   "object to",
+   "comply with",
+   "refer to",
+   "deviate from"
+  ],
+  "answer": "comply with",
+  "topic": "v",
+  "tr": "Tüm laboratuvarlar tehlikeli maddelerle çalışırken katı güvenlik kurallarına uymalıdır.",
+  "why": "'adhere' (adhere to) = bağlı kalmak, uymak; yapışmak; 'comply with' da aynı anlama gelir (uymak). Tuzak: 'deviate from' = sapmak, uymamak (zıt anlam)."
+ },
+ {
+  "id": "sy010",
+  "word": "advocate",
+  "q": "Many economists advocate higher taxes on carbon emissions to combat climate change.",
+  "focus": "advocate",
+  "options": [
+   "overlook",
+   "calculate",
+   "oppose",
+   "support",
+   "predict"
+  ],
+  "answer": "support",
+  "topic": "v",
+  "tr": "Birçok ekonomist iklim değişikliğiyle mücadele için karbon emisyonlarına daha yüksek vergi konmasını savunuyor.",
+  "why": "'advocate' = savunmak, desteklemek; 'support' da aynı anlama gelir (desteklemek). Tuzak: 'oppose' = karşı çıkmak (zıt anlam)."
+ },
+ {
+  "id": "sy011",
+  "word": "aggravate",
+  "q": "Smoking can aggravate the symptoms of asthma and other respiratory diseases.",
+  "focus": "aggravate",
+  "options": [
+   "diagnose",
+   "ease",
+   "worsen",
+   "reveal",
+   "mimic"
+  ],
+  "answer": "worsen",
+  "topic": "v",
+  "tr": "Sigara içmek astım ve diğer solunum yolu hastalıklarının belirtilerini ağırlaştırabilir.",
+  "why": "'aggravate' = kötüleştirmek, şiddetlendirmek; 'worsen' da aynı anlama gelir (kötüleştirmek). Tuzak: 'ease' = hafifletmek (zıt anlam)."
+ },
+ {
+  "id": "sy012",
+  "word": "allocate",
+  "q": "The government plans to allocate additional funds to rural healthcare services next year.",
+  "focus": "allocate",
+  "options": [
+   "borrow",
+   "waste",
+   "withdraw",
+   "assign",
+   "conceal"
+  ],
+  "answer": "assign",
+  "topic": "v",
+  "tr": "Hükümet gelecek yıl kırsal sağlık hizmetlerine ek fon ayırmayı planlıyor.",
+  "why": "'allocate' = tahsis etmek, ayırmak; dağıtmak; 'assign' da aynı anlama gelir (tahsis etmek, ayırmak). Tuzak: 'withdraw' = geri çekmek."
+ },
+ {
+  "id": "sy013",
+  "word": "alter",
+  "q": "Even small changes in diet can significantly alter the composition of gut bacteria.",
+  "focus": "alter",
+  "options": [
+   "change",
+   "preserve",
+   "determine",
+   "analyze",
+   "measure"
+  ],
+  "answer": "change",
+  "topic": "v",
+  "tr": "Beslenmedeki küçük değişiklikler bile bağırsak bakterilerinin bileşimini önemli ölçüde değiştirebilir.",
+  "why": "'alter' = değiştirmek, değişmek; 'change' da aynı anlama gelir (değiştirmek). Tuzak: 'preserve' = korumak, olduğu gibi tutmak."
+ },
+ {
+  "id": "sy014",
+  "word": "ameliorate",
+  "q": "International aid helped to ameliorate living conditions in the overcrowded refugee camps.",
+  "focus": "ameliorate",
+  "options": [
+   "inspect",
+   "improve",
+   "document",
+   "worsen",
+   "restrict"
+  ],
+  "answer": "improve",
+  "topic": "v",
+  "tr": "Uluslararası yardım, aşırı kalabalık mülteci kamplarındaki yaşam koşullarını iyileştirmeye yardımcı oldu.",
+  "why": "'ameliorate' = iyileştirmek, düzeltmek; 'improve' da aynı anlama gelir (iyileştirmek). Tuzak: 'worsen' = kötüleştirmek (zıt anlam)."
+ },
+ {
+  "id": "sy015",
+  "word": "anticipate",
+  "q": "Researchers did not anticipate such a dramatic rise in infection rates last winter.",
+  "focus": "anticipate",
+  "options": [
+   "record",
+   "cause",
+   "explain",
+   "overlook",
+   "foresee"
+  ],
+  "answer": "foresee",
+  "topic": "v",
+  "tr": "Araştırmacılar geçen kış enfeksiyon oranlarında böylesine çarpıcı bir artış öngörmemişti.",
+  "why": "'anticipate' = öngörmek, beklemek; 'foresee' da aynı anlama gelir (önceden görmek, öngörmek). Tuzak: 'overlook' = gözden kaçırmak."
+ },
+ {
+  "id": "sy016",
+  "word": "ascertain",
+  "q": "Investigators are still trying to ascertain the exact cause of the warehouse fire.",
+  "focus": "ascertain",
+  "options": [
+   "overlook",
+   "ignite",
+   "exaggerate",
+   "determine",
+   "conceal"
+  ],
+  "answer": "determine",
+  "topic": "v",
+  "tr": "Müfettişler hâlâ depo yangınının kesin nedenini tespit etmeye çalışıyor.",
+  "why": "'ascertain' = tespit etmek, kesin olarak öğrenmek; 'determine' da aynı anlama gelir (belirlemek, saptamak). Tuzak: 'conceal' = gizlemek."
+ },
+ {
+  "id": "sy017",
+  "word": "assert",
+  "q": "The author asserts that economic growth alone cannot reduce social inequality.",
+  "focus": "asserts",
+  "options": [
+   "ignores",
+   "denies",
+   "claims",
+   "doubts",
+   "ensures"
+  ],
+  "answer": "claims",
+  "topic": "v",
+  "tr": "Yazar, ekonomik büyümenin tek başına sosyal eşitsizliği azaltamayacağını ileri sürüyor.",
+  "why": "'assert' (asserts) = ileri sürmek, iddia etmek; 'claims' da aynı anlama gelir (iddia ediyor). Tuzak: 'denies' = inkâr ediyor (zıt anlam)."
+ },
+ {
+  "id": "sy018",
+  "word": "assess",
+  "q": "Teachers use a variety of methods to assess students' progress throughout the year.",
+  "focus": "assess",
+  "options": [
+   "evaluate",
+   "accelerate",
+   "record",
+   "hinder",
+   "ignore"
+  ],
+  "answer": "evaluate",
+  "topic": "v",
+  "tr": "Öğretmenler yıl boyunca öğrencilerin ilerlemesini değerlendirmek için çeşitli yöntemler kullanır.",
+  "why": "'assess' = değerlendirmek, ölçmek; 'evaluate' da aynı anlama gelir (değerlendirmek). Tuzak: 'record' = kaydetmek (değerlendirmek değil)."
+ },
+ {
+  "id": "sy019",
+  "word": "attain",
+  "q": "Few developing countries have managed to attain full energy independence so far.",
+  "focus": "attain",
+  "options": [
+   "oppose",
+   "request",
+   "finance",
+   "abandon",
+   "achieve"
+  ],
+  "answer": "achieve",
+  "topic": "v",
+  "tr": "Şimdiye kadar çok az gelişmekte olan ülke tam enerji bağımsızlığına ulaşmayı başardı.",
+  "why": "'attain' = elde etmek, ulaşmak; 'achieve' da aynı anlama gelir (başarmak, ulaşmak). Tuzak: 'request' = talep etmek."
+ },
+ {
+  "id": "sy020",
+  "word": "augment",
+  "q": "The company hired temporary staff to augment its workforce during the busy season.",
+  "focus": "augment",
+  "options": [
+   "increase",
+   "train",
+   "replace",
+   "evaluate",
+   "reduce"
+  ],
+  "answer": "increase",
+  "topic": "v",
+  "tr": "Şirket yoğun sezonda iş gücünü artırmak için geçici personel işe aldı.",
+  "why": "'augment' = artırmak, çoğaltmak; 'increase' da aynı anlama gelir (artırmak). Tuzak: 'reduce' = azaltmak (zıt anlam)."
+ },
+ {
+  "id": "sy021",
+  "word": "avert",
+  "q": "Quick action by the local authorities averted a major environmental disaster.",
+  "focus": "averted",
+  "options": [
+   "prevented",
+   "reported",
+   "predicted",
+   "caused",
+   "investigated"
+  ],
+  "answer": "prevented",
+  "topic": "v",
+  "tr": "Yerel yetkililerin hızlı müdahalesi büyük bir çevre felaketini önledi.",
+  "why": "'avert' (averted) = önlemek, engellemek; 'prevented' da aynı anlama gelir (önledi). Tuzak: 'caused' = neden oldu (zıt anlam)."
+ },
+ {
+  "id": "sy022",
+  "word": "bolster",
+  "q": "The new trade agreement is expected to bolster the country's struggling economy.",
+  "focus": "bolster",
+  "options": [
+   "regulate",
+   "monitor",
+   "isolate",
+   "weaken",
+   "strengthen"
+  ],
+  "answer": "strengthen",
+  "topic": "v",
+  "tr": "Yeni ticaret anlaşmasının ülkenin zorlanan ekonomisini güçlendirmesi bekleniyor.",
+  "why": "'bolster' = desteklemek, güçlendirmek; 'strengthen' da aynı anlama gelir (güçlendirmek). Tuzak: 'weaken' = zayıflatmak (zıt anlam)."
+ },
+ {
+  "id": "sy023",
+  "word": "cease",
+  "q": "The factory ceased production after it failed to meet environmental standards.",
+  "focus": "ceased",
+  "options": [
+   "resumed",
+   "doubled",
+   "stopped",
+   "expanded",
+   "monitored"
+  ],
+  "answer": "stopped",
+  "topic": "v",
+  "tr": "Fabrika çevre standartlarını karşılayamayınca üretimi durdurdu.",
+  "why": "'cease' (ceased) = durmak, sona ermek; durdurmak; 'stopped' da aynı anlama gelir (durdurdu). Tuzak: 'resumed' = yeniden başlattı (zıt anlam)."
+ },
+ {
+  "id": "sy024",
+  "word": "circumvent",
+  "q": "Some multinational companies use complex legal structures to circumvent tax regulations.",
+  "focus": "circumvent",
+  "options": [
+   "draft",
+   "enforce",
+   "bypass",
+   "obey",
+   "publish"
+  ],
+  "answer": "bypass",
+  "topic": "v",
+  "tr": "Bazı çok uluslu şirketler vergi düzenlemelerinden kaçmak için karmaşık hukuki yapılar kullanır.",
+  "why": "'circumvent' = atlatmak, etrafından dolaşmak; 'bypass' da aynı anlama gelir (atlatmak, etrafından dolaşmak). Tuzak: 'obey' = uymak (zıt anlam)."
+ },
+ {
+  "id": "sy025",
+  "word": "commence",
+  "q": "Construction of the new hospital will commence early next spring, according to officials.",
+  "focus": "commence",
+  "options": [
+   "pause",
+   "conclude",
+   "begin",
+   "continue",
+   "stall"
+  ],
+  "answer": "begin",
+  "topic": "v",
+  "tr": "Yetkililere göre yeni hastanenin inşaatı gelecek baharın başında başlayacak.",
+  "why": "'commence' = başlamak, başlatmak; 'begin' da aynı anlama gelir (başlamak). Tuzak: 'conclude' = sona ermek (zıt anlam)."
+ },
+ {
+  "id": "sy026",
+  "word": "compel",
+  "q": "Rising rents have compelled many young families to move to the suburbs.",
+  "focus": "compelled",
+  "options": [
+   "forced",
+   "allowed",
+   "prevented",
+   "invited",
+   "discouraged"
+  ],
+  "answer": "forced",
+  "topic": "v",
+  "tr": "Artan kiralar birçok genç aileyi banliyölere taşınmaya mecbur bıraktı.",
+  "why": "'compel' (compelled) = zorlamak, mecbur bırakmak; 'forced' da aynı anlama gelir (zorladı). Tuzak: 'allowed' = izin verdi."
+ },
+ {
+  "id": "sy027",
+  "word": "comprise",
+  "q": "The advisory committee comprises twelve experts from various scientific fields.",
+  "focus": "comprises",
+  "options": [
+   "consists of",
+   "excludes",
+   "appoints",
+   "rejects",
+   "consults"
+  ],
+  "answer": "consists of",
+  "topic": "v",
+  "tr": "Danışma komitesi çeşitli bilim dallarından on iki uzmandan oluşur.",
+  "why": "'comprise' (comprises) = oluşmak, içermek; 'consists of' da aynı anlama gelir (-den oluşur). Tuzak: 'excludes' = dışarıda bırakır (zıt anlam)."
+ },
+ {
+  "id": "sy028",
+  "word": "conceal",
+  "q": "The suspect tried to conceal the evidence from police investigators.",
+  "focus": "conceal",
+  "options": [
+   "collect",
+   "analyse",
+   "hide",
+   "reveal",
+   "destroy"
+  ],
+  "answer": "hide",
+  "topic": "v",
+  "tr": "Şüpheli delilleri polis müfettişlerinden saklamaya çalıştı.",
+  "why": "'conceal' = gizlemek, saklamak; 'hide' da aynı anlama gelir (saklamak). Tuzak: 'reveal' = ortaya çıkarmak (zıt anlam)."
+ },
+ {
+  "id": "sy029",
+  "word": "concede",
+  "q": "The minister eventually conceded that the new economic policy had failed.",
+  "focus": "conceded",
+  "options": [
+   "denied",
+   "insisted",
+   "demanded",
+   "hoped",
+   "admitted"
+  ],
+  "answer": "admitted",
+  "topic": "v",
+  "tr": "Bakan sonunda yeni ekonomi politikasının başarısız olduğunu kabul etti.",
+  "why": "'concede' (conceded) = kabul etmek, itiraf etmek; teslim etmek; 'admitted' da aynı anlama gelir (kabul etti, itiraf etti). Tuzak: 'denied' = inkâr etti (zıt anlam)."
+ },
+ {
+  "id": "sy030",
+  "word": "confine",
+  "q": "The disease was initially confined to a small area in the north of the country.",
+  "focus": "confined",
+  "options": [
+   "exposed",
+   "restricted",
+   "introduced",
+   "transferred",
+   "spread"
+  ],
+  "answer": "restricted",
+  "topic": "v",
+  "tr": "Hastalık başlangıçta ülkenin kuzeyindeki küçük bir bölgeyle sınırlıydı.",
+  "why": "'confine' (confined) = sınırlamak; hapsetmek; 'restricted' da aynı anlama gelir (sınırlandırılmış). Tuzak: 'spread' = yayılmış (zıt anlam)."
+ },
+ {
+  "id": "sy031",
+  "word": "curb",
+  "q": "Strict new measures were introduced to curb the spread of the virus.",
+  "focus": "curb",
+  "options": [
+   "limit",
+   "accelerate",
+   "facilitate",
+   "predict",
+   "trace"
+  ],
+  "answer": "limit",
+  "topic": "v",
+  "tr": "Virüsün yayılmasını dizginlemek için katı yeni önlemler getirildi.",
+  "why": "'curb' = dizginlemek, sınırlamak; 'limit' da aynı anlama gelir (sınırlamak). Tuzak: 'facilitate' = kolaylaştırmak (zıt anlam)."
+ },
+ {
+  "id": "sy032",
+  "word": "curtail",
+  "q": "Severe budget cuts forced the university to curtail several research programmes.",
+  "focus": "curtail",
+  "options": [
+   "expand",
+   "cut back",
+   "fund",
+   "launch",
+   "evaluate"
+  ],
+  "answer": "cut back",
+  "topic": "v",
+  "tr": "Ciddi bütçe kesintileri üniversiteyi birkaç araştırma programını kısıtlamaya zorladı.",
+  "why": "'curtail' = kısmak, azaltmak; 'cut back' da aynı anlama gelir (kısmak, azaltmak). Tuzak: 'expand' = genişletmek (zıt anlam)."
+ },
+ {
+  "id": "sy033",
+  "word": "deplete",
+  "q": "Decades of overfishing have severely depleted fish stocks in the North Atlantic.",
+  "focus": "depleted",
+  "options": [
+   "counted",
+   "replenished",
+   "protected",
+   "monitored",
+   "exhausted"
+  ],
+  "answer": "exhausted",
+  "topic": "v",
+  "tr": "Onlarca yıllık aşırı avlanma Kuzey Atlantik'teki balık stoklarını ciddi şekilde tüketti.",
+  "why": "'deplete' (depleted) = tüketmek, azaltmak; 'exhausted' da aynı anlama gelir (tüketti). Tuzak: 'replenished' = yeniden doldurdu (zıt anlam)."
+ },
+ {
+  "id": "sy034",
+  "word": "detect",
+  "q": "Modern sensors can detect even tiny amounts of radiation in the air.",
+  "focus": "detect",
+  "options": [
+   "reduce",
+   "release",
+   "emit",
+   "absorb",
+   "identify"
+  ],
+  "answer": "identify",
+  "topic": "v",
+  "tr": "Modern sensörler havadaki çok küçük miktarlardaki radyasyonu bile tespit edebilir.",
+  "why": "'detect' = tespit etmek, saptamak; 'identify' da aynı anlama gelir (belirlemek, tespit etmek). Tuzak: 'emit' = yaymak (tespit etmek değil)."
+ },
+ {
+  "id": "sy035",
+  "word": "deter",
+  "q": "High fines are intended to deter drivers from speeding in residential areas.",
+  "focus": "deter",
+  "options": [
+   "protect",
+   "exempt",
+   "excuse",
+   "discourage",
+   "release"
+  ],
+  "answer": "discourage",
+  "topic": "v",
+  "tr": "Yüksek para cezaları, sürücüleri yerleşim bölgelerinde hız yapmaktan caydırmayı amaçlar.",
+  "why": "'deter' = caydırmak, vazgeçirmek; 'discourage' da aynı anlama gelir (caydırmak, vazgeçirmek). Tuzak: 'exempt' = muaf tutmak."
+ },
+ {
+  "id": "sy036",
+  "word": "diminish",
+  "q": "The importance of coal as an energy source has diminished considerably in recent decades.",
+  "focus": "diminished",
+  "options": [
+   "emerged",
+   "decreased",
+   "persisted",
+   "increased",
+   "fluctuated"
+  ],
+  "answer": "decreased",
+  "topic": "v",
+  "tr": "Bir enerji kaynağı olarak kömürün önemi son on yıllarda önemli ölçüde azaldı.",
+  "why": "'diminish' (diminished) = azalmak, azaltmak; 'decreased' da aynı anlama gelir (azaldı). Tuzak: 'increased' = arttı (zıt anlam)."
+ },
+ {
+  "id": "sy037",
+  "word": "disclose",
+  "q": "The company refused to disclose details of the agreement to the press.",
+  "focus": "disclose",
+  "options": [
+   "defend",
+   "negotiate",
+   "reveal",
+   "conceal",
+   "sign"
+  ],
+  "answer": "reveal",
+  "topic": "v",
+  "tr": "Şirket anlaşmanın ayrıntılarını basına açıklamayı reddetti.",
+  "why": "'disclose' = açıklamak, ifşa etmek; 'reveal' da aynı anlama gelir (açıklamak, ifşa etmek). Tuzak: 'conceal' = gizlemek (zıt anlam)."
+ },
+ {
+  "id": "sy038",
+  "word": "disrupt",
+  "q": "The general strike severely disrupted public transport across the capital.",
+  "focus": "disrupted",
+  "options": [
+   "restored",
+   "regulated",
+   "financed",
+   "interrupted",
+   "improved"
+  ],
+  "answer": "interrupted",
+  "topic": "v",
+  "tr": "Genel grev başkent genelinde toplu taşımayı ciddi şekilde aksattı.",
+  "why": "'disrupt' (disrupted) = bozmak, sekteye uğratmak; 'interrupted' da aynı anlama gelir (kesintiye uğrattı). Tuzak: 'restored' = eski hâline getirdi (zıt anlam)."
+ },
+ {
+  "id": "sy039",
+  "word": "disseminate",
+  "q": "Social media allows false information to be disseminated rapidly among users.",
+  "focus": "disseminated",
+  "options": [
+   "suppressed",
+   "corrected",
+   "collected",
+   "spread",
+   "verified"
+  ],
+  "answer": "spread",
+  "topic": "v",
+  "tr": "Sosyal medya yanlış bilgilerin kullanıcılar arasında hızla yayılmasına olanak tanır.",
+  "why": "'disseminate' (disseminated) = yaymak; 'spread' da aynı anlama gelir (yayılmış). Tuzak: 'suppressed' = bastırılmış (zıt anlam)."
+ },
+ {
+  "id": "sy040",
+  "word": "distort",
+  "q": "Selective media reporting can distort the public's perception of risk.",
+  "focus": "distort",
+  "options": [
+   "reflect",
+   "share",
+   "twist",
+   "clarify",
+   "measure"
+  ],
+  "answer": "twist",
+  "topic": "v",
+  "tr": "Seçici medya haberciliği halkın risk algısını çarpıtabilir.",
+  "why": "'distort' = çarpıtmak, bozmak; 'twist' da aynı anlama gelir (çarpıtmak). Tuzak: 'clarify' = açıklığa kavuşturmak (zıt anlam)."
+ },
+ {
+  "id": "sy041",
+  "word": "dwindle",
+  "q": "The population of wild tigers has dwindled to just a few thousand.",
+  "focus": "dwindled",
+  "options": [
+   "recovered",
+   "risen",
+   "spread",
+   "declined",
+   "stabilized"
+  ],
+  "answer": "declined",
+  "topic": "v",
+  "tr": "Yabani kaplan nüfusu sadece birkaç bine geriledi.",
+  "why": "'dwindle' (dwindled) = azalmak, küçülmek; 'declined' da aynı anlama gelir (azaldı, geriledi). Tuzak: 'recovered' = toparlandı (zıt anlam)."
+ },
+ {
+  "id": "sy042",
+  "word": "eliminate",
+  "q": "Scientists hope the new vaccine could eliminate the disease within a decade.",
+  "focus": "eliminate",
+  "options": [
+   "cause",
+   "diagnose",
+   "worsen",
+   "spread",
+   "eradicate"
+  ],
+  "answer": "eradicate",
+  "topic": "v",
+  "tr": "Bilim insanları yeni aşının hastalığı on yıl içinde ortadan kaldırabileceğini umuyor.",
+  "why": "'eliminate' = ortadan kaldırmak, elemek; 'eradicate' da aynı anlama gelir (kökünü kazımak). Tuzak: 'spread' = yaymak (zıt anlam)."
+ },
+ {
+  "id": "sy043",
+  "word": "eradicate",
+  "q": "Health organisations have worked for decades to eradicate polio worldwide.",
+  "focus": "eradicate",
+  "options": [
+   "wipe out",
+   "study",
+   "treat",
+   "spread",
+   "diagnose"
+  ],
+  "answer": "wipe out",
+  "topic": "v",
+  "tr": "Sağlık kuruluşları onlarca yıldır çocuk felcini dünya çapında yok etmek için çalışıyor.",
+  "why": "'eradicate' = kökünü kazımak, yok etmek; 'wipe out' da aynı anlama gelir (yok etmek, silip süpürmek). Tuzak: 'treat' = tedavi etmek (yok etmek değil)."
+ },
+ {
+  "id": "sy044",
+  "word": "enhance",
+  "q": "Regular physical exercise can enhance memory and concentration in older adults.",
+  "focus": "enhance",
+  "options": [
+   "improve",
+   "assess",
+   "test",
+   "replace",
+   "impair"
+  ],
+  "answer": "improve",
+  "topic": "v",
+  "tr": "Düzenli fiziksel egzersiz yaşlı yetişkinlerde hafıza ve konsantrasyonu geliştirebilir.",
+  "why": "'enhance' = artırmak, geliştirmek, iyileştirmek; 'improve' da aynı anlama gelir (geliştirmek, iyileştirmek). Tuzak: 'impair' = bozmak, zayıflatmak (zıt anlam)."
+ },
+ {
+  "id": "sy045",
+  "word": "enforce",
+  "q": "Police have begun to enforce the new traffic regulations much more strictly.",
+  "focus": "enforce",
+  "options": [
+   "apply",
+   "repeal",
+   "ignore",
+   "revise",
+   "draft"
+  ],
+  "answer": "apply",
+  "topic": "v",
+  "tr": "Polis yeni trafik kurallarını çok daha sıkı bir şekilde uygulamaya başladı.",
+  "why": "'enforce' = uygulamak, yürürlüğe koymak; 'apply' da aynı anlama gelir (uygulamak). Tuzak: 'repeal' = yürürlükten kaldırmak."
+ },
+ {
+  "id": "sy046",
+  "word": "entail",
+  "q": "The proposed project will entail considerable financial risk for investors.",
+  "focus": "entail",
+  "options": [
+   "reduce",
+   "avoid",
+   "exclude",
+   "eliminate",
+   "involve"
+  ],
+  "answer": "involve",
+  "topic": "v",
+  "tr": "Önerilen proje yatırımcılar için önemli bir mali risk gerektirecek.",
+  "why": "'entail' = gerektirmek, içermek; 'involve' da aynı anlama gelir (içermek, gerektirmek). Tuzak: 'eliminate' = ortadan kaldırmak."
+ },
+ {
+  "id": "sy047",
+  "word": "erode",
+  "q": "Constant criticism from colleagues can gradually erode a person's self-confidence.",
+  "focus": "erode",
+  "options": [
+   "boost",
+   "reveal",
+   "test",
+   "wear down",
+   "restore"
+  ],
+  "answer": "wear down",
+  "topic": "v",
+  "tr": "Meslektaşlardan gelen sürekli eleştiri bir kişinin özgüvenini yavaş yavaş aşındırabilir.",
+  "why": "'erode' = aşındırmak; zayıflatmak; 'wear down' da aynı anlama gelir (aşındırmak, yıpratmak). Tuzak: 'boost' = artırmak (zıt anlam)."
+ },
+ {
+  "id": "sy048",
+  "word": "evade",
+  "q": "The businessman was accused of evading taxes for more than a decade.",
+  "focus": "evading",
+  "options": [
+   "calculating",
+   "collecting",
+   "avoiding",
+   "paying",
+   "raising"
+  ],
+  "answer": "avoiding",
+  "topic": "v",
+  "tr": "İş adamı on yılı aşkın süredir vergi kaçırmakla suçlandı.",
+  "why": "'evade' (evading) = kaçınmak, kaçmak; 'avoiding' da aynı anlama gelir (kaçınmak, kaçırmak). Tuzak: 'paying' = ödemek (zıt anlam)."
+ },
+ {
+  "id": "sy049",
+  "word": "exacerbate",
+  "q": "The prolonged drought has exacerbated food shortages across the region.",
+  "focus": "exacerbated",
+  "options": [
+   "predicted",
+   "revealed",
+   "solved",
+   "eased",
+   "worsened"
+  ],
+  "answer": "worsened",
+  "topic": "v",
+  "tr": "Uzun süren kuraklık bölge genelindeki gıda kıtlığını şiddetlendirdi.",
+  "why": "'exacerbate' (exacerbated) = kötüleştirmek, şiddetlendirmek; 'worsened' da aynı anlama gelir (kötüleştirdi). Tuzak: 'eased' = hafifletti (zıt anlam)."
+ },
+ {
+  "id": "sy050",
+  "word": "exceed",
+  "q": "The number of applicants far exceeded the organisers' original expectations.",
+  "focus": "exceeded",
+  "options": [
+   "met",
+   "matched",
+   "reflected",
+   "surpassed",
+   "lowered"
+  ],
+  "answer": "surpassed",
+  "topic": "v",
+  "tr": "Başvuru sayısı organizatörlerin ilk beklentilerini fazlasıyla aştı.",
+  "why": "'exceed' (exceeded) = aşmak, geçmek; 'surpassed' da aynı anlama gelir (aştı). Tuzak: 'matched' = eşitledi, karşıladı (aşmak değil)."
+ },
+ {
+  "id": "sy051",
+  "word": "exhibit",
+  "q": "Patients with the disorder often exhibit signs of anxiety and chronic fatigue.",
+  "focus": "exhibit",
+  "options": [
+   "conceal",
+   "treat",
+   "display",
+   "prevent",
+   "cure"
+  ],
+  "answer": "display",
+  "topic": "v",
+  "tr": "Bu bozukluğa sahip hastalar sıklıkla kaygı ve kronik yorgunluk belirtileri gösterir.",
+  "why": "'exhibit' = sergilemek, göstermek; 'display' da aynı anlama gelir (göstermek, sergilemek). Tuzak: 'conceal' = gizlemek (zıt anlam)."
+ },
+ {
+  "id": "sy052",
+  "word": "facilitate",
+  "q": "Online learning platforms facilitate communication between students and teachers in remote areas.",
+  "focus": "facilitate",
+  "options": [
+   "monitor",
+   "hinder",
+   "ease",
+   "restrict",
+   "replace"
+  ],
+  "answer": "ease",
+  "topic": "v",
+  "tr": "Çevrimiçi öğrenme platformları uzak bölgelerdeki öğrenciler ve öğretmenler arasındaki iletişimi kolaylaştırır.",
+  "why": "'facilitate' = kolaylaştırmak; 'ease' da aynı anlama gelir (kolaylaştırmak). Tuzak: 'hinder' = engellemek (zıt anlam)."
+ },
+ {
+  "id": "sy053",
+  "word": "flourish",
+  "q": "Small businesses tend to flourish in areas with good transport links.",
+  "focus": "flourish",
+  "options": [
+   "compete",
+   "decline",
+   "thrive",
+   "struggle",
+   "relocate"
+  ],
+  "answer": "thrive",
+  "topic": "v",
+  "tr": "Küçük işletmeler ulaşım bağlantıları iyi olan bölgelerde gelişip serpilme eğilimindedir.",
+  "why": "'flourish' = gelişmek, serpilmek; 'thrive' da aynı anlama gelir (gelişmek, büyümek). Tuzak: 'decline' = gerilemek (zıt anlam)."
+ },
+ {
+  "id": "sy054",
+  "word": "fluctuate",
+  "q": "Food prices tend to fluctuate considerably depending on weather conditions.",
+  "focus": "fluctuate",
+  "options": [
+   "vary",
+   "persist",
+   "stabilize",
+   "rise",
+   "collapse"
+  ],
+  "answer": "vary",
+  "topic": "v",
+  "tr": "Gıda fiyatları hava koşullarına bağlı olarak önemli ölçüde dalgalanma eğilimindedir.",
+  "why": "'fluctuate' = dalgalanmak, inip çıkmak; 'vary' da aynı anlama gelir (değişmek, farklılık göstermek). Tuzak: 'stabilize' = sabitlenmek (zıt anlam)."
+ },
+ {
+  "id": "sy055",
+  "word": "foster",
+  "q": "Schools should foster creativity and critical thinking among their students.",
+  "focus": "foster",
+  "options": [
+   "suppress",
+   "limit",
+   "measure",
+   "encourage",
+   "grade"
+  ],
+  "answer": "encourage",
+  "topic": "v",
+  "tr": "Okullar öğrencileri arasında yaratıcılığı ve eleştirel düşünmeyi teşvik etmelidir.",
+  "why": "'foster' = teşvik etmek, geliştirmek; beslemek; 'encourage' da aynı anlama gelir (teşvik etmek, desteklemek). Tuzak: 'suppress' = bastırmak (zıt anlam)."
+ },
+ {
+  "id": "sy056",
+  "word": "halt",
+  "q": "The government halted construction of the controversial dam after mass protests.",
+  "focus": "halted",
+  "options": [
+   "began",
+   "approved",
+   "accelerated",
+   "funded",
+   "stopped"
+  ],
+  "answer": "stopped",
+  "topic": "v",
+  "tr": "Hükümet kitlesel protestoların ardından tartışmalı barajın inşaatını durdurdu.",
+  "why": "'halt' (halted) = durdurmak; durmak; duruş; 'stopped' da aynı anlama gelir (durdurdu). Tuzak: 'accelerated' = hızlandırdı."
+ },
+ {
+  "id": "sy057",
+  "word": "hamper",
+  "q": "Heavy snow and strong winds hampered rescue efforts in the mountains.",
+  "focus": "hampered",
+  "options": [
+   "prompted",
+   "coordinated",
+   "financed",
+   "aided",
+   "hindered"
+  ],
+  "answer": "hindered",
+  "topic": "v",
+  "tr": "Yoğun kar ve şiddetli rüzgârlar dağlardaki kurtarma çalışmalarını sekteye uğrattı.",
+  "why": "'hamper' (hampered) = engellemek, sekteye uğratmak; 'hindered' da aynı anlama gelir (engelledi). Tuzak: 'aided' = yardım etti (zıt anlam)."
+ },
+ {
+  "id": "sy058",
+  "word": "impair",
+  "q": "Lack of sleep can seriously impair judgement and reaction time.",
+  "focus": "impair",
+  "options": [
+   "sharpen",
+   "improve",
+   "damage",
+   "measure",
+   "test"
+  ],
+  "answer": "damage",
+  "topic": "v",
+  "tr": "Uykusuzluk muhakeme yeteneğini ve tepki süresini ciddi şekilde bozabilir.",
+  "why": "'impair' = bozmak, zayıflatmak, zarar vermek; 'damage' da aynı anlama gelir (zarar vermek). Tuzak: 'sharpen' = keskinleştirmek (zıt anlam)."
+ },
+ {
+  "id": "sy059",
+  "word": "impede",
+  "q": "Language barriers may seriously impede immigrants' access to adequate healthcare services.",
+  "focus": "impede",
+  "options": [
+   "measure",
+   "obstruct",
+   "fund",
+   "broaden",
+   "ensure"
+  ],
+  "answer": "obstruct",
+  "topic": "v",
+  "tr": "Dil engelleri göçmenlerin yeterli sağlık hizmetlerine erişimini ciddi şekilde engelleyebilir.",
+  "why": "'impede' = engellemek, ketlemek; 'obstruct' da aynı anlama gelir (engellemek). Tuzak: 'ensure' = sağlamak, güvence altına almak (zıt yön)."
+ },
+ {
+  "id": "sy060",
+  "word": "implement",
+  "q": "The school has recently implemented a new policy on mobile phone use.",
+  "focus": "implemented",
+  "options": [
+   "abolished",
+   "postponed",
+   "criticised",
+   "debated",
+   "carried out"
+  ],
+  "answer": "carried out",
+  "topic": "v",
+  "tr": "Okul yakın zamanda cep telefonu kullanımına ilişkin yeni bir politikayı uygulamaya koydu.",
+  "why": "'implement' (implemented) = uygulamak, yürürlüğe koymak; alet; 'carried out' da aynı anlama gelir (uyguladı, yürüttü). Tuzak: 'abolished' = kaldırdı."
+ },
+ {
+  "id": "sy061",
+  "word": "impose",
+  "q": "The government imposed a heavy tax on imported luxury goods last year.",
+  "focus": "imposed",
+  "options": [
+   "abolished",
+   "reduced",
+   "avoided",
+   "calculated",
+   "levied"
+  ],
+  "answer": "levied",
+  "topic": "v",
+  "tr": "Hükümet geçen yıl ithal lüks mallara ağır bir vergi koydu.",
+  "why": "'impose' (imposed) = dayatmak, uygulamak; 'levied' da aynı anlama gelir ((vergi) koydu). Tuzak: 'abolished' = kaldırdı (zıt anlam)."
+ },
+ {
+  "id": "sy062",
+  "word": "induce",
+  "q": "Certain types of medication can induce drowsiness in elderly patients.",
+  "focus": "induce",
+  "options": [
+   "cause",
+   "relieve",
+   "cure",
+   "detect",
+   "prevent"
+  ],
+  "answer": "cause",
+  "topic": "v",
+  "tr": "Bazı ilaç türleri yaşlı hastalarda uyuşukluğa neden olabilir.",
+  "why": "'induce' = neden olmak, yol açmak; ikna etmek; 'cause' da aynı anlama gelir (neden olmak). Tuzak: 'prevent' = önlemek (zıt anlam)."
+ },
+ {
+  "id": "sy063",
+  "word": "infer",
+  "q": "From his tone of voice, we could infer that he was disappointed with the result.",
+  "focus": "infer",
+  "options": [
+   "regret",
+   "hide",
+   "conclude",
+   "doubt",
+   "deny"
+  ],
+  "answer": "conclude",
+  "topic": "v",
+  "tr": "Ses tonundan sonuçtan hayal kırıklığına uğradığı sonucunu çıkarabiliyorduk.",
+  "why": "'infer' = çıkarım yapmak, sonuç çıkarmak; 'conclude' da aynı anlama gelir (sonucuna varmak). Tuzak: 'doubt' = şüphe etmek."
+ },
+ {
+  "id": "sy064",
+  "word": "inhibit",
+  "q": "Certain natural chemicals in garlic inhibit the growth of harmful bacteria.",
+  "focus": "inhibit",
+  "options": [
+   "reveal",
+   "stimulate",
+   "promote",
+   "suppress",
+   "monitor"
+  ],
+  "answer": "suppress",
+  "topic": "v",
+  "tr": "Sarımsaktaki bazı doğal kimyasallar zararlı bakterilerin büyümesini engeller.",
+  "why": "'inhibit' = engellemek, baskılamak; 'suppress' da aynı anlama gelir (bastırmak, baskılamak). Tuzak: 'promote' = teşvik etmek (zıt anlam)."
+ },
+ {
+  "id": "sy065",
+  "word": "initiate",
+  "q": "The Ministry of Health initiated a nationwide campaign against childhood obesity.",
+  "focus": "initiated",
+  "options": [
+   "launched",
+   "funded",
+   "ended",
+   "opposed",
+   "abandoned"
+  ],
+  "answer": "launched",
+  "topic": "v",
+  "tr": "Sağlık Bakanlığı çocukluk çağı obezitesine karşı ülke çapında bir kampanya başlattı.",
+  "why": "'initiate' (initiated) = başlatmak; 'launched' da aynı anlama gelir (başlattı). Tuzak: 'ended' = sona erdirdi (zıt anlam)."
+ },
+ {
+  "id": "sy066",
+  "word": "integrate",
+  "q": "The new software integrates data from several different sources into one report.",
+  "focus": "integrates",
+  "options": [
+   "deletes",
+   "combines",
+   "conceals",
+   "distorts",
+   "separates"
+  ],
+  "answer": "combines",
+  "topic": "v",
+  "tr": "Yeni yazılım birkaç farklı kaynaktan gelen verileri tek bir raporda birleştirir.",
+  "why": "'integrate' (integrates) = bütünleştirmek, entegre etmek; 'combines' da aynı anlama gelir (birleştirir). Tuzak: 'separates' = ayırır (zıt anlam)."
+ },
+ {
+  "id": "sy067",
+  "word": "justify",
+  "q": "The minister struggled to justify the huge increase in military spending.",
+  "focus": "justify",
+  "options": [
+   "conceal",
+   "reduce",
+   "approve",
+   "calculate",
+   "account for"
+  ],
+  "answer": "account for",
+  "topic": "v",
+  "tr": "Bakan askeri harcamalardaki büyük artışı haklı çıkarmakta zorlandı.",
+  "why": "'justify' = haklı çıkarmak, gerekçelendirmek; 'account for' da aynı anlama gelir (açıklamak, gerekçelendirmek). Tuzak: 'approve' = onaylamak."
+ },
+ {
+  "id": "sy068",
+  "word": "neglect",
+  "q": "Many historic buildings in the old town have been neglected for decades.",
+  "focus": "neglected",
+  "options": [
+   "inhabited",
+   "restored",
+   "renovated",
+   "protected",
+   "ignored"
+  ],
+  "answer": "ignored",
+  "topic": "v",
+  "tr": "Eski şehirdeki birçok tarihi bina onlarca yıldır ihmal edildi.",
+  "why": "'neglect' (neglected) = ihmal etmek; ihmal; 'ignored' da aynı anlama gelir (göz ardı edildi, ihmal edildi). Tuzak: 'restored' = restore edildi (zıt anlam)."
+ },
+ {
+  "id": "sy069",
+  "word": "obscure",
+  "q": "Thick fog obscured the view of the mountains for most of the morning.",
+  "focus": "obscured",
+  "options": [
+   "framed",
+   "enhanced",
+   "concealed",
+   "revealed",
+   "reflected"
+  ],
+  "answer": "concealed",
+  "topic": "v",
+  "tr": "Yoğun sis sabahın büyük bölümünde dağların görüntüsünü kapattı.",
+  "why": "'obscure' (obscured) = gizlemek, belirsizleştirmek; 'concealed' da aynı anlama gelir (gizledi, örttü). Tuzak: 'revealed' = ortaya çıkardı (zıt anlam)."
+ },
+ {
+  "id": "sy070",
+  "word": "omit",
+  "q": "Several important details were omitted from the final version of the report.",
+  "focus": "omitted",
+  "options": [
+   "summarized",
+   "highlighted",
+   "added",
+   "left out",
+   "included"
+  ],
+  "answer": "left out",
+  "topic": "v",
+  "tr": "Raporun son hâlinden birkaç önemli ayrıntı çıkarıldı.",
+  "why": "'omit' (omitted) = çıkarmak, atlamak, dahil etmemek; 'left out' da aynı anlama gelir (dışarıda bırakıldı). Tuzak: 'included' = dahil edildi (zıt anlam)."
+ },
+ {
+  "id": "sy071",
+  "word": "outweigh",
+  "q": "For most patients, the benefits of the treatment clearly outweigh the risks.",
+  "focus": "outweigh",
+  "options": [
+   "conceal",
+   "increase",
+   "exceed",
+   "ignore",
+   "equal"
+  ],
+  "answer": "exceed",
+  "topic": "v",
+  "tr": "Çoğu hasta için tedavinin faydaları risklerinden açıkça daha ağır basar.",
+  "why": "'outweigh' = ağır basmak, daha önemli olmak; 'exceed' da aynı anlama gelir (aşmak, geçmek). Tuzak: 'equal' = eşit olmak (ağır basmak değil)."
+ },
+ {
+  "id": "sy072",
+  "word": "overcome",
+  "q": "She overcame many obstacles to become the first female surgeon in her town.",
+  "focus": "overcame",
+  "options": [
+   "created",
+   "listed",
+   "avoided",
+   "conquered",
+   "ignored"
+  ],
+  "answer": "conquered",
+  "topic": "v",
+  "tr": "Kasabasının ilk kadın cerrahı olmak için pek çok engeli aştı.",
+  "why": "'overcome' (overcame) = üstesinden gelmek, yenmek; 'conquered' da aynı anlama gelir (yendi, üstesinden geldi). Tuzak: 'avoided' = kaçındı (üstesinden gelmek değil)."
+ },
+ {
+  "id": "sy073",
+  "word": "overlook",
+  "q": "The official report overlooked several key factors that contributed to the crisis.",
+  "focus": "overlooked",
+  "options": [
+   "explained",
+   "missed",
+   "emphasised",
+   "identified",
+   "analysed"
+  ],
+  "answer": "missed",
+  "topic": "v",
+  "tr": "Resmi rapor krize katkıda bulunan birkaç temel faktörü gözden kaçırdı.",
+  "why": "'overlook' (overlooked) = gözden kaçırmak, göz ardı etmek; bakmak; 'missed' da aynı anlama gelir (kaçırdı). Tuzak: 'emphasised' = vurguladı (zıt anlam)."
+ },
+ {
+  "id": "sy074",
+  "word": "persist",
+  "q": "If the symptoms persist for more than a week, you should consult a doctor.",
+  "focus": "persist",
+  "options": [
+   "continue",
+   "vary",
+   "begin",
+   "disappear",
+   "improve"
+  ],
+  "answer": "continue",
+  "topic": "v",
+  "tr": "Belirtiler bir haftadan uzun sürerse bir doktora danışmalısınız.",
+  "why": "'persist' = sürmek, devam etmek; ısrar etmek; 'continue' da aynı anlama gelir (devam etmek). Tuzak: 'disappear' = kaybolmak (zıt anlam)."
+ },
+ {
+  "id": "sy075",
+  "word": "plummet",
+  "q": "Share prices plummeted after the company announced unexpectedly large losses.",
+  "focus": "plummeted",
+  "options": [
+   "plunged",
+   "recovered",
+   "fluctuated",
+   "stabilized",
+   "soared"
+  ],
+  "answer": "plunged",
+  "topic": "v",
+  "tr": "Şirket beklenmedik büyük zararlar açıklayınca hisse fiyatları çakıldı.",
+  "why": "'plummet' (plummeted) = hızla düşmek, çakılmak; 'plunged' da aynı anlama gelir (çakıldı, sert düştü). Tuzak: 'soared' = fırladı (zıt anlam)."
+ },
+ {
+  "id": "sy076",
+  "word": "preserve",
+  "q": "The national museum works to preserve ancient manuscripts for future generations.",
+  "focus": "preserve",
+  "options": [
+   "translate",
+   "sell",
+   "destroy",
+   "publish",
+   "conserve"
+  ],
+  "answer": "conserve",
+  "topic": "v",
+  "tr": "Ulusal müze eski el yazmalarını gelecek nesiller için korumaya çalışıyor.",
+  "why": "'preserve' = korumak, muhafaza etmek; 'conserve' da aynı anlama gelir (korumak). Tuzak: 'destroy' = yok etmek (zıt anlam)."
+ },
+ {
+  "id": "sy077",
+  "word": "prevail",
+  "q": "In the end, common sense prevailed and the dispute was settled peacefully.",
+  "focus": "prevailed",
+  "options": [
+   "weakened",
+   "disappeared",
+   "collapsed",
+   "failed",
+   "won out"
+  ],
+  "answer": "won out",
+  "topic": "v",
+  "tr": "Sonunda sağduyu galip geldi ve anlaşmazlık barışçıl biçimde çözüldü.",
+  "why": "'prevail' (prevailed) = üstün gelmek; hâkim olmak, yaygın olmak; 'won out' da aynı anlama gelir (galip geldi). Tuzak: 'failed' = başarısız oldu (zıt anlam)."
+ },
+ {
+  "id": "sy078",
+  "word": "prohibit",
+  "q": "The new law prohibits smoking in all enclosed public places.",
+  "focus": "prohibits",
+  "options": [
+   "tolerates",
+   "promotes",
+   "bans",
+   "encourages",
+   "permits"
+  ],
+  "answer": "bans",
+  "topic": "v",
+  "tr": "Yeni yasa tüm kapalı kamusal alanlarda sigara içmeyi yasaklıyor.",
+  "why": "'prohibit' (prohibits) = yasaklamak; 'bans' da aynı anlama gelir (yasaklar). Tuzak: 'permits' = izin verir (zıt anlam)."
+ },
+ {
+  "id": "sy079",
+  "word": "proliferate",
+  "q": "Fast-food restaurants have proliferated in urban areas over the past two decades.",
+  "focus": "proliferated",
+  "options": [
+   "struggled",
+   "declined",
+   "multiplied",
+   "merged",
+   "closed"
+  ],
+  "answer": "multiplied",
+  "topic": "v",
+  "tr": "Fast food restoranları son yirmi yılda kentsel alanlarda hızla çoğaldı.",
+  "why": "'proliferate' (proliferated) = çoğalmak, hızla yayılmak; 'multiplied' da aynı anlama gelir (çoğaldı). Tuzak: 'declined' = azaldı (zıt anlam)."
+ },
+ {
+  "id": "sy080",
+  "word": "prolong",
+  "q": "According to several studies, regular exercise may prolong life by several years.",
+  "focus": "prolong",
+  "options": [
+   "shorten",
+   "extend",
+   "endanger",
+   "end",
+   "waste"
+  ],
+  "answer": "extend",
+  "topic": "v",
+  "tr": "Birkaç araştırmaya göre düzenli egzersiz yaşamı birkaç yıl uzatabilir.",
+  "why": "'prolong' = uzatmak; 'extend' da aynı anlama gelir (uzatmak). Tuzak: 'shorten' = kısaltmak (zıt anlam)."
+ },
+ {
+  "id": "sy081",
+  "word": "provoke",
+  "q": "The government's decision to cut salaries provoked widespread anger among teachers.",
+  "focus": "provoked",
+  "options": [
+   "calmed",
+   "sparked",
+   "expressed",
+   "ignored",
+   "shared"
+  ],
+  "answer": "sparked",
+  "topic": "v",
+  "tr": "Hükümetin maaşları düşürme kararı öğretmenler arasında yaygın bir öfkeye yol açtı.",
+  "why": "'provoke' (provoked) = kışkırtmak; yol açmak, neden olmak; 'sparked' da aynı anlama gelir (alevlendirdi, tetikledi). Tuzak: 'calmed' = yatıştırdı (zıt anlam)."
+ },
+ {
+  "id": "sy082",
+  "word": "pursue",
+  "q": "After graduating from university, she decided to pursue a career in medicine.",
+  "focus": "pursue",
+  "options": [
+   "finance",
+   "reject",
+   "follow",
+   "avoid",
+   "abandon"
+  ],
+  "answer": "follow",
+  "topic": "v",
+  "tr": "Üniversiteden mezun olduktan sonra tıpta kariyer yapmaya karar verdi.",
+  "why": "'pursue' = sürdürmek, peşinden koşmak; 'follow' da aynı anlama gelir (izlemek, peşinden gitmek). Tuzak: 'abandon' = bırakmak (zıt anlam)."
+ },
+ {
+  "id": "sy083",
+  "word": "refute",
+  "q": "New evidence has refuted the long-held theory about the origin of the disease.",
+  "focus": "refuted",
+  "options": [
+   "disproved",
+   "supported",
+   "proposed",
+   "confirmed",
+   "inspired"
+  ],
+  "answer": "disproved",
+  "topic": "v",
+  "tr": "Yeni kanıtlar hastalığın kökenine dair uzun süredir kabul gören teoriyi çürüttü.",
+  "why": "'refute' (refuted) = çürütmek, yalanlamak; 'disproved' da aynı anlama gelir (çürüttü). Tuzak: 'confirmed' = doğruladı (zıt anlam)."
+ },
+ {
+  "id": "sy084",
+  "word": "reinforce",
+  "q": "The study's findings reinforce the view that diet strongly affects mental health.",
+  "focus": "reinforce",
+  "options": [
+   "strengthen",
+   "contradict",
+   "challenge",
+   "weaken",
+   "question"
+  ],
+  "answer": "strengthen",
+  "topic": "v",
+  "tr": "Çalışmanın bulguları beslenmenin ruh sağlığını güçlü biçimde etkilediği görüşünü pekiştiriyor.",
+  "why": "'reinforce' = güçlendirmek, pekiştirmek; 'strengthen' da aynı anlama gelir (güçlendirmek). Tuzak: 'contradict' = çelişmek (zıt anlam)."
+ },
+ {
+  "id": "sy085",
+  "word": "relinquish",
+  "q": "The king was eventually forced to relinquish power after the revolution.",
+  "focus": "relinquish",
+  "options": [
+   "give up",
+   "exercise",
+   "retain",
+   "gain",
+   "seize"
+  ],
+  "answer": "give up",
+  "topic": "v",
+  "tr": "Kral devrimin ardından sonunda iktidarı bırakmak zorunda kaldı.",
+  "why": "'relinquish' = vazgeçmek, bırakmak; 'give up' da aynı anlama gelir (bırakmak, vazgeçmek). Tuzak: 'retain' = elinde tutmak (zıt anlam)."
+ },
+ {
+  "id": "sy086",
+  "word": "resume",
+  "q": "Peace talks between the two countries are expected to resume next week.",
+  "focus": "resume",
+  "options": [
+   "fail",
+   "collapse",
+   "stall",
+   "restart",
+   "end"
+  ],
+  "answer": "restart",
+  "topic": "v",
+  "tr": "İki ülke arasındaki barış görüşmelerinin gelecek hafta yeniden başlaması bekleniyor.",
+  "why": "'resume' = yeniden başlamak, devam etmek; 'restart' da aynı anlama gelir (yeniden başlamak). Tuzak: 'end' = sona ermek (zıt anlam)."
+ },
+ {
+  "id": "sy087",
+  "word": "retain",
+  "q": "The company struggled to retain skilled employees after the merger.",
+  "focus": "retain",
+  "options": [
+   "attract",
+   "dismiss",
+   "train",
+   "keep",
+   "recruit"
+  ],
+  "answer": "keep",
+  "topic": "v",
+  "tr": "Şirket birleşmeden sonra nitelikli çalışanlarını elinde tutmakta zorlandı.",
+  "why": "'retain' = korumak, elinde tutmak; 'keep' da aynı anlama gelir (tutmak, korumak). Tuzak: 'dismiss' = işten çıkarmak (zıt anlam)."
+ },
+ {
+  "id": "sy088",
+  "word": "reveal",
+  "q": "The national survey revealed a sharp increase in childhood obesity.",
+  "focus": "revealed",
+  "options": [
+   "prevented",
+   "reversed",
+   "showed",
+   "caused",
+   "concealed"
+  ],
+  "answer": "showed",
+  "topic": "v",
+  "tr": "Ulusal anket çocukluk çağı obezitesinde keskin bir artış olduğunu ortaya koydu.",
+  "why": "'reveal' (revealed) = ortaya çıkarmak, açığa vurmak; 'showed' da aynı anlama gelir (gösterdi). Tuzak: 'concealed' = gizledi (zıt anlam)."
+ },
+ {
+  "id": "sy089",
+  "word": "scrutinize",
+  "q": "Independent auditors will scrutinize the company's accounts for any irregularities.",
+  "focus": "scrutinize",
+  "options": [
+   "ignore",
+   "examine",
+   "falsify",
+   "approve",
+   "publish"
+  ],
+  "answer": "examine",
+  "topic": "v",
+  "tr": "Bağımsız denetçiler şirketin hesaplarını herhangi bir usulsüzlüğe karşı titizlikle inceleyecek.",
+  "why": "'scrutinize' = incelemek, dikkatle gözden geçirmek; 'examine' da aynı anlama gelir (incelemek). Tuzak: 'ignore' = görmezden gelmek (zıt anlam)."
+ },
+ {
+  "id": "sy090",
+  "word": "soar",
+  "q": "Energy prices soared across Europe during the coldest months of the winter.",
+  "focus": "soared",
+  "options": [
+   "plunged",
+   "varied",
+   "stabilized",
+   "settled",
+   "skyrocketed"
+  ],
+  "answer": "skyrocketed",
+  "topic": "v",
+  "tr": "Enerji fiyatları kışın en soğuk aylarında Avrupa genelinde fırladı.",
+  "why": "'soar' (soared) = fırlamak, yükselmek; 'skyrocketed' da aynı anlama gelir (fırladı). Tuzak: 'plunged' = çakıldı (zıt anlam)."
+ },
+ {
+  "id": "sy091",
+  "word": "speculate",
+  "q": "Some scientists speculate that the planet may once have had liquid water.",
+  "focus": "speculate",
+  "options": [
+   "deny",
+   "doubt",
+   "prove",
+   "suppose",
+   "demonstrate"
+  ],
+  "answer": "suppose",
+  "topic": "v",
+  "tr": "Bazı bilim insanları gezegende bir zamanlar sıvı su olmuş olabileceğini tahmin ediyor.",
+  "why": "'speculate' = tahmin yürütmek; spekülasyon yapmak; 'suppose' da aynı anlama gelir (sanmak, varsaymak). Tuzak: 'prove' = kanıtlamak (tahmin etmek değil)."
+ },
+ {
+  "id": "sy092",
+  "word": "stimulate",
+  "q": "Central banks lower interest rates in order to stimulate economic growth.",
+  "focus": "stimulate",
+  "options": [
+   "restrict",
+   "predict",
+   "boost",
+   "slow",
+   "measure"
+  ],
+  "answer": "boost",
+  "topic": "v",
+  "tr": "Merkez bankaları ekonomik büyümeyi canlandırmak için faiz oranlarını düşürür.",
+  "why": "'stimulate' = uyarmak, teşvik etmek; 'boost' da aynı anlama gelir (artırmak, canlandırmak). Tuzak: 'restrict' = kısıtlamak (zıt anlam)."
+ },
+ {
+  "id": "sy093",
+  "word": "subside",
+  "q": "The pain in her knee gradually subsided after the medication took effect.",
+  "focus": "subsided",
+  "options": [
+   "persisted",
+   "returned",
+   "intensified",
+   "eased",
+   "spread"
+  ],
+  "answer": "eased",
+  "topic": "v",
+  "tr": "İlaç etkisini gösterince dizindeki ağrı yavaş yavaş dindi.",
+  "why": "'subside' (subsided) = azalmak, dinmek; çökmek; 'eased' da aynı anlama gelir (hafifledi). Tuzak: 'intensified' = şiddetlendi (zıt anlam)."
+ },
+ {
+  "id": "sy094",
+  "word": "succumb",
+  "q": "Many patients succumbed to the disease before an effective cure was found.",
+  "focus": "succumbed",
+  "options": [
+   "contributed",
+   "adapted",
+   "reacted",
+   "gave in",
+   "responded"
+  ],
+  "answer": "gave in",
+  "topic": "v",
+  "tr": "Etkili bir tedavi bulunmadan önce pek çok hasta hastalığa yenik düştü.",
+  "why": "'succumb' (succumbed) = yenik düşmek, dayanamamak; 'gave in' da aynı anlama gelir (teslim oldu, yenik düştü). Tuzak: 'responded' = tepki verdi, yanıt verdi (tedaviye yanıt)."
+ },
+ {
+  "id": "sy095",
+  "word": "supersede",
+  "q": "Within a few years, digital cameras had largely superseded traditional film cameras.",
+  "focus": "superseded",
+  "options": [
+   "inspired",
+   "improved",
+   "replaced",
+   "imitated",
+   "preceded"
+  ],
+  "answer": "replaced",
+  "topic": "v",
+  "tr": "Birkaç yıl içinde dijital kameralar geleneksel film kameralarının yerini büyük ölçüde almıştı.",
+  "why": "'supersede' (superseded) = yerini almak; 'replaced' da aynı anlama gelir (yerini aldı). Tuzak: 'preceded' = önce geldi."
+ },
+ {
+  "id": "sy096",
+  "word": "suppress",
+  "q": "The authoritarian regime brutally suppressed all forms of political protest.",
+  "focus": "suppressed",
+  "options": [
+   "ignored",
+   "organised",
+   "crushed",
+   "tolerated",
+   "encouraged"
+  ],
+  "answer": "crushed",
+  "topic": "v",
+  "tr": "Otoriter rejim her türlü siyasi protestoyu acımasızca bastırdı.",
+  "why": "'suppress' (suppressed) = bastırmak, baskılamak; gizlemek; 'crushed' da aynı anlama gelir (ezdi, bastırdı). Tuzak: 'tolerated' = hoş gördü."
+ },
+ {
+  "id": "sy097",
+  "word": "surpass",
+  "q": "China has surpassed the United States as the world's largest car market.",
+  "focus": "surpassed",
+  "options": [
+   "followed",
+   "overtaken",
+   "supplied",
+   "imitated",
+   "joined"
+  ],
+  "answer": "overtaken",
+  "topic": "v",
+  "tr": "Çin dünyanın en büyük otomobil pazarı olarak ABD'yi geride bıraktı.",
+  "why": "'surpass' (surpassed) = geçmek, aşmak; 'overtaken' da aynı anlama gelir (geçti, geride bıraktı). Tuzak: 'followed' = izledi, takip etti."
+ },
+ {
+  "id": "sy098",
+  "word": "sustain",
+  "q": "The planet cannot sustain the current rate of resource consumption for long.",
+  "focus": "sustain",
+  "options": [
+   "predict",
+   "support",
+   "record",
+   "reduce",
+   "measure"
+  ],
+  "answer": "support",
+  "topic": "v",
+  "tr": "Gezegen mevcut kaynak tüketim hızını uzun süre kaldıramaz.",
+  "why": "'sustain' = sürdürmek; desteklemek; uğramak; 'support' da aynı anlama gelir (desteklemek, kaldırmak). Tuzak: 'reduce' = azaltmak."
+ },
+ {
+  "id": "sy099",
+  "word": "tackle",
+  "q": "The new government must urgently tackle unemployment among young people.",
+  "focus": "tackle",
+  "options": [
+   "increase",
+   "measure",
+   "ignore",
+   "address",
+   "cause"
+  ],
+  "answer": "address",
+  "topic": "v",
+  "tr": "Yeni hükümet gençler arasındaki işsizlikle acilen mücadele etmeli.",
+  "why": "'tackle' = ele almak, uğraşmak; 'address' da aynı anlama gelir (ele almak, çözmeye çalışmak). Tuzak: 'ignore' = görmezden gelmek (zıt anlam)."
+ },
+ {
+  "id": "sy100",
+  "word": "thrive",
+  "q": "Some plants thrive in dry, rocky conditions where others cannot survive.",
+  "focus": "thrive",
+  "options": [
+   "flourish",
+   "perish",
+   "germinate",
+   "struggle",
+   "wither"
+  ],
+  "answer": "flourish",
+  "topic": "v",
+  "tr": "Bazı bitkiler diğerlerinin hayatta kalamadığı kuru, kayalık koşullarda gelişir.",
+  "why": "'thrive' = gelişmek, büyümek, başarılı olmak; 'flourish' da aynı anlama gelir (serpilip gelişmek). Tuzak: 'wither' = solmak, kurumak (zıt anlam)."
+ },
+ {
+  "id": "sy101",
+  "word": "trigger",
+  "q": "For many people, emotional stress can trigger severe migraine attacks.",
+  "focus": "trigger",
+  "options": [
+   "relieve",
+   "prevent",
+   "set off",
+   "diagnose",
+   "cure"
+  ],
+  "answer": "set off",
+  "topic": "v",
+  "tr": "Pek çok insan için duygusal stres şiddetli migren ataklarını tetikleyebilir.",
+  "why": "'trigger' = tetiklemek, yol açmak; tetik; 'set off' da aynı anlama gelir (tetiklemek, başlatmak). Tuzak: 'prevent' = önlemek (zıt anlam)."
+ },
+ {
+  "id": "sy102",
+  "word": "undermine",
+  "q": "Frequent corruption scandals have undermined public trust in the government.",
+  "focus": "undermined",
+  "options": [
+   "earned",
+   "weakened",
+   "restored",
+   "reinforced",
+   "measured"
+  ],
+  "answer": "weakened",
+  "topic": "v",
+  "tr": "Sık yaşanan yolsuzluk skandalları hükümete olan kamu güvenini sarstı.",
+  "why": "'undermine' (undermined) = zayıflatmak, baltalamak; 'weakened' da aynı anlama gelir (zayıflattı). Tuzak: 'reinforced' = güçlendirdi (zıt anlam)."
+ },
+ {
+  "id": "sy103",
+  "word": "undertake",
+  "q": "The university will undertake a major study of air quality in the region.",
+  "focus": "undertake",
+  "options": [
+   "carry out",
+   "cancel",
+   "criticise",
+   "review",
+   "abandon"
+  ],
+  "answer": "carry out",
+  "topic": "v",
+  "tr": "Üniversite bölgedeki hava kalitesi üzerine kapsamlı bir çalışma yürütecek.",
+  "why": "'undertake' = üstlenmek, girişmek; 'carry out' da aynı anlama gelir (gerçekleştirmek, yürütmek). Tuzak: 'cancel' = iptal etmek (zıt anlam)."
+ },
+ {
+  "id": "sy104",
+  "word": "verify",
+  "q": "Responsible journalists should always verify the facts before publishing a story.",
+  "focus": "verify",
+  "options": [
+   "invent",
+   "ignore",
+   "confirm",
+   "distort",
+   "announce"
+  ],
+  "answer": "confirm",
+  "topic": "v",
+  "tr": "Sorumlu gazeteciler bir haberi yayımlamadan önce her zaman gerçekleri doğrulamalıdır.",
+  "why": "'verify' = doğrulamak; 'confirm' da aynı anlama gelir (doğrulamak). Tuzak: 'distort' = çarpıtmak."
+ },
+ {
+  "id": "sy105",
+  "word": "withstand",
+  "q": "The new hospital building was specifically designed to withstand strong earthquakes.",
+  "focus": "withstand",
+  "options": [
+   "resist",
+   "detect",
+   "trigger",
+   "cause",
+   "predict"
+  ],
+  "answer": "resist",
+  "topic": "v",
+  "tr": "Yeni hastane binası özellikle güçlü depremlere dayanacak şekilde tasarlandı.",
+  "why": "'withstand' = dayanmak, karşı koymak; 'resist' da aynı anlama gelir (direnmek, dayanmak). Tuzak: 'trigger' = tetiklemek."
+ },
+ {
+  "id": "sy106",
+  "word": "acknowledge",
+  "q": "The company finally acknowledged that its products had caused environmental damage.",
+  "focus": "acknowledged",
+  "options": [
+   "forgot",
+   "denied",
+   "doubted",
+   "regretted",
+   "admitted"
+  ],
+  "answer": "admitted",
+  "topic": "v",
+  "tr": "Şirket sonunda ürünlerinin çevreye zarar verdiğini kabul etti.",
+  "why": "'acknowledge' (acknowledged) = kabul etmek, tanımak; teşekkür etmek; 'admitted' da aynı anlama gelir (kabul etti). Tuzak: 'denied' = inkâr etti (zıt anlam)."
+ },
+ {
+  "id": "sy107",
+  "word": "corroborate",
+  "q": "DNA tests corroborated the suspect's account of the events that night.",
+  "focus": "corroborated",
+  "options": [
+   "distorted",
+   "confirmed",
+   "contradicted",
+   "invented",
+   "undermined"
+  ],
+  "answer": "confirmed",
+  "topic": "v",
+  "tr": "DNA testleri şüphelinin o geceki olaylara ilişkin anlatımını doğruladı.",
+  "why": "'corroborate' (corroborated) = doğrulamak, desteklemek; 'confirmed' da aynı anlama gelir (doğruladı). Tuzak: 'contradicted' = çürüttü, çelişti (zıt anlam)."
+ },
+ {
+  "id": "sy108",
+  "word": "endorse",
+  "q": "The proposal was unanimously endorsed by all members of the committee.",
+  "focus": "endorsed",
+  "options": [
+   "criticised",
+   "approved",
+   "ignored",
+   "rejected",
+   "drafted"
+  ],
+  "answer": "approved",
+  "topic": "v",
+  "tr": "Öneri komitenin tüm üyeleri tarafından oybirliğiyle onaylandı.",
+  "why": "'endorse' (endorsed) = onaylamak, desteklemek; ciro etmek; 'approved' da aynı anlama gelir (onaylandı). Tuzak: 'rejected' = reddedildi (zıt anlam)."
+ },
+ {
+  "id": "sy109",
+  "word": "heighten",
+  "q": "The border incident heightened tensions between the two neighbouring countries.",
+  "focus": "heightened",
+  "options": [
+   "eased",
+   "resolved",
+   "reduced",
+   "intensified",
+   "revealed"
+  ],
+  "answer": "intensified",
+  "topic": "v",
+  "tr": "Sınır olayı iki komşu ülke arasındaki gerginliği artırdı.",
+  "why": "'heighten' (heightened) = artırmak, yoğunlaştırmak; 'intensified' da aynı anlama gelir (yoğunlaştırdı, artırdı). Tuzak: 'eased' = yatıştırdı (zıt anlam)."
+ },
+ {
+  "id": "sy110",
+  "word": "imply",
+  "q": "The results imply that the drug may be less effective than expected.",
+  "focus": "imply",
+  "options": [
+   "ensure",
+   "deny",
+   "suggest",
+   "refute",
+   "conceal"
+  ],
+  "answer": "suggest",
+  "topic": "v",
+  "tr": "Sonuçlar ilacın beklenenden daha az etkili olabileceğini ima ediyor.",
+  "why": "'imply' = ima etmek, ifade etmek; gerektirmek; 'suggest' da aynı anlama gelir (ima etmek, akla getirmek). Tuzak: 'refute' = çürütmek."
+ },
+ {
+  "id": "sy111",
+  "word": "abundant",
+  "q": "The region has abundant natural resources, including oil, gas and timber.",
+  "focus": "abundant",
+  "options": [
+   "scarce",
+   "plentiful",
+   "distant",
+   "fragile",
+   "artificial"
+  ],
+  "answer": "plentiful",
+  "topic": "adj",
+  "tr": "Bölge petrol, gaz ve kereste dahil bol miktarda doğal kaynağa sahip.",
+  "why": "'abundant' = bol, bereketli; 'plentiful' da aynı anlama gelir (bol). Tuzak: 'scarce' = kıt (zıt anlam)."
+ },
+ {
+  "id": "sy112",
+  "word": "acute",
+  "q": "There is an acute shortage of qualified nurses in rural hospitals.",
+  "focus": "acute",
+  "options": [
+   "severe",
+   "minor",
+   "temporary",
+   "expected",
+   "gradual"
+  ],
+  "answer": "severe",
+  "topic": "adj",
+  "tr": "Kırsal hastanelerde ciddi bir nitelikli hemşire açığı var.",
+  "why": "'acute' = akut, şiddetli; keskin; 'severe' da aynı anlama gelir (ciddi, şiddetli). Tuzak: 'minor' = küçük, önemsiz (zıt anlam)."
+ },
+ {
+  "id": "sy113",
+  "word": "adequate",
+  "q": "Many state schools still lack adequate funding for laboratory equipment.",
+  "focus": "adequate",
+  "options": [
+   "sufficient",
+   "excessive",
+   "initial",
+   "private",
+   "annual"
+  ],
+  "answer": "sufficient",
+  "topic": "adj",
+  "tr": "Birçok devlet okulu hâlâ laboratuvar ekipmanı için yeterli fondan yoksun.",
+  "why": "'adequate' = yeterli, uygun; 'sufficient' da aynı anlama gelir (yeterli). Tuzak: 'excessive' = aşırı."
+ },
+ {
+  "id": "sy114",
+  "word": "adverse",
+  "q": "Clinical trials showed that the new drug has few adverse effects on patients.",
+  "focus": "adverse",
+  "options": [
+   "lasting",
+   "visible",
+   "harmful",
+   "beneficial",
+   "minor"
+  ],
+  "answer": "harmful",
+  "topic": "adj",
+  "tr": "Klinik deneyler yeni ilacın hastalar üzerinde çok az olumsuz etkisi olduğunu gösterdi.",
+  "why": "'adverse' = olumsuz, ters, zararlı; 'harmful' da aynı anlama gelir (zararlı). Tuzak: 'beneficial' = yararlı (zıt anlam)."
+ },
+ {
+  "id": "sy115",
+  "word": "ambiguous",
+  "q": "The wording of the contract was ambiguous and led to lengthy legal disputes.",
+  "focus": "ambiguous",
+  "options": [
+   "unclear",
+   "illegal",
+   "lengthy",
+   "precise",
+   "formal"
+  ],
+  "answer": "unclear",
+  "topic": "adj",
+  "tr": "Sözleşmenin ifadeleri belirsizdi ve uzun hukuki anlaşmazlıklara yol açtı.",
+  "why": "'ambiguous' = belirsiz, muğlak; 'unclear' da aynı anlama gelir (belirsiz, net olmayan). Tuzak: 'precise' = kesin, net (zıt anlam)."
+ },
+ {
+  "id": "sy116",
+  "word": "ample",
+  "q": "There is ample evidence that smoking is a major cause of lung cancer.",
+  "focus": "ample",
+  "options": [
+   "indirect",
+   "weak",
+   "little",
+   "abundant",
+   "recent"
+  ],
+  "answer": "abundant",
+  "topic": "adj",
+  "tr": "Sigaranın akciğer kanserinin başlıca nedenlerinden biri olduğuna dair bol kanıt var.",
+  "why": "'ample' = bol, yeterli, geniş; 'abundant' da aynı anlama gelir (bol). Tuzak: 'little' = az (zıt anlam)."
+ },
+ {
+  "id": "sy117",
+  "word": "arbitrary",
+  "q": "The decision seemed arbitrary and was not based on any clear criteria.",
+  "focus": "arbitrary",
+  "options": [
+   "random",
+   "popular",
+   "careful",
+   "final",
+   "rational"
+  ],
+  "answer": "random",
+  "topic": "adj",
+  "tr": "Karar keyfi görünüyordu ve net bir ölçüte dayanmıyordu.",
+  "why": "'arbitrary' = keyfi, gelişigüzel; 'random' da aynı anlama gelir (rastgele, gelişigüzel). Tuzak: 'rational' = akılcı, mantıklı (zıt anlam)."
+ },
+ {
+  "id": "sy118",
+  "word": "arduous",
+  "q": "Climbing the mountain was an arduous journey that took three full days.",
+  "focus": "arduous",
+  "options": [
+   "brief",
+   "demanding",
+   "effortless",
+   "scenic",
+   "pleasant"
+  ],
+  "answer": "demanding",
+  "topic": "adj",
+  "tr": "Dağa tırmanmak üç tam gün süren zorlu bir yolculuktu.",
+  "why": "'arduous' = zorlu, çetin; 'demanding' da aynı anlama gelir (zorlu, yorucu). Tuzak: 'effortless' = zahmetsiz (zıt anlam)."
+ },
+ {
+  "id": "sy119",
+  "word": "authentic",
+  "q": "Experts confirmed that the painting found in the attic was authentic.",
+  "focus": "authentic",
+  "options": [
+   "fake",
+   "genuine",
+   "damaged",
+   "valuable",
+   "ancient"
+  ],
+  "answer": "genuine",
+  "topic": "adj",
+  "tr": "Uzmanlar tavan arasında bulunan tablonun orijinal olduğunu doğruladı.",
+  "why": "'authentic' = özgün, gerçek; 'genuine' da aynı anlama gelir (gerçek, hakiki). Tuzak: 'fake' = sahte (zıt anlam)."
+ },
+ {
+  "id": "sy120",
+  "word": "chronic",
+  "q": "Chronic stress can seriously weaken the body's immune system over time.",
+  "focus": "chronic",
+  "options": [
+   "mild",
+   "brief",
+   "occasional",
+   "sudden",
+   "persistent"
+  ],
+  "answer": "persistent",
+  "topic": "adj",
+  "tr": "Kronik stres zamanla vücudun bağışıklık sistemini ciddi biçimde zayıflatabilir.",
+  "why": "'chronic' = kronik, süregelen; 'persistent' da aynı anlama gelir (sürekli, kalıcı). Tuzak: 'brief' = kısa süreli (zıt anlam)."
+ },
+ {
+  "id": "sy121",
+  "word": "compulsory",
+  "q": "In many countries, education is compulsory for children between six and sixteen.",
+  "focus": "compulsory",
+  "options": [
+   "popular",
+   "available",
+   "free",
+   "optional",
+   "mandatory"
+  ],
+  "answer": "mandatory",
+  "topic": "adj",
+  "tr": "Birçok ülkede eğitim altı ile on altı yaş arasındaki çocuklar için zorunludur.",
+  "why": "'compulsory' = zorunlu; 'mandatory' da aynı anlama gelir (zorunlu). Tuzak: 'optional' = isteğe bağlı (zıt anlam)."
+ },
+ {
+  "id": "sy122",
+  "word": "crucial",
+  "q": "Early diagnosis is crucial for the successful treatment of most cancers.",
+  "focus": "crucial",
+  "options": [
+   "costly",
+   "harmful",
+   "vital",
+   "rare",
+   "irrelevant"
+  ],
+  "answer": "vital",
+  "topic": "adj",
+  "tr": "Çoğu kanserin başarılı tedavisi için erken teşhis hayati önem taşır.",
+  "why": "'crucial' = çok önemli, kritik, hayati; 'vital' da aynı anlama gelir (hayati). Tuzak: 'irrelevant' = ilgisiz, önemsiz (zıt anlam)."
+ },
+ {
+  "id": "sy123",
+  "word": "detrimental",
+  "q": "Excessive screen time can be detrimental to young children's development.",
+  "focus": "detrimental",
+  "options": [
+   "essential",
+   "irrelevant",
+   "related",
+   "beneficial",
+   "harmful"
+  ],
+  "answer": "harmful",
+  "topic": "adj",
+  "tr": "Aşırı ekran süresi küçük çocukların gelişimine zararlı olabilir.",
+  "why": "'detrimental' = zararlı, zarar verici; 'harmful' da aynı anlama gelir (zararlı). Tuzak: 'beneficial' = yararlı (zıt anlam)."
+ },
+ {
+  "id": "sy124",
+  "word": "diverse",
+  "q": "The city has a diverse population drawn from more than a hundred countries.",
+  "focus": "diverse",
+  "options": [
+   "uniform",
+   "varied",
+   "small",
+   "declining",
+   "wealthy"
+  ],
+  "answer": "varied",
+  "topic": "adj",
+  "tr": "Şehir yüzden fazla ülkeden gelen çeşitli bir nüfusa sahip.",
+  "why": "'diverse' = çeşitli, farklı; 'varied' da aynı anlama gelir (çeşitli). Tuzak: 'uniform' = tekdüze, aynı tip (zıt anlam)."
+ },
+ {
+  "id": "sy125",
+  "word": "drastic",
+  "q": "The government took drastic measures to reduce public spending during the crisis.",
+  "focus": "drastic",
+  "options": [
+   "gradual",
+   "extreme",
+   "modest",
+   "popular",
+   "minor"
+  ],
+  "answer": "extreme",
+  "topic": "adj",
+  "tr": "Hükümet kriz sırasında kamu harcamalarını azaltmak için sert önlemler aldı.",
+  "why": "'drastic' = köklü, sert, radikal; 'extreme' da aynı anlama gelir (aşırı, köklü). Tuzak: 'modest' = ılımlı, mütevazı (zıt anlam)."
+ },
+ {
+  "id": "sy126",
+  "word": "eminent",
+  "q": "The conference brought together eminent scientists from around the world.",
+  "focus": "eminent",
+  "options": [
+   "junior",
+   "young",
+   "retired",
+   "distinguished",
+   "unknown"
+  ],
+  "answer": "distinguished",
+  "topic": "adj",
+  "tr": "Konferans dünyanın dört bir yanından seçkin bilim insanlarını bir araya getirdi.",
+  "why": "'eminent' = seçkin, ünlü; 'distinguished' da aynı anlama gelir (seçkin, saygın). Tuzak: 'unknown' = tanınmamış (zıt anlam)."
+ },
+ {
+  "id": "sy127",
+  "word": "erroneous",
+  "q": "The forecast was based on erroneous assumptions about population growth.",
+  "focus": "erroneous",
+  "options": [
+   "incorrect",
+   "recent",
+   "reasonable",
+   "cautious",
+   "accurate"
+  ],
+  "answer": "incorrect",
+  "topic": "adj",
+  "tr": "Tahmin nüfus artışına ilişkin hatalı varsayımlara dayanıyordu.",
+  "why": "'erroneous' = hatalı, yanlış; 'incorrect' da aynı anlama gelir (yanlış). Tuzak: 'accurate' = doğru (zıt anlam)."
+ },
+ {
+  "id": "sy128",
+  "word": "excessive",
+  "q": "Critics argued that the fines were excessive for such minor traffic offences.",
+  "focus": "excessive",
+  "options": [
+   "fair",
+   "appropriate",
+   "symbolic",
+   "lenient",
+   "disproportionate"
+  ],
+  "answer": "disproportionate",
+  "topic": "adj",
+  "tr": "Eleştirmenler cezaların bu kadar küçük trafik ihlalleri için aşırı olduğunu savundu.",
+  "why": "'excessive' = aşırı; 'disproportionate' da aynı anlama gelir (orantısız). Tuzak: 'appropriate' = uygun (zıt anlam)."
+ },
+ {
+  "id": "sy129",
+  "word": "feasible",
+  "q": "Building a bridge across the strait is technically feasible but extremely expensive.",
+  "focus": "feasible",
+  "options": [
+   "possible",
+   "obsolete",
+   "illegal",
+   "popular",
+   "impossible"
+  ],
+  "answer": "possible",
+  "topic": "adj",
+  "tr": "Boğaz üzerine köprü inşa etmek teknik olarak mümkün ama son derece pahalı.",
+  "why": "'feasible' = uygulanabilir, mümkün; 'possible' da aynı anlama gelir (mümkün). Tuzak: 'impossible' = imkânsız (zıt anlam)."
+ },
+ {
+  "id": "sy130",
+  "word": "fragile",
+  "q": "Economists warn that the country's economic recovery remains fragile after the long recession.",
+  "focus": "fragile",
+  "options": [
+   "delicate",
+   "robust",
+   "rapid",
+   "steady",
+   "impressive"
+  ],
+  "answer": "delicate",
+  "topic": "adj",
+  "tr": "Ekonomistler uzun durgunluğun ardından ülkenin ekonomik toparlanmasının kırılgan olmaya devam ettiği konusunda uyarıyor.",
+  "why": "'fragile' = kırılgan, narin; 'delicate' da aynı anlama gelir (narin, hassas). Tuzak: 'robust' = sağlam (zıt anlam)."
+ },
+ {
+  "id": "sy131",
+  "word": "futile",
+  "q": "All attempts to rescue the trapped miners proved futile in the end.",
+  "focus": "futile",
+  "options": [
+   "fruitless",
+   "dangerous",
+   "urgent",
+   "costly",
+   "successful"
+  ],
+  "answer": "fruitless",
+  "topic": "adj",
+  "tr": "Mahsur kalan madencileri kurtarma girişimlerinin hepsi sonunda boşa çıktı.",
+  "why": "'futile' = boşuna, sonuçsuz; 'fruitless' da aynı anlama gelir (sonuçsuz, boşuna). Tuzak: 'successful' = başarılı (zıt anlam)."
+ },
+ {
+  "id": "sy132",
+  "word": "hazardous",
+  "q": "Workers handling hazardous chemicals must wear protective clothing at all times.",
+  "focus": "hazardous",
+  "options": [
+   "dangerous",
+   "liquid",
+   "common",
+   "expensive",
+   "harmless"
+  ],
+  "answer": "dangerous",
+  "topic": "adj",
+  "tr": "Tehlikeli kimyasallarla çalışan işçiler her zaman koruyucu giysi giymelidir.",
+  "why": "'hazardous' = tehlikeli, zararlı; 'dangerous' da aynı anlama gelir (tehlikeli). Tuzak: 'harmless' = zararsız (zıt anlam)."
+ },
+ {
+  "id": "sy133",
+  "word": "immense",
+  "q": "The internet has had an immense impact on how people communicate.",
+  "focus": "immense",
+  "options": [
+   "indirect",
+   "tremendous",
+   "uncertain",
+   "temporary",
+   "negligible"
+  ],
+  "answer": "tremendous",
+  "topic": "adj",
+  "tr": "İnternet insanların iletişim kurma biçimi üzerinde muazzam bir etki yarattı.",
+  "why": "'immense' = muazzam, çok büyük; 'tremendous' da aynı anlama gelir (muazzam). Tuzak: 'negligible' = önemsiz derecede küçük (zıt anlam)."
+ },
+ {
+  "id": "sy134",
+  "word": "imminent",
+  "q": "After recording dozens of small tremors, volcanologists warned that a major eruption was imminent.",
+  "focus": "imminent",
+  "options": [
+   "impending",
+   "delayed",
+   "over",
+   "unlikely",
+   "remote"
+  ],
+  "answer": "impending",
+  "topic": "adj",
+  "tr": "Onlarca küçük sarsıntı kaydettikten sonra volkanologlar büyük bir patlamanın yakın olduğu konusunda uyardı.",
+  "why": "'imminent' = yakın, eli kulağında; 'impending' da aynı anlama gelir (yaklaşan, eli kulağında). Tuzak: 'remote' = uzak (zıt anlam)."
+ },
+ {
+  "id": "sy135",
+  "word": "indispensable",
+  "q": "Mobile phones have become indispensable tools in modern working life.",
+  "focus": "indispensable",
+  "options": [
+   "unnecessary",
+   "outdated",
+   "harmful",
+   "essential",
+   "expensive"
+  ],
+  "answer": "essential",
+  "topic": "adj",
+  "tr": "Cep telefonları modern iş yaşamında vazgeçilmez araçlar hâline geldi.",
+  "why": "'indispensable' = vazgeçilmez, zorunlu; 'essential' da aynı anlama gelir (gerekli, vazgeçilmez). Tuzak: 'unnecessary' = gereksiz (zıt anlam)."
+ },
+ {
+  "id": "sy136",
+  "word": "inevitable",
+  "q": "Economists believe some job losses are inevitable as automation spreads.",
+  "focus": "inevitable",
+  "options": [
+   "reversible",
+   "unavoidable",
+   "temporary",
+   "unlikely",
+   "preventable"
+  ],
+  "answer": "unavoidable",
+  "topic": "adj",
+  "tr": "Ekonomistler otomasyon yaygınlaştıkça bazı iş kayıplarının kaçınılmaz olduğuna inanıyor.",
+  "why": "'inevitable' = kaçınılmaz; 'unavoidable' da aynı anlama gelir (kaçınılmaz). Tuzak: 'preventable' = önlenebilir (zıt anlam)."
+ },
+ {
+  "id": "sy137",
+  "word": "innate",
+  "q": "Some linguists believe that the human capacity for language is innate.",
+  "focus": "innate",
+  "options": [
+   "artificial",
+   "learned",
+   "temporary",
+   "inborn",
+   "acquired"
+  ],
+  "answer": "inborn",
+  "topic": "adj",
+  "tr": "Bazı dilbilimciler insanın dil yetisinin doğuştan geldiğine inanıyor.",
+  "why": "'innate' = doğuştan, fıtri; 'inborn' da aynı anlama gelir (doğuştan). Tuzak: 'acquired' = sonradan edinilmiş (zıt anlam)."
+ },
+ {
+  "id": "sy138",
+  "word": "negligible",
+  "q": "The difference between the two sets of results was negligible.",
+  "focus": "negligible",
+  "options": [
+   "measurable",
+   "insignificant",
+   "substantial",
+   "surprising",
+   "obvious"
+  ],
+  "answer": "insignificant",
+  "topic": "adj",
+  "tr": "İki sonuç grubu arasındaki fark ihmal edilebilir düzeydeydi.",
+  "why": "'negligible' = önemsiz, ihmal edilebilir; 'insignificant' da aynı anlama gelir (önemsiz). Tuzak: 'substantial' = önemli, büyük (zıt anlam)."
+ },
+ {
+  "id": "sy139",
+  "word": "obsolete",
+  "q": "Many traditional craft skills have become obsolete in the digital age.",
+  "focus": "obsolete",
+  "options": [
+   "popular",
+   "outdated",
+   "fashionable",
+   "valuable",
+   "essential"
+  ],
+  "answer": "outdated",
+  "topic": "adj",
+  "tr": "Birçok geleneksel zanaat becerisi dijital çağda modası geçmiş hâle geldi.",
+  "why": "'obsolete' = modası geçmiş, kullanılmayan; 'outdated' da aynı anlama gelir (modası geçmiş). Tuzak: 'fashionable' = moda olan (zıt anlam)."
+ },
+ {
+  "id": "sy140",
+  "word": "plausible",
+  "q": "The detective found her explanation of the events entirely plausible.",
+  "focus": "plausible",
+  "options": [
+   "irrelevant",
+   "believable",
+   "absurd",
+   "lengthy",
+   "confusing"
+  ],
+  "answer": "believable",
+  "topic": "adj",
+  "tr": "Dedektif onun olaylarla ilgili açıklamasını tamamen akla yatkın buldu.",
+  "why": "'plausible' = akla yatkın, makul; 'believable' da aynı anlama gelir (inandırıcı). Tuzak: 'absurd' = saçma (zıt anlam)."
+ },
+ {
+  "id": "sy141",
+  "word": "prevalent",
+  "q": "Obesity is becoming increasingly prevalent among young children in developed countries.",
+  "focus": "prevalent",
+  "options": [
+   "widespread",
+   "visible",
+   "rare",
+   "preventable",
+   "dangerous"
+  ],
+  "answer": "widespread",
+  "topic": "adj",
+  "tr": "Obezite gelişmiş ülkelerdeki küçük çocuklar arasında giderek yaygınlaşıyor.",
+  "why": "'prevalent' = yaygın; 'widespread' da aynı anlama gelir (yaygın). Tuzak: 'rare' = nadir (zıt anlam)."
+ },
+ {
+  "id": "sy142",
+  "word": "profound",
+  "q": "The invention of printing had a profound effect on European society.",
+  "focus": "profound",
+  "options": [
+   "minor",
+   "deep",
+   "brief",
+   "superficial",
+   "negative"
+  ],
+  "answer": "deep",
+  "topic": "adj",
+  "tr": "Matbaanın icadı Avrupa toplumu üzerinde derin bir etki yarattı.",
+  "why": "'profound' = derin, büyük; 'deep' da aynı anlama gelir (derin). Tuzak: 'superficial' = yüzeysel (zıt anlam)."
+ },
+ {
+  "id": "sy143",
+  "word": "prone",
+  "q": "People who smoke heavily are more prone to heart disease.",
+  "focus": "prone",
+  "options": [
+   "accustomed",
+   "susceptible",
+   "resistant",
+   "attentive",
+   "immune"
+  ],
+  "answer": "susceptible",
+  "topic": "adj",
+  "tr": "Çok sigara içen kişiler kalp hastalığına daha yatkındır.",
+  "why": "'prone' = eğilimli, yatkın; 'susceptible' da aynı anlama gelir (yatkın, duyarlı). Tuzak: 'immune' = bağışık (zıt anlam)."
+ },
+ {
+  "id": "sy144",
+  "word": "reluctant",
+  "q": "Many patients are reluctant to discuss their mental health problems with doctors.",
+  "focus": "reluctant",
+  "options": [
+   "unwilling",
+   "eager",
+   "likely",
+   "able",
+   "quick"
+  ],
+  "answer": "unwilling",
+  "topic": "adj",
+  "tr": "Pek çok hasta ruh sağlığı sorunlarını doktorlarla konuşmaya isteksizdir.",
+  "why": "'reluctant' = isteksiz, gönülsüz; 'unwilling' da aynı anlama gelir (isteksiz). Tuzak: 'eager' = istekli (zıt anlam)."
+ },
+ {
+  "id": "sy145",
+  "word": "rigorous",
+  "q": "All new drugs must undergo rigorous testing before they are approved.",
+  "focus": "rigorous",
+  "options": [
+   "voluntary",
+   "occasional",
+   "thorough",
+   "expensive",
+   "superficial"
+  ],
+  "answer": "thorough",
+  "topic": "adj",
+  "tr": "Tüm yeni ilaçlar onaylanmadan önce titiz testlerden geçmelidir.",
+  "why": "'rigorous' = titiz, sıkı; 'thorough' da aynı anlama gelir (kapsamlı, titiz). Tuzak: 'superficial' = yüzeysel (zıt anlam)."
+ },
+ {
+  "id": "sy146",
+  "word": "scarce",
+  "q": "Fresh water is becoming increasingly scarce in many parts of the Middle East.",
+  "focus": "scarce",
+  "options": [
+   "polluted",
+   "abundant",
+   "valuable",
+   "limited",
+   "expensive"
+  ],
+  "answer": "limited",
+  "topic": "adj",
+  "tr": "Tatlı su Orta Doğu'nun pek çok yerinde giderek kıtlaşıyor.",
+  "why": "'scarce' = kıt, az bulunan; 'limited' da aynı anlama gelir (sınırlı). Tuzak: 'abundant' = bol (zıt anlam)."
+ },
+ {
+  "id": "sy147",
+  "word": "sophisticated",
+  "q": "The thieves used sophisticated equipment to break into the bank's vault.",
+  "focus": "sophisticated",
+  "options": [
+   "heavy",
+   "simple",
+   "advanced",
+   "stolen",
+   "primitive"
+  ],
+  "answer": "advanced",
+  "topic": "adj",
+  "tr": "Hırsızlar bankanın kasasına girmek için gelişmiş ekipman kullandı.",
+  "why": "'sophisticated' = gelişmiş, karmaşık; bilgili, kültürlü; 'advanced' da aynı anlama gelir (gelişmiş). Tuzak: 'primitive' = ilkel (zıt anlam)."
+ },
+ {
+  "id": "sy148",
+  "word": "stringent",
+  "q": "The country has stringent rules on the import of live animals.",
+  "focus": "stringent",
+  "options": [
+   "flexible",
+   "strict",
+   "lenient",
+   "ancient",
+   "vague"
+  ],
+  "answer": "strict",
+  "topic": "adj",
+  "tr": "Ülkenin canlı hayvan ithalatına ilişkin katı kuralları var.",
+  "why": "'stringent' = sıkı, katı; 'strict' da aynı anlama gelir (katı, sıkı). Tuzak: 'lenient' = hoşgörülü, gevşek (zıt anlam)."
+ },
+ {
+  "id": "sy149",
+  "word": "subtle",
+  "q": "There are subtle differences in pronunciation between the two dialects.",
+  "focus": "subtle",
+  "options": [
+   "slight",
+   "deliberate",
+   "obvious",
+   "striking",
+   "major"
+  ],
+  "answer": "slight",
+  "topic": "adj",
+  "tr": "İki lehçe arasında telaffuzda ince farklılıklar var.",
+  "why": "'subtle' = ince, belli belirsiz; 'slight' da aynı anlama gelir (hafif, küçük). Tuzak: 'obvious' = belirgin (zıt anlam)."
+ },
+ {
+  "id": "sy150",
+  "word": "tentative",
+  "q": "The two sides reached a tentative agreement late last night.",
+  "focus": "tentative",
+  "options": [
+   "secret",
+   "provisional",
+   "final",
+   "permanent",
+   "binding"
+  ],
+  "answer": "provisional",
+  "topic": "adj",
+  "tr": "İki taraf dün gece geç saatte geçici bir anlaşmaya vardı.",
+  "why": "'tentative' = geçici, deneme niteliğinde; 'provisional' da aynı anlama gelir (geçici). Tuzak: 'final' = kesin, nihai (zıt anlam)."
+ },
+ {
+  "id": "sy151",
+  "word": "ubiquitous",
+  "q": "Smartphones have become ubiquitous in modern society within a single decade.",
+  "focus": "ubiquitous",
+  "options": [
+   "rare",
+   "unpopular",
+   "obsolete",
+   "pervasive",
+   "expensive"
+  ],
+  "answer": "pervasive",
+  "topic": "adj",
+  "tr": "Akıllı telefonlar tek bir on yıl içinde modern toplumda her yerde bulunur hâle geldi.",
+  "why": "'ubiquitous' = her yerde bulunan; 'pervasive' da aynı anlama gelir (her yere yayılmış). Tuzak: 'rare' = nadir (zıt anlam)."
+ },
+ {
+  "id": "sy152",
+  "word": "vague",
+  "q": "The minister gave only vague answers to the journalists' questions.",
+  "focus": "vague",
+  "options": [
+   "honest",
+   "imprecise",
+   "angry",
+   "precise",
+   "detailed"
+  ],
+  "answer": "imprecise",
+  "topic": "adj",
+  "tr": "Bakan gazetecilerin sorularına sadece muğlak cevaplar verdi.",
+  "why": "'vague' = belirsiz, muğlak; 'imprecise' da aynı anlama gelir (belirsiz, kesin olmayan). Tuzak: 'precise' = kesin, net (zıt anlam)."
+ },
+ {
+  "id": "sy153",
+  "word": "viable",
+  "q": "Solar power is now a viable alternative to fossil fuels in many countries.",
+  "focus": "viable",
+  "options": [
+   "unrealistic",
+   "expensive",
+   "temporary",
+   "dangerous",
+   "feasible"
+  ],
+  "answer": "feasible",
+  "topic": "adj",
+  "tr": "Güneş enerjisi artık birçok ülkede fosil yakıtlara uygulanabilir bir alternatif.",
+  "why": "'viable' = uygulanabilir, geçerli; yaşayabilir; 'feasible' da aynı anlama gelir (uygulanabilir). Tuzak: 'unrealistic' = gerçekçi olmayan (zıt anlam)."
+ },
+ {
+  "id": "sy154",
+  "word": "vulnerable",
+  "q": "Young children and the elderly are particularly vulnerable to air pollution.",
+  "focus": "vulnerable",
+  "options": [
+   "indifferent",
+   "resistant",
+   "accustomed",
+   "immune",
+   "susceptible"
+  ],
+  "answer": "susceptible",
+  "topic": "adj",
+  "tr": "Küçük çocuklar ve yaşlılar hava kirliliğine karşı özellikle savunmasızdır.",
+  "why": "'vulnerable' = savunmasız, korunmasız; hassas; 'susceptible' da aynı anlama gelir (duyarlı, açık). Tuzak: 'immune' = bağışık (zıt anlam)."
+ },
+ {
+  "id": "sy155",
+  "word": "accordingly",
+  "q": "The exam rules have changed, so students must adjust their preparation accordingly.",
+  "focus": "accordingly",
+  "options": [
+   "reluctantly",
+   "secretly",
+   "previously",
+   "appropriately",
+   "randomly"
+  ],
+  "answer": "appropriately",
+  "topic": "adv",
+  "tr": "Sınav kuralları değişti, bu yüzden öğrenciler hazırlıklarını buna göre ayarlamalı.",
+  "why": "'accordingly' = buna göre, bu nedenle; 'appropriately' da aynı anlama gelir (uygun şekilde). Tuzak: 'randomly' = rastgele."
+ },
+ {
+  "id": "sy156",
+  "word": "barely",
+  "q": "She could barely hear the speaker over the noise of the crowd.",
+  "focus": "barely",
+  "options": [
+   "often",
+   "hardly",
+   "clearly",
+   "easily",
+   "fully"
+  ],
+  "answer": "hardly",
+  "topic": "adv",
+  "tr": "Kalabalığın gürültüsünden konuşmacıyı zar zor duyabiliyordu.",
+  "why": "'barely' = ancak, zar zor, neredeyse hiç; 'hardly' da aynı anlama gelir (neredeyse hiç, güçlükle). Tuzak: 'easily' = kolayca (zıt anlam)."
+ },
+ {
+  "id": "sy157",
+  "word": "consequently",
+  "q": "The company lost its largest client and consequently had to cut hundreds of jobs.",
+  "focus": "consequently",
+  "options": [
+   "meanwhile",
+   "nevertheless",
+   "previously",
+   "therefore",
+   "otherwise"
+  ],
+  "answer": "therefore",
+  "topic": "adv",
+  "tr": "Şirket en büyük müşterisini kaybetti ve sonuç olarak yüzlerce kişiyi işten çıkarmak zorunda kaldı.",
+  "why": "'consequently' = sonuç olarak, bu nedenle; 'therefore' da aynı anlama gelir (bu nedenle). Tuzak: 'nevertheless' = yine de (zıtlık bildirir)."
+ },
+ {
+  "id": "sy158",
+  "word": "considerably",
+  "q": "Living costs in major cities have risen considerably over the past five years.",
+  "focus": "considerably",
+  "options": [
+   "temporarily",
+   "gradually",
+   "slightly",
+   "unexpectedly",
+   "significantly"
+  ],
+  "answer": "significantly",
+  "topic": "adv",
+  "tr": "Büyük şehirlerde yaşam maliyetleri son beş yılda önemli ölçüde arttı.",
+  "why": "'considerably' = önemli ölçüde, epeyce; 'significantly' da aynı anlama gelir (önemli ölçüde). Tuzak: 'slightly' = biraz, hafifçe (zıt anlam)."
+ },
+ {
+  "id": "sy159",
+  "word": "deliberately",
+  "q": "Investigators concluded that the forest fire had been started deliberately.",
+  "focus": "deliberately",
+  "options": [
+   "recently",
+   "quickly",
+   "intentionally",
+   "accidentally",
+   "partially"
+  ],
+  "answer": "intentionally",
+  "topic": "adv",
+  "tr": "Müfettişler orman yangınının kasıtlı olarak çıkarıldığı sonucuna vardı.",
+  "why": "'deliberately' = kasten, bilerek; 'intentionally' da aynı anlama gelir (kasıtlı olarak). Tuzak: 'accidentally' = kazara (zıt anlam)."
+ },
+ {
+  "id": "sy160",
+  "word": "eventually",
+  "q": "After months of negotiations, the two sides eventually reached an agreement.",
+  "focus": "eventually",
+  "options": [
+   "immediately",
+   "initially",
+   "partly",
+   "rarely",
+   "finally"
+  ],
+  "answer": "finally",
+  "topic": "adv",
+  "tr": "Aylarca süren müzakerelerin ardından iki taraf sonunda bir anlaşmaya vardı.",
+  "why": "'eventually' = sonunda, nihayetinde; 'finally' da aynı anlama gelir (sonunda). Tuzak: 'immediately' = hemen (zıt anlam)."
+ },
+ {
+  "id": "sy161",
+  "word": "furthermore",
+  "q": "The plan is too expensive; furthermore, it would take years to complete.",
+  "focus": "furthermore",
+  "options": [
+   "otherwise",
+   "therefore",
+   "however",
+   "moreover",
+   "instead"
+  ],
+  "answer": "moreover",
+  "topic": "adv",
+  "tr": "Plan çok pahalı; üstelik tamamlanması yıllar sürer.",
+  "why": "'furthermore' = ayrıca, üstelik; 'moreover' da aynı anlama gelir (üstelik, ayrıca). Tuzak: 'however' = ancak (zıtlık bildirir)."
+ },
+ {
+  "id": "sy162",
+  "word": "gradually",
+  "q": "With proper treatment, the patient's health gradually improved over the following weeks.",
+  "focus": "gradually",
+  "options": [
+   "hardly",
+   "suddenly",
+   "barely",
+   "progressively",
+   "rarely"
+  ],
+  "answer": "progressively",
+  "topic": "adv",
+  "tr": "Uygun tedaviyle hastanın sağlığı sonraki haftalarda yavaş yavaş düzeldi.",
+  "why": "'gradually' = yavaş yavaş, kademeli olarak; 'progressively' da aynı anlama gelir (giderek, aşamalı olarak). Tuzak: 'suddenly' = aniden (zıt anlam)."
+ },
+ {
+  "id": "sy163",
+  "word": "hence",
+  "q": "The roads were covered with ice; hence, most schools remained closed.",
+  "focus": "hence",
+  "options": [
+   "meanwhile",
+   "besides",
+   "however",
+   "nonetheless",
+   "thus"
+  ],
+  "answer": "thus",
+  "topic": "adv",
+  "tr": "Yollar buzla kaplıydı; bu nedenle okulların çoğu kapalı kaldı.",
+  "why": "'hence' = bu nedenle, dolayısıyla; 'thus' da aynı anlama gelir (bu yüzden). Tuzak: 'nonetheless' = yine de (zıtlık bildirir)."
+ },
+ {
+  "id": "sy164",
+  "word": "inadvertently",
+  "q": "While updating the software, the researchers inadvertently deleted part of the original data.",
+  "focus": "inadvertently",
+  "options": [
+   "accidentally",
+   "deliberately",
+   "permanently",
+   "carefully",
+   "quickly"
+  ],
+  "answer": "accidentally",
+  "topic": "adv",
+  "tr": "Yazılımı güncellerken araştırmacılar orijinal verilerin bir kısmını yanlışlıkla sildi.",
+  "why": "'inadvertently' = istemeden, yanlışlıkla; 'accidentally' da aynı anlama gelir (yanlışlıkla). Tuzak: 'deliberately' = kasıtlı olarak (zıt anlam)."
+ },
+ {
+  "id": "sy165",
+  "word": "invariably",
+  "q": "When repeated under the same conditions, her experiments invariably produced identical results.",
+  "focus": "invariably",
+  "options": [
+   "occasionally",
+   "hardly",
+   "always",
+   "partly",
+   "seldom"
+  ],
+  "answer": "always",
+  "topic": "adv",
+  "tr": "Aynı koşullarda tekrarlandığında deneyleri değişmez şekilde aynı sonuçları verdi.",
+  "why": "'invariably' = her zaman, değişmez biçimde; 'always' da aynı anlama gelir (her zaman). Tuzak: 'occasionally' = ara sıra."
+ },
+ {
+  "id": "sy166",
+  "word": "merely",
+  "q": "The new proposal is merely a first step toward solving the problem.",
+  "focus": "merely",
+  "options": [
+   "only",
+   "definitely",
+   "certainly",
+   "clearly",
+   "largely"
+  ],
+  "answer": "only",
+  "topic": "adv",
+  "tr": "Yeni öneri sorunu çözme yolunda yalnızca ilk adım.",
+  "why": "'merely' = sadece, yalnızca; 'only' da aynı anlama gelir (sadece). Tuzak: 'largely' = büyük ölçüde."
+ },
+ {
+  "id": "sy167",
+  "word": "nevertheless",
+  "q": "The task was extremely difficult; nevertheless, they completed it on time.",
+  "focus": "nevertheless",
+  "options": [
+   "consequently",
+   "nonetheless",
+   "therefore",
+   "moreover",
+   "likewise"
+  ],
+  "answer": "nonetheless",
+  "topic": "adv",
+  "tr": "Görev son derece zordu; yine de zamanında tamamladılar.",
+  "why": "'nevertheless' = yine de, buna rağmen; 'nonetheless' da aynı anlama gelir (yine de). Tuzak: 'therefore' = bu nedenle (sonuç bildirir)."
+ },
+ {
+  "id": "sy168",
+  "word": "notably",
+  "q": "Several countries, notably Japan and Germany, have rapidly ageing populations.",
+  "focus": "notably",
+  "options": [
+   "scarcely",
+   "randomly",
+   "hardly",
+   "rarely",
+   "particularly"
+  ],
+  "answer": "particularly",
+  "topic": "adv",
+  "tr": "Başta Japonya ve Almanya olmak üzere birkaç ülkenin nüfusu hızla yaşlanıyor.",
+  "why": "'notably' = özellikle, bilhassa; 'particularly' da aynı anlama gelir (özellikle). Tuzak: 'hardly' = neredeyse hiç."
+ },
+ {
+  "id": "sy169",
+  "word": "predominantly",
+  "q": "Unlike the western provinces, the population of the eastern region is predominantly rural.",
+  "focus": "predominantly",
+  "options": [
+   "partially",
+   "mainly",
+   "rarely",
+   "occasionally",
+   "newly"
+  ],
+  "answer": "mainly",
+  "topic": "adv",
+  "tr": "Batı illerinin aksine doğu bölgesinin nüfusu ağırlıklı olarak kırsaldır.",
+  "why": "'predominantly' = ağırlıklı olarak, çoğunlukla; 'mainly' da aynı anlama gelir (çoğunlukla). Tuzak: 'partially' = kısmen."
+ },
+ {
+  "id": "sy170",
+  "word": "readily",
+  "q": "Information about the side effects is readily available on the internet.",
+  "focus": "readily",
+  "options": [
+   "temporarily",
+   "rarely",
+   "easily",
+   "partly",
+   "illegally"
+  ],
+  "answer": "easily",
+  "topic": "adv",
+  "tr": "Yan etkiler hakkındaki bilgilere internetten kolayca ulaşılabilir.",
+  "why": "'readily' = kolayca, hemen; seve seve; 'easily' da aynı anlama gelir (kolayca). Tuzak: 'rarely' = nadiren."
+ },
+ {
+  "id": "sy171",
+  "word": "roughly",
+  "q": "Roughly half of the participants reported improvements in their sleep.",
+  "focus": "roughly",
+  "options": [
+   "approximately",
+   "only",
+   "barely",
+   "precisely",
+   "exactly"
+  ],
+  "answer": "approximately",
+  "topic": "adv",
+  "tr": "Katılımcıların kabaca yarısı uykularında iyileşme bildirdi.",
+  "why": "'roughly' = yaklaşık olarak, kabaca; 'approximately' da aynı anlama gelir (yaklaşık olarak). Tuzak: 'exactly' = tam olarak (zıt anlam)."
+ },
+ {
+  "id": "sy172",
+  "word": "seemingly",
+  "q": "The seemingly simple mathematical problem took mathematicians more than three centuries to solve.",
+  "focus": "seemingly",
+  "options": [
+   "genuinely",
+   "apparently",
+   "truly",
+   "deliberately",
+   "obviously"
+  ],
+  "answer": "apparently",
+  "topic": "adv",
+  "tr": "Görünüşte basit olan matematik probleminin çözülmesi matematikçilerin üç yüzyıldan fazla zamanını aldı.",
+  "why": "'seemingly' = görünüşe göre, görünüşte; 'apparently' da aynı anlama gelir (görünüşe göre). Tuzak: 'genuinely' = gerçekten."
+ },
+ {
+  "id": "sy173",
+  "word": "simultaneously",
+  "q": "The two experiments were carried out simultaneously in different laboratories.",
+  "focus": "simultaneously",
+  "options": [
+   "previously",
+   "consecutively",
+   "concurrently",
+   "separately",
+   "independently"
+  ],
+  "answer": "concurrently",
+  "topic": "adv",
+  "tr": "İki deney farklı laboratuvarlarda eş zamanlı olarak yürütüldü.",
+  "why": "'simultaneously' = aynı anda, eş zamanlı olarak; 'concurrently' da aynı anlama gelir (aynı anda). Tuzak: 'consecutively' = art arda."
+ },
+ {
+  "id": "sy174",
+  "word": "solely",
+  "q": "The committee's final decision was based solely on financial rather than ethical considerations.",
+  "focus": "solely",
+  "options": [
+   "partly",
+   "exclusively",
+   "rarely",
+   "hardly",
+   "largely"
+  ],
+  "answer": "exclusively",
+  "topic": "adv",
+  "tr": "Komitenin nihai kararı etik değil yalnızca mali kaygılara dayanıyordu.",
+  "why": "'solely' = yalnızca, sadece; 'exclusively' da aynı anlama gelir (yalnızca). Tuzak: 'partly' = kısmen."
+ },
+ {
+  "id": "sy175",
+  "word": "subsequently",
+  "q": "The suspect was arrested on Monday and subsequently released on bail.",
+  "focus": "subsequently",
+  "options": [
+   "initially",
+   "later",
+   "previously",
+   "formerly",
+   "earlier"
+  ],
+  "answer": "later",
+  "topic": "adv",
+  "tr": "Şüpheli pazartesi günü tutuklandı ve ardından kefaletle serbest bırakıldı.",
+  "why": "'subsequently' = daha sonra, ardından; 'later' da aynı anlama gelir (daha sonra). Tuzak: 'previously' = daha önce (zıt anlam)."
+ },
+ {
+  "id": "sy176",
+  "word": "virtually",
+  "q": "Virtually all the students passed the final exam this year.",
+  "focus": "virtually",
+  "options": [
+   "exactly",
+   "hardly",
+   "certainly",
+   "barely",
+   "almost"
+  ],
+  "answer": "almost",
+  "topic": "adv",
+  "tr": "Bu yıl öğrencilerin neredeyse tamamı final sınavını geçti.",
+  "why": "'virtually' = neredeyse, hemen hemen; 'almost' da aynı anlama gelir (neredeyse). Tuzak: 'hardly' = neredeyse hiç (tuzak: 'almost' ile karıştırılır)."
+ },
+ {
+  "id": "sy177",
+  "word": "thoroughly",
+  "q": "The police searched the house thoroughly but found nothing suspicious.",
+  "focus": "thoroughly",
+  "options": [
+   "carefully",
+   "partly",
+   "quickly",
+   "casually",
+   "briefly"
+  ],
+  "answer": "carefully",
+  "topic": "adv",
+  "tr": "Polis evi baştan aşağı aradı ama şüpheli bir şey bulamadı.",
+  "why": "'thoroughly' = tamamen, iyice, etraflıca; 'carefully' da aynı anlama gelir (dikkatlice). Tuzak: 'casually' = gelişigüzel (zıt anlam)."
+ },
+ {
+  "id": "sy178",
+  "word": "profoundly",
+  "q": "The long civil war profoundly changed the country's political and social landscape.",
+  "focus": "profoundly",
+  "options": [
+   "deeply",
+   "rarely",
+   "slightly",
+   "briefly",
+   "barely"
+  ],
+  "answer": "deeply",
+  "topic": "adv",
+  "tr": "Uzun iç savaş ülkenin siyasi ve sosyal yapısını derinden değiştirdi.",
+  "why": "'profoundly' = derinden, büyük ölçüde; 'deeply' da aynı anlama gelir (derinden). Tuzak: 'slightly' = biraz (zıt anlam)."
+ },
+ {
+  "id": "sy179",
+  "word": "markedly",
+  "q": "Crime rates have fallen markedly since the new policy was introduced.",
+  "focus": "markedly",
+  "options": [
+   "noticeably",
+   "temporarily",
+   "slightly",
+   "gradually",
+   "barely"
+  ],
+  "answer": "noticeably",
+  "topic": "adv",
+  "tr": "Yeni politika uygulamaya konduğundan beri suç oranları belirgin şekilde düştü.",
+  "why": "'markedly' = belirgin şekilde, gözle görülür biçimde; 'noticeably' da aynı anlama gelir (gözle görülür şekilde). Tuzak: 'slightly' = biraz (zıt anlam)."
+ },
+ {
+  "id": "sy180",
+  "word": "abundance",
+  "q": "The valley is famous for its abundance of fresh fruit and vegetables.",
+  "focus": "abundance",
+  "options": [
+   "price",
+   "quality",
+   "wealth",
+   "shortage",
+   "export"
+  ],
+  "answer": "wealth",
+  "topic": "n",
+  "tr": "Vadi taze meyve ve sebze bolluğuyla ünlüdür.",
+  "why": "'abundance' = bolluk; 'wealth' da aynı anlama gelir (bolluk, zenginlik). Tuzak: 'shortage' = kıtlık (zıt anlam)."
+ },
+ {
+  "id": "sy181",
+  "word": "adversity",
+  "q": "She showed great courage and determination in the face of adversity.",
+  "focus": "adversity",
+  "options": [
+   "success",
+   "comfort",
+   "change",
+   "hardship",
+   "prosperity"
+  ],
+  "answer": "hardship",
+  "topic": "n",
+  "tr": "Zorluklar karşısında büyük cesaret ve kararlılık gösterdi.",
+  "why": "'adversity' = zorluk, sıkıntı, talihsizlik; 'hardship' da aynı anlama gelir (zorluk, sıkıntı). Tuzak: 'prosperity' = refah (zıt anlam)."
+ },
+ {
+  "id": "sy182",
+  "word": "anomaly",
+  "q": "The scientists could not explain the strange anomaly in the climate data.",
+  "focus": "anomaly",
+  "options": [
+   "irregularity",
+   "trend",
+   "consistency",
+   "accuracy",
+   "pattern"
+  ],
+  "answer": "irregularity",
+  "topic": "n",
+  "tr": "Bilim insanları iklim verilerindeki tuhaf sapmayı açıklayamadı.",
+  "why": "'anomaly' = anormallik, aykırılık; 'irregularity' da aynı anlama gelir (düzensizlik, aykırılık). Tuzak: 'consistency' = tutarlılık (zıt anlam)."
+ },
+ {
+  "id": "sy183",
+  "word": "bias",
+  "q": "The study was criticised for gender bias in the selection of its participants.",
+  "focus": "bias",
+  "options": [
+   "balance",
+   "accuracy",
+   "prejudice",
+   "diversity",
+   "equality"
+  ],
+  "answer": "prejudice",
+  "topic": "n",
+  "tr": "Çalışma katılımcı seçiminde cinsiyet önyargısı nedeniyle eleştirildi.",
+  "why": "'bias' = önyargı; eğilim; 'prejudice' da aynı anlama gelir (önyargı). Tuzak: 'balance' = denge (zıt anlam)."
+ },
+ {
+  "id": "sy184",
+  "word": "catastrophe",
+  "q": "The oil spill was an ecological catastrophe for the entire coastline.",
+  "focus": "catastrophe",
+  "options": [
+   "attraction",
+   "disaster",
+   "inspection",
+   "benefit",
+   "recovery"
+  ],
+  "answer": "disaster",
+  "topic": "n",
+  "tr": "Petrol sızıntısı tüm kıyı şeridi için ekolojik bir felaketti.",
+  "why": "'catastrophe' = felaket, afet; 'disaster' da aynı anlama gelir (felaket). Tuzak: 'benefit' = fayda (zıt anlam)."
+ },
+ {
+  "id": "sy185",
+  "word": "consensus",
+  "q": "There is a broad consensus among scientists that climate change is caused by humans.",
+  "focus": "consensus",
+  "options": [
+   "disagreement",
+   "doubt",
+   "rumour",
+   "agreement",
+   "debate"
+  ],
+  "answer": "agreement",
+  "topic": "n",
+  "tr": "Bilim insanları arasında iklim değişikliğinin insan kaynaklı olduğu konusunda geniş bir uzlaşı var.",
+  "why": "'consensus' = uzlaşı, fikir birliği; 'agreement' da aynı anlama gelir (uzlaşı, fikir birliği). Tuzak: 'disagreement' = anlaşmazlık (zıt anlam)."
+ },
+ {
+  "id": "sy186",
+  "word": "constraint",
+  "q": "Severe financial constraints prevented the school from hiring more qualified teachers.",
+  "focus": "constraints",
+  "options": [
+   "advantages",
+   "incentives",
+   "benefits",
+   "limitations",
+   "resources"
+  ],
+  "answer": "limitations",
+  "topic": "n",
+  "tr": "Ciddi mali kısıtlamalar okulun daha fazla nitelikli öğretmen almasını engelledi.",
+  "why": "'constraint' (constraints) = kısıtlama, sınırlama; 'limitations' da aynı anlama gelir (sınırlamalar). Tuzak: 'incentives' = teşvikler."
+ },
+ {
+  "id": "sy187",
+  "word": "controversy",
+  "q": "The new immigration law has caused considerable controversy in parliament.",
+  "focus": "controversy",
+  "options": [
+   "interest",
+   "approval",
+   "dispute",
+   "profit",
+   "support"
+  ],
+  "answer": "dispute",
+  "topic": "n",
+  "tr": "Yeni göç yasası mecliste ciddi tartışmalara yol açtı.",
+  "why": "'controversy' = tartışma, anlaşmazlık; 'dispute' da aynı anlama gelir (anlaşmazlık, tartışma). Tuzak: 'approval' = onay (zıt anlam)."
+ },
+ {
+  "id": "sy188",
+  "word": "drawback",
+  "q": "The main drawback of solar energy is its dependence on weather conditions.",
+  "focus": "drawback",
+  "options": [
+   "disadvantage",
+   "feature",
+   "advantage",
+   "benefit",
+   "goal"
+  ],
+  "answer": "disadvantage",
+  "topic": "n",
+  "tr": "Güneş enerjisinin başlıca dezavantajı hava koşullarına bağımlı olmasıdır.",
+  "why": "'drawback' = dezavantaj, sakınca; 'disadvantage' da aynı anlama gelir (dezavantaj). Tuzak: 'advantage' = avantaj (zıt anlam)."
+ },
+ {
+  "id": "sy189",
+  "word": "incentive",
+  "q": "Tax breaks provide an incentive for companies to invest in green technology.",
+  "focus": "incentive",
+  "options": [
+   "obstacle",
+   "penalty",
+   "motivation",
+   "deterrent",
+   "excuse"
+  ],
+  "answer": "motivation",
+  "topic": "n",
+  "tr": "Vergi indirimleri şirketlere yeşil teknolojiye yatırım yapmaları için bir teşvik sağlar.",
+  "why": "'incentive' = teşvik, özendirme; 'motivation' da aynı anlama gelir (motivasyon, güdü). Tuzak: 'deterrent' = caydırıcı unsur (zıt anlam)."
+ },
+ {
+  "id": "sy190",
+  "word": "obstacle",
+  "q": "Lack of funding remains the biggest obstacle to scientific progress in the region.",
+  "focus": "obstacle",
+  "options": [
+   "incentive",
+   "key",
+   "barrier",
+   "path",
+   "contribution"
+  ],
+  "answer": "barrier",
+  "topic": "n",
+  "tr": "Finansman eksikliği bölgedeki bilimsel ilerlemenin önündeki en büyük engel olmaya devam ediyor.",
+  "why": "'obstacle' = engel; 'barrier' da aynı anlama gelir (engel). Tuzak: 'key' = anahtar (ilerlemenin anahtarı; zıt yön)."
+ },
+ {
+  "id": "sy191",
+  "word": "prerequisite",
+  "q": "A good command of English is a prerequisite for this position.",
+  "focus": "prerequisite",
+  "options": [
+   "obstacle",
+   "reward",
+   "requirement",
+   "substitute",
+   "consequence"
+  ],
+  "answer": "requirement",
+  "topic": "n",
+  "tr": "İyi düzeyde İngilizce bilgisi bu pozisyon için ön koşuldur.",
+  "why": "'prerequisite' = ön koşul, ön şart; 'requirement' da aynı anlama gelir (gereklilik, şart). Tuzak: 'consequence' = sonuç."
+ },
+ {
+  "id": "sy192",
+  "word": "scarcity",
+  "q": "The scarcity of clean water is a major problem in many developing countries.",
+  "focus": "scarcity",
+  "options": [
+   "shortage",
+   "price",
+   "quality",
+   "pollution",
+   "abundance"
+  ],
+  "answer": "shortage",
+  "topic": "n",
+  "tr": "Temiz su kıtlığı birçok gelişmekte olan ülkede büyük bir sorundur.",
+  "why": "'scarcity' = kıtlık, azlık; 'shortage' da aynı anlama gelir (kıtlık, eksiklik). Tuzak: 'abundance' = bolluk (zıt anlam)."
+ },
+ {
+  "id": "sy193",
+  "word": "setback",
+  "q": "The failed rocket launch was a major setback for the national space programme.",
+  "focus": "setback",
+  "options": [
+   "breakthrough",
+   "boost",
+   "milestone",
+   "achievement",
+   "blow"
+  ],
+  "answer": "blow",
+  "topic": "n",
+  "tr": "Başarısız roket fırlatışı ulusal uzay programı için büyük bir aksilikti.",
+  "why": "'setback' = aksilik, gerileme; 'blow' da aynı anlama gelir (darbe, aksilik). Tuzak: 'breakthrough' = çığır açan gelişme (zıt anlam)."
+ },
+ {
+  "id": "sy194",
+  "word": "shortcoming",
+  "q": "The inspection report highlighted several shortcomings in the hospital's emergency procedures.",
+  "focus": "shortcomings",
+  "options": [
+   "flaws",
+   "improvements",
+   "merits",
+   "strengths",
+   "costs"
+  ],
+  "answer": "flaws",
+  "topic": "n",
+  "tr": "Denetim raporu hastanenin acil durum prosedürlerindeki birkaç eksikliği vurguladı.",
+  "why": "'shortcoming' (shortcomings) = eksiklik, kusur; 'flaws' da aynı anlama gelir (kusurlar). Tuzak: 'strengths' = güçlü yönler (zıt anlam)."
+ },
+ {
+  "id": "sy195",
+  "word": "upheaval",
+  "q": "The country experienced years of political upheaval after the revolution.",
+  "focus": "upheaval",
+  "options": [
+   "turmoil",
+   "harmony",
+   "stability",
+   "isolation",
+   "progress"
+  ],
+  "answer": "turmoil",
+  "topic": "n",
+  "tr": "Ülke devrimin ardından yıllarca siyasi çalkantı yaşadı.",
+  "why": "'upheaval' = çalkantı, kargaşa; büyük değişim; 'turmoil' da aynı anlama gelir (kargaşa, çalkantı). Tuzak: 'stability' = istikrar (zıt anlam)."
+ },
+ {
+  "id": "sy196",
+  "word": "remedy",
+  "q": "Economists agree that there is no simple remedy for long-term unemployment.",
+  "focus": "remedy",
+  "options": [
+   "cause",
+   "explanation",
+   "excuse",
+   "cure",
+   "reason"
+  ],
+  "answer": "cure",
+  "topic": "n",
+  "tr": "Ekonomistler uzun süreli işsizliğin basit bir çaresi olmadığı konusunda hemfikir.",
+  "why": "'remedy' = çare; ilaç; düzeltmek; 'cure' da aynı anlama gelir (çare). Tuzak: 'cause' = neden (çare değil)."
+ },
+ {
+  "id": "sy197",
+  "word": "outcome",
+  "q": "Nobody could confidently predict the outcome of the presidential election.",
+  "focus": "outcome",
+  "options": [
+   "date",
+   "result",
+   "beginning",
+   "cost",
+   "cause"
+  ],
+  "answer": "result",
+  "topic": "n",
+  "tr": "Kimse cumhurbaşkanlığı seçiminin sonucunu güvenle tahmin edemiyordu.",
+  "why": "'outcome' = sonuç; 'result' da aynı anlama gelir (sonuç). Tuzak: 'cause' = neden."
+ },
+ {
+  "id": "sy198",
+  "word": "rationale",
+  "q": "The teacher explained the rationale behind the new grading system.",
+  "focus": "rationale",
+  "options": [
+   "history",
+   "cost",
+   "reasoning",
+   "result",
+   "drawback"
+  ],
+  "answer": "reasoning",
+  "topic": "n",
+  "tr": "Öğretmen yeni not sisteminin ardındaki gerekçeyi açıkladı.",
+  "why": "'rationale' = gerekçe, mantık; 'reasoning' da aynı anlama gelir (gerekçe, mantık). Tuzak: 'result' = sonuç."
+ },
+ {
+  "id": "sy199",
+  "word": "magnitude",
+  "q": "Scientists initially underestimated the magnitude of the environmental problem facing the region.",
+  "focus": "magnitude",
+  "options": [
+   "solution",
+   "origin",
+   "history",
+   "scale",
+   "cause"
+  ],
+  "answer": "scale",
+  "topic": "n",
+  "tr": "Bilim insanları başlangıçta bölgenin karşı karşıya olduğu çevre sorununun büyüklüğünü hafife aldı.",
+  "why": "'magnitude' = büyüklük, şiddet; 'scale' da aynı anlama gelir (ölçek, büyüklük). Tuzak: 'cause' = neden."
+ },
+ {
+  "id": "sy200",
+  "word": "scrutiny",
+  "q": "The government's spending plans came under close scrutiny from economists.",
+  "focus": "scrutiny",
+  "options": [
+   "pressure",
+   "examination",
+   "control",
+   "threat",
+   "protection"
+  ],
+  "answer": "examination",
+  "topic": "n",
+  "tr": "Hükümetin harcama planları ekonomistlerin yakın incelemesine tabi tutuldu.",
+  "why": "'scrutiny' = dikkatli inceleme, denetim; 'examination' da aynı anlama gelir (inceleme). Tuzak: 'pressure' = baskı."
+ }
+]

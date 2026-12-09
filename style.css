@@ -473,3 +473,49 @@ h2 { font-size: 19px; font-weight: 700; margin: 30px 0 12px; }
 
 /* Sayaçlarda rakamlar aynı genişlikte dursun */
 .count, .streak b, .goal-row b, .box b, .stat b, .result-score, .opt .k { font-variant-numeric: tabular-nums; }
+
+/* ---------- Sınav tipi sorular ---------- */
+.options.long .opt { font-size: 15px; line-height: 1.4; align-items: flex-start; }
+.options.long .opt .k { margin-top: 1px; }
+.opt.is-picked { border-color: var(--ink); background: var(--surface-2); }
+.options.exam .opt:not(.is-picked) { opacity: .6; }
+
+.card.compact .sentence { font-size: 17px; }
+.para { list-style: none; font-family: var(--font-word); font-size: 16px; line-height: 1.55; }
+.para li + li { margin-top: 8px; }
+.para .rn { font-family: var(--font-ui); font-weight: 700; font-size: 14px; color: var(--ink-soft); }
+.para li.odd { background: linear-gradient(transparent 0, var(--marker) 0); background-size: 100% 100%; border-radius: 6px; padding: 2px 6px; margin-left: -6px; color: var(--marker-ink); }
+.para li.odd .rn { color: var(--marker-ink); }
+
+.timer { min-width: 52px; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+.timer.low { color: var(--bad); }
+
+.exam-card {
+  width: 100%;
+  margin-top: 14px;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  text-align: left;
+  padding: 16px 18px;
+  border-radius: var(--r-big);
+  background: var(--marker);
+  color: var(--marker-ink);
+}
+.exam-card b { display: block; font-size: 18px; }
+.exam-card > span > span { font-size: 14px; }
+.exam-last { flex: none; font-weight: 700; font-size: 15px; padding: 6px 12px; border-radius: 99px; background: rgba(255, 255, 255, .45); font-variant-numeric: tabular-nums; }
+
+.weak, .exams, .review { list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-big); padding: 4px 16px; }
+.weak li, .exams li, .review li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.weak li:last-child, .exams li:last-child, .review li:last-child { border-bottom: 0; }
+.weak .row { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 6px; font-size: 15px; }
+.weak .bar { height: 8px; }
+.weak .bar > i { background: var(--bad); }
+.weak .btn { margin-top: 10px; min-height: 40px; font-size: 15px; font-weight: 400; }
+.exams li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 15px; }
+.review .rq { font-family: var(--font-word); font-size: 16px; margin: 2px 0 6px; }
+.review .bad-t { color: var(--bad); }
+.review .ok-t { color: var(--ok); }
+.review details { margin-top: 6px; font-size: 15px; }
+.review summary { cursor: pointer; color: var(--ink-soft); }
+.review .explain { margin-top: 8px; }
+.weak .row span:last-child { flex: none; white-space: nowrap; }
