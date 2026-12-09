@@ -11,7 +11,7 @@
   ],
   "answer": "global sea levels would rise by several dozen metres",
   "topic": "condition",
-  "tr": "Kutup buz tabakaları tamamen erirse küresel deniz seviyesi birkaç düzine metre yükselirdi.",
+  "tr": "Kutup buz tabakaları tamamen erise küresel deniz seviyesi birkaç düzine metre yükselirdi.",
   "why": "'If + past simple' ikinci tip koşuldur ve ana cümlede 'would + V1' ister. 'will' birinci tipe, 'would have risen' üçüncü tipe aittir; kıyıların güvenli hale gelmesi mantığa aykırıdır, 'unless' ana cümle değildir."
  },
  {
@@ -571,7 +571,7 @@
  },
  {
   "id": "sc039",
-  "q": "The Library of Alexandria held hundreds of thousands of scrolls, ___.",
+  "q": "The Library of Alexandria is said to have held hundreds of thousands of scrolls, ___.",
   "options": [
    "most of them were lost when the library was eventually destroyed",
    "most of which will be digitized by historians next year",
@@ -581,7 +581,7 @@
   ],
   "answer": "most of which were lost when the library was eventually destroyed",
   "topic": "reference",
-  "tr": "İskenderiye Kütüphanesi yüz binlerce parşömene ev sahipliği yapıyordu ve bunların çoğu kütüphane sonunda yıkıldığında kayboldu.",
+  "tr": "İskenderiye Kütüphanesi'nin yüz binlerce parşömene ev sahipliği yaptığı söylenir; bunların çoğu kütüphane sonunda yıkıldığında kayboldu.",
   "why": "Virgülden sonra bağlaç olmadan yeni bir cümle gelemeyeceği için 'most of which' gerekir; 'which' parşömenleri işaret eder. 'most of them' iki cümleyi bağlaçsız birleştirir, 'whom' kişiler içindir, kayıp parşömenler dijitalleştirilemez, yazılmamış parşömen çelişkilidir."
  },
  {
@@ -1001,7 +1001,7 @@
   ],
   "answer": "If the researchers used a much larger sample",
   "topic": "condition",
-  "tr": "Araştırmacılar çok daha büyük bir örneklem kullansalardı deney daha güvenilir sonuçlar verirdi.",
+  "tr": "Araştırmacılar çok daha büyük bir örneklem kullansa deney daha güvenilir sonuçlar verirdi.",
   "why": "'would yield' ikinci tip koşuldur ve 'If + past simple' ister. 'use' birinci tipe aittir; küçük ve yanlı örneklem güvenilirliği artırmaz, 'Unless' anlamı tersine çevirir, 'Because ... will' hem bağlaç hem zaman açısından uyumsuzdur."
  },
  {
@@ -1291,7 +1291,7 @@
  },
  {
   "id": "sc087",
-  "q": "In the 1950s, doctors began to notice a sharp rise in lung cancer among smokers; ___.",
+  "q": "In the 1940s, doctors began to notice a sharp rise in lung cancer among smokers; ___.",
   "options": [
    "they were therefore encouraged to smoke more cigarettes each day",
    "this observation led to the first major studies linking tobacco to disease",
@@ -1301,7 +1301,7 @@
   ],
   "answer": "this observation led to the first major studies linking tobacco to disease",
   "topic": "reference",
-  "tr": "1950'lerde doktorlar sigara içenler arasında akciğer kanserinde keskin bir artış fark etmeye başladı; bu gözlem tütünü hastalıkla ilişkilendiren ilk büyük çalışmalara yol açtı.",
+  "tr": "1940'larda doktorlar sigara içenler arasında akciğer kanserinde keskin bir artış fark etmeye başladı; bu gözlem tütünü hastalıkla ilişkilendiren ilk büyük çalışmalara yol açtı.",
   "why": "'this observation' doktorların fark ettiği artışı doğru şekilde işaret eder. 'such a decline' artışla çelişir, 'will lead' zaman uyumunu bozar, sigaranın zararsız olduğu ya da daha çok içilmesi gerektiği fikri mantıksızdır."
  },
  {
@@ -1760,13 +1760,13 @@
   "options": [
    "the number of internet users had been falling steadily",
    "the number of internet users increases slightly each year",
-   "the number of people using the internet has increased more than tenfold",
+   "the number of people using the internet has more than tripled",
    "the number of internet users will increase dramatically",
    "the number of people using the internet increased only in the year 1990"
   ],
-  "answer": "the number of people using the internet has increased more than tenfold",
+  "answer": "the number of people using the internet has more than tripled",
   "topic": "tense",
-  "tr": "Son yirmi yılda internet kullanan insan sayısı on kattan fazla arttı.",
+  "tr": "Son yirmi yılda internet kullanan insan sayısı üç katından fazlasına çıktı.",
   "why": "'Over the past two decades' geçmişten şimdiye uzanan bir süreyi anlatır ve present perfect ister. Past simple, future, past perfect ve geniş zaman bu zaman ifadesine uymaz."
  },
  {
@@ -1841,7 +1841,7 @@
   ],
   "answer": "they could use its water for drinking, farming and transport",
   "topic": "purpose",
-  "tr": "Eski Mısırlılar şehirlerini, suyunu içmek, tarım ve ulaşım için kullanabilmek amacıyla Nil boyunca inşa ettiler.",
+  "tr": "Eski Mısırlılar Nil'in suyunu içme, tarım ve ulaşım için kullanabilmek amacıyla şehirlerini Nil boyunca inşa ettiler.",
   "why": "Geçmiş zamanlı ana cümleden sonra 'so that' could/would ile kurulur ve mantıklı bir amaç bildirir. Sudan uzak olmak çelişkilidir, 'will' zaman uyumunu bozar, 'so that because' dilbilgisel değildir, 'had never needed' amaç bildirmez."
  },
  {

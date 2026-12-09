@@ -519,3 +519,14 @@ h2 { font-size: 19px; font-weight: 700; margin: 30px 0 12px; }
 .review summary { cursor: pointer; color: var(--ink-soft); }
 .review .explain { margin-top: 8px; }
 .weak .row span:last-child { flex: none; white-space: nowrap; }
+
+/* ---------- Hatalı soru bildirimi ---------- */
+.link { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; font-size: 14px; padding: 8px 0; }
+.flag { margin-top: 10px; }
+.flag-reasons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.flag-done { margin-top: 12px; }
+.flags { list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-big); padding: 4px 16px; }
+.flags li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.flags li:last-child { border-bottom: 0; }
+.flags .fq { font-family: var(--font-word); font-size: 15px; margin: 2px 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.breakdown .row { gap: 10px; } .breakdown .row span:last-child { flex: none; }

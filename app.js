@@ -99,7 +99,16 @@ const CONNECTOR_GROUPS = [
   ['when', 'as soon as', 'while'],
   ['unless', 'otherwise'],
   ['even if', 'whether...or'],
+  // farklı tür ya da yapıda olsa da aynı boşluğa uyabilenler
+  ['and', 'so'],
+  ['so', 'so that'],
+  ['otherwise', 'or else'],
+  ['apart from', 'besides', 'in addition to', 'along with', 'except for'],
 ];
+
+// Şık seçiminde aynı aile sayılan türler: "-e rağmen" bağlaçları zıtlık bağlaçlarının yerine de geçebilir.
+const TYPE_FAMILY = { concession: 'contrast' };
+const typeFamily = (t) => TYPE_FAMILY[t] || t;
 
 /* ---------------- Yardımcılar ---------------- */
 
@@ -144,10 +153,10 @@ function loadState() {
   try {
     const raw = JSON.parse(localStorage.getItem(STORE_KEY));
     if (raw && typeof raw === 'object') {
-      return { items: raw.items || {}, days: raw.days || {}, exams: raw.exams || [], settings: { ...DEFAULT_SETTINGS, ...(raw.settings || {}) } };
+      return { items: raw.items || {}, days: raw.days || {}, exams: raw.exams || [], flags: raw.flags || {}, settings: { ...DEFAULT_SETTINGS, ...(raw.settings || {}) } };
     }
   } catch (e) { /* bozuk kayıt: sıfırdan başla */ }
-  return { items: {}, days: {}, exams: [], settings: { ...DEFAULT_SETTINGS } };
+  return { items: {}, days: {}, exams: [], flags: {}, settings: { ...DEFAULT_SETTINGS } };
 }
 const S = loadState();
 function save() {
@@ -156,6 +165,39 @@ function save() {
 }
 
 const rec = (key) => S.items[key];
+
+/* ---------------- Hatalı soru bildirimi ---------------- */
+
+const FLAG_REASONS = [
+  ['two', 'İki şık da doğru'],
+  ['wrong', 'İşaretli cevap yanlış'],
+  ['lang', 'Yazım ya da dil hatası'],
+  ['explain', 'Açıklama ya da çeviri yanlış'],
+  ['other', 'Başka bir sorun'],
+];
+const isFlagged = (key) => !!S.flags[key];
+
+function flagQuestion(q, reason) {
+  const item = q.item;
+  const text = item.sentences ? item.sentences.map((t, i) => `(${ROMAN[i]}) ${t}`).join(' ')
+    : item.q || (item.deck === 'connectors' ? item.ex : item.en);
+  S.flags[item.key] = {
+    t: Date.now(), reason, deck: item.deck, text,
+    answer: q.options.find((o) => o.correct)?.label || '',
+    options: q.options.map((o) => o.label),
+  };
+  save();
+}
+
+function flagsReport() {
+  const reasons = Object.fromEntries(FLAG_REASONS);
+  return Object.entries(S.flags).map(([key, f]) => [
+    `[${key}] ${reasons[f.reason] || f.reason}`,
+    `Soru: ${f.text}`,
+    `Şıklar: ${(f.options || []).join(' / ')}`,
+    `İşaretli cevap: ${f.answer}`,
+  ].join('\n')).join('\n\n');
+}
 
 function status(key) {
   const r = rec(key);
@@ -473,9 +515,12 @@ function makeQuestion(item, variant) {
     const group = connectorGroup(item.en);
     const typed = item.type && item.form;
     const twoPart = (x) => connectorLabel(x.en).includes('...');
-    const same = (x) => (typed && x.type
-      ? x.type === item.type && (x.form === item.form || !marked)
-      : group.includes(connectorLabel(x.en).toLowerCase()));
+    // aynı yazılışlı ama farklı türde kayıtlar (so that / so that (result)) da doğru cevap gibi okunabilir
+    const blockedLabels = new Set(pool.filter((y) => typed && y.type && typeFamily(y.type) === typeFamily(item.type) && y.form === item.form)
+      .map((y) => connectorLabel(y.en).toLowerCase()));
+    const same = (x) => group.includes(connectorLabel(x.en).toLowerCase()) || blockedLabels.has(connectorLabel(x.en).toLowerCase()) || (typed && x.type
+      ? typeFamily(x.type) === typeFamily(item.type) && (x.form === item.form || !marked)
+      : false);
     const marked = variant === 'blank' ? blankConnector(item) : null;
     if (marked) {
       q.ask = 'Boşluğa hangi bağlaç gelir?';
@@ -491,7 +536,7 @@ function makeQuestion(item, variant) {
       let ds;
       if (typed) {
         // YDS tuzağı: aynı anlamda ama farklı yapıda bir şık (although ↔ despite) + aynı yapıda farklı anlamlar
-        const trap = shuffle(fits.filter((x) => x.key !== item.key && x.type === item.type && x.form !== item.form)).slice(0, Math.random() < 0.6 ? 1 : 0);
+        const trap = shuffle(fits.filter((x) => x.key !== item.key && typeFamily(x.type) === typeFamily(item.type) && x.form !== item.form && !group.includes(connectorLabel(x.en).toLowerCase()))).slice(0, Math.random() < 0.6 ? 1 : 0);
         const sameForm = fits.filter((x) => x.form === item.form && !trap.includes(x));
         ds = [...trap, ...pickDistractors(item, sameForm, 3 - trap.length, (x) => same(x) || trap.includes(x), (x) => connectorLabel(x.en))];
         if (ds.length < 3) ds.push(...pickDistractors(item, fits, 3 - ds.length, (x) => same(x) || ds.includes(x), (x) => connectorLabel(x.en)));
@@ -540,6 +585,9 @@ function variantFor(item, mode) {
 /* ---------------- Oturum kurma ---------------- */
 
 function poolFor(mode) {
+  return rawPool(mode).filter((it) => !isFlagged(it.key));
+}
+function rawPool(mode) {
   if (mode === 'mix' || mode === 'mistakes') return Object.values(D).flat();
   if (mode.startsWith('topic:')) {
     const [, deck, topic] = mode.split(':');
@@ -740,7 +788,7 @@ function startExam() {
   const queue = [];
   for (const [deck, n] of EXAM_PLAN) {
     // önce hiç görülmemiş sorular, yetmezse herhangileri
-    const pool = D[deck];
+    const pool = D[deck].filter((it) => !isFlagged(it.key));
     const pick = [...shuffle(newItems(pool)), ...shuffle(pool)].filter((it, i, a) => a.indexOf(it) === i).slice(0, n);
     for (const item of pick) queue.push({ item, variant: deck === 'connectors' ? 'blank' : variantFor(item, 'w-en'), retry: false });
   }
@@ -820,7 +868,7 @@ function answer(i) {
   if (s.exam) {
     grade(q.item.key, ok);
     if (ok) { s.firstTry++; s.correct++; } else s.misses.push(q.item);
-    s.log.push({ item: q.item, ok, chosen: q.options[i].label, right: q.options.find((o) => o.correct)?.label, why: q.explain || '' });
+    s.log.push({ item: q.item, q, ok, chosen: q.options[i].label, right: q.options.find((o) => o.correct)?.label, why: q.explain || '' });
     const b = $(`#opts .opt[data-i="${i}"]`);
     if (b) b.classList.add('is-picked');
     $('#opts').classList.add('answered', 'exam');
@@ -867,7 +915,8 @@ function showAnswer() {
   if (!explain && item.deck === 'phrasal') {
     explain = `<p><b>${esc(item.en)}: ${esc(item.tr)}</b></p><p>${esc(item.ex)}</p>${item.exTr ? `<p class="muted">${esc(item.exTr)}</p>` : ''}`;
   }
-  $('#after').innerHTML = explain ? `<div class="explain">${explain}</div>` : '';
+  $('#after').innerHTML = (explain ? `<div class="explain">${explain}</div>` : '') + flagHTML(item.key);
+  bindFlag(q);
 
   const last = s.i + 1 >= s.queue.length;
   let dock = $('.dock');
@@ -881,6 +930,25 @@ function showAnswer() {
   $('#say2')?.addEventListener('click', () => speak(q.speakAfter || q.speak));
   $('#next').addEventListener('click', next);
   $('#next').focus({ preventScroll: true });
+}
+
+function flagHTML(key) {
+  if (isFlagged(key)) return '<p class="flag-done small muted">Bu soruyu bildirdin; artık sorulmayacak.</p>';
+  return `<div class="flag"><button class="link" id="flag-open">Bu soruda hata mı var?</button>
+    <div class="flag-reasons" id="flag-reasons" hidden>
+      ${FLAG_REASONS.map(([k, l]) => `<button class="chip" data-reason="${k}">${l}</button>`).join('')}
+    </div></div>`;
+}
+function bindFlag(q, root = document) {
+  root.querySelector('#flag-open')?.addEventListener('click', (e) => {
+    e.currentTarget.hidden = true;
+    root.querySelector('#flag-reasons').hidden = false;
+  });
+  root.querySelectorAll('[data-reason]').forEach((b) => b.addEventListener('click', () => {
+    flagQuestion(q, b.dataset.reason);
+    b.closest('.flag').outerHTML = flagHTML(q.item.key);
+    toast('Bildirildi. Bu soru artık karşına çıkmayacak.');
+  }));
 }
 
 function next() {
@@ -947,6 +1015,7 @@ function renderExamSummary(view) {
           <p class="rq">${esc(reviewText(l.item))}</p>
           <p class="small"><span class="bad-t">Senin cevabın: ${esc(l.chosen)}</span><br><span class="ok-t">Doğru: ${esc(l.right)}</span></p>
           ${l.why ? `<details><summary>Açıklama</summary><div class="explain">${l.why}</div></details>` : ''}
+          ${isFlagged(l.item.key) ? '<p class="small muted">Bildirildi.</p>' : `<button class="link" data-flag-log="${s.log.indexOf(l)}">Bu soruda hata mı var?</button>`}
         </li>`).join('')}
       </ul>` : ''}
 
@@ -959,6 +1028,20 @@ function renderExamSummary(view) {
   $('#quit').addEventListener('click', endSession);
   $('#home').addEventListener('click', endSession);
   $('#again').addEventListener('click', () => { $('.dock')?.remove(); startExam(); });
+  view.querySelectorAll('[data-flag-log]').forEach((b) => b.addEventListener('click', () => {
+    const l = s.log[+b.dataset.flagLog];
+    const box = document.createElement('div');
+    box.innerHTML = flagHTML(l.item.key);
+    b.replaceWith(box);
+    box.querySelector('#flag-open').hidden = true;
+    box.querySelector('#flag-reasons').hidden = false;
+    box.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
+    box.querySelectorAll('[data-reason]').forEach((r) => r.addEventListener('click', () => {
+      flagQuestion(l.q, r.dataset.reason);
+      box.innerHTML = '<p class="small muted">Bildirildi.</p>';
+      toast('Bildirildi. Bu soru artık karşına çıkmayacak.');
+    }));
+  }));
 }
 
 function reviewText(item) {
@@ -1218,6 +1301,17 @@ function renderProgress(view) {
     </ul>
     <p class="small muted" style="margin-top:6px">Çubuk öğrenilen oranı gösterir.</p>
 
+    ${Object.keys(S.flags).length ? `<h2>Bildirdiğin sorular</h2>
+    <p class="small muted">Bu sorular sana artık sorulmuyor. Listeyi paylaşıp düzeltilmesini isteyebilirsin.</p>
+    <ul class="flags">
+      ${Object.entries(S.flags).sort((a, b) => b[1].t - a[1].t).map(([key, f]) => `<li>
+        <p class="small muted">${esc(DECKS[f.deck]?.short || f.deck)} · ${esc(Object.fromEntries(FLAG_REASONS)[f.reason] || '')}</p>
+        <p class="fq">${esc(f.text)}</p>
+        <button class="link" data-unflag="${esc(key)}">Bildirimi geri al</button>
+      </li>`).join('')}
+    </ul>
+    <button class="btn btn-ghost" id="share-flags" style="margin-top:10px">Listeyi paylaş</button>` : ''}
+
     <h2>Ayarlar</h2>
     <div class="settings">
       <div class="setting"><label for="goal">Günlük hedef</label>${sel('goal', S.settings.dailyGoal, [[10, '10 soru'], [20, '20 soru'], [30, '30 soru'], [50, '50 soru'], [100, '100 soru']])}</div>
@@ -1236,6 +1330,17 @@ function renderProgress(view) {
     <button class="btn btn-ghost danger" id="reset" style="margin-top:10px">İlerlemeyi sıfırla</button>
   `;
 
+  view.querySelectorAll('[data-unflag]').forEach((b) => b.addEventListener('click', () => {
+    delete S.flags[b.dataset.unflag]; save(); toast('Bildirim geri alındı.'); render();
+  }));
+  $('#share-flags')?.addEventListener('click', async () => {
+    const text = `YDS Master – hatalı soru bildirimleri (${Object.keys(S.flags).length})\n\n${flagsReport()}`;
+    try {
+      if (navigator.share) { await navigator.share({ title: 'Hatalı sorular', text }); return; }
+    } catch (e) { if (e.name === 'AbortError') return; }
+    try { await navigator.clipboard.writeText(text); toast('Liste panoya kopyalandı.'); }
+    catch { toast('Kopyalanamadı.'); }
+  });
   view.querySelectorAll('[data-topic]').forEach((b) => b.addEventListener('click', () => startSession(b.dataset.topic)));
   const setNum = (id, key) => $('#' + id).addEventListener('change', (e) => { S.settings[key] = +e.target.value; save(); toast('Kaydedildi.'); });
   setNum('goal', 'dailyGoal');
@@ -1259,7 +1364,7 @@ function renderProgress(view) {
       const data = JSON.parse(await f.text());
       if (!data || typeof data.items !== 'object') throw new Error();
       if (!confirm('Yedekteki ilerleme mevcut ilerlemenin yerine geçecek. Devam edilsin mi?')) return;
-      S.items = data.items; S.days = data.days || {}; S.exams = data.exams || []; S.settings = { ...DEFAULT_SETTINGS, ...(data.settings || {}) };
+      S.items = data.items; S.days = data.days || {}; S.exams = data.exams || []; S.flags = data.flags || {}; S.settings = { ...DEFAULT_SETTINGS, ...(data.settings || {}) };
       save(); applyTheme(); toast('Yedek yüklendi.'); render();
     } catch { toast('Bu dosya bir YDS Master yedeği değil.'); }
   });

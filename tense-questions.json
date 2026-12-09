@@ -556,7 +556,7 @@
   ],
   "answer": "has been raining",
   "tense": "Present Perfect Continuous",
-  "tr": "Sabahın erken saatlerinden beri yağmur yağıyor, bu yüzden yollar su bastı.",
+  "tr": "Sabahın erken saatlerinden beri yağmur yağıyor, bu yüzden yolları su bastı.",
   "why": "Since ile başlayıp şimdiye kadar süren ve etkisi görülen eylem present perfect continuous alır."
  },
  {
@@ -841,7 +841,7 @@
  },
  {
   "id": "t061",
-  "q": "The first humans ___ Australia about 50,000 years ago.",
+  "q": "The first humans ___ Australia at least 50,000 years ago.",
   "options": [
    "had reached",
    "reach",
@@ -850,8 +850,8 @@
   ],
   "answer": "reached",
   "tense": "Past Simple",
-  "tr": "İlk insanlar Avustralya'ya yaklaşık 50.000 yıl önce ulaştı.",
-  "why": "Ago her zaman past simple ile kullanılır."
+  "tr": "İlk insanlar Avustralya'ya en az 50.000 yıl önce ulaştı.",
+  "why": "Ago geçmişte belirli bir zamanı gösterir; present perfect ile kullanılmaz, past simple ister."
  },
  {
   "id": "t062",
@@ -1102,7 +1102,7 @@
   ],
   "answer": "had introduced",
   "tense": "Past Perfect",
-  "tr": "1900'e gelindiğinde Avrupa ülkelerinin çoğu zorunlu ilköğretimi başlatmıştı.",
+  "tr": "1900'e gelindiğinde Avrupa ülkelerinin çoğu zorunlu ilköğretimi uygulamaya koymuştu.",
   "why": "By + geçmiş tarih, past perfect ister."
  },
  {
@@ -1116,7 +1116,7 @@
   ],
   "answer": "had abandoned",
   "tense": "Past Perfect",
-  "tr": "Arkeologlar şehrin sakinlerinin şehri yüzyıllar önce terk etmiş olduğunu keşfetti.",
+  "tr": "Arkeologlar, kentin sakinlerinin orayı yüzyıllar önce terk etmiş olduğunu keşfetti.",
   "why": "Keşif anından (discovered) önce olan olay past perfect ile anlatılır."
  },
  {
@@ -1401,7 +1401,7 @@
  },
  {
   "id": "t101",
-  "q": "Experts predict that sea levels ___ by at least one metre by the end of the century.",
+  "q": "Some experts predict that sea levels ___ by up to one metre by the end of the century.",
   "options": [
    "have risen",
    "had risen",
@@ -1410,7 +1410,7 @@
   ],
   "answer": "will rise",
   "tense": "Future Simple",
-  "tr": "Uzmanlar deniz seviyelerinin yüzyılın sonuna kadar en az bir metre yükseleceğini öngörüyor.",
+  "tr": "Bazı uzmanlar deniz seviyelerinin yüzyılın sonuna kadar bir metreye kadar yükseleceğini öngörüyor.",
   "why": "Predict ile yapılan gelecek tahmini will ile anlatılır."
  },
  {
@@ -1919,7 +1919,7 @@
  },
  {
   "id": "t138",
-  "q": "For centuries, people ___ that the Earth was flat.",
+  "q": "People ___ that the Sun revolved around the Earth until Copernicus challenged the idea.",
   "options": [
    "have believed",
    "would believe",
@@ -1928,8 +1928,8 @@
   ],
   "answer": "used to believe",
   "tense": "Used to / Would",
-  "tr": "Yüzyıllar boyunca insanlar Dünya'nın düz olduğuna inanırdı.",
-  "why": "Believe gibi durum (state) fiilleriyle geçmiş alışkanlık/durum için would değil used to kullanılır."
+  "tr": "Kopernik bu fikre karşı çıkana kadar insanlar Güneş'in Dünya'nın etrafında döndüğüne inanırdı.",
+  "why": "Believe gibi durum (state) fiilleriyle geçmişteki ve artık geçerli olmayan inanç/durum için would değil used to kullanılır."
  },
  {
   "id": "t139",

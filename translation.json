@@ -508,14 +508,14 @@
   "topic": "en-tr",
   "q": "People tend to overestimate how much others notice their mistakes, a bias that psychologists call the spotlight effect.",
   "options": [
-   "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini küçümseme eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+   "İnsanlar, kendi hatalarının başkaları tarafından ne kadar fark edildiğini olduğundan az tahmin etme eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
    "İnsanlar başkalarının hatalarını ne kadar fark ettiklerini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
    "İnsanlar kendi hatalarını başkalarının hatalarından daha çok fark etme eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
-   "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
-   "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini her zaman doğru tahmin eder; psikologlar bu beceriye spot ışığı etkisi adını verir."
+   "İnsanlar, kendi hatalarının başkaları tarafından ne kadar fark edildiğini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+   "İnsanlar, kendi hatalarının başkaları tarafından ne kadar fark edildiğini her zaman doğru tahmin eder; psikologlar bu beceriye spot ışığı etkisi adını verir."
   ],
-  "answer": "İnsanlar başkalarının kendi hatalarını ne kadar fark ettiğini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
-  "why": "Abartılan şey, başkalarının kişinin kendi hatalarını ne kadar fark ettiğidir. Diğerlerinde 'overestimate' 'küçümseme' olmuş, iki tür hata karşılaştırılmış, fark eden ile hatanın sahibi yer değiştirmiş ya da yanlılık doğru tahmine dönmüş."
+  "answer": "İnsanlar, kendi hatalarının başkaları tarafından ne kadar fark edildiğini abartma eğilimindedir; psikologlar bu yanlılığa spot ışığı etkisi adını verir.",
+  "why": "Abartılan şey, başkalarının kişinin kendi hatalarını ne kadar fark ettiğidir. Diğerlerinde 'overestimate' 'olduğundan az tahmin etme' olmuş, iki tür hata karşılaştırılmış, fark eden ile hatanın sahibi yer değiştirmiş ya da yanlılık doğru tahmine dönmüş."
  },
  {
   "id": "tr038",
@@ -817,13 +817,13 @@
   "q": "Only after the earthquake did the authorities realise how poorly many of the buildings in the region had been constructed.",
   "options": [
    "Yetkililer bölgedeki binaların yalnızca birkaçının kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
-   "Yetkililer bölgedeki binaların çoğunu ancak depremden sonra kötü bir şekilde yeniden inşa etti.",
-   "Yetkililer bölgedeki binaların çoğunun ne kadar sağlam inşa edilmiş olduğunu ancak depremden sonra fark etti.",
-   "Yetkililer bölgedeki binaların çoğunun ne kadar kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
-   "Yetkililer bölgedeki binaların çoğunun ne kadar kötü inşa edilmiş olduğunu depremden çok önce fark etmişti."
+   "Yetkililer bölgedeki binaların pek çoğunu ancak depremden sonra kötü bir şekilde yeniden inşa etti.",
+   "Yetkililer bölgedeki binaların pek çoğunun ne kadar sağlam inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+   "Yetkililer bölgedeki binaların pek çoğunun ne kadar kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+   "Yetkililer bölgedeki binaların pek çoğunun ne kadar kötü inşa edilmiş olduğunu depremden çok önce fark etmişti."
   ],
-  "answer": "Yetkililer bölgedeki binaların çoğunun ne kadar kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
-  "why": "Devrik 'Only after... did' yapısı 'ancak ... -den sonra' ile verilir; 'many' ve 'poorly' korunmalı. Diğerlerinde zaman 'çok önce' olmuş, 'poorly' 'sağlam' olmuş, 'many' 'yalnızca birkaçı' olmuş ya da 'realise' 'yeniden inşa etti' olmuş."
+  "answer": "Yetkililer bölgedeki binaların pek çoğunun ne kadar kötü inşa edilmiş olduğunu ancak depremden sonra fark etti.",
+  "why": "Devrik 'Only after... did' yapısı 'ancak ... -den sonra' ile verilir; 'many' (pek çoğu) ve 'poorly' korunmalı. Diğerlerinde zaman 'çok önce' olmuş, 'poorly' 'sağlam' olmuş, 'many' 'yalnızca birkaçı' olmuş ya da 'realise' 'yeniden inşa etti' olmuş."
  },
  {
   "id": "tr060",

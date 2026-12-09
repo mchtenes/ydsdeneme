@@ -258,7 +258,7 @@
  {
   "id": "wf017",
   "family": "prevalent",
-  "q": "The ___ of obesity among children has nearly tripled over the past three decades.",
+  "q": "The ___ of obesity among children has risen sharply in many countries over the past few decades.",
   "options": [
    "prevalence",
    "prevalent",
@@ -268,7 +268,7 @@
   ],
   "answer": "prevalence",
   "topic": "noun",
-  "tr": "Çocuklar arasında obezite yaygınlığı son otuz yılda neredeyse üç katına çıktı.",
+  "tr": "Birçok ülkede çocuklar arasında obezite yaygınlığı son birkaç on yılda keskin bir şekilde arttı.",
   "why": "'The ___ of obesity' → the + boşluk + of: isim → prevalence (yaygınlık). prevalent ve prevailing sıfat, prevail fiildir."
  },
  {
@@ -556,7 +556,7 @@
   ],
   "answer": "exploitation",
   "topic": "noun",
-  "tr": "Uluslararası anlaşmalara rağmen bazı sektörlerde çocuk işçiliğin sömürülmesi devam ediyor.",
+  "tr": "Uluslararası anlaşmalara rağmen bazı sektörlerde çocuk emeğinin sömürülmesi devam ediyor.",
   "why": "'The ___ of child labour' → the + boşluk + of: isim → exploitation (sömürü). 'exploits' çoğul isim olsa bile tekil fiil 'continues' ile uyuşmaz ve 'kahramanlıklar' anlamına gelir."
  },
  {
@@ -1516,7 +1516,7 @@
   ],
   "answer": "apparently",
   "topic": "adverb",
-  "tr": "Yüzeyde iki yöntem görünüşte benzer, ancak daha yakından yapılan analiz önemli farklılıklar ortaya koyuyor.",
+  "tr": "İlk bakışta iki yöntem görünüşte benzerdir, ancak daha yakından yapılan bir analiz önemli farklılıkları ortaya koyuyor.",
   "why": "Boşluk 'similar' sıfatını niteler → zarf gerekir → apparently (görünüşe göre, görünüşte). apparent sıfattır, başka bir sıfatı nitelemez."
  },
  {
@@ -1570,7 +1570,7 @@
  {
   "id": "wf099",
   "family": "rough",
-  "q": "Today, ___ half of the world's population lives in urban areas.",
+  "q": "Today, ___ 55 per cent of the world's population lives in urban areas.",
   "options": [
    "roughly",
    "rough",
@@ -1580,8 +1580,8 @@
   ],
   "answer": "roughly",
   "topic": "adverb",
-  "tr": "Bugün dünya nüfusunun kabaca yarısı kentsel alanlarda yaşıyor.",
-  "why": "Boşluk bir miktar ifadesini (half) niteler; 'yaklaşık' anlamında zarf gerekir → roughly (kabaca, aşağı yukarı)."
+  "tr": "Bugün dünya nüfusunun kabaca yüzde 55'i kentsel alanlarda yaşıyor.",
+  "why": "Boşluk bir sayıyı (55 per cent) niteler; sayıların önünde 'yaklaşık' anlamında zarf gerekir → roughly (kabaca, aşağı yukarı). rough sıfat, roughness isim, roughen fiildir."
  },
  {
   "id": "wf100",
@@ -1628,7 +1628,7 @@
   ],
   "answer": "inherently",
   "topic": "adverb",
-  "tr": "Bazı finansal yatırımlar doğası gereği risklidir ve deneyimsiz yatırımcılar tarafından kaçınılmalıdır.",
+  "tr": "Bazı finansal yatırımlar doğası gereği risklidir ve deneyimsiz yatırımcıların bunlardan uzak durması gerekir.",
   "why": "Boşluk 'risky' sıfatını niteler → zarf → inherently (doğası gereği, özünde)."
  },
  {
@@ -2306,7 +2306,7 @@
  {
   "id": "wf145",
   "family": "reverse",
-  "q": "Scientists warn that some damage to the ozone layer may be ___, even if harmful emissions stop today.",
+  "q": "Scientists warn that some damage to coral reefs may be ___, even if harmful emissions stop today.",
   "options": [
    "irreversible",
    "reversible",
@@ -2316,7 +2316,7 @@
   ],
   "answer": "irreversible",
   "topic": "negative",
-  "tr": "Bilim insanları, zararlı salımlar bugün dursa bile ozon tabakasındaki bazı hasarların geri döndürülemez olabileceği konusunda uyarıyor.",
+  "tr": "Bilim insanları, zararlı salımlar bugün dursa bile mercan resiflerindeki bazı hasarların geri döndürülemez olabileceği konusunda uyarıyor.",
   "why": "'may be ___' → sıfat gerekir. 'warn' ve 'even if emissions stop today' (bugün dursa bile) hasarın geri alınamayacağını anlatır → irreversible (geri dönüşü olmayan)."
  },
  {

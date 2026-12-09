@@ -80,7 +80,7 @@
   ],
   "answer": "in",
   "topic": "time",
-  "tr": "Final sınavı sonuçları genellikle Haziran'da açıklanır.",
+  "tr": "Final sınavı sonuçları genellikle haziranda açıklanır.",
   "why": "Aylardan önce in kullanılır (in June). Belirli bir tarih olsaydı on kullanılırdı."
  },
  {
@@ -290,7 +290,7 @@
   ],
   "answer": "in",
   "topic": "time",
-  "tr": "Bu bölgede kiraz ağaçları Nisan'da çiçek açar.",
+  "tr": "Bu bölgede kiraz ağaçları nisanda çiçek açar.",
   "why": "Aylardan önce in kullanılır."
  },
  {
@@ -438,7 +438,7 @@
   "q": "We had a big family dinner ___ my grandmother's birthday.",
   "options": [
    "on",
-   "at",
+   "of",
    "in",
    "to"
   ],
@@ -1130,7 +1130,7 @@
   ],
   "answer": "at",
   "topic": "place",
-  "tr": "25 Elm Sokağı'nda oturuyor.",
+  "tr": "Elm Sokağı 25 numarada oturuyor.",
   "why": "Numaralı tam adresler için at kullanılır; sadece sokak adı olsaydı in/on gelirdi."
  },
  {
@@ -1305,7 +1305,7 @@
   "id": "p094",
   "q": "The pressure ___ the bottom of the ocean is extremely high.",
   "options": [
-   "on",
+   "by",
    "at",
    "to",
    "in"
@@ -1349,7 +1349,7 @@
   "options": [
    "on",
    "in",
-   "at",
+   "by",
    "of"
   ],
   "answer": "on",
@@ -1396,7 +1396,7 @@
   ],
   "answer": "at",
   "topic": "expression",
-  "tr": "Yeterince egzersiz yapmayan çocuklar obezite geliştirme riski altındadır.",
+  "tr": "Yeterince egzersiz yapmayan çocuklar obezite riski altındadır.",
   "why": "at risk (of) = ... riski altında; sabit kalıptır."
  },
  {
@@ -1410,7 +1410,7 @@
   ],
   "answer": "in",
   "topic": "expression",
-  "tr": "Araştırma ekibinden Dr. Kaya sorumludur.",
+  "tr": "Dr. Kaya araştırma ekibinden sorumludur.",
   "why": "in charge of = ... -den sorumlu, ... -nin başında."
  },
  {
@@ -1751,7 +1751,7 @@
  },
  {
   "id": "p126",
-  "q": "Nuclear energy is clean; ___ the other hand, its waste is extremely dangerous.",
+  "q": "Nuclear power produces very little carbon dioxide; ___ the other hand, its waste is extremely dangerous.",
   "options": [
    "in",
    "at",
@@ -1760,12 +1760,12 @@
   ],
   "answer": "on",
   "topic": "expression",
-  "tr": "Nükleer enerji temizdir; öte yandan atıkları son derece tehlikelidir.",
+  "tr": "Nükleer enerji çok az karbondioksit üretir; öte yandan atıkları son derece tehlikelidir.",
   "why": "on the other hand = öte yandan; karşıt bir görüş ya da yön sunar."
  },
  {
   "id": "p127",
-  "q": "Participants for the survey were selected ___ random.",
+  "q": "Survey participants were selected ___ random.",
   "options": [
    "on",
    "in",
@@ -2133,7 +2133,7 @@
   "options": [
    "on",
    "at",
-   "from",
+   "to",
    "in"
   ],
   "answer": "in",
@@ -2348,7 +2348,7 @@
   ],
   "answer": "of",
   "topic": "dependent",
-  "tr": "Birçok küçük çocuk henüz soyut fikirleri anlayabilecek yetenekte değildir.",
+  "tr": "Birçok küçük çocuk henüz soyut fikirleri anlayabilecek durumda değildir.",
   "why": "capable of + V-ing = ... -e muktedir, ... yapabilecek durumda."
  },
  {

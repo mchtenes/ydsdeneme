@@ -132,7 +132,7 @@
    "Type 2 diabetes develops when the body's cells gradually become less responsive to insulin, the hormone that regulates blood sugar.",
    "Although genetic factors play a role, the condition is strongly associated with excess body weight and physical inactivity.",
    "Encouragingly, large clinical trials have shown that modest weight loss and regular exercise can delay or even prevent its onset.",
-   "Type 1 diabetes, by contrast, is an autoimmune disorder that usually appears in childhood and requires lifelong insulin injections.",
+   "Type 1 diabetes, by contrast, is an autoimmune disorder that often appears in childhood and requires lifelong insulin injections.",
    "In one well-known study, lifestyle changes reduced the risk of developing the disease by more than half among high-risk adults."
   ],
   "answer": 4,
@@ -244,7 +244,7 @@
    "Human memory does not work like a video recording; instead, it reconstructs past events each time they are recalled.",
    "The hippocampus, a seahorse-shaped structure deep within the brain, is essential for forming new long-term memories.",
    "As a result, recollections can be altered by information encountered after the event, such as the wording of a question.",
-   "In one classic study, witnesses who were asked how fast cars were going when they smashed into each other gave higher speed estimates.",
+   "In one classic study, witnesses who were asked how fast cars were going when they smashed into each other gave higher speed estimates than those asked about cars that hit each other.",
    "Such findings have led many legal experts to warn against relying too heavily on eyewitness testimony in criminal trials."
   ],
   "answer": 2,
@@ -270,7 +270,7 @@
   "topic": "history",
   "sentences": [
    "The introduction of the printing press in fifteenth-century Europe dramatically reduced the cost of producing books.",
-   "As a result, printed texts spread rapidly, and the number of books in circulation rose from thousands to millions within a few decades.",
+   "As a result, printed texts spread rapidly, and millions of copies had been produced by the end of the fifteenth century.",
    "Before paper became widespread in Europe, many manuscripts were written on parchment made from carefully prepared animal skins.",
    "This abundance of printed material encouraged literacy and allowed new scientific and religious ideas to reach a far wider audience.",
    "Historians therefore regard printing as one of the key forces behind both the Reformation and the Scientific Revolution."
@@ -286,7 +286,7 @@
    "The Black Death, which swept across Europe in the mid-fourteenth century, killed perhaps a third of the continent's population.",
    "One of its most lasting consequences was a severe shortage of labour in the countryside.",
    "Surviving peasants were therefore able to demand higher wages and better conditions from landowners who desperately needed workers.",
-   "The disease was caused by a bacterium that was transmitted mainly through the bites of fleas carried by rats.",
+   "The disease was caused by a bacterium that is thought to have spread largely through the bites of infected fleas.",
    "In many regions, these changes contributed to the gradual decline of serfdom, the system that had bound peasants to the land."
   ],
   "answer": 4,
@@ -510,7 +510,7 @@
    "Inflation refers to a general rise in prices over time, which reduces the purchasing power of money.",
    "Moderate inflation is generally considered normal, and many central banks aim to keep it at around two per cent a year.",
    "When inflation becomes high and unpredictable, however, households and firms find it difficult to plan for the future.",
-   "Central banks were originally established to lend money to governments, particularly in times of war.",
+   "Many early central banks were originally established to lend money to governments, particularly in times of war.",
    "Savers are also hurt, since the real value of their deposits shrinks if interest rates fail to keep pace with rising prices."
   ],
   "answer": 4,
@@ -753,7 +753,7 @@
   ],
   "answer": 5,
   "why": "Paragraf ev ödevinin faydasının öğrencinin yaşına göre değiştiğini anlatıyor. V. cümle, IV. cümledeki 'reading for pleasure' ifadesinden yola çıkıp okumanın empatiye etkisine geçiyor.",
-  "tr": "Ev ödevi ortaöğretimde başarıyla ilişkiliyken küçük çocuklarda etkisi zayıftır; bu yüzden ilkokulda keyif için okumaya odaklanmalıdır."
+  "tr": "Ev ödevi ortaöğretimde başarıyla ilişkiliyken küçük çocuklarda etkisi zayıftır; bu yüzden ilkokulda keyif için okumaya odaklanılması önerilmektedir."
  },
  {
   "id": "ir055",
@@ -859,8 +859,8 @@
   "sentences": [
    "The most widely accepted theory of the Moon's origin holds that it formed after a giant collision early in Earth's history.",
    "According to this view, a Mars-sized body struck the young Earth, throwing vast amounts of molten rock into orbit.",
-   "The gravity of the Moon is responsible for the ocean tides, which rise and fall roughly twice a day along most coastlines.",
-   "This debris gradually came together to form the Moon, possibly within only a few thousand years.",
+   "The gravity of the Moon is mainly responsible for the ocean tides, which rise and fall roughly twice a day along most coastlines.",
+   "This debris gradually came together to form the Moon, possibly within a remarkably short time.",
    "The theory is supported by the fact that lunar rocks brought back by the Apollo missions closely resemble rocks from Earth's mantle."
   ],
   "answer": 3,
@@ -875,7 +875,7 @@
    "This flow of charged particles, known as the solar wind, is largely deflected by Earth's magnetic field.",
    "Near the poles, however, the field lines guide some of the particles down into the upper atmosphere.",
    "There they collide with oxygen and nitrogen atoms, which emit green, red or violet light as a result.",
-   "The polar regions are warming faster than any other part of the planet, with dramatic consequences for sea ice."
+   "The polar regions, especially the Arctic, are warming faster than most other parts of the planet, with dramatic consequences for sea ice."
   ],
   "answer": 5,
   "why": "Paragraf kutup ışıklarının (aurora) Güneş rüzgârı ve manyetik alanla nasıl oluştuğunu anlatıyor. V. cümle 'polar regions' ifadesini kullanarak kutupların ısınmasına ve deniz buzuna geçiyor.",
@@ -887,9 +887,9 @@
   "sentences": [
    "In the 1970s, astronomers measuring the rotation of spiral galaxies discovered something quite unexpected.",
    "Stars in the outer regions were orbiting just as fast as those near the centre, instead of moving more slowly as predicted.",
-   "This could only be explained if the galaxies contained far more mass than could be seen in the form of stars and gas.",
+   "This could best be explained if the galaxies contained far more mass than could be seen in the form of stars and gas.",
    "Spiral galaxies like our own Milky Way typically contain hundreds of billions of stars arranged in a flattened disc.",
-   "Scientists named this invisible component dark matter, and it is now thought to make up most of the matter in the universe."
+   "This invisible component is called dark matter, and it is now thought to make up most of the matter in the universe."
   ],
   "answer": 4,
   "why": "Paragraf galaksilerin dönüş hızlarının karanlık maddenin varlığına nasıl işaret ettiğini anlatıyor. IV. cümle sarmal galaksilerin genel yapısını tanımlıyor; V. cümledeki 'this invisible component' III. cümledeki görünmeyen kütleye bağlanıyor.",
@@ -914,7 +914,7 @@
   "topic": "linguistics",
   "sentences": [
    "Many linguists believe that there is a critical period during which children can acquire a language with native-like ease.",
-   "Children who are exposed to a second language before puberty usually develop an accent indistinguishable from that of native speakers.",
+   "Children who are immersed in a second language well before puberty often develop an accent indistinguishable from that of native speakers.",
    "English has become the most widely studied foreign language in the world, largely because of its role in international business.",
    "Adults, by contrast, may master grammar and vocabulary but rarely lose their foreign accent entirely.",
    "Some researchers attribute this difference to a gradual decline in the brain's flexibility as it matures."
@@ -931,10 +931,10 @@
    "A language usually dies when parents stop passing it on to their children in favour of a more dominant language.",
    "This shift is often driven by economic pressure, as families believe the dominant language offers better job prospects.",
    "When the last speakers pass away, a unique body of knowledge about local plants, history and ways of thinking is lost with them.",
-   "Learning several languages has been shown to delay the onset of dementia symptoms in older adults."
+   "Some studies suggest that speaking more than one language may delay the onset of dementia symptoms in older adults."
   ],
   "answer": 5,
-  "why": "Paragraf dillerin neden ve nasıl yok olduğunu ve bununla kaybedilenleri anlatıyor. V. cümle birden fazla dil öğrenmenin bunamayı geciktirmesine geçiyor; dil ölümü konusundan kopuyor.",
+  "why": "Paragraf dillerin neden ve nasıl yok olduğunu ve bununla kaybedilenleri anlatıyor. V. cümle birden fazla dil öğrenmenin bunamayı geciktirebileceğine geçiyor; dil ölümü konusundan kopuyor.",
   "tr": "Ebeveynler ekonomik nedenlerle baskın dile yöneldikçe diller yok olmakta ve bu dillerle birlikte eşsiz bilgiler kaybolmaktadır."
  },
  {
@@ -1011,11 +1011,11 @@
   "id": "ir073",
   "topic": "geography",
   "sentences": [
-   "Fjords are long, narrow inlets of the sea bordered by steep cliffs, found mainly in Norway, Chile, New Zealand and Greenland.",
+   "Fjords are long, narrow inlets of the sea bordered by steep cliffs, found in places such as Norway, Chile, New Zealand and Greenland.",
    "Norway is one of the wealthiest countries in the world, largely because of its oil and gas reserves beneath the North Sea.",
    "They were carved during the ice ages, when massive glaciers deepened existing river valleys as they moved towards the coast.",
    "After the ice melted, sea levels rose and seawater flooded these deep valleys.",
-   "This explains why many fjords are deeper than the adjacent sea, since glaciers eroded the valley floor well below sea level."
+   "Because the glaciers had eroded the valley floors well below sea level, many fjords are deeper than the adjacent sea."
   ],
   "answer": 2,
   "why": "Paragraf fiyortların buzullar tarafından nasıl oluşturulduğunu anlatıyor. II. cümle Norveç'in petrol zenginliğine geçiyor; III. cümledeki 'They' fiyortları kastettiği için I. cümleye bağlanıyor.",

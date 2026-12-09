@@ -1,6 +1,6 @@
 // YDS Master çevrimdışı önbellek
 // Uygulama dosyalarını değiştirdiğinde VERSION'ı artır.
-const VERSION = 'v5';
+const VERSION = 'v7';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 const FONTS = 'fonts';
