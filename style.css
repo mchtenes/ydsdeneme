@@ -15,7 +15,7 @@
   --bad-bg: #F9E1DF;
   --focus: #2F5BD3;
 
-  --font-ui: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-ui: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-word: "Literata", Georgia, "Times New Roman", serif;
 
   --r-big: 22px;
@@ -470,3 +470,6 @@ h2 { font-size: 19px; font-weight: 700; margin: 30px 0 12px; }
 @media (min-width: 600px) {
   #view { padding-top: 36px; }
 }
+
+/* Sayaçlarda rakamlar aynı genişlikte dursun */
+.count, .streak b, .goal-row b, .box b, .stat b, .result-score, .opt .k { font-variant-numeric: tabular-nums; }
